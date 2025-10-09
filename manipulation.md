@@ -54,11 +54,11 @@
     - Advanced software allows for extensive digital manipulation of photographs. 高级软件允许对照片进行广泛的数字处理。
   - 补充
     - Manipulation 可以指物理上的操作，如机械装置的操作，也可以指抽象概念的操作，比如市场操纵或心理操控。在计算机科学和数字艺术中，它通常指的是通过软件对数据或图像进行修改和调整。
-    - ![图 0](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-08-19-58-34.png)
+    - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-08-19-58-34.png)
       - 一位魔术师用熟练的手法操控扑克牌，观众们都被吸引住了
-    - ![图 1](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-08-19-59-04.png)
+    - ![图 1](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-08-19-59-04.png)
       - 黑客在电脑前，手指快速敲击键盘，操纵着屏幕上的数据
-    - ![图 2](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-08-19-59-57.png)
+    - ![图 2](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-08-19-59-57.png)
       - 政治家在演讲台上，表情丰富地试图操控听众的情绪
-    - ![图 3](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-08-20-00-32.png)
+    - ![图 3](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-08-20-00-32.png)
       - 销售人员拿着产品资料，用巧妙的话术操纵客户的购买意愿

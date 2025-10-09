@@ -21,4 +21,4 @@
     - The artist chose the name Excalibur for his new sculpture, hoping it would symbolize strength and purity. 艺术家选择 Excalibur 作为他的新雕塑的名字，希望它能象征力量和纯洁。
   - 补充
     - Excalibur 是西方文学中最著名的宝剑之一，尤其在关于亚瑟王的故事中扮演了重要角色。这把剑不仅代表了权力和正义，还象征着统治的合法性。它的故事激发了许多艺术作品、电影和其他文化的创作灵感。
-    - ![图 0](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-07-10-05-30-57.png)
+    - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-07-10-05-30-57.png)

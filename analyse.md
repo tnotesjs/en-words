@@ -27,4 +27,4 @@
     - Joe had never tried to analyze their relationship. 乔从未试图去理清他们的关系。
   - 补充
     - "Analyse" 强调对复杂问题或现象进行系统性拆解与研究，以找出其中的逻辑关系和本质特征，常用于学术、科学及日常问题解决过程中。
-    - ![图 0](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-25-22-26-59.png)
+    - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-25-22-26-59.png)

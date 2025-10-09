@@ -35,7 +35,7 @@
     - She devised a clever solution to the problem. 她为这个问题想出了一个聪明的解决办法。
   - 补充
     - Devise 在工程、教育、商业等多个领域都有重要应用。无论是开发新产品还是提出解决问题的新方法，"devise"都是创新和进步的关键步骤。它强调了创造性思维的重要性以及将想法转化为实际行动的能力。
-    - ![图 8](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-10-05-57-20.png)
+    - ![图 8](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-10-05-57-20.png)
       - 软件开发者在电脑前编写代码，构思新软件的架构
-    - ![图 9](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-10-05-58-48.png)
+    - ![图 9](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-10-05-58-48.png)
       - 一位发明家在工作室里，对着自己设计的机械模型不断调整改进

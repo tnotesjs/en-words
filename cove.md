@@ -23,4 +23,4 @@
     - She enjoyed swimming in the calm waters of the secluded cove. 她喜欢在那个隐蔽的小海湾平静的水域中游泳。
   - 补充
     - Cove 这个词通常用来描述海边或湖边的一个小型、通常被保护的区域。这样的地方非常适合船只停泊或者人们进行水上活动，比如游泳和划船。此外，“cove”也可以指建筑术语中的“拱腹”，即墙与天花板相接处的凹槽部分，在室内设计中用于隐藏灯光或其他装饰元素。
-    - ![图 0](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-15-09-37-01.png)
+    - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-15-09-37-01.png)

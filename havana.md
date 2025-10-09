@@ -24,5 +24,5 @@
     - Havana's music scene is vibrant and full of life. 哈瓦那的音乐界充满活力和生机。
   - 补充
     - 哈瓦那是加勒比地区最大的城市之一，以其独特的建筑风格、热情洋溢的文化和音乐而闻名。这里的老城区（Habana Vieja）是联合国教科文组织认定的世界文化遗产，吸引着来自世界各地的游客。此外，哈瓦那还以雪茄制造和经典美国汽车而著名。
-    - ![图 1](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-15-09-35-15.png)
-    - ![图 0](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-15-09-34-51.png)
+    - ![图 1](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-15-09-35-15.png)
+    - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-15-09-34-51.png)

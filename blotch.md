@@ -27,6 +27,6 @@
   - 补充
     - Blotch 指的是表面不规则或颜色不同的斑点。在日常生活中，blotch 可以出现在皮肤、衣物、家具等多种表面上。对于皮肤上的 blotch，有时可能是由于过敏反应或其他健康问题导致的，因此如果出现不明原因的斑点，应该寻求医生的帮助。此外，在艺术领域，尽管 blotch 通常被视为负面的存在，但也有艺术家利用它来创造出独特的艺术效果。
     - 斑点
-      - ![图 0](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-15-08-58-28.png)
+      - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-15-08-58-28.png)
     - 污渍
-      - ![图 1](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-15-08-58-51.png)
+      - ![图 1](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-15-08-58-51.png)

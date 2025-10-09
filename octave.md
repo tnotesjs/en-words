@@ -31,7 +31,7 @@
     - The singer's voice can reach three octaves. 这位歌手的声音跨度可达三个八度。
   - 补充
     - Octave 不仅在音乐中有重要意义，表示两个音符之间特定的频率比（2:1），它也是声音工程和音频处理中的一个关键概念。例如，在进行噪声评估时，声音常被划分为不同的 octave bands 以便于分析。此外，GNU Octave 是一种高级语言，主要用于数值运算和绘图，其名称也由此而来。
-    - ![图 13](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-10-06-22-54.png)
+    - ![图 13](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-10-06-22-54.png)
       - 一位优雅的钢琴家坐在华丽的钢琴前，手指在琴键上舞动，琴谱上清晰标注着八度音阶的符号，展现音乐中的八度音阶概念。
-    - ![图 14](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-10-06-23-37.png)
+    - ![图 14](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-10-06-23-37.png)
       - 电脑屏幕上显示着 GNU Octave 的代码界面，旁边有相关的数值运算和绘图结果，展示 GNU Octave 这个高级语言。

@@ -21,4 +21,4 @@
   - 补充
     - Undefeated 通常用来形容在比赛、竞争或战斗中从未失败过的人或团队，具有非常积极和强大的含义。
     - 不败冠军
-      - ![图 0](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-15-01-05-28.png)
+      - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-15-01-05-28.png)

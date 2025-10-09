@@ -37,7 +37,7 @@
     - He was deemed competent to take on this challenging project. 他被认为具备承担这个具有挑战性项目的胜任能力。
   - 补充
     - 在职场和专业环境中，形容一个人为 competent 意味着他们具备了在特定领域或职位上成功完成任务所需的知识、技能和态度。这种评价通常基于个人的实际表现和成就。
-    - ![图 5](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-10-05-47-39.png)
+    - ![图 5](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-10-05-47-39.png)
       - 消防员在火灾现场迅速且专业地进行灭火救援
-    - ![图 4](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-10-05-36-35.png)
+    - ![图 4](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-10-05-36-35.png)
       - 会计师在办公室对着财务报表精准地核算数据

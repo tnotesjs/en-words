@@ -44,4 +44,4 @@
     - Adrian was finding it difficult to concentrate. 阿德里安觉得自己很难集中注意力。
   - 补充
     - "Concentrate" 既可以表示物理上的浓缩，也可以表示精神上的集中，使用时需根据语境区分。
-    - ![图 0](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-25-22-19-18.png)
+    - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-25-22-19-18.png)

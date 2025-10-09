@@ -42,4 +42,4 @@
   - 例句
     - The new handle will have to be welded on. 新的把手得焊上去。
   - 补充
-    - ![图 0](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-25-21-59-07.png)
+    - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-25-21-59-07.png)

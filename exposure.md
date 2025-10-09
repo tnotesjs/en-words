@@ -50,9 +50,9 @@
     - The company's illegal activities came to light after an employee’s exposure. 在一名员工揭露之后，公司的非法活动被曝光了。
   - 补充
     - Exposure 不仅仅指物理上的暴露，如日晒或化学物质接触，也包括信息、秘密等方面的揭露。在摄影领域，exposure 指的是感光材料接受光线的过程，是成像的关键步骤。此外，在心理学和治疗学中，exposure therapy 是一种帮助人们克服恐惧和焦虑的有效方法。
-    - ![图 10](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-10-06-12-17.png)
+    - ![图 10](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-10-06-12-17.png)
       - 摄影师在暗房里检查底片曝光效果，周围是摄影器材，以突出摄影领域的 “曝光” 概念。
-    - ![图 11](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-10-06-12-40.png)
+    - ![图 11](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-10-06-12-40.png)
       - 呈现现实场景风格，一个人在烈日下暴晒，皮肤发红，凸显物理上的 “暴露”。
-    - ![图 12](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-10-06-13-07.png)
+    - ![图 12](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-10-06-13-07.png)
       - 新闻报道风格，记者拿着文件揭露公司非法活动，体现信息方面的 “揭露”。

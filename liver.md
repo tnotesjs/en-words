@@ -49,4 +49,4 @@
   - 例句
     - Three weeks ago, it was discovered the cancer had spread to his liver. 三周前，发现癌已扩散到了他的肝脏。
   - 补充
-    - ![图 0](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-16-20-43-23.png)
+    - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-16-20-43-23.png)

@@ -26,4 +26,4 @@
   - 补充
     - "Fishless"这个词常用于描述因为环境污染、过度捕捞或特定生态保护措施导致的环境中鱼类缺失的状态。它不仅反映了生态系统的健康状况，也提醒人们关注环境保护的重要性。在一些情况下，“fishless”也可以指代一种不包含鱼类的饮食习惯或生活方式，特别是出于伦理考虑的人们可能会选择这种饮食方式。
     - fishless desert - 无生机的沙漠
-      - ![图 0](https://cdn.jsdelivr.net/gh/Tdahuyou/imgs@main/2025-06-15-09-06-08.png)
+      - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-15-09-06-08.png)
