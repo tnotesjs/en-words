@@ -1,8 +1,13 @@
+![](./drug.webp)
+
+---
+
 - drug
   - 发音
     - 英 /drʌg/
     - 美 /drʌg/
   - 词义
+    - n. 毒品
     - n. 药
       - a medicine, or a substance for making medicines
   - 同根词

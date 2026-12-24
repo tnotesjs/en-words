@@ -1,3 +1,7 @@
+![](./climb.webp)
+
+---
+
 - climb
   - 发音
     - 英 /klaɪm/

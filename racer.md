@@ -1,3 +1,7 @@
+![](./racer.webp)
+
+---
+
 - racer
   - 发音
     - 英 /'reɪsə/

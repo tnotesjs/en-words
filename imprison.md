@@ -1,3 +1,7 @@
+![](./imprison.webp)
+
+---
+
 - imprison
   - 发音
     - 英 /ɪm'prɪz(ə)n/

@@ -1,3 +1,7 @@
+![](./brightly.webp)
+
+---
+
 - brightly
   - 发音
     - 英 /'braɪtlɪ/
@@ -14,4 +18,6 @@
   - 近义词
     - adv. 明亮地；鲜明地；生辉地
       - transparently
+  - 例句
+    - She answered brightly. 她明亮地地回答。
   - 补充

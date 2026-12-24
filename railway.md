@@ -1,3 +1,7 @@
+![](./railway.webp)
+
+---
+
 - railway
   - 发音
     - 英 /'reɪlweɪ/

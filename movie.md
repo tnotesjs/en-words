@@ -1,3 +1,7 @@
+![](./movie.webp)
+
+---
+
 - movie
   - 发音
     - 英 /'muːvɪ/

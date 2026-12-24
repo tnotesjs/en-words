@@ -1,3 +1,7 @@
+![](./endow.webp)
+
+---
+
 - endow
   - 发音
     - 英 /ɪn'dau/

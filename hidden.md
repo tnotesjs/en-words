@@ -1,3 +1,7 @@
+![](./hidden.webp)
+
+---
+
 - hidden
   - 发音
     - 英 /'hɪdn/

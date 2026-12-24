@@ -1,3 +1,7 @@
+![](./dentist.webp)
+
+---
+
 - dentist
   - 发音
     - 英 /'dentɪst/

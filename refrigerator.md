@@ -1,3 +1,7 @@
+![](./refrigerator.webp)
+
+---
+
 - refrigerator
   - 发音
     - 英 /rɪ'frɪdʒəreɪtə/

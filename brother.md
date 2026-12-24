@@ -1,3 +1,7 @@
+![](./brother.webp)
+
+---
+
 - brother
   - 发音
     - 英 /'brʌðə/

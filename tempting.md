@@ -1,3 +1,7 @@
+![](./tempting.webp)
+
+---
+
 - tempting
   - 发音
     - 英 /'temptɪŋ/

@@ -1,3 +1,7 @@
+![](./wheat.webp)
+
+---
+
 - wheat
   - 发音
     - 英 /wiːt/

@@ -1,3 +1,7 @@
+![](./learned.webp)
+
+---
+
 - learned
   - 发音
     - 英 /'lɜːnd; ˈlɜ:nɪd/

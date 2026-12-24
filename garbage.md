@@ -1,3 +1,7 @@
+![](./garbage.webp)
+
+---
+
 - garbage
   - 发音
     - 英 /'gɑːrbɪdʒ/

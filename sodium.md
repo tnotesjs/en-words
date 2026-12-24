@@ -1,3 +1,7 @@
+![](./sodium.webp)
+
+---
+
 - sodium
   - 发音
     - 英 /'soudiəm/

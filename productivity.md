@@ -1,3 +1,7 @@
+![](./productivity.webp)
+
+---
+
 - productivity
   - 发音
     - 英 /ˌprɑːdʌk'tɪvəti/

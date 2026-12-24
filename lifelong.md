@@ -1,3 +1,7 @@
+![](./lifelong.webp)
+
+---
+
 - lifelong
   - 发音
     - 英 /'laɪflɒŋ/

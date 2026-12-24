@@ -1,8 +1,14 @@
+![](./past.webp)
+
+---
+
 - past
   - 发音
     - 英 /pɑːst/
     - 美 /pæst/
   - 词义
+    - n. 过去
+      - the time that existed before the present
     - prep. 路过（某物或某地）；越过
       - up to and beyond a person or place, without stopping
   - 近义词

@@ -1,3 +1,7 @@
+![](./extract.webp)
+
+---
+
 - extract
   - 发音
     - 英 /ˈekstrækt/

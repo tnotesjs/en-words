@@ -1,8 +1,13 @@
+![](./start.webp)
+
+---
+
 - start
   - 发音
     - 英 /stɑːt/
     - 美 /stɑrt/
   - 词义
+    - v. 开始
     - n. 开始；开端
       - the first part of an activity or event, or the point at which it begins to develop
   - 同根词

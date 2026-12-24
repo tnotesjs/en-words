@@ -1,3 +1,7 @@
+![](./replace.webp)
+
+---
+
 - replace
   - 发音
     - 英 /rɪ'pleɪs/

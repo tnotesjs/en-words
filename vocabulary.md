@@ -1,3 +1,7 @@
+![](./vocabulary.webp)
+
+---
+
 - vocabulary
   - 发音
     - 英 /və(ʊ)'kæbjʊlərɪ/

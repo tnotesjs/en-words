@@ -1,3 +1,7 @@
+![](./slack.webp)
+
+---
+
 - slack
   - 发音
     - 英 /slæk/

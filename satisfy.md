@@ -1,3 +1,7 @@
+![](./satisfy.webp)
+
+---
+
 - satisfy
   - 发音
     - 英 /'sætɪsfaɪ/

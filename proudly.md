@@ -1,3 +1,7 @@
+![](./proudly.webp)
+
+---
+
 - proudly
   - 发音
     - 英 /'praudli/

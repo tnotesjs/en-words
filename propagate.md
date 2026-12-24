@@ -1,3 +1,7 @@
+![](./propagate.webp)
+
+---
+
 - propagate
   - 发音
     - 英 /'prɑːpəgeɪt/

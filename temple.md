@@ -1,3 +1,7 @@
+![](./temple.webp)
+
+---
+
 - temple
   - 发音
     - 英 /'templ/
@@ -24,4 +28,6 @@
     - jade buddha temple 玉佛寺
     - hanshan temple n. 寒山寺
     - shirley temple 秀兰·邓波尔（美国演员）
+  - 例句
+    - They visited an ancient temple. 他们参观了一座古庙。
   - 补充

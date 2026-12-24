@@ -1,3 +1,7 @@
+![](./dwell.webp)
+
+---
+
 - dwell
   - 发音
     - 英 /dwel/

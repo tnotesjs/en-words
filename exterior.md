@@ -1,3 +1,7 @@
+![](./exterior.webp)
+
+---
+
 - exterior
   - 发音
     - 英 /ɪk'stɪriər/

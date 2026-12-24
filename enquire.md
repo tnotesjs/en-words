@@ -1,3 +1,7 @@
+![](./enquire.webp)
+
+---
+
 - enquire
   - 发音
     - 英 /ɪn'kwaɪə/

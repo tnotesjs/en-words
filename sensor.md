@@ -1,3 +1,7 @@
+![](./sensor.webp)
+
+---
+
 - sensor
   - 发音
     - 英 /'sensə/

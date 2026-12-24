@@ -1,8 +1,13 @@
+![](./worried.webp)
+
+---
+
 - worried
   - 发音
     - 英 /'wʌrɪd/
     - 美 /'wɝrɪd/
   - 词义
+    - adj. 担心的，焦虑的
       - unhappy because you keep thinking about a problem, or about something bad that might happen
   - 同根词
     - adj. worrying 令人担心的；烦恼的

@@ -1,3 +1,7 @@
+![](./treasure.webp)
+
+---
+
 - treasure
   - 发音
     - 英 /'treʒə/

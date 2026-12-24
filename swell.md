@@ -1,3 +1,7 @@
+![](./swell.webp)
+
+---
+
 - swell
   - 发音
     - 英 /swel/

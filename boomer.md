@@ -1,3 +1,7 @@
+![](./boomer.webp)
+
+---
+
 - boomer
   - 发音
     - 英 /'buːmə/
@@ -12,4 +16,6 @@
     - vt. boom 使兴旺；发隆隆声
   - 短语
     - baby boomer 婴儿潮时代出生的人
+  - 例句
+    - Many boomers are now retiring. 许多婴儿潮一代现在正在退休。
   - 补充

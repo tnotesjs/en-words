@@ -1,0 +1,42 @@
+![](./planning.webp)
+
+---
+
+- planning
+  - 发音
+    - 英 /ˈplænɪŋ/
+    - 美 /ˈplænɪŋ/
+  - 词义
+    - n. 计划，规划；城镇规划管理，市政规划
+      - an act of formulating a program for a definite course of action
+    - v. 计划，筹划；打算；设计；期望，预料（plan 的现在分词）
+  - 同根词
+    - adj. planned 有计划的；根据计划的
+    - adj. planless 无计划的；无系统的；没用脑筋的
+    - n. plan 计划；平面图
+    - n. planner 计划者，规划师
+    - v. planned 打算（plan的过去分词）；设计
+    - vi. plan 计划；打算
+    - vt. plan 计划；设计；打算
+  - 近义词
+    - n. [计划]规划；计划编制
+      - programme
+      - formulation
+      - projection
+    - v. 计划；设计；预期（plan的ing形式）
+      - designing
+      - engineering
+  - 短语
+    - urban planning 城市规划；城镇规划
+    - family planning n. 计划生育
+    - city planning 城市规划
+    - overall planning 整体规划；全面规划
+    - development planning 发展计划
+    - network planning 网路规划
+    - strategic planning 战略规划；策略计划
+    - production planning 生产规划；生产制造计划
+  - 例句
+    - Careful planning is the secret of success. 仔细计划是成功的诀窍。
+    - Many are planning to return to their homeland. 很多人正计划回到自己的祖国去。
+    - I run so well I'm planning to enter some races. 我跑得如此快，正计划参加一些比赛。
+  - 补充

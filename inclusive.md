@@ -1,3 +1,7 @@
+![](./inclusive.webp)
+
+---
+
 - inclusive
   - 发音
     - 英 /ɪn'kluːsɪv/

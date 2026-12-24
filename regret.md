@@ -1,3 +1,7 @@
+![](./regret.webp)
+
+---
+
 - regret
   - 发音
     - 英 /rɪ'gret/

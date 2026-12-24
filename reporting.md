@@ -1,0 +1,36 @@
+![](./reporting.webp)
+
+---
+
+- reporting
+  - 发音
+    - 英 /rɪˈpɔːtɪŋ/
+    - 美 /rɪˈpɔːrtɪŋ/
+  - 词义
+    - n. 报告，汇报，申报；新闻报道，新闻采写
+      - the news as presented by reporters for newspapers or radio or television
+    - adj. 报告的，汇报的，报道的
+    - v. report 的现在分词/动名词：报告；报道；报到
+  - 同根词
+    - adj. reportable 可报告的；值得报告的
+    - n. report 报告；报道；成绩单
+    - n. reportage 报告文学，报道文学；报道，新闻报道
+    - vi. report 报告；报到；写报导
+    - vt. report 报告；报导；使报到
+  - 近义词
+    - n. 报告；报导
+      - coverage
+      - reportage
+    - adj. 报告的
+      - informational
+  - 短语
+    - financial reporting 财务报表；财务申报
+    - reporting system 报告系统
+    - reporting period 报表周期
+    - investigative reporting 调查性报道
+    - reporting form 报告式保单；申报报表；汇报表格
+  - 例句
+    - This newspaper has achieved a reputation for honest and impartial political reporting. 这家报纸凭诚实公正的政治报道赢得了声誉。
+    - Students shouldn't be shy about reporting incidents of bullying to their parents or teachers. 学生不应该害怕向父母或老师报告欺凌事件。
+    - In 30 years of reporting on the region, I have never encountered this kind of consensus in these quarters. 在该地区从事报道的30年间，我从未在这些圈子里见到过这样的共识。
+  - 补充

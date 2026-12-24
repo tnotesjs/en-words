@@ -1,3 +1,7 @@
+![](./availability.webp)
+
+---
+
 - availability
   - 发音
     - 英 /ə,veɪlə'bɪlətɪ/
@@ -19,4 +23,6 @@
     - plant availability 设备利用率
     - general availability 一般利用率
     - availability of raw materials 原材料可得性
+  - 例句
+    - Check the availability of tickets online. 请在网上查询余票情况。
   - 补充

@@ -1,9 +1,14 @@
+![](./sketch.webp)
+
+---
+
 - sketch
   - 发音
     - 英 /sketʃ/
     - 美 /skɛtʃ/
   - 词义
-    - n. 略图v素描；概述
+    - n. 略图
+    - v. 素描；概述
       - a simple, quickly made drawing that does not show much detail
   - 同根词
     - adj. sketchy 写生风格的；写生的；概略的

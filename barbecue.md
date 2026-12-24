@@ -1,3 +1,7 @@
+![](./barbecue.webp)
+
+---
+
 - barbecue
   - 发音
     - 英 /'bɑːrbɪkjuː/

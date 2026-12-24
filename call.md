@@ -1,8 +1,14 @@
+![](./call.webp)
+
+---
+
 - Call
   - 发音
     - 英 /kɔːl/
     - 美 /kɔl/
   - 词义
+    - v. 叫；称呼；打电话
+      - to give someone or something a name, or to telephone them
     - v. （给⋯⋯）打电话
       - to telephone someone
   - 同根词

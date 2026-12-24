@@ -1,8 +1,13 @@
+![](./drinking.webp)
+
+---
+
 - drinking
   - 发音
     - 英 /'drɪŋkɪŋ/
     - 美 /'drɪŋkɪŋ/
   - 词义
+    - n. 喝，饮用；喝酒
       - the activity of drinking alcohol
   - 记忆
     - 想(think)喝饮料(drink)

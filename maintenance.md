@@ -1,3 +1,7 @@
+![](./maintenance.webp)
+
+---
+
 - maintenance
   - 发音
     - 英 /'meɪnt(ə)nəns; -tɪn-/

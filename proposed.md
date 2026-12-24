@@ -1,0 +1,34 @@
+![](./proposed.webp)
+
+---
+
+- proposed
+  - 发音
+    - 英 /prəˈpəʊzd/
+    - 美 /prəˈpoʊzd/
+  - 词义
+    - adj. 被提议的，建议的，拟议中的
+      - planned for the future
+    - v. 提议，建议；计划，打算；求婚（propose 的过去式和过去分词）
+  - 记忆
+    - pro（向前，前面）+ pos（放置）+ e → 提出建议
+  - 同根词
+    - n. proposal 提议，建议；求婚
+    - n. proposition [数] 命题；提议；主题；议题
+    - n. proposer 要保人；申请人；提案人
+    - vi. propose 建议；求婚；打算
+    - vt. propose 建议；打算，计划；求婚
+    - vt. proposition 向…提议；向…求欢
+    - vt. propound 提出；提议；将…提供考虑
+  - 近义词
+    - v. 提议；计划（propose的过去式和过去分词）
+      - arranged
+      - devised
+  - 短语
+    - proposed solution 提议的解决方案
+    - proposed building 拟建建筑物
+  - 例句
+    - He accepted all the changes we proposed. 他同意我们提出的全部修改方案。
+    - The proposed solution was ruled out as too expensive. 建议的解决方案被认为花钱太多而遭否决。
+    - The union balloted its members on the proposed changes. 工会要求会员对所提议的变革进行无记名投票。
+  - 补充

@@ -1,3 +1,7 @@
+![](./committee.webp)
+
+---
+
 - committee
   - 发音
     - 英 /kə'mɪti/

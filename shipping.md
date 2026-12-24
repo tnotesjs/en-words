@@ -1,3 +1,7 @@
+![](./shipping.webp)
+
+---
+
 - shipping
   - 发音
     - 英 /'ʃɪpɪŋ/

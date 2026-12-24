@@ -1,8 +1,13 @@
+![](./hen.webp)
+
+---
+
 - hen
   - 发音
     - 英 /hen/
     - 美 /hɛn/
   - 词义
+    - n. 母鸡
       - an adult female chicken
   - 记忆
     - 拿钢笔(pen)， 画母鸡(hen)

@@ -1,3 +1,7 @@
+![](./husband.webp)
+
+---
+
 - husband
   - 发音
     - 英 /'hʌzbənd/

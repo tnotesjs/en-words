@@ -1,3 +1,7 @@
+![](./considering.webp)
+
+---
+
 - considering
   - 发音
     - 英 /kən'sɪd(ə)rɪŋ/

@@ -1,0 +1,49 @@
+![](./hunting.webp)
+
+---
+
+- hunting
+  - 发音
+    - 英 /ˈhʌntɪŋ/
+    - 美 /ˈhʌntɪŋ/
+  - 词义
+    - n. 打猎，狩猎；搜寻，寻找；摆动，不规则振荡
+      - the pursuit and killing or capture of wild animals regarded as a sport
+    - adj. 打猎的
+    - v. 打猎，猎取；搜寻，搜索；追踪，追捕（hunt 的现在分词形式）
+    - 【名】 （Hunting）（英）亨廷（人名）
+  - 记忆
+    - hunt（打猎）+ ing（表示名词）→ 打猎，追逐
+  - 同根词
+    - adj. hunted 被捕猎的；受迫害的
+    - n. hunt 狩猎；搜寻
+    - n. hunter 猎人；猎犬；搜寻者
+    - n. huntress 女猎人
+    - v. hunted 狩猎；追捕（hunt的过去式）
+    - vi. hunt 打猎；搜寻
+    - vt. hunt 打猎；搜索
+  - 近义词
+    - n. 打猎；追逐；[电子]搜索
+      - shooting
+      - scanning
+      - searching
+      - pursuing
+    - adj. 打猎的；振荡的
+      - cynegetic
+      - oscillating
+    - v. [林]狩猎；寻找（hunt的ing形式）；追捕
+      - seeking
+  - 短语
+    - job hunting 找工作，求职
+    - hunting dog 猎狗
+    - hunting ground 猎场；有希望找到所寻求东西的地方
+    - leak hunting 检漏，寻漏
+    - hunting knife 猎刀
+    - bargain hunting 逢低买进；趁低吸纳；买便宜货
+    - hunting season 狩猎季节，狩猎期
+    - hunting horn 猎号，猎角
+  - 例句
+    - We domesticated the dog to help us with hunting. 我们驯养狗来帮助我们打猎。
+    - Other people's weddings are the perfect hunting ground for ideas. 别人的婚礼是寻找启发的绝佳场合。
+    - The (notes of the) hunting horn resounded through the forest. 猎号(的声音)在森林中回响。
+  - 补充

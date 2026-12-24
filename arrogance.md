@@ -1,3 +1,7 @@
+![](./arrogance.webp)
+
+---
+
 - arrogance
   - 发音
     - 英 /'ærəg(ə)ns/

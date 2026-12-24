@@ -1,3 +1,7 @@
+![](./mount.webp)
+
+---
+
 - mount
   - 发音
     - 英 /maunt/

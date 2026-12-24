@@ -1,3 +1,7 @@
+![](./idiom.webp)
+
+---
+
 - idiom
   - 发音
     - 英 /'ɪdiəm/

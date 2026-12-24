@@ -1,3 +1,7 @@
+![](./preoccupied.webp)
+
+---
+
 - preoccupied
   - 发音
     - 英 /priː'ɒkjʊpaɪd/

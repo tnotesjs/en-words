@@ -1,3 +1,7 @@
+![](./inertia.webp)
+
+---
+
 - inertia
   - 发音
     - 英 /ɪ'nɜːrʃə/

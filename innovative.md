@@ -1,3 +1,7 @@
+![](./innovative.webp)
+
+---
+
 - innovative
   - 发音
     - 英 /'ɪnəveɪtɪv/

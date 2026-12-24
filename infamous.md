@@ -1,3 +1,7 @@
+![](./infamous.webp)
+
+---
+
 - infamous
   - 发音
     - 英 /'infəməs/

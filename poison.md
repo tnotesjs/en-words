@@ -1,9 +1,14 @@
+![](./poison.webp)
+
+---
+
 - poison
   - 发音
     - 英 /'pɒɪz(ə)n/
     - 美 /'pɔɪzn/
   - 词义
-    - n. 毒药vt下毒
+    - n. 毒药
+    - vt. 下毒
       - a substance that can cause death or serious illness if you eat it, drink it etc
   - 同根词
     - adj. poisonous 有毒的；恶毒的；讨厌的

@@ -1,3 +1,7 @@
+![](./illicit.webp)
+
+---
+
 - illicit
   - 发音
     - 英 /ɪ'lɪsɪt/

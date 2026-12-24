@@ -1,3 +1,7 @@
+![](./uncover.webp)
+
+---
+
 - uncover
   - 发音
     - 英 /ʌn'kʌvə/

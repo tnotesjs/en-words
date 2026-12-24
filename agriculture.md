@@ -1,3 +1,7 @@
+![](./agriculture.webp)
+
+---
+
 - agriculture
   - 发音
     - 英 /'ægrɪkʌltʃə/

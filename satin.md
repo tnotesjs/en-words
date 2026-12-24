@@ -1,3 +1,7 @@
+![](./satin.webp)
+
+---
+
 - satin
   - 发音
     - 英 /'sætɪn/

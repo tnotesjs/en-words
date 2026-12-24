@@ -1,3 +1,7 @@
+![](./occasional.webp)
+
+---
+
 - occasional
   - 发音
     - 英 /ə'keɪʒənl/

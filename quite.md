@@ -1,3 +1,7 @@
+![](./quite.webp)
+
+---
+
 - quite
   - 发音
     - 英 /kwaɪt/

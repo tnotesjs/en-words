@@ -1,3 +1,7 @@
+![](./greasy.webp)
+
+---
+
 - greasy
   - 发音
     - 英 /'griːsi;'griːzi/

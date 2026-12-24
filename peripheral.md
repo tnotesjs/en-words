@@ -1,3 +1,7 @@
+![](./peripheral.webp)
+
+---
+
 - peripheral
   - 发音
     - 英 /pə'rɪfərəl/

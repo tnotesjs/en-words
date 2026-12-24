@@ -1,3 +1,7 @@
+![](./decisive.webp)
+
+---
+
 - decisive
   - 发音
     - 英 /dɪ'saɪsɪv/

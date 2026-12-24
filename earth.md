@@ -1,8 +1,13 @@
+![](./earth.webp)
+
+---
+
 - earth
   - 发音
     - 英 /ɜːθ/
     - 美 /ɝθ/
   - 词义
+    - n. 泥土；陆地
     - n. 地球
       - the planet that we live on
   - 同根词

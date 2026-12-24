@@ -1,3 +1,7 @@
+![](./obsession.webp)
+
+---
+
 - obsession
   - 发音
     - 英 /əb'seʃ(ə)n/

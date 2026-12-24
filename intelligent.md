@@ -1,3 +1,7 @@
+![](./intelligent.webp)
+
+---
+
 - intelligent
   - 发音
     - 英 /ɪn'telɪdʒənt/

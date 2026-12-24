@@ -1,3 +1,7 @@
+![](./loan.webp)
+
+---
+
 - loan
   - 发音
     - 英 /loun/

@@ -1,3 +1,7 @@
+![](./division.webp)
+
+---
+
 - division
   - 发音
     - 英 /dɪ'vɪʒn/

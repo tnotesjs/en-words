@@ -1,3 +1,7 @@
+![](./ending.webp)
+
+---
+
 - ending
   - 发音
     - 英 /'endɪŋ/

@@ -1,3 +1,7 @@
+![](./disparity.webp)
+
+---
+
 - disparity
   - 发音
     - 英 /dis'pærəti/
@@ -17,4 +21,6 @@
       - variance
   - 短语
     - regional disparity 地区差异
+  - 例句
+    - There is a disparity between the two groups. 这两个群体之间存在差距。
   - 补充

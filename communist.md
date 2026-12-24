@@ -1,3 +1,7 @@
+![](./communist.webp)
+
+---
+
 - communist
   - 发音
     - 英 /'kɒmjʊnɪst/

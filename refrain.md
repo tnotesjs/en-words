@@ -1,3 +1,7 @@
+![](./refrain.webp)
+
+---
+
 - refrain
   - 发音
     - 英 /rɪ'freɪn/

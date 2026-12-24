@@ -1,3 +1,7 @@
+![](./outcry.webp)
+
+---
+
 - outcry
   - 发音
     - 英 /'autkraɪ/

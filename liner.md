@@ -1,3 +1,7 @@
+![](./liner.webp)
+
+---
+
 - liner
   - 发音
     - 英 /'laɪnə/

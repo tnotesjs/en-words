@@ -1,3 +1,7 @@
+![](./cottage.webp)
+
+---
+
 - cottage
   - 发音
     - 英 /'kɒtɪdʒ/

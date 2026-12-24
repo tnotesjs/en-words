@@ -1,3 +1,7 @@
+![](./crazy.webp)
+
+---
+
 - crazy
   - 发音
     - 英 /'kreɪzɪ/

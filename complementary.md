@@ -1,3 +1,7 @@
+![](./complementary.webp)
+
+---
+
 - complementary
   - 发音
     - 英 /ˌkɑːmplɪ'mentri/

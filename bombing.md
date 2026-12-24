@@ -1,0 +1,34 @@
+![](./bombing.webp)
+
+---
+
+- bombing
+  - 发音
+    - 英 /ˈbɒmɪŋ/
+    - 美 /ˈbɑːmɪŋ/
+  - 词义
+    - n. 轰炸，投弹；炸弹袭击事件（尤指恐怖袭击）
+      - an attack by dropping bombs
+    - v. 轰炸，投弹，轰击；引爆炸弹（bomb 的现在分词/动名词）
+  - 同根词
+    - n. bomb 炸弹
+    - n. bombardment 轰炸；炮击
+    - n. bomber 轰炸机；投弹手
+    - n. bombshell 炸弹；突发事件；引起震惊的人或事
+    - n. bombardier 投弹手；炮兵下士
+    - n. bomblet 小炸弹
+    - n. bombsight 投弹瞄准器
+    - vi. bomb 轰炸，投弹；失败
+    - vt. bomb 轰炸，投弹于
+  - 近义词
+    - v. 轰击；引爆炸弹（bomb的ing形式）
+      - strafing
+  - 短语
+    - suicide bombing 自杀性爆炸
+    - car bombing 车载炸弹爆炸
+    - precision bombing n. 精确轰炸；定点轰炸（等于pin-point bombing）
+  - 例句
+    - They carried out a bombing raid on enemy bases. 他们突然出击，轰炸了敌军的基地。
+    - They agreed to desist from the bombing campaign. 他们同意停止大规模轰炸。
+    - Nobody has claimed responsibility for the bombing. 没有人声称对爆炸事件负责。
+  - 补充

@@ -1,3 +1,7 @@
+![](./slightly.webp)
+
+---
+
 - slightly
   - 发音
     - 英 /'slaɪtlɪ/

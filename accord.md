@@ -1,3 +1,7 @@
+![](./accord.webp)
+
+---
+
 - accord
   - 发音
     - 英 /ə'kɔːrd/

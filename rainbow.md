@@ -1,3 +1,7 @@
+![](./rainbow.webp)
+
+---
+
 - rainbow
   - 发音
     - 英 /'reɪnbou/

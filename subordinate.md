@@ -1,3 +1,7 @@
+![](./subordinate.webp)
+
+---
+
 - subordinate
   - 发音
     - 英 /sə'bɔːdɪnət/

@@ -1,3 +1,7 @@
+![](./deficit.webp)
+
+---
+
 - deficit
   - 发音
     - 英 /'defɪsɪt/

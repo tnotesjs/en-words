@@ -1,3 +1,7 @@
+![](./strategic.webp)
+
+---
+
 - strategic
   - 发音
     - 英 /strə'tiːdʒɪk/

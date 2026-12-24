@@ -1,3 +1,7 @@
+![](./synthesis.webp)
+
+---
+
 - synthesis
   - 发音
     - 英 /'sinθisis/

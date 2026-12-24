@@ -1,3 +1,7 @@
+![](./chart.webp)
+
+---
+
 - chart
   - 发音
     - 英 /tʃɑːrt/

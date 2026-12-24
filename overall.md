@@ -1,3 +1,7 @@
+![](./overall.webp)
+
+---
+
 - overall
   - 发音
     - 英 /'əʊvərɔːl/

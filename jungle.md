@@ -1,3 +1,7 @@
+![](./jungle.webp)
+
+---
+
 - jungle
   - 发音
     - 英 /'dʒʌŋg(ə)l/

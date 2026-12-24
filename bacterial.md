@@ -1,3 +1,7 @@
+![](./bacterial.webp)
+
+---
+
 - bacterial
   - 发音
     - 英 /bæk'tɪərɪəl/

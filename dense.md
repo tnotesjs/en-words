@@ -1,3 +1,7 @@
+![](./dense.webp)
+
+---
+
 - dense
   - 发音
     - 英 /dens/

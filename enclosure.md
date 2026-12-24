@@ -1,3 +1,7 @@
+![](./enclosure.webp)
+
+---
+
 - enclosure
   - 发音
     - 英 /ɪn'kləʊʒə; en-/

@@ -1,3 +1,7 @@
+![](./prompt.webp)
+
+---
+
 - prompt
   - 发音
     - 英 /prɑːmpt/

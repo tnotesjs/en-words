@@ -1,3 +1,7 @@
+![](./parade.webp)
+
+---
+
 - parade
   - 发音
     - 英 /pə'reɪd/

@@ -1,3 +1,7 @@
+![](./premium.webp)
+
+---
+
 - premium
   - 发音
     - 英 /'priːmɪəm/

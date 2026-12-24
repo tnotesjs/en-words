@@ -1,3 +1,7 @@
+![](./convict.webp)
+
+---
+
 - convict
   - 发音
     - 英 /kən'vɪkt/

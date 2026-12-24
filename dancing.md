@@ -1,9 +1,15 @@
+![](./dancing.webp)
+
+---
+
 - dancing
   - 发音
     - 英 /'dɑːnsɪŋ/
     - 美 /'dænsɪŋ/
   - 词义
+    - n. 跳舞，舞蹈
       - When people dance for enjoyment or to entertain others, you can refer to this activity as dancing
+    - v. 跳舞（dance 的现在分词）
   - 同根词
     - adj. dance 舞蹈的；用于跳舞的
     - adj. danceable （指音乐）适合跳舞的（名词danceability）

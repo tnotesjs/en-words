@@ -1,3 +1,7 @@
+![](./however.webp)
+
+---
+
 - however
   - 发音
     - 英 /haʊ'evə/

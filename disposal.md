@@ -1,9 +1,13 @@
+![](./disposal.webp)
+
+---
+
 - disposal
   - 发音
     - 英 /dɪ'spouzl/
     - 美 /dɪ'spozl/
   - 词义
-    - n. 清除，外理，处置；变卖
+    - n. 清除，处理，处置；变卖
       - when you get rid of something
   - 同根词
     - adj. disposable 可任意处理的；可自由使用的；用完即可丢弃的

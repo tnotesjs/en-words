@@ -1,8 +1,14 @@
+![](./send.webp)
+
+---
+
 - send
   - 发音
     - 英 /send/
     - 美 /sɛnd/
   - 词义
+    - v. 送；寄；派遣
+      - to make something go somewhere
     - v. (sent,sent)派遣去；命令……去
       - to ask or tell someone to go somewhere, especially so that they can do something for you there
   - 同根词

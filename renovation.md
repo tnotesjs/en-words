@@ -1,3 +1,7 @@
+![](./renovation.webp)
+
+---
+
 - renovation
   - 发音
     - 英 /,renə'veɪʃn/
@@ -16,4 +20,6 @@
   - 短语
     - technical renovation 技术革新
     - renovation project 改造项目
+  - 例句
+    - The hotel is closed for renovation. 酒店因翻修而关闭。
   - 补充

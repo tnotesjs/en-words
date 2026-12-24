@@ -1,3 +1,7 @@
+![](./equally.webp)
+
+---
+
 - equally
   - 发音
     - 英 /'iːkw(ə)lɪ/

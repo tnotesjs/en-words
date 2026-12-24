@@ -1,3 +1,7 @@
+![](./deceive.webp)
+
+---
+
 - deceive
   - 发音
     - 英 /dɪ'siːv/

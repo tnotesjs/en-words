@@ -1,3 +1,7 @@
+![](./contradict.webp)
+
+---
+
 - contradict
   - 发音
     - 英 /ˌkɑːntrə'dɪkt/

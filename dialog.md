@@ -1,3 +1,7 @@
+![](./dialog.webp)
+
+---
+
 - dialog
   - 发音
     - 英 /'daɪəlɒɡ/

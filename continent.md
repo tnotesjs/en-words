@@ -1,3 +1,7 @@
+![](./continent.webp)
+
+---
+
 - continent
   - 发音
     - 英 /'kɑːntɪnənt/

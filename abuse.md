@@ -1,9 +1,14 @@
+![](./abuse.webp)
+
+---
+
 - abuse
   - 发音
     - 英 /ə'bjuːz/
     - 美 /ə'bjus/
   - 词义
-    - n&v. 滥用,虐待,辱骂
+    - n. 滥用
+    - v. 虐待,辱骂
       - cruel or violent treatment of someone
   - 同根词
     - adj. abusive 辱骂的；滥用的；虐待的

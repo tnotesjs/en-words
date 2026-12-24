@@ -1,3 +1,7 @@
+![](./confine.webp)
+
+---
+
 - confine
   - 发音
     - 英 /kən'faɪn/

@@ -1,3 +1,7 @@
+![](./scatter.webp)
+
+---
+
 - scatter
   - 发音
     - 英 /'skætər/

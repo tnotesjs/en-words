@@ -1,3 +1,7 @@
+![](./scour.webp)
+
+---
+
 - scour
   - 发音
     - 英 /'skaʊə/

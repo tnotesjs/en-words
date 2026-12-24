@@ -1,0 +1,32 @@
+![](./firstly.webp)
+
+---
+
+- firstly
+  - 发音
+    - 英 /ˈfɜːstli/
+    - 美 /ˈfɜːrstli/
+  - 词义
+    - adv. （用于引出一系列陈述）首先，第一
+      - before anything else
+  - 记忆
+    - first（第一）+ ly（表示副词）→ 首先
+  - 同根词
+    - adj. first 第一的；基本的；最早的
+    - adj. firstborn 头生的；第一胎生的
+    - adv. first 第一；首先；优先；宁愿
+    - n. first 第一；开始；冠军
+    - n. firstborn 长子；初生儿；长女
+    - num. first 第一
+  - 近义词
+    - adv. 首先（主要用于列举条目、论点时）；第一
+      - primarily
+      - initially
+      - first of all
+      - chiefly
+      - imprimis
+  - 例句
+    - There are two reasons for this decision: firstly... 做此决定理由有二：第一…
+    - It makes you look firstly at how you're treated and secondly how you treat everybody else. 它让你首先看别人怎样对待你，其次看你怎样对待别人。
+    - The programme is now seven years behind schedule as a result, firstly of increased costs, then of technical problems. 该计划现在比预定的计划晚了7年，首先是因为费用增加，其次是由于技术问题。
+  - 补充

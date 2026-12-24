@@ -1,3 +1,7 @@
+![](./vent.webp)
+
+---
+
 - vent
   - 发音
     - 英 /vent/

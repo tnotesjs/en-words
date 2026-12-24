@@ -1,3 +1,7 @@
+![](./reality.webp)
+
+---
+
 - reality
   - 发音
     - 英 /rɪ'ælɪtɪ/

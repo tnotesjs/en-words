@@ -1,3 +1,7 @@
+![](./participate.webp)
+
+---
+
 - participate
   - 发音
     - 英 /pɑːr'tɪsɪpeɪt/

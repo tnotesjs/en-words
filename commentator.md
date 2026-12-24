@@ -1,3 +1,7 @@
+![](./commentator.webp)
+
+---
+
 - commentator
   - 发音
     - 英 /'kɒmənteɪtə/

@@ -1,3 +1,7 @@
+![](./disgust.webp)
+
+---
+
 - disgust
   - 发音
     - 英 /dɪs'gʌst/

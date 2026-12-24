@@ -1,3 +1,7 @@
+![](./convince.webp)
+
+---
+
 - convince
   - 发音
     - 英 /kən'vɪns/

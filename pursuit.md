@@ -1,3 +1,7 @@
+![](./pursuit.webp)
+
+---
+
 - pursuit
   - 发音
     - 英 /pər'suːt/

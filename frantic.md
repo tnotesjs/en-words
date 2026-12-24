@@ -1,3 +1,7 @@
+![](./frantic.webp)
+
+---
+
 - frantic
   - 发音
     - 英 /'fræntik/

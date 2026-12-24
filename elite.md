@@ -1,3 +1,7 @@
+![](./elite.webp)
+
+---
+
 - elite
   - 发音
     - 英 /ɪ'liːt/

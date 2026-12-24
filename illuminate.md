@@ -1,3 +1,7 @@
+![](./illuminate.webp)
+
+---
+
 - illuminate
   - 发音
     - 英 /ɪ'lʊːmɪneɪt/

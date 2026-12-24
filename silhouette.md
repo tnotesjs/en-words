@@ -1,3 +1,7 @@
+![](./silhouette.webp)
+
+---
+
 - silhouette
   - 发音
     - 英 /,sɪlʊ'et/

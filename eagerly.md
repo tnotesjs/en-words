@@ -1,3 +1,7 @@
+![](./eagerly.webp)
+
+---
+
 - eagerly
   - 发音
     - 英 /'i:gəlɪ/

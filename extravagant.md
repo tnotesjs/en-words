@@ -1,3 +1,7 @@
+![](./extravagant.webp)
+
+---
+
 - extravagant
   - 发音
     - 英 /ɪk'strævəgənt/

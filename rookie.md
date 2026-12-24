@@ -1,3 +1,7 @@
+![](./rookie.webp)
+
+---
+
 - rookie
   - 发音
     - 英 /'ruki/

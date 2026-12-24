@@ -1,3 +1,7 @@
+![](./folder.webp)
+
+---
+
 - folder
   - 发音
     - 英 /'fəʊldə/
@@ -21,4 +25,6 @@
     - file folder 卷宗夹，文件夹
     - destination folder 目标文件夹
     - folder options 文件夹选项
+  - 例句
+    - Save the file in this folder. 把文件保存在这个文件夹里。
   - 补充

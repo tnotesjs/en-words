@@ -1,3 +1,7 @@
+![](./communion.webp)
+
+---
+
 - communion
   - 发音
     - 英 /kə'mjuːnjən/

@@ -1,3 +1,7 @@
+![](./target.webp)
+
+---
+
 - target
   - 发音
     - 英 /'tɑːrgɪt/

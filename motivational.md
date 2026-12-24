@@ -1,3 +1,7 @@
+![](./motivational.webp)
+
+---
+
 - motivational
   - 发音
     - 英 /ˌməutɪ'veɪʃnl/

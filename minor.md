@@ -1,3 +1,7 @@
+![](./minor.webp)
+
+---
+
 - minor
   - 发音
     - 英 /'maɪnər/

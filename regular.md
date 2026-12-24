@@ -1,3 +1,7 @@
+![](./regular.webp)
+
+---
+
 - regular
   - 发音
     - 英 /'regjələr/

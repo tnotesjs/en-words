@@ -1,3 +1,7 @@
+![](./digest.webp)
+
+---
+
 - digest
   - 发音
     - 英 /daɪ'dʒest; dɪ-/

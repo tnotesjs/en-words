@@ -1,3 +1,7 @@
+![](./impart.webp)
+
+---
+
 - impart
   - 发音
     - 英 /ɪm'pɑːrt/

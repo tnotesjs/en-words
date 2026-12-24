@@ -1,8 +1,14 @@
+![](./mill.webp)
+
+---
+
 - mill
   - 发音
     - 英 /mɪl/
-    - 美 /undefined/
+    - 美 /mɪl/
   - 词义
+    - n. 磨坊；工厂
+      - a building containing a large machine for crushing grain, or a factory
     - v. 碾磨,搅拌
       - to crush grain, pepper etc in a mill
   - 同根词

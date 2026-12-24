@@ -1,3 +1,7 @@
+![](./strengthen.webp)
+
+---
+
 - strengthen
   - 发音
     - 英 /'streŋθ(ə)n; -ŋkθ(ə)n/

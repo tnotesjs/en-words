@@ -1,3 +1,7 @@
+![](./procedure.webp)
+
+---
+
 - procedure
   - 发音
     - 英 /prə'siːdʒər/

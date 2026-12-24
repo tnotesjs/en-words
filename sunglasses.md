@@ -1,3 +1,7 @@
+![](./sunglasses.webp)
+
+---
+
 - sunglasses
   - 发音
     - 英 /'sʌnglɑːsɪz/

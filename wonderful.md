@@ -1,3 +1,7 @@
+![](./wonderful.webp)
+
+---
+
 - wonderful
   - 发音
     - 英 /ˈwʌndə(r)fl/

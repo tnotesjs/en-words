@@ -1,3 +1,7 @@
+![](./arrogant.webp)
+
+---
+
 - arrogant
   - 发音
     - 英 /'ærəgənt/

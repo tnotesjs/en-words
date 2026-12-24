@@ -1,3 +1,7 @@
+![](./deviation.webp)
+
+---
+
 - deviation
   - 发音
     - 英 /diːvɪ'eɪʃ(ə)n/

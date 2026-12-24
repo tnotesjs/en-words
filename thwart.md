@@ -1,3 +1,7 @@
+![](./thwart.webp)
+
+---
+
 - thwart
   - 发音
     - 英 /θwɔːrt/

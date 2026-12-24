@@ -1,3 +1,7 @@
+![](./lantern.webp)
+
+---
+
 - lantern
   - 发音
     - 英 /'læntən/

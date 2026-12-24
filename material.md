@@ -1,3 +1,7 @@
+![](./material.webp)
+
+---
+
 - material
   - 发音
     - 英 /mə'tɪriəl/

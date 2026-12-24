@@ -1,3 +1,7 @@
+![](./statute.webp)
+
+---
+
 - statute
   - 发音
     - 英 /'stætjuːt/

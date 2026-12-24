@@ -1,3 +1,7 @@
+![](./clothes.webp)
+
+---
+
 - clothes
   - 发音
     - 英 /kləʊ(ð)z/

@@ -1,3 +1,7 @@
+![](./intent.webp)
+
+---
+
 - intent
   - 发音
     - 英 /ɪn'tent/

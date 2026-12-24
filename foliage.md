@@ -1,3 +1,7 @@
+![](./foliage.webp)
+
+---
+
 - foliage
   - 发音
     - 英 /'fouliɪdʒ/

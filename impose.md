@@ -1,3 +1,7 @@
+![](./impose.webp)
+
+---
+
 - impose
   - 发音
     - 英 /ɪm'pouz/

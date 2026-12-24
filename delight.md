@@ -1,3 +1,7 @@
+![](./delight.webp)
+
+---
+
 - delight
   - 发音
     - 英 /dɪ'laɪt/

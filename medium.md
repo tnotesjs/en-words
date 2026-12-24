@@ -1,3 +1,7 @@
+![](./medium.webp)
+
+---
+
 - medium
   - 发音
     - 英 /'miːdiəm/

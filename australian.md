@@ -1,6 +1,10 @@
+![](./australian.webp)
+
+---
+
 - Australian
   - 发音
-    - 英 /undefined/
+    - 英 /ɑ'strelɪən/
     - 美 /ɑ'strelɪən/
   - 词义
     - adj. 澳大利亚的

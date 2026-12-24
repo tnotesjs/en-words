@@ -1,3 +1,7 @@
+![](./crossroads.webp)
+
+---
+
 - crossroads
   - 发音
     - 英 /'krɒsrəʊdz/

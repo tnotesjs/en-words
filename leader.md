@@ -1,3 +1,7 @@
+![](./leader.webp)
+
+---
+
 - leader
   - 发音
     - 英 /'liːdə/

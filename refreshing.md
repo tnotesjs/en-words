@@ -1,3 +1,7 @@
+![](./refreshing.webp)
+
+---
+
 - refreshing
   - 发音
     - 英 /rɪ'freʃɪŋ/

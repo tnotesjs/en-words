@@ -1,3 +1,7 @@
+![](./factual.webp)
+
+---
+
 - factual
   - 发音
     - 英 /'fæktʃuəl/

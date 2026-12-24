@@ -1,3 +1,7 @@
+![](./precise.webp)
+
+---
+
 - precise
   - 发音
     - 英 /prɪ'saɪs/

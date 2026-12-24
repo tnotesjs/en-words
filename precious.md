@@ -1,3 +1,7 @@
+![](./precious.webp)
+
+---
+
 - precious
   - 发音
     - 英 /'preʃəs/

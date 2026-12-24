@@ -1,3 +1,7 @@
+![](./precision.webp)
+
+---
+
 - precision
   - 发音
     - 英 /prɪ'sɪʒ(ə)n/
@@ -40,4 +44,6 @@
     - precision ratio 查准率
     - precision finishing [化]精密加工
     - precision rolling 精轧；精密轧制
+  - 例句
+    - The job requires great precision. 这项工作需要很高的精确度。
   - 补充

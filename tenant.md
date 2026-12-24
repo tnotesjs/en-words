@@ -1,3 +1,7 @@
+![](./tenant.webp)
+
+---
+
 - tenant
   - 发音
     - 英 /'tenənt/

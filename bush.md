@@ -1,7 +1,11 @@
+![](./bush.webp)
+
+---
+
 - bush
   - 发音
     - 英 /buʃ/
-    - 美 /undefined/
+    - 美 /buʃ/
   - 词义
     - n. 灌木；荒野
       - a plant with many thin branches growing up from the ground

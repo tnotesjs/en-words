@@ -1,3 +1,7 @@
+![](./comply.webp)
+
+---
+
 - comply
   - 发音
     - 英 /kəm'plaɪ/

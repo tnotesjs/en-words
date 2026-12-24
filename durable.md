@@ -1,3 +1,7 @@
+![](./durable.webp)
+
+---
+
 - durable
   - 发音
     - 英 /'durəbl/

@@ -1,3 +1,7 @@
+![](./camera.webp)
+
+---
+
 - camera
   - 发音
     - 英 /'kæm(ə)rə/

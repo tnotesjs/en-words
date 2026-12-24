@@ -1,3 +1,7 @@
+![](./animated.webp)
+
+---
+
 - animated
   - 发音
     - 英 /ˈænɪmeɪtɪd/
@@ -25,4 +29,6 @@
     - animated film 动画片；动画电影；美术片
     - animated feature 最佳动画长片
     - animated graphics 单格动画图形；动画图形，活动图像
+  - 例句
+    - They watched an animated film. 他们看了一部动画片。
   - 补充

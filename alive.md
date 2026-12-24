@@ -1,3 +1,7 @@
+![](./alive.webp)
+
+---
+
 - alive
   - 发音
     - 英 /ə'laɪv/

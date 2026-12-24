@@ -1,3 +1,7 @@
+![](./budget.webp)
+
+---
+
 - budget
   - 发音
     - 英 /'bʌdʒɪt/

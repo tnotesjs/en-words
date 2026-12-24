@@ -1,3 +1,7 @@
+![](./seven.webp)
+
+---
+
 - seven
   - 发音
     - 英 /'sev(ə)n/

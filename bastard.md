@@ -1,3 +1,7 @@
+![](./bastard.webp)
+
+---
+
 - bastard
   - 发音
     - 英 /'bɑːstəd; 'bæst-/

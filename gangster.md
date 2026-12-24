@@ -1,3 +1,7 @@
+![](./gangster.webp)
+
+---
+
 - gangster
   - 发音
     - 英 /'gæŋstə/

@@ -1,3 +1,7 @@
+![](./affiliate.webp)
+
+---
+
 - affiliate
   - 发音
     - 英 /ə'fɪlɪeɪt/

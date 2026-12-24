@@ -1,3 +1,7 @@
+![](./aggravate.webp)
+
+---
+
 - aggravate
   - 发音
     - 英 /'ægrəveɪt/

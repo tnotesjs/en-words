@@ -1,3 +1,7 @@
+![](./vampire.webp)
+
+---
+
 - vampire
   - 发音
     - 英 /'væmpaɪə/

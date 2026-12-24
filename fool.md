@@ -1,9 +1,15 @@
+![](./fool.webp)
+
+---
+
 - fool
   - 发音
     - 英 /fuːl/
     - 美 /ful/
   - 词义
+    - n. 傻瓜，蠢人
       - a stupid person or someone who has done something stupid
+    - v. 愚弄，欺骗
   - 记忆
     - 每年四月一日是“愚人节” April Fools’ Day
   - 同根词

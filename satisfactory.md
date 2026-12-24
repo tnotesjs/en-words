@@ -1,3 +1,7 @@
+![](./satisfactory.webp)
+
+---
+
 - satisfactory
   - 发音
     - 英 /sætɪs'fækt(ə)rɪ/

@@ -1,3 +1,7 @@
+![](./above.webp)
+
+---
+
 - above
   - 发音
     - 英 /ə'bʌv/
@@ -24,4 +28,6 @@
     - over and above 除…之外；在…之上
     - above and beyond 大于
     - get above oneself 变得自高自大；自视甚高
+  - 例句
+    - The plane flew above the clouds. 飞机在云层上方飞行。
   - 补充

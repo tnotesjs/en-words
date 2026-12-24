@@ -1,3 +1,7 @@
+![](./adapt.webp)
+
+---
+
 - adapt
   - 发音
     - 英 /ə'dæpt/

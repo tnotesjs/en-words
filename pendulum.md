@@ -1,3 +1,7 @@
+![](./pendulum.webp)
+
+---
+
 - pendulum
   - 发音
     - 英 /'pendjuləm/

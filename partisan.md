@@ -1,3 +1,7 @@
+![](./partisan.webp)
+
+---
+
 - partisan
   - 发音
     - 英 /'pɑːtɪzæn; ,pɑːtɪ'zæn/

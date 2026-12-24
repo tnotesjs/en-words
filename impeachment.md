@@ -1,3 +1,7 @@
+![](./impeachment.webp)
+
+---
+
 - impeachment
   - 发音
     - 英 /ɪm'piːtʃmənt/

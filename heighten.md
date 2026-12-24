@@ -1,3 +1,7 @@
+![](./heighten.webp)
+
+---
+
 - heighten
   - 发音
     - 英 /'haɪt(ə)n/

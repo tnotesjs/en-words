@@ -1,3 +1,7 @@
+![](./wholesale.webp)
+
+---
+
 - wholesale
   - 发音
     - 英 /'həʊlseɪl/

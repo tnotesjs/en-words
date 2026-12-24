@@ -1,3 +1,7 @@
+![](./computer.webp)
+
+---
+
 - computer
   - 发音
     - 英 /kəm'pjuːtə/

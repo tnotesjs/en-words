@@ -1,3 +1,7 @@
+![](./discredit.webp)
+
+---
+
 - discredit
   - 发音
     - 英 /dɪs'kredɪt/

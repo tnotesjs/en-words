@@ -1,3 +1,7 @@
+![](./swoop.webp)
+
+---
+
 - swoop
   - 发音
     - 英 /swuːp/

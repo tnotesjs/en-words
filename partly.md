@@ -1,3 +1,7 @@
+![](./partly.webp)
+
+---
+
 - partly
   - 发音
     - 英 /'pɑːtlɪ/

@@ -1,3 +1,7 @@
+![](./hound.webp)
+
+---
+
 - hound
   - 发音
     - 英 /haʊnd/

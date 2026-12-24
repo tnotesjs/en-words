@@ -1,3 +1,7 @@
+![](./reclaim.webp)
+
+---
+
 - reclaim
   - 发音
     - 英 /rɪ'kleɪm/

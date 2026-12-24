@@ -1,3 +1,7 @@
+![](./distinction.webp)
+
+---
+
 - distinction
   - 发音
     - 英 /dɪ'stɪŋ(k)ʃ(ə)n/

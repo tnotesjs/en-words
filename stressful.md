@@ -1,3 +1,7 @@
+![](./stressful.webp)
+
+---
+
 - stressful
   - 发音
     - 英 /'stresfʊl; -f(ə)l/

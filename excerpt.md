@@ -1,3 +1,7 @@
+![](./excerpt.webp)
+
+---
+
 - excerpt
   - 发音
     - 英 /'eksəːpt/

@@ -1,3 +1,7 @@
+![](./ghost.webp)
+
+---
+
 - ghost
   - 发音
     - 英 /gəʊst/

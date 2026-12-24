@@ -1,3 +1,7 @@
+![](./load.webp)
+
+---
+
 - load
   - 发音
     - 英 /loud/

@@ -1,3 +1,7 @@
+![](./haste.webp)
+
+---
+
 - haste
   - 发音
     - 英 /heɪst/

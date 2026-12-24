@@ -1,3 +1,7 @@
+![](./besides.webp)
+
+---
+
 - besides
   - 发音
     - 英 /bɪ'saɪdz/

@@ -1,3 +1,7 @@
+![](./muster.webp)
+
+---
+
 - muster
   - 发音
     - 英 /'mʌstə/

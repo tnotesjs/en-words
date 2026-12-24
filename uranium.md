@@ -1,3 +1,7 @@
+![](./uranium.webp)
+
+---
+
 - uranium
   - 发音
     - 英 /jʊ'reɪnɪəm/

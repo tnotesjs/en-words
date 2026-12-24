@@ -1,3 +1,7 @@
+![](./trifle.webp)
+
+---
+
 - trifle
   - 发音
     - 英 /'traɪfl/

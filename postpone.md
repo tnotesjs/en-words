@@ -1,3 +1,7 @@
+![](./postpone.webp)
+
+---
+
 - postpone
   - 发音
     - 英 /ˌpoust'poun/

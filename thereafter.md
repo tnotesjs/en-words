@@ -1,3 +1,7 @@
+![](./thereafter.webp)
+
+---
+
 - thereafter
   - 发音
     - 英 /ðeər'ɑːftə/

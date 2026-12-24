@@ -1,3 +1,7 @@
+![](./introductory.webp)
+
+---
+
 - introductory
   - 发音
     - 英 /ɪntrə'dʌkt(ə)rɪ/

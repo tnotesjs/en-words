@@ -1,3 +1,7 @@
+![](./teenager.webp)
+
+---
+
 - teenager
   - 发音
     - 英 /'tiːneɪdʒə/

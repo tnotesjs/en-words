@@ -1,3 +1,7 @@
+![](./salient.webp)
+
+---
+
 - salient
   - 发音
     - 英 /'seɪliənt/

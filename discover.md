@@ -1,3 +1,7 @@
+![](./discover.webp)
+
+---
+
 - discover
   - 发音
     - 英 /dɪ'skʌvə/

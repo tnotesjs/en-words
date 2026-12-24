@@ -1,3 +1,7 @@
+![](./plural.webp)
+
+---
+
 - plural
   - 发音
     - 英 /'pluərəl/

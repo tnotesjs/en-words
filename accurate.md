@@ -1,3 +1,7 @@
+![](./accurate.webp)
+
+---
+
 - accurate
   - 发音
     - 英 /'ækjərət/

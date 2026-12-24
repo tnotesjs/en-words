@@ -1,3 +1,7 @@
+![](./engulf.webp)
+
+---
+
 - engulf
   - 发音
     - 英 /ɪn'gʌlf/

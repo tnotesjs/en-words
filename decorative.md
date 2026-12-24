@@ -1,3 +1,7 @@
+![](./decorative.webp)
+
+---
+
 - decorative
   - 发音
     - 英 /'dekəreɪtɪv/

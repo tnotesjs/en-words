@@ -1,3 +1,7 @@
+![](./nicely.webp)
+
+---
+
 - nicely
   - 发音
     - 英 /'naɪslɪ/

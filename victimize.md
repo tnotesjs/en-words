@@ -1,3 +1,7 @@
+![](./victimize.webp)
+
+---
+
 - victimize
   - 发音
     - 英 /'viktimaiz/

@@ -1,3 +1,7 @@
+![](./processor.webp)
+
+---
+
 - processor
   - 发音
     - 英 /'prəʊsesə/

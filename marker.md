@@ -1,3 +1,7 @@
+![](./marker.webp)
+
+---
+
 - marker
   - 发音
     - 英 /'mɑːkə/

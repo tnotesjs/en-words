@@ -1,3 +1,7 @@
+![](./giant.webp)
+
+---
+
 - giant
   - 发音
     - 英 /'dʒaɪənt/

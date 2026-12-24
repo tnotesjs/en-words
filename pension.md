@@ -1,3 +1,7 @@
+![](./pension.webp)
+
+---
+
 - pension
   - 发音
     - 英 /'penʃən/

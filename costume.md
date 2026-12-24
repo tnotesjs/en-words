@@ -1,3 +1,7 @@
+![](./costume.webp)
+
+---
+
 - costume
   - 发音
     - 英 /'kɑːstjuːm/

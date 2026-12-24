@@ -1,3 +1,7 @@
+![](./secret.webp)
+
+---
+
 - secret
   - 发音
     - 英 /'siːkrɪt/

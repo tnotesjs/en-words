@@ -1,3 +1,7 @@
+![](./comprehend.webp)
+
+---
+
 - comprehend
   - 发音
     - 英 /ˌkɑːmprɪ'hend/

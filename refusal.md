@@ -1,3 +1,7 @@
+![](./refusal.webp)
+
+---
+
 - refusal
   - 发音
     - 英 /ri'fjuːzl/

@@ -1,3 +1,7 @@
+![](./apparent.webp)
+
+---
+
 - apparent
   - 发音
     - 英 /ə'pærənt/

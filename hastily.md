@@ -1,3 +1,7 @@
+![](./hastily.webp)
+
+---
+
 - hastily
   - 发音
     - 英 /'heɪstɪlɪ/

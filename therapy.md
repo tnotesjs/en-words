@@ -1,3 +1,7 @@
+![](./therapy.webp)
+
+---
+
 - therapy
   - 发音
     - 英 /'θerəpi/

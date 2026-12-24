@@ -1,3 +1,7 @@
+![](./another.webp)
+
+---
+
 - another
   - 发音
     - 英 /ə'nʌðə/
@@ -19,4 +23,6 @@
     - yet another adv. 另一种
     - one way or another adv. 无论如何；以某种方法
     - such another 同种类中的另一个[见 such]
+  - 例句
+    - Would you like another cup of tea? 你想再来一杯茶吗？
   - 补充

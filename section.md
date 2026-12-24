@@ -1,3 +1,7 @@
+![](./section.webp)
+
+---
+
 - section
   - 发音
     - 英 /'sekʃn/

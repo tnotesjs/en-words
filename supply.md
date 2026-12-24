@@ -1,3 +1,7 @@
+![](./supply.webp)
+
+---
+
 - supply
   - 发音
     - 英 /sə'plaɪ/

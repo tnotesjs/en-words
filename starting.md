@@ -1,0 +1,38 @@
+![](./starting.webp)
+
+---
+
+- starting
+  - 发音
+    - 英 /ˈstɑːtɪŋ/
+    - 美 /ˈstɑrtɪŋ/
+  - 词义
+    - v. 开始（start 的现在分词）
+    - n. 开始，起始；出发
+      - the beginning of a journey, race, or activity
+    - adj. 起始的，起点的，最初的；（体育）首发的，先发的
+      - of or relating to the beginning of something
+  - 近义词
+    - n. 开始；出发
+      - beginning
+      - threshold
+      - opening
+      - conception
+      - fresh
+    - v. 开始（start的ing形式）
+      - beginning
+      - initiating
+  - 短语
+    - starting point 出发点；起始点
+    - starting at 起始于
+    - starting material 起始物料，原始材料；原材料
+    - starting up 启动；开机
+    - starting time n. 起始时间
+    - starting line 起跑线
+    - starting torque 起动转矩，起动扭矩
+    - starting current 起动电流
+  - 例句
+    - The flowers are starting to open. 花开始绽放了。
+    - The baby is just starting to talk. 这婴儿刚开始咿呀学语。
+    - Our baby is just starting to crawl. 我们的宝宝刚开始会爬。
+  - 补充

@@ -1,3 +1,7 @@
+![](./fascinating.webp)
+
+---
+
 - fascinating
   - 发音
     - 英 /'fæsɪneɪtɪŋ/

@@ -1,3 +1,7 @@
+![](./permeate.webp)
+
+---
+
 - permeate
   - 发音
     - 英 /'pɜːrmieɪt/

@@ -1,0 +1,40 @@
+![](./ranking.webp)
+
+---
+
+- ranking
+  - 发音
+    - 英 /ˈræŋkɪŋ/
+    - 美 /ˈræŋkɪŋ/
+  - 词义
+    - adj. 上级的；头等的；超群的
+      - having a higher rank
+    - n. 等级；地位
+      - position on a scale in relation to others in a sport
+    - v. 排列；归类于（rank 的 ing 形式）
+    - n. （Ranking）人名；（英）兰金
+      - position on a scale in relation to others in a sport
+  - 同根词
+    - n. rank 排；等级；军衔；队列
+    - vi. rank 列为；列队
+    - vt. rank 排列；把…分等
+  - 近义词
+    - adj. 上级的；头等的；超群的
+      - superior
+      - top
+    - n. 等级；地位
+      - status
+      - degree
+      - classification
+      - capacity
+      - grade
+    - v. 排列；归类于（rank的ing形式）
+      - rating
+  - 短语
+    - ranking method 等级法；排序法；秩评定法
+    - ranking list 排名；评级次序表
+  - 例句
+    - She has retained her No.1 world ranking. 她保住了自己世界第一的排名。
+    - Agassi was playing well above his world ranking of 12. 阿加西的比赛表现大大超出了他在世界上第12位的排名。
+    - He has improved his ranking this season from 67th to 30th. 本赛季他将自己的排名从第67位提高到了第30位。
+  - 补充

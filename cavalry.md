@@ -1,3 +1,7 @@
+![](./cavalry.webp)
+
+---
+
 - cavalry
   - 发音
     - 英 /'kæv(ə)lrɪ/

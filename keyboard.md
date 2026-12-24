@@ -1,3 +1,7 @@
+![](./keyboard.webp)
+
+---
+
 - keyboard
   - 发音
     - 英 /'kiːbɔːd/

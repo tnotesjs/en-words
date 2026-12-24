@@ -1,3 +1,7 @@
+![](./academy.webp)
+
+---
+
 - academy
   - 发音
     - 英 /ə'kædəmi/

@@ -1,3 +1,7 @@
+![](./harmless.webp)
+
+---
+
 - harmless
   - 发音
     - 英 /'hɑ:mləs/

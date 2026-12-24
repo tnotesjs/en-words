@@ -1,3 +1,7 @@
+![](./advertising.webp)
+
+---
+
 - advertising
   - 发音
     - 英 /'ædvətaɪzɪŋ/

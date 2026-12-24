@@ -1,3 +1,7 @@
+![](./limit.webp)
+
+---
+
 - limit
   - 发音
     - 英 /'lɪmɪt/

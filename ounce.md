@@ -1,3 +1,7 @@
+![](./ounce.webp)
+
+---
+
 - ounce
   - 发音
     - 英 /aʊns/

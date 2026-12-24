@@ -1,3 +1,7 @@
+![](./event.webp)
+
+---
+
 - event
   - 发音
     - 英 /ɪ'vent/

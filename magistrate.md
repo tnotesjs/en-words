@@ -1,3 +1,7 @@
+![](./magistrate.webp)
+
+---
+
 - magistrate
   - 发音
     - 英 /'mædʒɪstreɪt/

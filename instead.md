@@ -1,3 +1,7 @@
+![](./instead.webp)
+
+---
+
 - instead
   - 发音
     - 英 /ɪn'sted/

@@ -1,3 +1,7 @@
+![](./delightful.webp)
+
+---
+
 - delightful
   - 发音
     - 英 /dɪ'laɪtfʊl; -f(ə)l/

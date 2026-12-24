@@ -1,3 +1,7 @@
+![](./identical.webp)
+
+---
+
 - identical
   - 发音
     - 英 /aɪ'dentɪkl/

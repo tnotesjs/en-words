@@ -1,3 +1,7 @@
+![](./subway.webp)
+
+---
+
 - subway
   - 发音
     - 英 /'sʌbweɪ/

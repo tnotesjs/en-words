@@ -1,3 +1,7 @@
+![](./secular.webp)
+
+---
+
 - secular
   - 发音
     - 英 /'sekjələr/

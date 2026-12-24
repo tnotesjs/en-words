@@ -1,3 +1,7 @@
+![](./solely.webp)
+
+---
+
 - solely
   - 发音
     - 英 /'səʊllɪ/

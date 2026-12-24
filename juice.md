@@ -1,3 +1,7 @@
+![](./juice.webp)
+
+---
+
 - juice
   - 发音
     - 英 /dʒuːs/

@@ -1,6 +1,10 @@
+![](./cuban.webp)
+
+---
+
 - Cuban
   - 发音
-    - 英 /undefined/
+    - 英 /'kju:bən/
     - 美 /'kju:bən/
   - 词义
     - n. 古巴人

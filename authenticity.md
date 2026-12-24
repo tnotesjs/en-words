@@ -1,3 +1,7 @@
+![](./authenticity.webp)
+
+---
+
 - authenticity
   - 发音
     - 英 /ɔːθen'tɪsɪtɪ/

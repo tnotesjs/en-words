@@ -1,3 +1,7 @@
+![](./armchair.webp)
+
+---
+
 - armchair
   - 发音
     - 英 /ɑːm'tʃeə; 'ɑːm-/

@@ -1,3 +1,7 @@
+![](./reach.webp)
+
+---
+
 - reach
   - 发音
     - 英 /riːtʃ/

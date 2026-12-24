@@ -1,3 +1,7 @@
+![](./bureaucratic.webp)
+
+---
+
 - bureaucratic
   - 发音
     - 英 /,bjɔːrə'krætɪk; ,bjʊərə'krætɪk/

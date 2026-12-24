@@ -1,3 +1,7 @@
+![](./apology.webp)
+
+---
+
 - apology
   - 发音
     - 英 /ə'pɔlədʒi/

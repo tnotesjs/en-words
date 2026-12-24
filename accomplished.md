@@ -1,3 +1,7 @@
+![](./accomplished.webp)
+
+---
+
 - accomplished
   - 发音
     - 英 /ə'kʌmplɪʃt; ə'kɒm-/
@@ -17,4 +21,6 @@
       - finished
   - 短语
     - be accomplished in v. 专长；精通
+  - 例句
+    - She is an accomplished pianist. 她是一位技艺精湛的钢琴家。
   - 补充

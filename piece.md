@@ -1,8 +1,14 @@
+![](./piece.webp)
+
+---
+
 - Piece
   - 发音
     - 英 /piːs/
     - 美 /pis/
   - 词义
+    - n. 块；片；件
+      - an amount of something that has been separated from the main part
     - n. （写作，音乐或艺术的）作品
       - something that has been produced by an artist, musician, or writer
   - 近义词

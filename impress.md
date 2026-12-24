@@ -1,3 +1,7 @@
+![](./impress.webp)
+
+---
+
 - impress
   - 发音
     - 英 /ɪm'pres/

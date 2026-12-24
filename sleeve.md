@@ -1,3 +1,7 @@
+![](./sleeve.webp)
+
+---
+
 - sleeve
   - 发音
     - 英 /sliːv/

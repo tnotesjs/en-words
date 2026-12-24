@@ -1,3 +1,7 @@
+![](./softball.webp)
+
+---
+
 - softball
   - 发音
     - 英 /'sɒf(t)bɔːl/
@@ -5,4 +9,6 @@
   - 词义
     - n. 垒球运动,垒球
       - a game similar to baseball but played on a smaller field with a slightly larger and softer ball
+  - 例句
+    - They played softball in the park. 他们在公园里打垒球。
   - 补充

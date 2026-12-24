@@ -1,7 +1,11 @@
+![](./regularly.webp)
+
+---
+
 - regularly
   - 发音
     - 英 /'reɡjələli/
-    - 美 /undefined/
+    - 美 /'reɡjələli/
   - 词义
     - adv. 定期地，有规律地
       - at the same time each day, week, month etc

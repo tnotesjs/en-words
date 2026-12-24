@@ -1,3 +1,7 @@
+![](./improve.webp)
+
+---
+
 - improve
   - 发音
     - 英 /ɪm'pruːv/

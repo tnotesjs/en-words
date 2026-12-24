@@ -1,3 +1,7 @@
+![](./transformation.webp)
+
+---
+
 - transformation
   - 发音
     - 英 /trænsfə'meɪʃ(ə)n; trɑːns-; -nz-/
@@ -37,4 +41,6 @@
     - affine transformation 仿射变换
     - orthogonal transformation [计]正交变换
     - transformation efficiency 转化效率
+  - 例句
+    - The city has undergone a transformation. 这座城市经历了转变。
   - 补充

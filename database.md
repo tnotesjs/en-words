@@ -1,3 +1,7 @@
+![](./database.webp)
+
+---
+
 - database
   - 发音
     - 英 /'deɪtəbeɪs/

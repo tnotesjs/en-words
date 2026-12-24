@@ -1,3 +1,7 @@
+![](./endure.webp)
+
+---
+
 - endure
   - 发音
     - 英 /ɪn'dur/

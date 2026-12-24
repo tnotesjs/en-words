@@ -1,3 +1,7 @@
+![](./anthrax.webp)
+
+---
+
 - anthrax
   - 发音
     - 英 /'ænθræks/

@@ -1,7 +1,11 @@
+![](./hardy.webp)
+
+---
+
 - hardy
   - 发音
     - 英 /'hɑːrdi/
-    - 美 /undefined/
+    - 美 /'hɑːrdi/
   - 词义
     - adj. 强壮的；耐寒的；能吃苦耐劳的
       - strong and healthy and able to bear difficult living conditions

@@ -1,0 +1,43 @@
+![](./rolling.webp)
+
+---
+
+- rolling
+  - 发音
+    - 英 /ˈrəʊlɪŋ/
+    - 美 /ˈroʊlɪŋ/
+  - 词义
+    - adj. 起伏的，绵延的；规则的，周而复始的；（走路）左右摇晃的，摇摆的；（水面）汹涌澎湃的；旋转的
+      - characterized by reverberation
+    - n. 旋转，动摇，轰响
+      - a deep prolonged sound (as of thunder or large bells)
+    - v. 滚动，转动；卷；摇晃（roll 的现在分词）
+  - 同根词
+    - adj. rolled 轧制的；滚制的
+    - n. roll 卷，卷形物；名单；摇晃
+    - n. roller [机] 滚筒；[机] 滚轴；辊子；滚转机
+    - v. rolled 使…转动；摇摆（roll的过去分词和过去式）
+    - vi. roll 卷；滚动；转动；起伏，摇晃
+    - vt. roll 卷；滚动，转动；辗
+  - 近义词
+    - n. 旋转；动摇；轰响
+      - revolution
+      - rotation
+      - turning
+    - adj. 旋转的；起伏的；波动的
+      - rotary
+      - revolutionary
+  - 短语
+    - rolling mill 轧钢厂；辊轧机
+    - cold rolling 冷轧；冷压延
+    - rolling process 轧制过程；压延法，滚压法
+    - hot rolling 热轧
+    - steel rolling 轧钢；钢材轧制
+    - rolling bearing 滚动轴承
+    - cold rolling mill 冷轧机
+    - rolling stock 全部车辆
+  - 例句
+    - With its gently rolling hills it looks like Tuscany. 它拥有平缓起伏的山丘，看起来像托斯卡纳。
+    - The money is rolling in. 钱滚滚而来。
+    - He sprang to his feet after rolling on the ground. 他在地上打了个滚，挺身跳了起来。
+  - 补充

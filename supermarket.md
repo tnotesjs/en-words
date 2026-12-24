@@ -1,3 +1,7 @@
+![](./supermarket.webp)
+
+---
+
 - supermarket
   - 发音
     - 英 /'suːpəmɑːkɪt; 'sjuː-/

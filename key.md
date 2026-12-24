@@ -1,8 +1,14 @@
+![](./key.webp)
+
+---
+
 - key
   - 发音
     - 英 /kiː/
-    - 美 /undefined/
+    - 美 /kiː/
   - 词义
+    - n. 钥匙；关键
+      - a metal instrument for locking a door, or the most important part
     - adj. 关键性的，非常重要的
       - very important or necessary
   - 同根词

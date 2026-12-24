@@ -1,3 +1,7 @@
+![](./credibility.webp)
+
+---
+
 - credibility
   - 发音
     - 英 /kredɪ'bɪlɪtɪ/

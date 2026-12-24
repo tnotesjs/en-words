@@ -1,9 +1,14 @@
+![](./auction.webp)
+
+---
+
 - auction
   - 发音
     - 英 /'ɔːkʃn/
     - 美 /'ɔkʃən/
   - 词义
-    - n&v. 拍卖
+    - n. 拍卖
+    - v. 拍卖
       - a public meeting where land, buildings, paintings etc are sold to the person who offers the most money for them
   - 记忆
     - auc(提高) + tion → 提高价格 → 拍卖

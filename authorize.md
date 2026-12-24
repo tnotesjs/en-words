@@ -1,3 +1,7 @@
+![](./authorize.webp)
+
+---
+
 - authorize
   - 发音
     - 英 /'ɔːθəraɪz/

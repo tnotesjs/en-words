@@ -1,3 +1,7 @@
+![](./daytime.webp)
+
+---
+
 - daytime
   - 发音
     - 英 /'deɪtaɪm/

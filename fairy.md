@@ -1,3 +1,7 @@
+![](./fairy.webp)
+
+---
+
 - fairy
   - 发音
     - 英 /'feərɪ/

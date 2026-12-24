@@ -1,3 +1,7 @@
+![](./string.webp)
+
+---
+
 - string
   - 发音
     - 英 /strɪŋ/

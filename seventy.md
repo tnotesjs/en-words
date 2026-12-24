@@ -1,3 +1,7 @@
+![](./seventy.webp)
+
+---
+
 - seventy
   - 发音
     - 英 /'sev(ə)ntɪ/

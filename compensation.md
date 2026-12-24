@@ -1,3 +1,7 @@
+![](./compensation.webp)
+
+---
+
 - compensation
   - 发音
     - 英 /ˌkɑːmpen'seɪʃn/

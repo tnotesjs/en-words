@@ -1,7 +1,11 @@
+![](./envelope.webp)
+
+---
+
 - envelope
   - 发音
     - 英 /'envəloup/
-    - 美 /undefined/
+    - 美 /'envəloup/
   - 词义
     - n. 信封
       - a thin paper cover in which you put and send a letter

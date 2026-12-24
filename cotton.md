@@ -1,3 +1,7 @@
+![](./cotton.webp)
+
+---
+
 - cotton
   - 发音
     - 英 /'kɒt(ə)n/

@@ -1,3 +1,7 @@
+![](./shotgun.webp)
+
+---
+
 - shotgun
   - 发音
     - 英 /'ʃɒtgʌn/

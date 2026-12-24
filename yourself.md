@@ -1,3 +1,7 @@
+![](./yourself.webp)
+
+---
+
 - yourself
   - 发音
     - 英 /jɔː'self; jʊə-; jə-/

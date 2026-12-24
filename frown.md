@@ -1,9 +1,14 @@
+![](./frown.webp)
+
+---
+
 - frown
   - 发音
     - 英 /fraʊn/
     - 美 /fraʊn/
   - 词义
-    - v. ／n皱眉，蹙额
+    - v. 皱眉
+    - n. 皱眉，蹙额
       - to make an angry, unhappy, or confused expression, moving your  eyebrows  together
   - 近义词
     - vi. 皱眉；不同意

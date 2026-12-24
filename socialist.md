@@ -1,3 +1,7 @@
+![](./socialist.webp)
+
+---
+
 - socialist
   - 发音
     - 英 /'səʊʃ(ə)lɪst; 'səʊʃəlɪst/

@@ -1,3 +1,7 @@
+![](./bit.webp)
+
+---
+
 - bit
   - 发音
     - 英 /bɪt/
@@ -49,4 +53,6 @@
     - stop bit n. 停止位
     - roller bit 牙轮钻头；旋转钻头
     - bit stream [计]位流，比特流
+  - 例句
+    - Wait a bit, please. 请稍等一下。
   - 补充

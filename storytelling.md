@@ -1,6 +1,10 @@
+![](./storytelling.webp)
+
+---
+
 - storytelling
   - 发音
-    - 英 /undefined/
+    - 英 /'storɪ,tɛlɪŋ/
     - 美 /'storɪ,tɛlɪŋ/
   - 词义
     - n. 说书,讲故事

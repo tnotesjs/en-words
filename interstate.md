@@ -1,3 +1,7 @@
+![](./interstate.webp)
+
+---
+
 - Interstate
   - 发音
     - 英 /ɪntə'steɪt/

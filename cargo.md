@@ -1,3 +1,7 @@
+![](./cargo.webp)
+
+---
+
 - cargo
   - 发音
     - 英 /'kɑːrgou/

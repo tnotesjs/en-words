@@ -1,3 +1,7 @@
+![](./smoking.webp)
+
+---
+
 - smoking
   - 发音
     - 英 /'sməʊkɪŋ/

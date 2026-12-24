@@ -1,3 +1,7 @@
+![](./cigarette.webp)
+
+---
+
 - cigarette
   - 发音
     - 英 /sɪgə'ret/

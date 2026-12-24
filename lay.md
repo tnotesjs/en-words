@@ -1,8 +1,14 @@
+![](./lay.webp)
+
+---
+
 - lay
   - 发音
     - 英 /leɪ/
     - 美 /le/
   - 词义
+    - v. 放置；铺设
+      - to put something down carefully
     - v. (laid,laid)摆放（餐桌）
       - to put someone or something down carefully into a flat position
   - 同根词

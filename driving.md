@@ -1,0 +1,48 @@
+![](./driving.webp)
+
+---
+
+- driving
+  - 发音
+    - 英 /ˈdraɪvɪŋ/
+    - 美 /ˈdraɪvɪŋ/
+  - 词义
+    - adj. 推动的，强有力的；猛烈的，倾泻而下的
+      - having the power of driving or impelling
+    - n. 驾驶，（某人的）驾车方式
+      - the act of controlling and steering a vehicle
+    - v. 开车，驾驶；驾车送人；迫使，促使（drive 的现在分词形式）
+  - 同根词
+    - adj. driven 被动的，受到驱策的
+    - n. drive 驱动器；驾车；[心理] 内驱力，推进力；快车道
+    - n. driver 驾驶员；驱动程序；起子；传动器
+    - n. drove 畜群；牛群、羊群等；移动的人群或大批的东西
+    - v. driven 驾驶，开车（drive的过去分词）
+    - v. drove 驾驶（drive的过去式）
+    - vi. drive 开车；猛击；飞跑
+    - vt. drive 推动，发动（机器等）；驾驶（马车，汽车等）；驱赶
+  - 近义词
+    - adj. 强劲的；推进的；精力旺盛的
+      - intruded
+      - pulsive
+    - n. 驾驶；操纵
+      - management
+      - manipulation
+      - working
+      - steering
+    - v. 驾驶（drive的ing形式）
+      - steering
+  - 短语
+    - driving force 驱动力，推动力
+    - driving system 驱动系统
+    - driving mechanism [计]驱动器；转仪装置
+    - driving license 驾照
+    - driving power 驱动功率；激励功率
+    - driving test 汽车驾驶员行驶执照的考试；打桩试验
+    - driving device 传动装置
+    - safe driving 安全驾驶
+  - 例句
+    - I passed my driving test at the first attempt. 我考汽车驾驶执照一次就通过了。
+    - He is now the proud possessor of a driving licence. 他现在有了驾驶执照，颇有些飘飘然。
+    - I've been driving for over 20 years and never had an accident—touch wood! 我开车20多年从来没出过车祸，但愿老走好运！
+  - 补充

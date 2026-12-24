@@ -1,3 +1,7 @@
+![](./this.webp)
+
+---
+
 - this
   - 发音
     - 英 /ðɪs/
@@ -7,4 +11,6 @@
   - 近义词
     - adv. 这样地；这么
       - so much
+  - 例句
+    - This is my first visit to the city. 这是我第一次来这座城市。
   - 补充

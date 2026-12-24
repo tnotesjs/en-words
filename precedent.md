@@ -1,3 +1,7 @@
+![](./precedent.webp)
+
+---
+
 - precedent
   - 发音
     - 英 /pri'siːdənt/

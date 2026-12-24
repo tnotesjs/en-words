@@ -1,3 +1,7 @@
+![](./actively.webp)
+
+---
+
 - actively
   - 发音
     - 英 /'æktivli/

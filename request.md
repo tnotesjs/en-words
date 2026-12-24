@@ -1,9 +1,14 @@
+![](./request.webp)
+
+---
+
 - request
   - 发音
     - 英 /rɪ'kwest/
     - 美 /rɪ'kwɛst/
   - 词义
-    - n&vt. 要求，请求
+    - n. 要求
+    - vt. 请求
       - a polite or formal demand for something
   - 记忆
     - re(再， 又) + quest(追求) → 要求， 请求

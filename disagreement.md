@@ -1,3 +1,7 @@
+![](./disagreement.webp)
+
+---
+
 - disagreement
   - 发音
     - 英 /dɪsə'ɡriːmənt/

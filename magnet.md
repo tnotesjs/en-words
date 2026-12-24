@@ -1,3 +1,7 @@
+![](./magnet.webp)
+
+---
+
 - magnet
   - 发音
     - 英 /'mægnət/

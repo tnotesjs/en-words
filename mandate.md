@@ -1,3 +1,7 @@
+![](./mandate.webp)
+
+---
+
 - mandate
   - 发音
     - 英 /'mændeɪt/

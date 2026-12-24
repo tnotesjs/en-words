@@ -1,3 +1,7 @@
+![](./epidemic.webp)
+
+---
+
 - epidemic
   - 发音
     - 英 /ˌepɪ'demɪk/

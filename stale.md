@@ -1,3 +1,7 @@
+![](./stale.webp)
+
+---
+
 - stale
   - 发音
     - 英 /steɪl/

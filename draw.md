@@ -1,8 +1,13 @@
+![](./draw.webp)
+
+---
+
 - draw
   - 发音
     - 英 /drɔː/
     - 美 /drɔ/
   - 词义
+    - v. 拉；拖
     - v. 绘画，画
       - to produce a picture of something using a pencil, pen etc
   - 同根词

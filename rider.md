@@ -1,3 +1,7 @@
+![](./rider.webp)
+
+---
+
 - rider
   - 发音
     - 英 /'raɪdə/

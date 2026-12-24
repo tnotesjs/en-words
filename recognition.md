@@ -1,3 +1,7 @@
+![](./recognition.webp)
+
+---
+
 - recognition
   - 发音
     - 英 /ˌrekəg'nɪʃn/

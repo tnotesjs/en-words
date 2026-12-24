@@ -1,9 +1,13 @@
+![](./currency.webp)
+
+---
+
 - currency
   - 发音
     - 英 /'kʌr(ə)nsɪ/
     - 美 /ˈkɜrənsi/
   - 词义
-    - n. 流通
+    - n. 货币；流通
       - the system or type of money that a country uses
   - 近义词
     - n. [金融]货币；通货

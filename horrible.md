@@ -1,3 +1,7 @@
+![](./horrible.webp)
+
+---
+
 - horrible
   - 发音
     - 英 /'hɒrəb(ə)l/

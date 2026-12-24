@@ -1,3 +1,7 @@
+![](./lily.webp)
+
+---
+
 - lily
   - 发音
     - 英 /'lɪlɪ/
@@ -26,4 +30,6 @@
     - calla lily 马蹄莲；水芋
     - tiger lily [植]卷丹
     - paint the lily 画蛇添足
+  - 例句
+    - A white lily stood in the vase. 花瓶里插着一朵白百合。
   - 补充

@@ -1,3 +1,7 @@
+![](./attentive.webp)
+
+---
+
 - attentive
   - 发音
     - 英 /ə'tentɪv/

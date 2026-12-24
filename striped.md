@@ -1,3 +1,7 @@
+![](./striped.webp)
+
+---
+
 - striped
   - 发音
     - 英 /straɪpt/

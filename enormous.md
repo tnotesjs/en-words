@@ -1,3 +1,7 @@
+![](./enormous.webp)
+
+---
+
 - enormous
   - 发音
     - 英 /ɪ'nɔːrməs/

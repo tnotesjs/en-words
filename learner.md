@@ -1,3 +1,7 @@
+![](./learner.webp)
+
+---
+
 - learner
   - 发音
     - 英 /'lɜːnə/

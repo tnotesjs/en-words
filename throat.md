@@ -1,3 +1,7 @@
+![](./throat.webp)
+
+---
+
 - throat
   - 发音
     - 英 /θrəʊt/

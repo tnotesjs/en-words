@@ -1,3 +1,7 @@
+![](./challenging.webp)
+
+---
+
 - challenging
   - 发音
     - 英 /'tʃælɪn(d)ʒɪŋ/

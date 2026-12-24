@@ -1,3 +1,7 @@
+![](./semester.webp)
+
+---
+
 - semester
   - 发音
     - 英 /sɪ'mestər/

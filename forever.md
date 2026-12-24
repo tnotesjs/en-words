@@ -1,3 +1,7 @@
+![](./forever.webp)
+
+---
+
 - forever
   - 发音
     - 英 /fə'revə/

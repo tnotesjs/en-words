@@ -1,3 +1,7 @@
+![](./colonial.webp)
+
+---
+
 - colonial
   - 发音
     - 英 /kə'louniəl/

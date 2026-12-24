@@ -1,3 +1,7 @@
+![](./challenge.webp)
+
+---
+
 - challenge
   - 发音
     - 英 /'tʃælɪndʒ/

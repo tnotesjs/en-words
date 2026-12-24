@@ -1,8 +1,14 @@
+![](./try.webp)
+
+---
+
 - try
   - 发音
     - 英 /traɪ/
     - 美 /traɪ/
   - 词义
+    - v. 尝试；试图
+      - to make an effort to do something
     - n. 尝试；努力
       - an attempt to do something
   - 同根词

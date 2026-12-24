@@ -1,3 +1,7 @@
+![](./cherish.webp)
+
+---
+
 - cherish
   - 发音
     - 英 /'tʃerɪʃ/

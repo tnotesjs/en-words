@@ -1,9 +1,14 @@
+![](./trek.webp)
+
+---
+
 - trek
   - 发音
     - 英 /trek/
     - 美 /trɛk/
   - 词义
-    - n&v. 艰苦跋涉
+    - n. 艰苦跋涉
+    - v. 艰苦跋涉
       - a long and difficult journey, made especially on foot as an adventure
   - 记忆
     - tr(看做try， 努力) + ek(看做nek， 山峡) → 努力翻越山峡 → 艰苦跋涉

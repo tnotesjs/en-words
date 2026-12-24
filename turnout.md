@@ -1,3 +1,7 @@
+![](./turnout.webp)
+
+---
+
 - turnout
   - 发音
     - 英 /'tɜːrnaut/

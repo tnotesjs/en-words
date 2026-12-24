@@ -1,3 +1,7 @@
+![](./evidently.webp)
+
+---
+
 - evidently
   - 发音
     - 英 /'evɪd(ə)ntlɪ/

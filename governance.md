@@ -1,3 +1,7 @@
+![](./governance.webp)
+
+---
+
 - governance
   - 发音
     - 英 /'gʌv(ə)nəns/

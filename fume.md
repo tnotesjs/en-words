@@ -1,3 +1,7 @@
+![](./fume.webp)
+
+---
+
 - fume
   - 发音
     - 英 /fjuːm/
@@ -23,4 +27,6 @@
   - 短语
     - fume hood 通风橱；烟橱
     - exhaust fume 排烟；废气
+  - 例句
+    - The engine began to fume. 发动机开始冒烟。
   - 补充

@@ -1,3 +1,7 @@
+![](./pleased.webp)
+
+---
+
 - pleased
   - 发音
     - 英 /pliːzd/

@@ -1,9 +1,14 @@
+![](./steam.webp)
+
+---
+
 - steam
   - 发音
     - 英 /stiːm/
     - 美 /stim/
   - 词义
-    - n. 蒸汽v蒸,蒸发
+    - n. 蒸汽
+    - v. 蒸,蒸发
       - the hot mist that water produces when it is boiled
   - 同根词
     - adj. steaming 冒热气的

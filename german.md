@@ -1,7 +1,11 @@
+![](./german.webp)
+
+---
+
 - German
   - 发音
     - 英 /'dʒɜːmən/
-    - 美 /undefined/
+    - 美 /'dʒɜːmən/
   - 词义
     - n. 德国人；德语
       - someone from Germany

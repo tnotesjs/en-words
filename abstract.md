@@ -1,3 +1,7 @@
+![](./abstract.webp)
+
+---
+
 - abstract
   - 发音
     - 英 /'æbstrækt/

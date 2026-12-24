@@ -1,9 +1,13 @@
+![](./spinal.webp)
+
+---
+
 - spinal
   - 发音
     - 英 /'spaɪn(ə)l/
     - 美 /'spaɪnl/
   - 词义
-    - adj. 脊椎骨
+    - adj. 脊椎的；脊柱的
       - belonging to or affecting your  spine 
     - n. 脊髓麻醉
   - 同根词

@@ -1,3 +1,7 @@
+![](./spatial.webp)
+
+---
+
 - spatial
   - 发音
     - 英 /'speɪʃl/

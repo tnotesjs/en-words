@@ -1,3 +1,7 @@
+![](./crow.webp)
+
+---
+
 - crow
   - 发音
     - 英 /krou/

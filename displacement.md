@@ -1,3 +1,7 @@
+![](./displacement.webp)
+
+---
+
 - displacement
   - 发音
     - 英 /dɪs'pleɪsm(ə)nt/

@@ -1,3 +1,7 @@
+![](./publicly.webp)
+
+---
+
 - publicly
   - 发音
     - 英 /'pʌblɪklɪ/

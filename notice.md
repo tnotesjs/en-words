@@ -1,8 +1,14 @@
+![](./notice.webp)
+
+---
+
 - notice
   - 发音
     - 英 /'nəʊtɪs/
     - 美 /'notɪs/
   - 词义
+    - v. 注意到
+      - to see, hear, or feel something
     - n. 布告；告示
       - a written or printed statement that gives information or a warning to people
   - 记忆

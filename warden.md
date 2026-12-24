@@ -1,3 +1,7 @@
+![](./warden.webp)
+
+---
+
 - warden
   - 发音
     - 英 /'wɔːd(ə)n/
@@ -15,4 +19,6 @@
       - watchman
   - 短语
     - traffic warden n. 交通管理员
+  - 例句
+    - The warden locked the gate. 管理员锁上了大门。
   - 补充

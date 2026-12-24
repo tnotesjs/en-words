@@ -1,3 +1,7 @@
+![](./counterpart.webp)
+
+---
+
 - counterpart
   - 发音
     - 英 /'kauntərpɑːrt/

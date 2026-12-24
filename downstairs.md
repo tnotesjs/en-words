@@ -1,3 +1,7 @@
+![](./downstairs.webp)
+
+---
+
 - downstairs
   - 发音
     - 英 /daʊn'steəz/

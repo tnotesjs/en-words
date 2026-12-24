@@ -1,3 +1,7 @@
+![](./adventure.webp)
+
+---
+
 - adventure
   - 发音
     - 英 /əd'ventʃə/

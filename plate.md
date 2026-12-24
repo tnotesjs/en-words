@@ -1,3 +1,7 @@
+![](./plate.webp)
+
+---
+
 - plate
   - 发音
     - 英 /pleɪt/

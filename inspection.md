@@ -1,3 +1,7 @@
+![](./inspection.webp)
+
+---
+
 - inspection
   - 发音
     - 英 /ɪn'spekʃn/

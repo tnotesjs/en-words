@@ -1,3 +1,7 @@
+![](./tired.webp)
+
+---
+
 - tired
   - 发音
     - 英 /taɪəd/

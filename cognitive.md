@@ -1,3 +1,7 @@
+![](./cognitive.webp)
+
+---
+
 - cognitive
   - 发音
     - 英 /'kɑːgnətɪv/

@@ -1,3 +1,7 @@
+![](./again.webp)
+
+---
+
 - again
   - 发音
     - 英 /ə'gen; ə'geɪn/

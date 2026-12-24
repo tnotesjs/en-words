@@ -1,3 +1,7 @@
+![](./peasant.webp)
+
+---
+
 - peasant
   - 发音
     - 英 /'pez(ə)nt/

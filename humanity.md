@@ -1,3 +1,7 @@
+![](./humanity.webp)
+
+---
+
 - humanity
   - 发音
     - 英 /hjuː'mænəti/

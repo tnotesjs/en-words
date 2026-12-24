@@ -1,3 +1,7 @@
+![](./whenever.webp)
+
+---
+
 - whenever
   - 发音
     - 英 /wen'evə/

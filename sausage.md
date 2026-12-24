@@ -1,3 +1,7 @@
+![](./sausage.webp)
+
+---
+
 - sausage
   - 发音
     - 英 /'sɒsɪdʒ/

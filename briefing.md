@@ -1,3 +1,7 @@
+![](./briefing.webp)
+
+---
+
 - briefing
   - 发音
     - 英 /'briːfɪŋ/

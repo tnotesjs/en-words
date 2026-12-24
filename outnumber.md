@@ -1,3 +1,7 @@
+![](./outnumber.webp)
+
+---
+
 - outnumber
   - 发音
     - 英 /aʊt'nʌmbə/

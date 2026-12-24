@@ -1,3 +1,7 @@
+![](./ascertain.webp)
+
+---
+
 - ascertain
   - 发音
     - 英 /ˌæsər'teɪn/

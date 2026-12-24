@@ -1,9 +1,14 @@
+![](./vest.webp)
+
+---
+
 - vest
   - 发音
     - 英 /vest/
     - 美 /vest/
   - 词义
-    - n. 汗衫vt使穿衣服,授予
+    - n. 背心；汗衫
+    - vt. 使穿衣服,授予
       - a piece of underwear without sleeves that you wear on the top half of your body
   - 同根词
     - adj. vested 既定的；穿着衣服（尤指祭服）的；（美）带背心的（指西服套装）
@@ -26,4 +31,6 @@
     - bulletproof vest 防弹背心；避弹衣
     - close to the vest 做事小心谨慎
     - bullet-proof vest 防弹背心，防弹衣
+  - 例句
+    - He wore a vest under his jacket. 他在夹克里面穿了一件背心。
   - 补充

@@ -1,3 +1,7 @@
+![](./interruption.webp)
+
+---
+
 - interruption
   - 发音
     - 英 /ɪntə'rʌpʃn/

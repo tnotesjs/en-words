@@ -1,3 +1,7 @@
+![](./fin.webp)
+
+---
+
 - fin
   - 发音
     - 英 /fɪn/
@@ -23,4 +27,6 @@
     - anal fin 臀鳍
     - fin ray 鳍条
     - pelvic fin 腹鳍
+  - 例句
+    - The shark's fin broke the surface. 鲨鱼的鳍露出了水面。
   - 补充

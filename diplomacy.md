@@ -1,3 +1,7 @@
+![](./diplomacy.webp)
+
+---
+
 - diplomacy
   - 发音
     - 英 /dɪ'pləʊməsɪ/

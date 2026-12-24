@@ -1,9 +1,13 @@
+![](./rumble.webp)
+
+---
+
 - rumble
   - 发音
     - 英 /'rʌmb(ə)l/
     - 美 /'rʌmbl/
   - 词义
-    - v. 隆隆声,低沉地说
+    - v. 发出隆隆声；低沉地说
       - to make a series of long low sounds, especially a long distance away from you
     - n. 隆隆声,吵嚷声
       - a series of long low sounds

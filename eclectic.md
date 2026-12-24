@@ -1,3 +1,7 @@
+![](./eclectic.webp)
+
+---
+
 - eclectic
   - 发音
     - 英 /ɪ'klektɪk/

@@ -1,3 +1,7 @@
+![](./sewer.webp)
+
+---
+
 - sewer
   - 发音
     - 英 /'suːə; 'sjuːə/

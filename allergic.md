@@ -1,3 +1,7 @@
+![](./allergic.webp)
+
+---
+
 - allergic
   - 发音
     - 英 /ə'lɜːrdʒɪk/

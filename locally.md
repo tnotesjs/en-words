@@ -1,3 +1,7 @@
+![](./locally.webp)
+
+---
+
 - locally
   - 发音
     - 英 /'ləʊkəlɪ/

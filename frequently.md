@@ -1,3 +1,7 @@
+![](./frequently.webp)
+
+---
+
 - frequently
   - 发音
     - 英 /'friːkw(ə)ntlɪ/

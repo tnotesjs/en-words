@@ -1,3 +1,7 @@
+![](./instability.webp)
+
+---
+
 - instability
   - 发音
     - 英 /ɪnstə'bɪlɪtɪ/

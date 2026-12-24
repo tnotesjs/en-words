@@ -1,3 +1,7 @@
+![](./preach.webp)
+
+---
+
 - preach
   - 发音
     - 英 /priːtʃ/

@@ -1,3 +1,7 @@
+![](./operator.webp)
+
+---
+
 - operator
   - 发音
     - 英 /'ɒpəreɪtə/

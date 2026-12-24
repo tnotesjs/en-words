@@ -1,3 +1,7 @@
+![](./stripe.webp)
+
+---
+
 - stripe
   - 发音
     - 英 /straɪp/

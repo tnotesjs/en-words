@@ -1,3 +1,7 @@
+![](./dormitory.webp)
+
+---
+
 - dormitory
   - 发音
     - 英 /'dɔːrmətɔːri/

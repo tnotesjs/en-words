@@ -1,3 +1,7 @@
+![](./unfamiliar.webp)
+
+---
+
 - unfamiliar
   - 发音
     - 英 /ʌnfə'mɪlɪə/

@@ -1,3 +1,7 @@
+![](./newsstand.webp)
+
+---
+
 - newsstand
   - 发音
     - 英 /'njuːzstænd/

@@ -1,9 +1,13 @@
+![](./disagree.webp)
+
+---
+
 - disagree
   - 发音
     - 英 /dɪsə'griː/
     - 美 /,dɪsə'ɡri/
   - 词义
-    - v. 不一致,不适宜
+    - v. 不同意；不一致
       - if statements, numbers, or reports about the same event or situation disagree, they are different from each other
   - 同根词
     - adj. disagreeable 不愉快的；厌恶的；不为人喜的；难相处的；脾气坏的

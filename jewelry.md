@@ -1,3 +1,7 @@
+![](./jewelry.webp)
+
+---
+
 - jewelry
   - 发音
     - 英 /'dʒuːəlri/
@@ -15,4 +19,6 @@
     - jewelry box 首饰盒；珠宝盒
     - jewelry store 珠宝店；金银手饰店
     - jewelry shop 珠宝店；银楼
+  - 例句
+    - She keeps her jewelry in a box. 她把首饰放在一个盒子里。
   - 补充

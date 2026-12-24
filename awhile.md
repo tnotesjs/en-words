@@ -1,3 +1,7 @@
+![](./awhile.webp)
+
+---
+
 - awhile
   - 发音
     - 英 /ə'waɪl/

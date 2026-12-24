@@ -1,3 +1,7 @@
+![](./space.webp)
+
+---
+
 - space
   - 发音
     - 英 /speɪs/

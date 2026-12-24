@@ -1,3 +1,7 @@
+![](./lieutenant.webp)
+
+---
+
 - lieutenant
   - 发音
     - 英 /lef'tenənt/
@@ -18,4 +22,6 @@
     - lieutenant governor n. 副州长；副总督
     - lieutenant commander 海军少校
     - first lieutenant 中尉
+  - 例句
+    - The lieutenant reported to the captain. 中尉向队长报告。
   - 补充

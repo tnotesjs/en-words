@@ -1,3 +1,7 @@
+![](./undercut.webp)
+
+---
+
 - undercut
   - 发音
     - 英 /ʌndə'kʌt/

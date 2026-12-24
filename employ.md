@@ -1,3 +1,7 @@
+![](./employ.webp)
+
+---
+
 - employ
   - 发音
     - 英 /ɪm'plɔɪ/

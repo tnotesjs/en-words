@@ -1,9 +1,14 @@
+![](./buzz.webp)
+
+---
+
 - buzz
   - 发音
     - 英 /bʌz/
     - 美 /bʌz/
   - 词义
-    - n. 嗡嗡声v嗡嗡作响
+    - n. 嗡嗡声
+    - v. 嗡嗡作响
       - a continuous noise like the sound of a  bee 
   - 同根词
     - adj. buzzing 嗡嗡响的；嘈杂的
@@ -16,4 +21,6 @@
   - 短语
     - buzz lightyear 巴斯光年（动画人物）
     - buzz off 匆忙离去
+  - 例句
+    - I heard the buzz of bees. 我听到了蜜蜂的嗡嗡声。
   - 补充

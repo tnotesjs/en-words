@@ -1,3 +1,7 @@
+![](./nebula.webp)
+
+---
+
 - nebula
   - 发音
     - 英 /'nebjʊlə/

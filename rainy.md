@@ -1,3 +1,7 @@
+![](./rainy.webp)
+
+---
+
 - rainy
   - 发音
     - 英 /'reɪnɪ/

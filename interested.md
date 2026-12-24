@@ -1,3 +1,7 @@
+![](./interested.webp)
+
+---
+
 - interested
   - 发音
     - 英 /'ɪntrəstɪd/

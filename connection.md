@@ -1,9 +1,13 @@
+![](./connection.webp)
+
+---
+
 - connection
   - 发音
     - 英 /kəˈnekʃn/
     - 美 /kə'nɛkʃən/
   - 词义
-    - n. 电话连接；计算机网络连接
+    - n. 联系；连接；人际关系
       - when two or more things are joined together or when something is joined to a larger system or network
   - 同根词
     - adj. connected [计] 连接的；有联系的；连贯的

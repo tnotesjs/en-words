@@ -1,8 +1,14 @@
+![](./grave.webp)
+
+---
+
 - grave
   - 发音
     - 英 /greɪv/
     - 美 /ɡrev/
   - 词义
+    - adj. 严重的；严肃的
+      - very serious and worrying, or looking very serious
     - n. 坟墓；墓地
       - the place in the ground where a dead body is buried
   - 记忆

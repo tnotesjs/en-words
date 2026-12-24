@@ -1,9 +1,13 @@
+![](./ensemble.webp)
+
+---
+
 - ensemble
   - 发音
     - 英 /ɑːn'sɑːmbl/
     - 美 /ɑn'sɑmbl/
   - 词义
-    - n. 全体合唱团
+    - n. 演出团体；合奏团
       - An ensemble is a group of musicians, actors, or dancers who regularly perform together
   - 记忆
     - en (看作e， 在…) + semble (同时) → 合唱时要同时发声 → 全体合唱团

@@ -1,3 +1,7 @@
+![](./confrontation.webp)
+
+---
+
 - confrontation
   - 发音
     - 英 /ˌkɔnfrʌn'teiʃən/

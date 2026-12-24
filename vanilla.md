@@ -1,3 +1,7 @@
+![](./vanilla.webp)
+
+---
+
 - vanilla
   - 发音
     - 英 /və'nɪlə/

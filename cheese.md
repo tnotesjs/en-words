@@ -1,3 +1,7 @@
+![](./cheese.webp)
+
+---
+
 - cheese
   - 发音
     - 英 /tʃiːz/

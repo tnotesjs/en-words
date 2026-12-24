@@ -1,3 +1,7 @@
+![](./cannon.webp)
+
+---
+
 - cannon
   - 发音
     - 英 /'kænən/

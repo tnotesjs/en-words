@@ -1,9 +1,14 @@
+![](./endeavor.webp)
+
+---
+
 - endeavor
   - 发音
     - 英 /ɪn'devər/
     - 美 /ɪn'dɛvɚ/
   - 词义
-    - vi&n. 努力，尽力
+    - vi. 努力
+    - n. 尽力
   - 记忆
     - end(尽头) + eav(看做eager， 热情) + or(看做our， 我们的) → 用尽了我们的热情 → 努力， 尽力
   - 同根词

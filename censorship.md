@@ -1,3 +1,7 @@
+![](./censorship.webp)
+
+---
+
 - censorship
   - 发音
     - 英 /'sensəʃip/

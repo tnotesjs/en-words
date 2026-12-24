@@ -1,3 +1,7 @@
+![](./precipitate.webp)
+
+---
+
 - precipitate
   - 发音
     - 英 /prɪ'sɪpɪteɪt/

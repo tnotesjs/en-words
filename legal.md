@@ -1,3 +1,7 @@
+![](./legal.webp)
+
+---
+
 - legal
   - 发音
     - 英 /'liːg(ə)l/

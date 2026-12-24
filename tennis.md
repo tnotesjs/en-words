@@ -1,3 +1,7 @@
+![](./tennis.webp)
+
+---
+
 - tennis
   - 发音
     - 英 /'tenɪs/

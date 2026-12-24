@@ -1,3 +1,7 @@
+![](./insufficient.webp)
+
+---
+
 - insufficient
   - 发音
     - 英 /ˌɪnsə'fɪʃnt/

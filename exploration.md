@@ -1,3 +1,7 @@
+![](./exploration.webp)
+
+---
+
 - exploration
   - 发音
     - 英 /eksplə'reɪʃ(ə)n/

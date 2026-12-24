@@ -1,3 +1,7 @@
+![](./entrepreneur.webp)
+
+---
+
 - entrepreneur
   - 发音
     - 英 /ˌɑːntrəprə'nɜːr/

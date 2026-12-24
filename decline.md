@@ -1,9 +1,14 @@
+![](./decline.webp)
+
+---
+
 - decline
   - 发音
     - 英 /dɪ'klaɪn/
     - 美 /dɪ'klaɪn/
   - 词义
-    - n&v. 下降；衰退；拒绝，谢绝
+    - n. 下降；衰退；拒绝
+    - v. 谢绝
       - If something declines, it becomes less in quantity, importance, or strength
   - 记忆
     - de(向下) + clin(倾斜) + e → 向下倾斜 → 下降； 衰退

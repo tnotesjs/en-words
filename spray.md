@@ -1,3 +1,7 @@
+![](./spray.webp)
+
+---
+
 - spray
   - 发音
     - 英 /spreɪ/

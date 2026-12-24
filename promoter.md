@@ -1,3 +1,7 @@
+![](./promoter.webp)
+
+---
+
 - promoter
   - 发音
     - 英 /prə'məʊtə/

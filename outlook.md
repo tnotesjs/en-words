@@ -1,3 +1,7 @@
+![](./outlook.webp)
+
+---
+
 - outlook
   - 发音
     - 英 /'aʊtlʊk/

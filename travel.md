@@ -1,8 +1,14 @@
+![](./travel.webp)
+
+---
+
 - travel
   - 发音
     - 英 /'træv(ə)l/
     - 美 /'trævl/
   - 词义
+    - v. 旅行
+      - to go from one place to another, especially over a long distance
     - n. 旅行
       - the activity of travelling
   - 记忆

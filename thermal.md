@@ -1,3 +1,7 @@
+![](./thermal.webp)
+
+---
+
 - thermal
   - 发音
     - 英 /'θɜːrml/

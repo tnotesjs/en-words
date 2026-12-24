@@ -1,12 +1,16 @@
+![](./heroin.webp)
+
+---
+
 - heroin
   - 发音
     - 英 /'herəʊɪn/
     - 美 /'hɛroɪn/
   - 词义
-    - n. [药][毒物]海洛因，吗啡
+    - n. [药][毒物]海洛因
       - a powerful and illegal drug made from  morphine 
   - 近义词
-    - n. [药][毒物]海洛因，吗啡
+    - n. [药][毒物]海洛因
       - horse
       - herion
   - 例句

@@ -1,3 +1,7 @@
+![](./preservation.webp)
+
+---
+
 - preservation
   - 发音
     - 英 /prezə'veɪʃ(ə)n/

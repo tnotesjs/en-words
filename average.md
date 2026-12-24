@@ -1,3 +1,7 @@
+![](./average.webp)
+
+---
+
 - average
   - 发音
     - 英 /'ævərɪdʒ/

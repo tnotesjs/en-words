@@ -1,3 +1,7 @@
+![](./university.webp)
+
+---
+
 - university
   - 发音
     - 英 /juːnɪ'vɜːsɪtɪ/

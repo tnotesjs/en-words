@@ -1,3 +1,7 @@
+![](./angrily.webp)
+
+---
+
 - angrily
   - 发音
     - 英 /ˈæŋɡrɪlɪ/

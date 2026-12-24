@@ -1,3 +1,7 @@
+![](./trait.webp)
+
+---
+
 - trait
   - 发音
     - 英 /treɪt/

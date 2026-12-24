@@ -1,3 +1,7 @@
+![](./mortality.webp)
+
+---
+
 - mortality
   - 发音
     - 英 /mɔːr'tæləti/

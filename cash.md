@@ -1,9 +1,14 @@
+![](./cash.webp)
+
+---
+
 - cash
   - 发音
     - 英 /kæʃ/
     - 美 /kæʃ/
   - 词义
-    - n. 现金vt兑现
+    - n. 现金
+    - vt. 兑现
       - money in the form of coins or notes rather than cheques,  credit card s  etc
   - 同根词
     - adj. cashable 可变现的

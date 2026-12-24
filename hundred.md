@@ -1,3 +1,7 @@
+![](./hundred.webp)
+
+---
+
 - hundred
   - 发音
     - 英 /'hʌndrəd/

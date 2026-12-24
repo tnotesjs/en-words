@@ -1,9 +1,14 @@
+![](./decay.webp)
+
+---
+
 - decay
   - 发音
     - 英 /dɪ'keɪ/
     - 美 /dɪ'ke/
   - 词义
-    - v&n. 腐烂，腐朽；衰退，衰落
+    - v. 腐烂
+    - n. 腐朽；衰退，衰落
       - to be slowly destroyed by a natural chemical process, or to make something do this
   - 记忆
     - 骗(decoy)人变坏(decay)

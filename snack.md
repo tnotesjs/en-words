@@ -1,3 +1,7 @@
+![](./snack.webp)
+
+---
+
 - snack
   - 发音
     - 英 /snæk/

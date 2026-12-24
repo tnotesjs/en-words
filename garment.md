@@ -1,3 +1,7 @@
+![](./garment.webp)
+
+---
+
 - garment
   - 发音
     - 英 /'gɑːm(ə)nt/

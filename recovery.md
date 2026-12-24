@@ -1,3 +1,7 @@
+![](./recovery.webp)
+
+---
+
 - recovery
   - 发音
     - 英 /rɪ'kʌv(ə)rɪ/

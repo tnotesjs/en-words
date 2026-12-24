@@ -1,3 +1,7 @@
+![](./printing.webp)
+
+---
+
 - printing
   - 发音
     - 英 /'prɪntɪŋ/

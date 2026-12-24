@@ -1,3 +1,7 @@
+![](./ambiguous.webp)
+
+---
+
 - ambiguous
   - 发音
     - 英 /æm'bɪgjuəs/

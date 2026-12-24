@@ -1,3 +1,7 @@
+![](./attendant.webp)
+
+---
+
 - attendant
   - 发音
     - 英 /ə'tend(ə)nt/

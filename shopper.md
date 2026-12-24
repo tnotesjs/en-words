@@ -1,3 +1,7 @@
+![](./shopper.webp)
+
+---
+
 - shopper
   - 发音
     - 英 /'ʃɒpə/

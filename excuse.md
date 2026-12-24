@@ -1,8 +1,14 @@
+![](./excuse.webp)
+
+---
+
 - excuse
   - 发音
     - 英 /ɪkˈskju:s; ɪkˈskju:z/
     - 美 /ɪkˈskjus; ɪkˈskjuz/
   - 词义
+    - v. 原谅；宽恕
+      - to forgive someone for something that is not very serious
     - n. （辩解的）理由；借口
       - a reason that you give to explain careless or offensive behaviour
   - 同根词

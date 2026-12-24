@@ -1,3 +1,7 @@
+![](./supreme.webp)
+
+---
+
 - supreme
   - 发音
     - 英 /suː'priːm/

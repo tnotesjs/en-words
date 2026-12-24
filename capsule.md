@@ -1,3 +1,7 @@
+![](./capsule.webp)
+
+---
+
 - capsule
   - 发音
     - 英 /ˈkæpsju:l/

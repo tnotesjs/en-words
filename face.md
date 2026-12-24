@@ -1,8 +1,13 @@
+![](./face.webp)
+
+---
+
 - face
   - 发音
     - 英 /feɪs/
     - 美 /fes/
   - 词义
+    - v. 面对
     - n. 脸
       - the front part of your head, where your eyes, nose, and mouth are
   - 记忆

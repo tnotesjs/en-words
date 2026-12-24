@@ -1,3 +1,7 @@
+![](./scarce.webp)
+
+---
+
 - scarce
   - 发音
     - 英 /skers/

@@ -1,3 +1,7 @@
+![](./because.webp)
+
+---
+
 - because
   - 发音
     - 英 /bɪ'kɒz/

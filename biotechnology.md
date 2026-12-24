@@ -1,3 +1,7 @@
+![](./biotechnology.webp)
+
+---
+
 - biotechnology
   - 发音
     - 英 /,baɪə(ʊ)tek'nɒlədʒɪ/

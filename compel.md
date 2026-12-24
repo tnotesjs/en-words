@@ -1,3 +1,7 @@
+![](./compel.webp)
+
+---
+
 - compel
   - 发音
     - 英 /kəm'pel/

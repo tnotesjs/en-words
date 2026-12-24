@@ -1,9 +1,13 @@
+![](./offend.webp)
+
+---
+
 - offend
   - 发音
     - 英 /ə'fend/
     - 美 /ə'fɛnd/
   - 词义
-    - v. 犯罪,冒犯
+    - v. 冒犯；得罪
       - to make someone angry or upset by doing or saying something that they think is rude, unkind etc
   - 同根词
     - adj. offensive 攻击的；冒犯的；无礼的；讨厌的

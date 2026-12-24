@@ -1,3 +1,7 @@
+![](./overseas.webp)
+
+---
+
 - overseas
   - 发音
     - 英 /ˌouvər'siːz/

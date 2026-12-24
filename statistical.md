@@ -1,3 +1,7 @@
+![](./statistical.webp)
+
+---
+
 - statistical
   - 发音
     - 英 /stə'tɪstɪk(ə)l/

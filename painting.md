@@ -1,3 +1,7 @@
+![](./painting.webp)
+
+---
+
 - painting
   - 发音
     - 英 /'peɪntɪŋ/

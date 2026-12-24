@@ -1,3 +1,7 @@
+![](./flatten.webp)
+
+---
+
 - flatten
   - 发音
     - 英 /'flæt(ə)n/

@@ -1,3 +1,7 @@
+![](./microscope.webp)
+
+---
+
 - microscope
   - 发音
     - 英 /'maɪkrəskəup/

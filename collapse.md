@@ -1,9 +1,14 @@
+![](./collapse.webp)
+
+---
+
 - collapse
   - 发音
     - 英 /kə'læps/
     - 美 /kə'læps/
   - 词义
-    - v&n. 崩溃，倒塌；虚脱
+    - v. 崩溃
+    - n. 倒塌；虚脱
       - if a building, wall etc collapses, it falls down suddenly, usually because it is weak or damaged
   - 记忆
     - col + lapse(滑倒) → 一出门就滑倒， 真让人崩溃 → 崩溃

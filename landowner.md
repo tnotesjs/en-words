@@ -1,3 +1,7 @@
+![](./landowner.webp)
+
+---
+
 - landowner
   - 发音
     - 英 /'lændəʊnə/

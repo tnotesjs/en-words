@@ -1,3 +1,7 @@
+![](./immediate.webp)
+
+---
+
 - immediate
   - 发音
     - 英 /ɪ'miːdiət/

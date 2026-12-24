@@ -1,3 +1,7 @@
+![](./infrastructure.webp)
+
+---
+
 - infrastructure
   - 发音
     - 英 /'ɪnfrəˌstrʌktʃər/

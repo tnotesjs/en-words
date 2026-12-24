@@ -1,3 +1,7 @@
+![](./stability.webp)
+
+---
+
 - stability
   - 发音
     - 英 /stə'bɪlɪtɪ/

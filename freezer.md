@@ -1,3 +1,7 @@
+![](./freezer.webp)
+
+---
+
 - freezer
   - 发音
     - 英 /'friːzə/
@@ -14,4 +18,6 @@
     - n. 冰箱；[制冷]冷冻库；制冷工
       - refrigerator
       - icebox
+  - 例句
+    - Put the ice cream in the freezer. 把冰淇淋放进冷冻柜。
   - 补充

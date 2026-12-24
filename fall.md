@@ -1,8 +1,15 @@
+![](./fall.webp)
+
+---
+
 - fall
   - 发音
     - 英 /fɔːl/
     - 美 /fɔl/
   - 词义
+    - v. 落下；跌倒
+      - to drop down from a higher place
+    - n. 秋天
     - v. 变成，进入（某种状态）
       - to start to be in a new or different state
   - 同根词

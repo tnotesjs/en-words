@@ -1,3 +1,7 @@
+![](./gravity.webp)
+
+---
+
 - gravity
   - 发音
     - 英 /'grævəti/

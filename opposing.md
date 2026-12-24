@@ -1,3 +1,7 @@
+![](./opposing.webp)
+
+---
+
 - opposing
   - 发音
     - 英 /ə'pəʊzɪŋ/

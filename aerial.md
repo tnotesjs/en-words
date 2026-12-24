@@ -1,3 +1,7 @@
+![](./aerial.webp)
+
+---
+
 - aerial
   - 发音
     - 英 /'eriəl/

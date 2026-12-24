@@ -1,3 +1,7 @@
+![](./ethnic.webp)
+
+---
+
 - ethnic
   - 发音
     - 英 /'eθnɪk/

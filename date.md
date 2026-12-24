@@ -1,8 +1,13 @@
+![](./date.webp)
+
+---
+
 - date
   - 发音
     - 英 /deɪt/
     - 美 /det/
   - 词义
+    - n. 约会
     - n. 日期
       - a particular day of the month or year, especially shown by a number
   - 记忆

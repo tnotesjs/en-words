@@ -1,3 +1,7 @@
+![](./activism.webp)
+
+---
+
 - activism
   - 发音
     - 英 /'æktɪvɪzəm/

@@ -1,3 +1,7 @@
+![](./certification.webp)
+
+---
+
 - certification
   - 发音
     - 英 /ˌsɜːrtɪfɪ'keɪʃn/

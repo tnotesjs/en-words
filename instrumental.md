@@ -1,3 +1,7 @@
+![](./instrumental.webp)
+
+---
+
 - instrumental
   - 发音
     - 英 /ɪnstrʊ'ment(ə)l/

@@ -1,3 +1,7 @@
+![](./mustard.webp)
+
+---
+
 - mustard
   - 发音
     - 英 /'mʌstəd/

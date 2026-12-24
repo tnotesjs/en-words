@@ -1,3 +1,7 @@
+![](./asylum.webp)
+
+---
+
 - asylum
   - 发音
     - 英 /ə'sailəm/
@@ -17,4 +21,6 @@
     - insane asylum 精神病院
     - lunatic asylum 精神病院，疯人院
     - mental asylum 精神病院
+  - 例句
+    - They asked for political asylum. 他们申请政治庇护。
   - 补充

@@ -1,3 +1,7 @@
+![](./nursery.webp)
+
+---
+
 - nursery
   - 发音
     - 英 /'nɜːs(ə)rɪ/

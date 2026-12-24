@@ -1,3 +1,7 @@
+![](./intuitive.webp)
+
+---
+
 - intuitive
   - 发音
     - 英 /ɪn'tuːɪtɪv/

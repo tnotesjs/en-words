@@ -1,3 +1,7 @@
+![](./symbol.webp)
+
+---
+
 - symbol
   - 发音
     - 英 /'sɪmb(ə)l/

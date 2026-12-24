@@ -1,3 +1,7 @@
+![](./interrogation.webp)
+
+---
+
 - interrogation
   - 发音
     - 英 /ɪnˌterə'geɪʃn/

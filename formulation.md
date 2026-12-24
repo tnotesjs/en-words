@@ -1,3 +1,7 @@
+![](./formulation.webp)
+
+---
+
 - formulation
   - 发音
     - 英 /fɔːmjʊ'leɪʃn/

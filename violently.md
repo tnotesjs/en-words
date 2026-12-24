@@ -1,3 +1,7 @@
+![](./violently.webp)
+
+---
+
 - violently
   - 发音
     - 英 /ˈvaɪələntli/

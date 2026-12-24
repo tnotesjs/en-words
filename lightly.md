@@ -1,3 +1,7 @@
+![](./lightly.webp)
+
+---
+
 - lightly
   - 发音
     - 英 /'laɪtlɪ/

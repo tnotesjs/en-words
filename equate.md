@@ -1,3 +1,7 @@
+![](./equate.webp)
+
+---
+
 - equate
   - 发音
     - 英 /ɪ'kweɪt/

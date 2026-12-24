@@ -1,3 +1,7 @@
+![](./parliamentary.webp)
+
+---
+
 - parliamentary
   - 发音
     - 英 /,pɑːlə'ment(ə)rɪ/

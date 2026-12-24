@@ -1,3 +1,7 @@
+![](./quart.webp)
+
+---
+
 - quart
   - 发音
     - 英 /kwɔːt/

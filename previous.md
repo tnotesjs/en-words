@@ -1,3 +1,7 @@
+![](./previous.webp)
+
+---
+
 - previous
   - 发音
     - 英 /'priːviəs/

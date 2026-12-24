@@ -1,7 +1,11 @@
+![](./thinker.webp)
+
+---
+
 - thinker
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈθɪŋkə(r)/
+    - 美 /ˈθɪŋkər/
   - 词义
     - n. 思想家
       - someone who thinks carefully about important subjects such as science or  philosophy  , especially someone who is famous for thinking of new ideas

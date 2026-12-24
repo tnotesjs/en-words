@@ -1,3 +1,7 @@
+![](./instrument.webp)
+
+---
+
 - instrument
   - 发音
     - 英 /'ɪnstrʊm(ə)nt/

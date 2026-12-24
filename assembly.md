@@ -1,3 +1,7 @@
+![](./assembly.webp)
+
+---
+
 - assembly
   - 发音
     - 英 /ə'sembli/

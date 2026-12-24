@@ -1,3 +1,7 @@
+![](./plaster.webp)
+
+---
+
 - plaster
   - 发音
     - 英 /'plæstər/

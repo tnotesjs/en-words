@@ -1,3 +1,7 @@
+![](./dignity.webp)
+
+---
+
 - dignity
   - 发音
     - 英 /'dɪgnəti/

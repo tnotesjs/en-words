@@ -1,3 +1,7 @@
+![](./mediator.webp)
+
+---
+
 - mediator
   - 发音
     - 英 /'miːdieitə/

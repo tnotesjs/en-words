@@ -1,3 +1,7 @@
+![](./charge.webp)
+
+---
+
 - charge
   - 发音
     - 英 /tʃɑːdʒ/

@@ -1,3 +1,7 @@
+![](./fetch.webp)
+
+---
+
 - fetch
   - 发音
     - 英 /fetʃ/

@@ -1,3 +1,7 @@
+![](./whine.webp)
+
+---
+
 - whine
   - 发音
     - 英 /wain/
@@ -20,4 +24,6 @@
       - beef
   - 短语
     - whine about 发牢骚
+  - 例句
+    - The dog began to whine. 那只狗开始哀叫。
   - 补充

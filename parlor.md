@@ -1,3 +1,7 @@
+![](./parlor.webp)
+
+---
+
 - parlor
   - 发音
     - 英 /'pɑ:lə/

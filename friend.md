@@ -1,3 +1,7 @@
+![](./friend.webp)
+
+---
+
 - friend
   - 发音
     - 英 /frend/

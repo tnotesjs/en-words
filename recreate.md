@@ -1,9 +1,13 @@
+![](./recreate.webp)
+
+---
+
 - recreate
   - 发音
     - 英 /riːkrɪ'eɪt/
     - 美 /,rikrɪ'et/
   - 词义
-    - v. (使)得到休养,(使)得到娱乐
+    - v. 再创造；使再现
   - 同根词
     - adj. recreational 娱乐的，消遣的；休养的
     - n. recreation 娱乐；消遣；休养

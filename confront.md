@@ -1,3 +1,7 @@
+![](./confront.webp)
+
+---
+
 - confront
   - 发音
     - 英 /kən'frʌnt/

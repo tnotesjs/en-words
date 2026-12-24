@@ -1,3 +1,7 @@
+![](./whale.webp)
+
+---
+
 - whale
   - 发音
     - 英 /weɪl/
@@ -27,6 +31,6 @@
     - beaked whale 突吻鲸；[动]剑吻鲸；喙鲸
   - 例句
     - The receding tide stranded the whale. 退潮把鲸鱼搁浅在海滩上。
-    - So whale come out fish, because they are fish obviously. 所以鲸鱼就是鱼，因为他们显然是鱼。
-    - This sense of revelation is in part due to our changing attitude towards the whale. 与鲸鱼感到关联部分是由于和我们对鲸鱼态度发生了变化。
+    - The whale is a mammal, not a fish. 鲸是哺乳动物，不是鱼。
+    - People now have a more protective attitude towards the whale. 人们现在对鲸持有更保护的态度。
   - 补充

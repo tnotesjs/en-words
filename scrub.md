@@ -1,3 +1,7 @@
+![](./scrub.webp)
+
+---
+
 - scrub
   - 发音
     - 英 /skrʌb/

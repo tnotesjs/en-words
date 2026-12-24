@@ -1,3 +1,7 @@
+![](./oversight.webp)
+
+---
+
 - oversight
   - 发音
     - 英 /'əʊvəsaɪt/

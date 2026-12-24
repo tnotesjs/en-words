@@ -1,3 +1,7 @@
+![](./exclude.webp)
+
+---
+
 - exclude
   - 发音
     - 英 /ɪk'skluːd/

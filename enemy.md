@@ -1,3 +1,7 @@
+![](./enemy.webp)
+
+---
+
 - enemy
   - 发音
     - 英 /'enəmɪ/

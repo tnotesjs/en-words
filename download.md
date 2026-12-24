@@ -1,3 +1,7 @@
+![](./download.webp)
+
+---
+
 - download
   - 发音
     - 英 /daʊn'ləʊd/

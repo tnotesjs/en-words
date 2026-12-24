@@ -1,3 +1,7 @@
+![](./innumerable.webp)
+
+---
+
 - innumerable
   - 发音
     - 英 /ɪ'njuːm(ə)rəb(ə)l/

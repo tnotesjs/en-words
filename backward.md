@@ -1,9 +1,14 @@
+![](./backward.webp)
+
+---
+
 - backward
   - 发音
     - 英 /'bækwəd/
     - 美 /'bækwɚd/
   - 词义
-    - a&ad. 向后的,落后的
+    - adj. 向后的
+    - adv. 向后
   - 同根词
     - adj. back 后面的；过去的；拖欠的
     - adj. backed 有背的；有财力支持的

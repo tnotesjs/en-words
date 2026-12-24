@@ -1,3 +1,7 @@
+![](./predestine.webp)
+
+---
+
 - predestine
   - 发音
     - 英 /priː'destin/
@@ -18,4 +22,6 @@
     - vt. 注定
       - fate
       - foreordain
+  - 例句
+    - Some people believe we are predestined. 有些人相信我们的命运是注定的。
   - 补充

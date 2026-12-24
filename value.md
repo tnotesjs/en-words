@@ -1,8 +1,14 @@
+![](./value.webp)
+
+---
+
 - value
   - 发音
     - 英 /'væljuː/
     - 美 /'vælju/
   - 词义
+    - v. 重视；估价
+      - to think that someone or something is important, or to decide how much money something is worth
     - n. 价值；有用性
       - the amount of money that something is worth
   - 记忆

@@ -1,3 +1,7 @@
+![](./coffin.webp)
+
+---
+
 - coffin
   - 发音
     - 英 /'kɒfɪn/

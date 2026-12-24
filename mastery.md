@@ -1,3 +1,7 @@
+![](./mastery.webp)
+
+---
+
 - mastery
   - 发音
     - 英 /'mɑːst(ə)rɪ/

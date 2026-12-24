@@ -1,8 +1,13 @@
+![](./thanksgiving.webp)
+
+---
+
 - Thanksgiving
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˌθæŋksˈɡɪvɪŋ/
+    - 美 /ˌθæŋksˈɡɪvɪŋ/
   - 词义
+    - n. 感恩节
       - a public holiday in the US and in Canada when families have a large meal together to celebrate and be thankful for food, health, families etc
   - 记忆
     - thanks(感谢) ＋ giving(给予) → 感谢上帝的给予 → 感恩节

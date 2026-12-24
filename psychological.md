@@ -1,3 +1,7 @@
+![](./psychological.webp)
+
+---
+
 - psychological
   - 发音
     - 英 /saɪkə'lɒdʒɪk(ə)l/

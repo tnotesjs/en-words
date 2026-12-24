@@ -1,3 +1,7 @@
+![](./reversal.webp)
+
+---
+
 - reversal
   - 发音
     - 英 /rɪ'vɜːs(ə)l/

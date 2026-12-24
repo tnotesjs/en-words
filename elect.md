@@ -1,3 +1,7 @@
+![](./elect.webp)
+
+---
+
 - elect
   - 发音
     - 英 /ɪ'lekt/

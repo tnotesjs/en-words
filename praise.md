@@ -1,9 +1,14 @@
+![](./praise.webp)
+
+---
+
 - praise
   - 发音
     - 英 /preɪz/
     - 美 /prez/
   - 词义
-    - v&n. 赞扬,称赞
+    - v. 赞扬
+    - n. 称赞
       - to say that you admire and approve of someone or something, especially publicly
   - 同根词
     - adj. praiseworthy 值得称赞的；可嘉的

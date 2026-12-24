@@ -1,8 +1,13 @@
+![](./american.webp)
+
+---
+
 - American
   - 发音
     - 英 /əˈmerɪkən/
     - 美 /əˈmɛrɪkən/
   - 词义
+    - adj. 美国的；美洲的
     - n. 美国人；美洲人
       - someone from the US
   - 短语

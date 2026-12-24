@@ -1,3 +1,7 @@
+![](./admire.webp)
+
+---
+
 - admire
   - 发音
     - 英 /əd'maɪər/

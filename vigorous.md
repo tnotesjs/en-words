@@ -1,3 +1,7 @@
+![](./vigorous.webp)
+
+---
+
 - vigorous
   - 发音
     - 英 /'vɪg(ə)rəs/

@@ -1,3 +1,7 @@
+![](./united.webp)
+
+---
+
 - united
   - 发音
     - 英 /jʊ'naɪtɪd/

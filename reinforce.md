@@ -1,3 +1,7 @@
+![](./reinforce.webp)
+
+---
+
 - reinforce
   - 发音
     - 英 /ˌriːɪn'fɔːrs/

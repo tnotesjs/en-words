@@ -1,3 +1,7 @@
+![](./eyesight.webp)
+
+---
+
 - eyesight
   - 发音
     - 英 /'aɪsaɪt/

@@ -1,3 +1,7 @@
+![](./discrepancy.webp)
+
+---
+
 - discrepancy
   - 发音
     - 英 /dɪs'krep(ə)nsɪ/

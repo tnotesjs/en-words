@@ -1,3 +1,7 @@
+![](./diversify.webp)
+
+---
+
 - diversify
   - 发音
     - 英 /daɪ'vɜːrsɪfaɪ/

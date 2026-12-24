@@ -1,3 +1,7 @@
+![](./trend.webp)
+
+---
+
 - trend
   - 发音
     - 英 /trend/

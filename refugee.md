@@ -1,3 +1,7 @@
+![](./refugee.webp)
+
+---
+
 - refugee
   - 发音
     - 英 /ˌrefju'dʒiː/
@@ -15,5 +19,5 @@
     - refugee camp 难民营；难民收容所
   - 例句
     - Refugees were streaming across the border. 难民正涌过边境。
-    - {"COLLOINEXA":["refugee camps"]} 难民营
+    - refugee camps 难民营
   - 补充

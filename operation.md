@@ -1,8 +1,14 @@
+![](./operation.webp)
+
+---
+
 - operation
   - 发音
     - 英 /ɒpə'reɪʃ(ə)n/
     - 美 /,ɑpə'reʃən/
   - 词义
+    - n. 操作；运转；手术
+      - the way something works, or a medical operation
     - n. 手术
       - the process of cutting into someone’s body to repair or remove a part that is damaged
   - 记忆

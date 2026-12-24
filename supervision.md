@@ -1,3 +1,7 @@
+![](./supervision.webp)
+
+---
+
 - supervision
   - 发音
     - 英 /,suːpə'vɪʒn; ,sjuː-/

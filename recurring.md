@@ -1,3 +1,7 @@
+![](./recurring.webp)
+
+---
+
 - recurring
   - 发音
     - 英 /rɪ'kɜːrɪŋ/
@@ -17,4 +21,6 @@
       - cyclic
     - v. 返回（recur的现在分词）
       - returning
+  - 例句
+    - He has a recurring dream. 他反复做同一个梦。
   - 补充

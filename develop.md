@@ -1,8 +1,13 @@
+![](./develop.webp)
+
+---
+
 - develop
   - 发音
     - 英 /dɪ'veləp/
     - 美 /dɪ'vɛləp/
   - 词义
+    - v. 发展；开发
     - v. 研制；制定
       - to design or make a new idea, product, system etc over a period of time
   - 同根词

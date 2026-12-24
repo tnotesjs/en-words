@@ -1,3 +1,7 @@
+![](./convenience.webp)
+
+---
+
 - convenience
   - 发音
     - 英 /kən'viːniəns/

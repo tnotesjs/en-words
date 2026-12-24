@@ -1,3 +1,7 @@
+![](./authorization.webp)
+
+---
+
 - authorization
   - 发音
     - 英 /ɔːθəraɪ'zeɪʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./podium.webp)
+
+---
+
 - podium
   - 发音
     - 英 /'poudiəm/

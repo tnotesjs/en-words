@@ -1,3 +1,7 @@
+![](./acting.webp)
+
+---
+
 - acting
   - 发音
     - 英 /'æktɪŋ/

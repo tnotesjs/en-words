@@ -1,3 +1,7 @@
+![](./benchmark.webp)
+
+---
+
 - benchmark
   - 发音
     - 英 /'ben(t)ʃmɑːk/

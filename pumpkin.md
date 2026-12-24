@@ -1,3 +1,7 @@
+![](./pumpkin.webp)
+
+---
+
 - pumpkin
   - 发音
     - 英 /'pʌm(p)kɪn/

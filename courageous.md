@@ -1,3 +1,7 @@
+![](./courageous.webp)
+
+---
+
 - courageous
   - 发音
     - 英 /kə'reɪdʒəs/

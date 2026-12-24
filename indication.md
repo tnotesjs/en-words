@@ -1,3 +1,7 @@
+![](./indication.webp)
+
+---
+
 - indication
   - 发音
     - 英 /ɪndɪ'keɪʃ(ə)n/

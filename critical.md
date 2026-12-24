@@ -1,3 +1,7 @@
+![](./critical.webp)
+
+---
+
 - critical
   - 发音
     - 英 /'krɪtɪk(ə)l/

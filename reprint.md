@@ -1,3 +1,7 @@
+![](./reprint.webp)
+
+---
+
 - reprint
   - 发音
     - 英 /riː'prɪnt/

@@ -1,3 +1,7 @@
+![](./waist.webp)
+
+---
+
 - waist
   - 发音
     - 英 /weɪst/

@@ -1,3 +1,7 @@
+![](./distinctive.webp)
+
+---
+
 - distinctive
   - 发音
     - 英 /dɪ'stɪŋktɪv/

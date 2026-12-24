@@ -1,8 +1,13 @@
+![](./thought.webp)
+
+---
+
 - thought
   - 发音
     - 英 /θɔːt/
     - 美 /θɔt/
   - 词义
+    - n. 想法，看法；思考，思维
       - something that you think of, remember, or realize
   - 同根词
     - adj. think 思想的

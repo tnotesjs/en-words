@@ -1,3 +1,7 @@
+![](./disregard.webp)
+
+---
+
 - disregard
   - 发音
     - 英 /ˌdisri'gɑːd/

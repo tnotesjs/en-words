@@ -1,8 +1,14 @@
+![](./implement.webp)
+
+---
+
 - implement
   - 发音
     - 英 /'ɪmplɪm(ə)nt/
     - 美 /'ɪmplɪmɛnt/
   - 词义
+    - n. 工具；器具
+      - a tool or instrument, especially a fairly large one with no motor
     - vt. 使生效，执行，实施
       - to take action or make changes that you have officially decided should happen
   - 记忆

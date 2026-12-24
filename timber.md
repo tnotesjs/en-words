@@ -1,3 +1,7 @@
+![](./timber.webp)
+
+---
+
 - timber
   - 发音
     - 英 /'tɪmbər/

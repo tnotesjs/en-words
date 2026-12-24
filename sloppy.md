@@ -1,3 +1,7 @@
+![](./sloppy.webp)
+
+---
+
 - sloppy
   - 发音
     - 英 /'slɑːpi/

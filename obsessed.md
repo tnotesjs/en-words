@@ -1,3 +1,7 @@
+![](./obsessed.webp)
+
+---
+
 - obsessed
   - 发音
     - 英 /əb'sest/

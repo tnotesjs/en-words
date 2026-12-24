@@ -1,3 +1,7 @@
+![](./partnership.webp)
+
+---
+
 - partnership
   - 发音
     - 英 /'pɑːrtnərʃɪp/

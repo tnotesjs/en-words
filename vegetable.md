@@ -1,3 +1,7 @@
+![](./vegetable.webp)
+
+---
+
 - vegetable
   - 发音
     - 英 /ˈvedʒtəbl/

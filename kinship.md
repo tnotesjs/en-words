@@ -1,3 +1,7 @@
+![](./kinship.webp)
+
+---
+
 - kinship
   - 发音
     - 英 /'kɪnʃɪp/

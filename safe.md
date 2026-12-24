@@ -1,8 +1,14 @@
+![](./safe.webp)
+
+---
+
 - safe
   - 发音
     - 英 /seɪf/
     - 美 /sef/
   - 词义
+    - n. 保险箱
+      - a strong metal box or cupboard with a lock, used for storing valuable things
     - adj. 安全的
       - not in danger of being harmed, lost, or stolen
   - 同根词

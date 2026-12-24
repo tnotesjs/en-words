@@ -1,3 +1,7 @@
+![](./psychology.webp)
+
+---
+
 - psychology
   - 发音
     - 英 /saɪ'kɑːlədʒi/

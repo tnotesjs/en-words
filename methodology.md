@@ -1,3 +1,7 @@
+![](./methodology.webp)
+
+---
+
 - methodology
   - 发音
     - 英 /meθə'dɒlədʒɪ/

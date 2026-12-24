@@ -1,3 +1,7 @@
+![](./sustain.webp)
+
+---
+
 - sustain
   - 发音
     - 英 /sə'steɪn/

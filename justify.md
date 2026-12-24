@@ -1,3 +1,7 @@
+![](./justify.webp)
+
+---
+
 - justify
   - 发音
     - 英 /'dʒʌstɪfaɪ/

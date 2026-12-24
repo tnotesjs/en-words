@@ -1,9 +1,14 @@
+![](./rebound.webp)
+
+---
+
 - rebound
   - 发音
     - 英 /rɪ'baʊnd/
     - 美 /rɪ'baʊnd/
   - 词义
-    - n. /v回弹
+    - n. 回弹
+    - v. 回弹
       - a ball that is on the rebound has just hit something and is moving back through the air
   - 同根词
     - n. rebind 重新装订的书

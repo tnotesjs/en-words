@@ -1,3 +1,7 @@
+![](./unconscious.webp)
+
+---
+
 - unconscious
   - 发音
     - 英 /ʌn'kɔnʃəs/

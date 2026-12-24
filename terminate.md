@@ -1,3 +1,7 @@
+![](./terminate.webp)
+
+---
+
 - terminate
   - 发音
     - 英 /'tɜːrmɪneɪt/

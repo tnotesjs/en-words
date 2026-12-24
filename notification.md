@@ -1,3 +1,7 @@
+![](./notification.webp)
+
+---
+
 - notification
   - 发音
     - 英 /,nəʊtɪfɪ'keɪʃn/

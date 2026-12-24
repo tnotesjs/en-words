@@ -1,3 +1,7 @@
+![](./entrance.webp)
+
+---
+
 - entrance
   - 发音
     - 英 /'entr(ə)ns/

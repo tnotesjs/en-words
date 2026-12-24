@@ -1,3 +1,7 @@
+![](./amount.webp)
+
+---
+
 - amount
   - 发音
     - 英 /ə'maʊnt/

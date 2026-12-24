@@ -1,3 +1,7 @@
+![](./quotation.webp)
+
+---
+
 - quotation
   - 发音
     - 英 /kwou'teɪʃn/

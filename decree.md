@@ -1,3 +1,7 @@
+![](./decree.webp)
+
+---
+
 - decree
   - 发音
     - 英 /dɪ'kriː/

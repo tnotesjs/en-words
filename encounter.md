@@ -1,9 +1,14 @@
+![](./encounter.webp)
+
+---
+
 - encounter
   - 发音
     - 英 /ɪn'kauntər/
     - 美 /ɪn'kaʊntɚ/
   - 词义
-    - vt&v. 偶然碰到；遭遇
+    - vt. 偶然碰到；遭遇
+    - v. 偶然碰到；遭遇
       - to experience something, especially problems or opposition
   - 记忆
     - en(使…) + counter(相反的) → 使从两个相反方面来 → 偶然碰到

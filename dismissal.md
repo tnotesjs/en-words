@@ -1,3 +1,7 @@
+![](./dismissal.webp)
+
+---
+
 - dismissal
   - 发音
     - 英 /dis'misl/

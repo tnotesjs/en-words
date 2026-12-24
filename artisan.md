@@ -1,3 +1,7 @@
+![](./artisan.webp)
+
+---
+
 - artisan
   - 发音
     - 英 /'ɑːrtəzn/
@@ -11,4 +15,6 @@
     - n. [劳经]工匠，技工
       - workman
       - craftsman
+  - 例句
+    - The bowl was made by a local artisan. 这只碗是当地工匠做的。
   - 补充

@@ -1,3 +1,7 @@
+![](./ballroom.webp)
+
+---
+
 - ballroom
   - 发音
     - 英 /'bɔːlruːm; -rʊm/
@@ -12,4 +16,6 @@
   - 短语
     - ballroom dancing 交际舞
     - ballroom dance 舞厅舞；社交舞
+  - 例句
+    - The party was held in the ballroom. 聚会在舞厅举行。
   - 补充

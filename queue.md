@@ -1,3 +1,7 @@
+![](./queue.webp)
+
+---
+
 - queue
   - 发音
     - 英 /kjuː/

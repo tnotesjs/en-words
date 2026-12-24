@@ -1,3 +1,7 @@
+![](./pessimistic.webp)
+
+---
+
 - pessimistic
   - 发音
     - 英 /,pesɪ'mɪstɪk/

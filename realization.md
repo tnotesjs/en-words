@@ -1,3 +1,7 @@
+![](./realization.webp)
+
+---
+
 - realization
   - 发音
     - 英 /ˌriːəlaɪ'zeɪʃn/

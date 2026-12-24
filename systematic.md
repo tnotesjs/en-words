@@ -1,3 +1,7 @@
+![](./systematic.webp)
+
+---
+
 - systematic
   - 发音
     - 英 /ˌsɪstə'mætɪk/

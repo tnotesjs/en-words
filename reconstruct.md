@@ -1,3 +1,7 @@
+![](./reconstruct.webp)
+
+---
+
 - reconstruct
   - 发音
     - 英 /riːkən'strʌkt/

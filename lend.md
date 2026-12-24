@@ -1,3 +1,7 @@
+![](./lend.webp)
+
+---
+
 - lend
   - 发音
     - 英 /lend/

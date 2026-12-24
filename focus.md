@@ -1,3 +1,7 @@
+![](./focus.webp)
+
+---
+
 - focus
   - 发音
     - 英 /'foukəs/

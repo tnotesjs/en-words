@@ -1,3 +1,7 @@
+![](./velvet.webp)
+
+---
+
 - velvet
   - 发音
     - 英 /ˈvɛlvɪt/

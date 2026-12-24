@@ -1,3 +1,7 @@
+![](./facade.webp)
+
+---
+
 - facade
   - 发音
     - 英 /fə'sɑːd/

@@ -1,3 +1,7 @@
+![](./candy.webp)
+
+---
+
 - candy
   - 发音
     - 英 /'kændɪ/

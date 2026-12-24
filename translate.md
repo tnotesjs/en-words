@@ -1,3 +1,7 @@
+![](./translate.webp)
+
+---
+
 - translate
   - 发音
     - 英 /træns'leɪt; trɑːns-; -nz-/

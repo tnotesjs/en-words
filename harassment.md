@@ -1,3 +1,7 @@
+![](./harassment.webp)
+
+---
+
 - harassment
   - 发音
     - 英 /'hærəsmənt/

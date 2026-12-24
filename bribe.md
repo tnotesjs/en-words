@@ -1,3 +1,7 @@
+![](./bribe.webp)
+
+---
+
 - bribe
   - 发音
     - 英 /braɪb/

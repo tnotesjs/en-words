@@ -1,3 +1,7 @@
+![](./feasible.webp)
+
+---
+
 - feasible
   - 发音
     - 英 /'fiːzəbl/

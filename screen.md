@@ -1,8 +1,14 @@
+![](./screen.webp)
+
+---
+
 - screen
   - 发音
     - 英 /skriːn/
     - 美 /skrin/
   - 词义
+    - v. 筛选；放映
+      - to examine people or things to find out if they have a disease or are suitable, or to show a film
     - n. 屏幕
       - the part of a television or computer where the picture or information appears
   - 记忆

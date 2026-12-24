@@ -1,3 +1,7 @@
+![](./evaluation.webp)
+
+---
+
 - evaluation
   - 发音
     - 英 /ɪˌvæljuˈeɪʃn/

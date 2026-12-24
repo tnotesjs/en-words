@@ -1,3 +1,7 @@
+![](./repetition.webp)
+
+---
+
 - repetition
   - 发音
     - 英 /ˌrepə'tɪʃn/

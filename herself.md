@@ -1,3 +1,7 @@
+![](./herself.webp)
+
+---
+
 - herself
   - 发音
     - 英 /hɜː'self/

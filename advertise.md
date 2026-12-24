@@ -1,3 +1,7 @@
+![](./advertise.webp)
+
+---
+
 - advertise
   - 发音
     - 英 /'ædvərtaɪz/

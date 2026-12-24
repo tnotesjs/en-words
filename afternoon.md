@@ -1,3 +1,7 @@
+![](./afternoon.webp)
+
+---
+
 - afternoon
   - 发音
     - 英 /ɑːftə'nuːn/

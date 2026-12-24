@@ -1,3 +1,7 @@
+![](./disappointment.webp)
+
+---
+
 - disappointment
   - 发音
     - 英 /dɪsə'pɒɪntm(ə)nt/

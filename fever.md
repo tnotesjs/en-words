@@ -1,3 +1,7 @@
+![](./fever.webp)
+
+---
+
 - fever
   - 发音
     - 英 /'fiːvə/

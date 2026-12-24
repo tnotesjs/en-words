@@ -1,3 +1,7 @@
+![](./momentum.webp)
+
+---
+
 - momentum
   - 发音
     - 英 /mou'mentəm/

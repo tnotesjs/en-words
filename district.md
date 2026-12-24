@@ -1,3 +1,7 @@
+![](./district.webp)
+
+---
+
 - district
   - 发音
     - 英 /'dɪstrɪkt/

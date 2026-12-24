@@ -1,3 +1,7 @@
+![](./wildlife.webp)
+
+---
+
 - wildlife
   - 发音
     - 英 /'waɪl(d)laɪf/

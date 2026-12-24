@@ -1,3 +1,7 @@
+![](./bitterness.webp)
+
+---
+
 - bitterness
   - 发音
     - 英 /bɪtənəs/

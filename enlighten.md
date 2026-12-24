@@ -1,3 +1,7 @@
+![](./enlighten.webp)
+
+---
+
 - enlighten
   - 发音
     - 英 /ɪn'laɪtn/

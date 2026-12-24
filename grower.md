@@ -1,3 +1,7 @@
+![](./grower.webp)
+
+---
+
 - grower
   - 发音
     - 英 /'grəʊə/

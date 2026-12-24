@@ -1,3 +1,7 @@
+![](./bridge.webp)
+
+---
+
 - bridge
   - 发音
     - 英 /brɪdʒ/

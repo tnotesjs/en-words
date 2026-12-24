@@ -1,3 +1,7 @@
+![](./plantation.webp)
+
+---
+
 - plantation
   - 发音
     - 英 /plæn'teɪʃn/

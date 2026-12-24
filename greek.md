@@ -1,8 +1,14 @@
+![](./greek.webp)
+
+---
+
 - Greek
   - 发音
     - 英 /griːk/
     - 美 /grik/
   - 词义
+    - n. 希腊语
+      - the language of Greece
     - n. 希腊人
       - someone from Greece
     - adj. 希腊的

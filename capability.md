@@ -1,3 +1,7 @@
+![](./capability.webp)
+
+---
+
 - capability
   - 发音
     - 英 /ˌkeɪpə'bɪləti/

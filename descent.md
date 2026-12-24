@@ -1,3 +1,7 @@
+![](./descent.webp)
+
+---
+
 - descent
   - 发音
     - 英 /dɪ'sent/

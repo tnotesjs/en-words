@@ -1,3 +1,7 @@
+![](./involve.webp)
+
+---
+
 - involve
   - 发音
     - 英 /ɪn'vɑːlv/

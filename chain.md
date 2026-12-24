@@ -1,11 +1,15 @@
+![](./chain.webp)
+
+---
+
 - chain
   - 发音
     - 英 /tʃeɪn/
     - 美 /tʃen/
   - 词义
-    - n. 链；
+    - n. 链；链条；连锁
       - a series of metal rings which are joined together in a line and used for fastening things, supporting weights, decoration etc
-    - vt. 用链条拴住；联号，连锁店
+    - vt. 用链条拴住
       - to fasten someone or something to something else using a chain, especially in order to prevent them from escaping or being stolen
   - 同根词
     - adj. chained 链接的；装链的

@@ -1,3 +1,7 @@
+![](./expensive.webp)
+
+---
+
 - expensive
   - 发音
     - 英 /ɪkˈspensɪv/

@@ -1,9 +1,14 @@
+![](./arch.webp)
+
+---
+
 - arch
   - 发音
     - 英 /ɑːtʃ/
     - 美 /ɑrtʃ/
   - 词义
-    - n. 拱门v(使)弯成弓形
+    - n. 拱门
+    - v. (使)弯成弓形
       - a structure with a curved top and straight sides that supports the weight of a bridge or building
   - 同根词
     - adj. arched 拱形的；有拱的；弓形结构的

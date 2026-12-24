@@ -1,3 +1,7 @@
+![](./virus.webp)
+
+---
+
 - virus
   - 发音
     - 英 /'vaɪrəs/

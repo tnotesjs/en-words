@@ -1,3 +1,7 @@
+![](./hormone.webp)
+
+---
+
 - hormone
   - 发音
     - 英 /'hɔːrmoun/

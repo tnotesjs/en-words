@@ -1,3 +1,7 @@
+![](./hindu.webp)
+
+---
+
 - Hindu
   - 发音
     - 英 /'hindu:; 'hin'du:/

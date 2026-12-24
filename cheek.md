@@ -1,3 +1,7 @@
+![](./cheek.webp)
+
+---
+
 - cheek
   - 发音
     - 英 /tʃiːk/

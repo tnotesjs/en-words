@@ -1,3 +1,7 @@
+![](./miraculous.webp)
+
+---
+
 - miraculous
   - 发音
     - 英 /mɪ'rækjʊləs/

@@ -1,3 +1,7 @@
+![](./pilot.webp)
+
+---
+
 - pilot
   - 发音
     - 英 /'paɪlət/

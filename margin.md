@@ -1,3 +1,7 @@
+![](./margin.webp)
+
+---
+
 - margin
   - 发音
     - 英 /'mɑːrdʒən/

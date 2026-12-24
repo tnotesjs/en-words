@@ -1,0 +1,41 @@
+![](./continuing.webp)
+
+---
+
+- continuing
+  - 发音
+    - 英 /kənˈtɪnjuːɪŋ/
+    - 美 /kənˈtɪnjuːɪŋ/
+  - 词义
+    - adj. 继续的；持续的；连续的
+      - remaining in force or being carried on without letup
+    - v. continue 的现在分词和动名词形式
+  - 记忆
+    - con（一起）+ tin（保持）+ ue → 使一事物与另一事物保持相连 → 继续，连续
+  - 同根词
+    - adj. continuous 连续的，持续的；继续的；连绵不断的
+    - adj. continual 持续不断的；频繁的
+    - adj. continued 继续的；持久的
+    - adj. continuant 连续音的
+    - adj. continuative 继续的
+    - adv. continuously 连续不断地
+    - n. continuity 连续性；一连串；分镜头剧本
+    - n. continuum [数] 连续统；[经] 连续统一体；闭联集
+    - n. continuation 继续；续集；延长；附加部分；扩建物
+    - n. continuance 持续；停留；续篇；诉讼延期
+    - n. continuant 连续音
+    - v. continued 继续；逗留；维持原状（continue的过去分词）
+  - 近义词
+    - adj. 继续的；持续的；连续的
+      - sustained
+      - straight
+      - endless
+      - running
+      - serial
+  - 短语
+    - continuing education 继续教育；成人教育
+  - 例句
+    - Reason permits a continuing rational inquiry into the nature of reality. 推理能够对现实的本质进行持续的理性探究。
+    - Still, continuing to challenge yourself mentally and keeping your mind busy can only help. 尽管如此，不断地在精神上挑战自己，让自己的大脑忙碌起来，这样才有帮助。
+    - Schellenberg took that news in stride while continuing to cast a skeptical eye on the research in his field. 舍伦贝格对这一消息泰然处之，与此同时继续对其领域的研究投以怀疑的目光。
+  - 补充

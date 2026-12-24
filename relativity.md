@@ -1,3 +1,7 @@
+![](./relativity.webp)
+
+---
+
 - relativity
   - 发音
     - 英 /relə'tɪvɪtɪ/
@@ -33,4 +37,6 @@
     - general theory of relativity 广义相对论
     - relativity principle 相对性原理
     - special theory of relativity 狭义相对论
+  - 例句
+    - Einstein developed the theory of relativity. 爱因斯坦提出了相对论。
   - 补充

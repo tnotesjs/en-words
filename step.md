@@ -1,8 +1,14 @@
+![](./step.webp)
+
+---
+
 - step
   - 发音
     - 英 /step/
     - 美 /stɛp/
   - 词义
+    - v. 迈步；踩
+      - to move by lifting one foot and putting it down in a different place
     - n. 步骤；措施
       - one of a series of things that you do in order to deal with a problem or to succeed
   - 同根词

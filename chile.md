@@ -1,9 +1,14 @@
+![](./chile.webp)
+
+---
+
 - Chile
   - 发音
     - 英 /'tʃili/
     - 美 /'tʃili/
   - 词义
     - n. 智利
+    - n. 辣椒（也作 chili / chilli）
   - 近义词
     - n. 红番椒，辣椒的一种；辣椒酱
       - chilli sauce

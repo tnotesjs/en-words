@@ -1,3 +1,7 @@
+![](./rebellion.webp)
+
+---
+
 - rebellion
   - 发音
     - 英 /rɪ'beljən/

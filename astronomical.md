@@ -1,3 +1,7 @@
+![](./astronomical.webp)
+
+---
+
 - astronomical
   - 发音
     - 英 /ˌæstrə'nɑːmɪkl/

@@ -1,3 +1,7 @@
+![](./spike.webp)
+
+---
+
 - spike
   - 发音
     - 英 /spaɪk/
@@ -19,4 +23,6 @@
       - discourage
   - 短语
     - voltage spike 突增的瞬间电压
+  - 例句
+    - There was a spike in prices. 价格出现了猛增。
   - 补充

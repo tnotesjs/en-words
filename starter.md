@@ -1,3 +1,7 @@
+![](./starter.webp)
+
+---
+
 - starter
   - 发音
     - 英 /'stɑːtə/

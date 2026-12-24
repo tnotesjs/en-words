@@ -1,3 +1,7 @@
+![](./parameter.webp)
+
+---
+
 - parameter
   - 发音
     - 英 /pə'ræmɪtər/

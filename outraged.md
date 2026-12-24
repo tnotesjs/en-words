@@ -1,3 +1,7 @@
+![](./outraged.webp)
+
+---
+
 - outraged
   - 发音
     - 英 /'autreidʒid/

@@ -1,3 +1,7 @@
+![](./rubber.webp)
+
+---
+
 - rubber
   - 发音
     - 英 /'rʌbə/

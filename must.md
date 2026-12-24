@@ -1,8 +1,14 @@
+![](./must.webp)
+
+---
+
 - must
   - 发音
     - 英 /mʌst/
     - 美 /mʌst/
   - 词义
+    - v aux. 必须
+      - used to say that something is necessary
     - v aux. 一定，肯定（用于表示某事可能是真实的）
       - You use must to indicate that you are fairly sure that something is the case
   - 同根词

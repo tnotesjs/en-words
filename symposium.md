@@ -1,3 +1,7 @@
+![](./symposium.webp)
+
+---
+
 - symposium
   - 发音
     - 英 /sɪm'pəʊzɪəm/

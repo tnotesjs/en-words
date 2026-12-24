@@ -1,0 +1,43 @@
+![](./planned.webp)
+
+---
+
+- planned
+  - 发音
+    - 英 /plænd/
+    - 美 /plænd/
+  - 词义
+    - adj. 有计划的；根据计划的
+      - designed or carried out according to a plan
+    - v. 计划，筹划；打算；设计；期望，预料（plan 的过去式和过去分词）
+  - 同根词
+    - adj. planless 无计划的；无系统的；没用脑筋的
+    - n. plan 计划；平面图
+    - n. planning 规划；计划编制
+    - n. planner 计划者，规划师
+    - v. planning 计划；设计；预期（plan的ing形式）
+    - vi. plan 计划；打算
+    - vt. plan 计划；设计；打算
+  - 近义词
+    - adj. 有计划的；根据计划的
+      - studied
+      - designed
+      - shaped
+      - calculated
+    - v. 打算（plan的过去分词）；设计
+      - intended
+      - designed
+  - 短语
+    - planned economy 计划经济
+    - well planned 计划周详的
+    - planned parenthood 计划生育
+    - planned maintenance 计划保养
+    - planned production 计划生产
+    - planned budget 计划预算
+    - planned target 计划指标；计划目标；控制数字
+    - centrally planned economy 中央计划经济
+  - 例句
+    - She has her career all planned out. 她对自己的前途事业已作了精心规划。
+    - Love can't be planned. 爱是无法设计的。
+    - I'm sure she planned to come to the party. 我确信她打算来参加聚会。
+  - 补充

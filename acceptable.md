@@ -1,3 +1,7 @@
+![](./acceptable.webp)
+
+---
+
 - acceptable
   - 发音
     - 英 /ək'septəb(ə)l/

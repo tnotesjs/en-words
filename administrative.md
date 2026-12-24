@@ -1,3 +1,7 @@
+![](./administrative.webp)
+
+---
+
 - administrative
   - 发音
     - 英 /əd'mɪnɪstrətɪv/
@@ -37,7 +41,7 @@
     - administrative organization 管理机构；行政机构
     - administrative cost 管理成本；管理费用
     - administrative licensing 行政许可
-    - administrative proceedings 行政程序；行攻诉讼
+    - administrative proceedings 行政程序；行政诉讼
   - 例句
     - The job is mainly administrative. 这份工作主要是行政方面的。
   - 补充

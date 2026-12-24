@@ -1,3 +1,7 @@
+![](./exquisite.webp)
+
+---
+
 - exquisite
   - 发音
     - 英 /'ekskwɪzɪt; ɪk'skwɪzɪt; ek-/

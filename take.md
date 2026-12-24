@@ -1,8 +1,14 @@
+![](./take.webp)
+
+---
+
 - take
   - 发音
     - 英 /teɪk/
     - 美 /tek/
   - 词义
+    - v. 拿；取；带走
+      - to move something or someone from one place to another
     - v. (took,taken)（用机器）测定，量取，拍摄
       - to measure the amount, level, rate etc of something
   - 同根词

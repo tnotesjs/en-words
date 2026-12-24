@@ -1,3 +1,7 @@
+![](./validity.webp)
+
+---
+
 - validity
   - 发音
     - 英 /və'lɪdəti/
@@ -34,4 +38,6 @@
     - predictive validity 预测效度；预测有效性
     - internal validity 内部效度；固有效力
     - criterion validity 效标效度
+  - 例句
+    - Scientists questioned the validity of the test. 科学家质疑这项测试的有效性。
   - 补充

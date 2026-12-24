@@ -1,3 +1,7 @@
+![](./stroke.webp)
+
+---
+
 - stroke
   - 发音
     - 英 /strəʊk/

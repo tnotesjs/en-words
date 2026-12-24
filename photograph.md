@@ -1,3 +1,7 @@
+![](./photograph.webp)
+
+---
+
 - photograph
   - 发音
     - 英 /'foutəgræf/

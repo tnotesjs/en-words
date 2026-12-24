@@ -1,3 +1,7 @@
+![](./accept.webp)
+
+---
+
 - accept
   - 发音
     - 英 /əkˈsept/

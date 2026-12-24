@@ -1,3 +1,7 @@
+![](./comrade.webp)
+
+---
+
 - comrade
   - 发音
     - 英 /'kɒmreɪd/

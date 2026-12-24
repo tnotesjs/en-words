@@ -1,3 +1,7 @@
+![](./scalp.webp)
+
+---
+
 - scalp
   - 发音
     - 英 /skælp/

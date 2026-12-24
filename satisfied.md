@@ -1,3 +1,7 @@
+![](./satisfied.webp)
+
+---
+
 - satisfied
   - 发音
     - 英 /'sætɪsfaɪd/

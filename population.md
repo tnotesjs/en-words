@@ -1,3 +1,7 @@
+![](./population.webp)
+
+---
+
 - population
   - 发音
     - 英 /pɒpjʊ'leɪʃ(ə)n/

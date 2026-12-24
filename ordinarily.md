@@ -1,3 +1,7 @@
+![](./ordinarily.webp)
+
+---
+
 - ordinarily
   - 发音
     - 英 /'ɔːd(ə),n(ə)rɪlɪ; ,ɔːdɪ'nerɪlɪ/

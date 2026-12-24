@@ -1,3 +1,7 @@
+![](./provision.webp)
+
+---
+
 - provision
   - 发音
     - 英 /prə'vɪʒn/

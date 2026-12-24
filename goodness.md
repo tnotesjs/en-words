@@ -1,3 +1,7 @@
+![](./goodness.webp)
+
+---
+
 - goodness
   - 发音
     - 英 /'gʊdnɪs/

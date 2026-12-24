@@ -1,3 +1,7 @@
+![](./duplicate.webp)
+
+---
+
 - duplicate
   - 发音
     - 英 /ˈdjuːplɪkeɪt/

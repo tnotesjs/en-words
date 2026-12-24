@@ -1,3 +1,7 @@
+![](./adjacent.webp)
+
+---
+
 - adjacent
   - 发音
     - 英 /ə'dʒeɪsnt/

@@ -1,3 +1,7 @@
+![](./controversial.webp)
+
+---
+
 - controversial
   - 发音
     - 英 /ˌkɑːntrə'vɜːrʃl/

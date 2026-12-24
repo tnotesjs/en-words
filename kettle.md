@@ -1,3 +1,7 @@
+![](./kettle.webp)
+
+---
+
 - kettle
   - 发音
     - 英 /'ket(ə)l/

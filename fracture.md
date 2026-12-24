@@ -1,3 +1,7 @@
+![](./fracture.webp)
+
+---
+
 - fracture
   - 发音
     - 英 /'fræktʃər/

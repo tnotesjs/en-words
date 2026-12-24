@@ -1,3 +1,7 @@
+![](./eighty.webp)
+
+---
+
 - eighty
   - 发音
     - 英 /'eɪtɪ/

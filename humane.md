@@ -1,3 +1,7 @@
+![](./humane.webp)
+
+---
+
 - humane
   - 发音
     - 英 /hjuː'mein/

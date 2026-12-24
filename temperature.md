@@ -1,3 +1,7 @@
+![](./temperature.webp)
+
+---
+
 - temperature
   - 发音
     - 英 /temprətʃə(r)/

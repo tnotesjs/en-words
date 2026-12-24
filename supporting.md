@@ -1,3 +1,7 @@
+![](./supporting.webp)
+
+---
+
 - supporting
   - 发音
     - 英 /sə'pɔːtɪŋ/

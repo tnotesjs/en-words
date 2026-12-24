@@ -1,3 +1,7 @@
+![](./gossip.webp)
+
+---
+
 - gossip
   - 发音
     - 英 /'gɑːsɪp/

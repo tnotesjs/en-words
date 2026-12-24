@@ -1,7 +1,11 @@
+![](./self.webp)
+
+---
+
 - self
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /self/
+    - 美 /self/
   - 词义
     - n. 自己,自我
       - the type of person you are, your character, your typical behaviour etc

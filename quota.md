@@ -1,3 +1,7 @@
+![](./quota.webp)
+
+---
+
 - quota
   - 发音
     - 英 /'kwoutə/

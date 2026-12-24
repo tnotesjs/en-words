@@ -1,3 +1,7 @@
+![](./furthermore.webp)
+
+---
+
 - furthermore
   - 发音
     - 英 /fɜːðə'mɔː/

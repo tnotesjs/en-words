@@ -1,3 +1,7 @@
+![](./farmhouse.webp)
+
+---
+
 - farmhouse
   - 发音
     - 英 /'fɑːmhaʊs/

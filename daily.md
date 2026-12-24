@@ -1,8 +1,14 @@
+![](./daily.webp)
+
+---
+
 - daily
   - 发音
     - 英 /'deɪlɪ/
     - 美 /'delɪ/
   - 词义
+    - adv. 每天
+    - n. 日报
     - adj. 每天的；天天的
       - happening or done every day
   - 同根词

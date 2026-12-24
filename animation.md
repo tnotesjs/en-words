@@ -1,9 +1,13 @@
+![](./animation.webp)
+
+---
+
 - animation
   - 发音
     - 英 /ænɪ'meɪʃ(ə)n/
     - 美 /,ænɪ'meʃən/
   - 词义
-    - n. 兴奋,活跃
+    - n. 生气；活跃；动画
       - liveliness and excitement
   - 同根词
     - adj. animate 有生命的
@@ -26,4 +30,6 @@
     - animation software 动画软体
     - suspended animation 假死；不省人事；历程中断
     - comic and animation 动漫
+  - 例句
+    - She spoke with great animation. 她说话时十分生动。
   - 补充

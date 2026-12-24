@@ -1,3 +1,7 @@
+![](./recite.webp)
+
+---
+
 - recite
   - 发音
     - 英 /rɪ'saɪt/

@@ -1,3 +1,7 @@
+![](./compact.webp)
+
+---
+
 - compact
   - 发音
     - 英 /kəm'pækt/

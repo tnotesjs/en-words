@@ -1,3 +1,7 @@
+![](./following.webp)
+
+---
+
 - following
   - 发音
     - 英 /'fɒləʊɪŋ/

@@ -1,3 +1,7 @@
+![](./rivalry.webp)
+
+---
+
 - rivalry
   - 发音
     - 英 /'raɪvlri/

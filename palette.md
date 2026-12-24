@@ -1,3 +1,7 @@
+![](./palette.webp)
+
+---
+
 - palette
   - 发音
     - 英 /'pælit/

@@ -1,3 +1,7 @@
+![](./promotional.webp)
+
+---
+
 - promotional
   - 发音
     - 英 /prə'mouʃənl/

@@ -1,3 +1,7 @@
+![](./authoritative.webp)
+
+---
+
 - authoritative
   - 发音
     - 英 /ə'θɔːrəteɪtɪv/

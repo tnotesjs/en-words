@@ -1,3 +1,7 @@
+![](./militant.webp)
+
+---
+
 - militant
   - 发音
     - 英 /'mɪlɪtənt/

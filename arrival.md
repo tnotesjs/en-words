@@ -1,3 +1,7 @@
+![](./arrival.webp)
+
+---
+
 - arrival
   - 发音
     - 英 /ə'raɪv(ə)l/

@@ -1,7 +1,11 @@
+![](./globalization.webp)
+
+---
+
 - globalization
   - 发音
     - 英 /ˌgləubəlai'zeiʃən/
-    - 美 /undefined/
+    - 美 /ˌgləubəlai'zeiʃən/
   - 词义
     - n. 全球化
       - the process of making something such as a business operate in a lot of different countries all around the world, or the result of this

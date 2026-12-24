@@ -1,3 +1,7 @@
+![](./aesthetic.webp)
+
+---
+
 - aesthetic
   - 发音
     - 英 /es'θetɪk/

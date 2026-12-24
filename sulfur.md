@@ -1,3 +1,7 @@
+![](./sulfur.webp)
+
+---
+
 - sulfur
   - 发音
     - 英 /'sʌlfər/
@@ -30,4 +34,6 @@
     - sulfur oxide 氧化硫
     - sulfur acid 含硫酸
     - sulfur cycle 硫循环
+  - 例句
+    - The rock contains sulfur. 这块岩石含有硫。
   - 补充

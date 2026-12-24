@@ -1,3 +1,7 @@
+![](./preventive.webp)
+
+---
+
 - preventive
   - 发音
     - 英 /prɪ'ventɪv/

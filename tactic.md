@@ -1,3 +1,7 @@
+![](./tactic.webp)
+
+---
+
 - tactic
   - 发音
     - 英 /'tæktɪk/

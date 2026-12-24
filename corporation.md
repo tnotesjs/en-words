@@ -1,3 +1,7 @@
+![](./corporation.webp)
+
+---
+
 - corporation
   - 发音
     - 英 /kɔːpə'reɪʃ(ə)n/

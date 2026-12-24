@@ -1,3 +1,7 @@
+![](./bearing.webp)
+
+---
+
 - bearing
   - 发音
     - 英 /'beərɪŋ/

@@ -1,3 +1,7 @@
+![](./apartment.webp)
+
+---
+
 - apartment
   - 发音
     - 英 /ə'pɑːrtmənt/

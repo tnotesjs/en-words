@@ -1,3 +1,7 @@
+![](./accumulation.webp)
+
+---
+
 - accumulation
   - 发音
     - 英 /əkjuːmjʊ'leɪʃ(ə)n/

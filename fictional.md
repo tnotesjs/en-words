@@ -1,3 +1,7 @@
+![](./fictional.webp)
+
+---
+
 - fictional
   - 发音
     - 英 /'fɪkʃənl/

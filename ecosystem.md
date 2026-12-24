@@ -1,3 +1,7 @@
+![](./ecosystem.webp)
+
+---
+
 - ecosystem
   - 发音
     - 英 /'iːkousɪstəm/

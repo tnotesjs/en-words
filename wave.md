@@ -1,8 +1,13 @@
+![](./wave.webp)
+
+---
+
 - wave
   - 发音
     - 英 /weɪv/
     - 美 /wev/
   - 词义
+    - n. 波浪；波
     - v. 挥（手）；招（手）；摆（手）
       - to raise your arm and move your hand from side to side in order to make someone notice you
   - 同根词

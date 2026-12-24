@@ -1,3 +1,7 @@
+![](./shallow.webp)
+
+---
+
 - shallow
   - 发音
     - 英 /'ʃælou/

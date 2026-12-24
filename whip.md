@@ -1,9 +1,14 @@
+![](./whip.webp)
+
+---
+
 - whip
   - 发音
     - 英 /wɪp/
     - 美 /wɪp/
   - 词义
-    - n. 鞭子v鞭打
+    - n. 鞭子
+    - v. 鞭打
       - a long thin piece of rope or leather with a handle, that you hit animals with to make them move or that you hit someone with to punish them
   - 同根词
     - adj. whiplike 鞭子似的；像鞭子的

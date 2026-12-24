@@ -1,3 +1,7 @@
+![](./launch.webp)
+
+---
+
 - launch
   - 发音
     - 英 /lɔːntʃ/

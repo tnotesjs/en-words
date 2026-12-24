@@ -1,3 +1,7 @@
+![](./distribute.webp)
+
+---
+
 - distribute
   - 发音
     - 英 /dɪ'strɪbjuːt/

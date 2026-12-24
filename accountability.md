@@ -1,3 +1,7 @@
+![](./accountability.webp)
+
+---
+
 - accountability
   - 发音
     - 英 /əˌkauntə'bɪləti/

@@ -1,3 +1,7 @@
+![](./ragged.webp)
+
+---
+
 - ragged
   - 发音
     - 英 /'rægɪd/

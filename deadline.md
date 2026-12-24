@@ -1,3 +1,7 @@
+![](./deadline.webp)
+
+---
+
 - deadline
   - 发音
     - 英 /'dedlaɪn/

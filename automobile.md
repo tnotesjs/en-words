@@ -1,3 +1,7 @@
+![](./automobile.webp)
+
+---
+
 - automobile
   - 发音
     - 英 /'ɔːtəməbiːl/

@@ -1,3 +1,7 @@
+![](./connect.webp)
+
+---
+
 - connect
   - 发音
     - 英 /kə'nekt/

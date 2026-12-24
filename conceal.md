@@ -1,3 +1,7 @@
+![](./conceal.webp)
+
+---
+
 - conceal
   - 发音
     - 英 /kən'siːl/

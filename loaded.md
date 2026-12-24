@@ -1,3 +1,7 @@
+![](./loaded.webp)
+
+---
+
 - loaded
   - 发音
     - 英 /'ləʊdɪd/

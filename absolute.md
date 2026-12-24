@@ -1,3 +1,7 @@
+![](./absolute.webp)
+
+---
+
 - absolute
   - 发音
     - 英 /'æbsəluːt/

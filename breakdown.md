@@ -1,3 +1,7 @@
+![](./breakdown.webp)
+
+---
+
 - breakdown
   - 发音
     - 英 /'breɪkdaʊn/

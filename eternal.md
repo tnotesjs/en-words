@@ -1,3 +1,7 @@
+![](./eternal.webp)
+
+---
+
 - eternal
   - 发音
     - 英 /ɪ'tɜːrnl/

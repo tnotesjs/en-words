@@ -1,3 +1,7 @@
+![](./altitude.webp)
+
+---
+
 - altitude
   - 发音
     - 英 /'æltɪtjuːd/

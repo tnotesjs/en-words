@@ -1,9 +1,14 @@
+![](./juggle.webp)
+
+---
+
 - juggle
   - 发音
     - 英 /'dʒʌg(ə)l/
     - 美 /'dʒʌɡl/
   - 词义
-    - v&n. 玩杂耍
+    - v. 玩杂耍
+    - n. 玩杂耍
       - to keep three or more objects moving through the air by throwing and catching them very quickly
   - 同根词
     - adj. juggling 欺诈的；变戏法的；欺骗的

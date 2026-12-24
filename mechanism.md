@@ -1,8 +1,14 @@
+![](./mechanism.webp)
+
+---
+
 - mechanism
   - 发音
     - 英 /'mek(ə)nɪz(ə)m/
     - 美 /'mɛkənɪzəm/
   - 词义
+    - n. 机制；机械装置
+      - a system or way of doing something
     - n. 机械装置
       - part of a machine or a set of parts that does a particular job
   - 同根词

@@ -1,3 +1,7 @@
+![](./broadly.webp)
+
+---
+
 - broadly
   - 发音
     - 英 /'brɔːdlɪ/

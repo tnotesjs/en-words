@@ -1,3 +1,7 @@
+![](./reaction.webp)
+
+---
+
 - reaction
   - 发音
     - 英 /rɪ'ækʃ(ə)n/

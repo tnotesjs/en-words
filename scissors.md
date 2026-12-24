@@ -1,3 +1,7 @@
+![](./scissors.webp)
+
+---
+
 - scissors
   - 发音
     - 英 /'sɪzəz/

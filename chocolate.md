@@ -1,3 +1,7 @@
+![](./chocolate.webp)
+
+---
+
 - chocolate
   - 发音
     - 英 /'tʃɒk(ə)lət/

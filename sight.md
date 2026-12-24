@@ -1,3 +1,7 @@
+![](./sight.webp)
+
+---
+
 - sight
   - 发音
     - 英 /saɪt/

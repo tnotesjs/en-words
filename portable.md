@@ -1,3 +1,7 @@
+![](./portable.webp)
+
+---
+
 - portable
   - 发音
     - 英 /'pɔːrtəbl/

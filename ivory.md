@@ -1,3 +1,7 @@
+![](./ivory.webp)
+
+---
+
 - ivory
   - 发音
     - 英 /'aɪvəri/

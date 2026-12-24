@@ -1,3 +1,7 @@
+![](./offering.webp)
+
+---
+
 - offering
   - 发音
     - 英 /'ɒf(ə)rɪŋ/
@@ -23,4 +27,6 @@
     - secondary offering 二次发行；次级发行；证券第二次发行
     - course offering 课程设置
     - peace offering 友好赠品；犹太人的谢恩祭
+  - 例句
+    - They made an offering at the temple. 他们在庙里献上了供品。
   - 补充

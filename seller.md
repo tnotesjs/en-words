@@ -1,3 +1,7 @@
+![](./seller.webp)
+
+---
+
 - seller
   - 发音
     - 英 /'selə/

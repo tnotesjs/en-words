@@ -1,3 +1,7 @@
+![](./affordable.webp)
+
+---
+
 - affordable
   - 发音
     - 英 /ə'fɔːdəbəl/

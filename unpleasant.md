@@ -1,3 +1,7 @@
+![](./unpleasant.webp)
+
+---
+
 - unpleasant
   - 发音
     - 英 /ʌn'plez(ə)nt/

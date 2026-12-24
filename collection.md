@@ -1,3 +1,7 @@
+![](./collection.webp)
+
+---
+
 - collection
   - 发音
     - 英 /kə'lekʃ(ə)n/

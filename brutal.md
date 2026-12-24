@@ -1,3 +1,7 @@
+![](./brutal.webp)
+
+---
+
 - brutal
   - 发音
     - 英 /'bruːt(ə)l/

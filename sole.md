@@ -1,3 +1,7 @@
+![](./sole.webp)
+
+---
+
 - sole
   - 发音
     - 英 /soul/

@@ -1,3 +1,7 @@
+![](./pride.webp)
+
+---
+
 - pride
   - 发音
     - 英 /praɪd/

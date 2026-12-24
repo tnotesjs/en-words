@@ -1,3 +1,7 @@
+![](./proceed.webp)
+
+---
+
 - proceed
   - 发音
     - 英 /prou'siːd/

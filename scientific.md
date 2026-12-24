@@ -1,3 +1,7 @@
+![](./scientific.webp)
+
+---
+
 - scientific
   - 发音
     - 英 /ˌsaɪən'tɪfɪk/

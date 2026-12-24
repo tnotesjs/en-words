@@ -1,9 +1,14 @@
+![](./fancy.webp)
+
+---
+
 - fancy
   - 发音
     - 英 /'fænsɪ/
     - 美 /'fænsi/
   - 词义
-    - v. 喜欢n爱好；想象力
+    - v. 喜欢
+    - n. 爱好；想象力
       - to like or want something, or want to do something
   - 同根词
     - adj. fanciful 想像的；稀奇的

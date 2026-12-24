@@ -1,3 +1,7 @@
+![](./competing.webp)
+
+---
+
 - competing
   - 发音
     - 英 /kəm'piːtɪŋ/

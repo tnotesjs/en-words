@@ -1,3 +1,7 @@
+![](./indoors.webp)
+
+---
+
 - indoors
   - 发音
     - 英 /ɪn'dɔːz/

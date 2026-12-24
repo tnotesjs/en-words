@@ -1,8 +1,14 @@
+![](./pop.webp)
+
+---
+
 - pop
   - 发音
     - 英 /pɒp/
     - 美 /pɑp/
   - 词义
+    - v. 砰地爆开；突然出现
+      - to make a short sound like a small explosion, or to go somewhere quickly
     - n. 流行音乐
       - modern music that is popular, especially with young people, and usually consists of simple tunes with a strong beat
   - 同根词

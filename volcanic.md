@@ -1,3 +1,7 @@
+![](./volcanic.webp)
+
+---
+
 - volcanic
   - 发音
     - 英 /vɒl'kænɪk/

@@ -1,3 +1,7 @@
+![](./whatever.webp)
+
+---
+
 - whatever
   - 发音
     - 英 /wɒt'evə/
@@ -6,4 +10,6 @@
     - pron. 无论什么；不管什么
   - 短语
     - or whatever 等等；诸如此类的事
+  - 例句
+    - Take whatever you need. 你需要什么就拿什么。
   - 补充

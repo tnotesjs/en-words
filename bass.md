@@ -1,3 +1,7 @@
+![](./bass.webp)
+
+---
+
 - bass
   - 发音
     - 英 /beis/

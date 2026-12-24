@@ -1,9 +1,14 @@
+![](./worship.webp)
+
+---
+
 - worship
   - 发音
     - 英 /'wɜːrʃɪp/
     - 美 /'wɝʃɪp/
   - 词义
-    - n&v. 祭拜；崇拜，崇敬
+    - n. 祭拜；崇拜
+    - v. 崇敬
       - to show respect and love for a god, especially by praying in a religious building
   - 记忆
     - wor(价值) + ship(名词后缀) → 给予高度评价 → 崇拜

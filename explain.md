@@ -1,3 +1,7 @@
+![](./explain.webp)
+
+---
+
 - explain
   - 发音
     - 英 /ɪk'spleɪn/

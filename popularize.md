@@ -1,3 +1,7 @@
+![](./popularize.webp)
+
+---
+
 - popularize
   - 发音
     - 英 /'pɔpjuləraiz/

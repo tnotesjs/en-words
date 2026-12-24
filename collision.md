@@ -1,3 +1,7 @@
+![](./collision.webp)
+
+---
+
 - collision
   - 发音
     - 英 /kə'lɪʒn/

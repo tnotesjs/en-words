@@ -1,7 +1,11 @@
+![](./fulfill.webp)
+
+---
+
 - fulfill
   - 发音
     - 英 /ful'fɪl/
-    - 美 /undefined/
+    - 美 /ful'fɪl/
   - 词义
     - vt. 履行；实现；符合，具备
   - 记忆
@@ -18,4 +22,6 @@
       - meet
   - 短语
     - fulfill oneself v. 完全实现自己的抱负
+  - 例句
+    - She worked hard to fulfill her promise. 她努力兑现自己的承诺。
   - 补充

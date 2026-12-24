@@ -1,3 +1,7 @@
+![](./vegetation.webp)
+
+---
+
 - vegetation
   - 发音
     - 英 /ˌvedʒə'teɪʃn/

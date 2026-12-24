@@ -1,3 +1,7 @@
+![](./chemist.webp)
+
+---
+
 - chemist
   - 发音
     - 英 /'kemɪst/

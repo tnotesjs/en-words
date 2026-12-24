@@ -1,3 +1,7 @@
+![](./greet.webp)
+
+---
+
 - greet
   - 发音
     - 英 /griːt/

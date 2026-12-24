@@ -1,3 +1,7 @@
+![](./generator.webp)
+
+---
+
 - generator
   - 发音
     - 英 /'dʒenəreɪtə/

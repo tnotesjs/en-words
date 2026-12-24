@@ -1,3 +1,7 @@
+![](./format.webp)
+
+---
+
 - format
   - 发音
     - 英 /'fɔːrmæt/

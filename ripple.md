@@ -1,3 +1,7 @@
+![](./ripple.webp)
+
+---
+
 - ripple
   - 发音
     - 英 /'rɪpl/

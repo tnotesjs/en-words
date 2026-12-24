@@ -1,3 +1,7 @@
+![](./roam.webp)
+
+---
+
 - roam
   - 发音
     - 英 /roum/

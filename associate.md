@@ -1,3 +1,7 @@
+![](./associate.webp)
+
+---
+
 - associate
   - 发音
     - 英 /ə'səʊʃɪeɪt; -sɪeɪt/

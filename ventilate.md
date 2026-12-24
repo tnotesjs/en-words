@@ -1,3 +1,7 @@
+![](./ventilate.webp)
+
+---
+
 - ventilate
   - 发音
     - 英 /'ventɪleɪt/

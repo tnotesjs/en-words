@@ -1,3 +1,7 @@
+![](./bedside.webp)
+
+---
+
 - bedside
   - 发音
     - 英 /'bedsaɪd/

@@ -1,3 +1,7 @@
+![](./devastating.webp)
+
+---
+
 - devastating
   - 发音
     - 英 /'devəsteɪtɪŋ/

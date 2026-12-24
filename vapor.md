@@ -1,3 +1,7 @@
+![](./vapor.webp)
+
+---
+
 - vapor
   - 发音
     - 英 /'veɪpər/

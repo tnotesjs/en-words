@@ -1,3 +1,7 @@
+![](./adequate.webp)
+
+---
+
 - adequate
   - 发音
     - 英 /'ædɪkwət/

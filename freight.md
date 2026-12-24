@@ -1,3 +1,7 @@
+![](./freight.webp)
+
+---
+
 - freight
   - 发音
     - 英 /freɪt/

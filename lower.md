@@ -1,3 +1,7 @@
+![](./lower.webp)
+
+---
+
 - lower
   - 发音
     - 英 /'louər/

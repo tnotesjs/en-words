@@ -1,3 +1,7 @@
+![](./sequel.webp)
+
+---
+
 - sequel
   - 发音
     - 英 /'siːkw(ə)l/

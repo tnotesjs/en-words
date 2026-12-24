@@ -1,3 +1,7 @@
+![](./license.webp)
+
+---
+
 - license
   - 发音
     - 英 /'laɪsns/

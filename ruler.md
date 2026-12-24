@@ -1,8 +1,14 @@
+![](./ruler.webp)
+
+---
+
 - ruler
   - 发音
     - 英 /'ruːlə/
     - 美 /'rulɚ/
   - 词义
+    - n. 统治者；尺子
+      - someone who has official power over a country
     - n. 直尺
       - a long flat straight piece of plastic, metal, or wood that you use for measuring things or drawing straight lines
   - 记忆

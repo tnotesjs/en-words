@@ -1,3 +1,7 @@
+![](./recession.webp)
+
+---
+
 - recession
   - 发音
     - 英 /rɪ'seʃn/

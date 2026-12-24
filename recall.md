@@ -1,3 +1,7 @@
+![](./recall.webp)
+
+---
+
 - recall
   - 发音
     - 英 /rɪ'kɔːl/

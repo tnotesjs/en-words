@@ -1,3 +1,7 @@
+![](./reward.webp)
+
+---
+
 - reward
   - 发音
     - 英 /rɪ'wɔːrd/

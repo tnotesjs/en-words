@@ -1,8 +1,14 @@
+![](./since.webp)
+
+---
+
 - since
   - 发音
     - 英 /sɪns/
     - 美 /sɪns/
   - 词义
+    - conj. 因为；既然
+      - because
     - prep. 自……以来
       - from a particular time or event in the past until the present, or in that period of time
     - conj. 自……以来

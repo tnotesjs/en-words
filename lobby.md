@@ -1,3 +1,7 @@
+![](./lobby.webp)
+
+---
+
 - lobby
   - 发音
     - 英 /'lɑːbi/

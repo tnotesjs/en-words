@@ -1,3 +1,7 @@
+![](./unseen.webp)
+
+---
+
 - unseen
   - 发音
     - 英 /ʌn'siːn/

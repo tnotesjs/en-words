@@ -1,3 +1,7 @@
+![](./peril.webp)
+
+---
+
 - peril
   - 发音
     - 英 /'perɪl; -r(ə)l/

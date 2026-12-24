@@ -1,3 +1,7 @@
+![](./stable.webp)
+
+---
+
 - stable
   - 发音
     - 英 /'steɪbl/

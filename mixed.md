@@ -1,0 +1,43 @@
+![](./mixed.webp)
+
+---
+
+- mixed
+  - 发音
+    - 英 /mɪkst/
+    - 美 /mɪkst/
+  - 词义
+    - adj. （感情）矛盾的，复杂的；（人）混合的，形形色色的；不同种族（或宗教）混合的；男女混合的；好坏参半的；混合的，什锦的
+      - caused to combine or unite
+    - v. （使）混合，掺和；使相结合；调制，配制（mix 的过去式和过去分词）
+  - 同根词
+    - adj. mixable 可溶混的
+    - n. mix 混合；混合物；混乱
+    - n. mixture 混合；混合物；混合剂
+    - n. mixer 混合器；搅拌器；[电子] 混频器
+    - n. mixing 混合；[电子] 混频
+    - n. mixology 调酒术；制备混合饮料的手艺
+    - v. mixing 混合（mix的ing形式）
+    - vi. mix 参与；相混合；交往
+    - vt. mix 配制；混淆；使混和；使结交
+  - 近义词
+    - adj. 混合的；形形色色的；弄糊涂的
+      - hybrid
+      - compound
+    - v. 混合；弄混（mix的过去式和过去分词）
+      - blended
+      - mixt
+  - 短语
+    - mixed up adj. 混淆不清的
+    - mixed gas 混合煤气
+    - mixed forest 混交林；混合林；混生林
+    - mixed feelings 复杂的感情；心情矛盾
+    - mixed up in 有牵连；参与
+    - mixed acid [化]混酸
+    - mixed economy 混合经济；国（私）营并存经济
+    - mixed flow [化]混流
+  - 例句
+    - I found a very mixed group of individuals, some of whom I could relate to and others with whom I had very little in common. 我碰到了一群形形色色的人，其中一些人能和我合得来，而其他的则和我根本合不来。
+    - A mixed student body may change the classroom dynamics and benefit learning. 一个混合的学生群体可以改变课堂的活力，有利于学生学习。
+    - The retail shops were mixed in with the banks and law offices and cafes, all closed for the Sabbath. 零售商店与银行、律师事务所和咖啡馆混杂在一起，在安息日这天全部歇业。
+  - 补充

@@ -1,3 +1,7 @@
+![](./shelter.webp)
+
+---
+
 - shelter
   - 发音
     - 英 /'ʃeltər/

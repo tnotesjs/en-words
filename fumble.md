@@ -1,3 +1,7 @@
+![](./fumble.webp)
+
+---
+
 - fumble
   - 发音
     - 英 /'fʌmb(ə)l/

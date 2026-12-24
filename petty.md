@@ -1,3 +1,7 @@
+![](./petty.webp)
+
+---
+
 - petty
   - 发音
     - 英 /'petɪ/

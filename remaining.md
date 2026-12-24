@@ -1,3 +1,7 @@
+![](./remaining.webp)
+
+---
+
 - remaining
   - 发音
     - 英 /rɪ'meɪnɪŋ/

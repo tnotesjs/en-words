@@ -1,9 +1,14 @@
+![](./hire.webp)
+
+---
+
 - hire
   - 发音
     - 英 /'haɪə/
     - 美 /'haɪɚ/
   - 词义
-    - v. ／n租用，雇用
+    - v. 雇用；租用
+    - n. 租用；雇用
       - to pay money to borrow something for a short period of time
   - 同根词
     - adj. hireling 被雇用的；为金钱工作的

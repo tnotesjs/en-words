@@ -1,3 +1,7 @@
+![](./discharge.webp)
+
+---
+
 - discharge
   - 发音
     - 英 /dɪs'tʃɑːdʒ/

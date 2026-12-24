@@ -1,3 +1,7 @@
+![](./socially.webp)
+
+---
+
 - socially
   - 发音
     - 英 /'səʊʃəlɪ/
@@ -30,4 +34,6 @@
     - vi. socialise 参加社交活动；发生社交往来（等于socialize）
     - vt. socialize 使社会化；使社会主义化；使适应社会生活
     - vt. socialise 使社会化；使社会主义化
+  - 例句
+    - She answered socially. 她社交上地回答。
   - 补充

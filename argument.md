@@ -1,3 +1,7 @@
+![](./argument.webp)
+
+---
+
 - argument
   - 发音
     - 英 /'ɑːgjʊm(ə)nt/

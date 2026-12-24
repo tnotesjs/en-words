@@ -1,3 +1,7 @@
+![](./garlic.webp)
+
+---
+
 - garlic
   - 发音
     - 英 /'gɑːlɪk/

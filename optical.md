@@ -1,3 +1,7 @@
+![](./optical.webp)
+
+---
+
 - optical
   - 发音
     - 英 /'ɒptɪk(ə)l/

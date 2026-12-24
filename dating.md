@@ -1,3 +1,7 @@
+![](./dating.webp)
+
+---
+
 - dating
   - 发音
     - 英 /'deɪtɪŋ/

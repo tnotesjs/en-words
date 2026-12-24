@@ -1,3 +1,7 @@
+![](./wealthy.webp)
+
+---
+
 - wealthy
   - 发音
     - 英 /'welθɪ/

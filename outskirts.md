@@ -1,3 +1,7 @@
+![](./outskirts.webp)
+
+---
+
 - outskirts
   - 发音
     - 英 /'aʊtskɜːts/

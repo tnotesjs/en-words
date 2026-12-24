@@ -1,3 +1,7 @@
+![](./mighty.webp)
+
+---
+
 - mighty
   - 发音
     - 英 /'maɪti/

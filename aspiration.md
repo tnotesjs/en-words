@@ -1,3 +1,7 @@
+![](./aspiration.webp)
+
+---
+
 - aspiration
   - 发音
     - 英 /æspə'reɪʃ(ə)n/
@@ -24,4 +28,6 @@
   - 短语
     - aspiration biopsy 针吸活组织检查
     - aspiration pneumonia [医]吸入性肺炎
+  - 例句
+    - Her aspiration is to become a doctor. 她的志向是成为一名医生。
   - 补充

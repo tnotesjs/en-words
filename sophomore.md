@@ -1,3 +1,7 @@
+![](./sophomore.webp)
+
+---
+
 - sophomore
   - 发音
     - 英 /'sɒfəmɔː/

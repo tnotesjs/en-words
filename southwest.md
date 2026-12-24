@@ -1,3 +1,7 @@
+![](./southwest.webp)
+
+---
+
 - southwest
   - 发音
     - 英 /,saʊθ'west/

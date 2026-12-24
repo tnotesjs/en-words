@@ -1,3 +1,7 @@
+![](./fertilizer.webp)
+
+---
+
 - fertilizer
   - 发音
     - 英 /'fɜːtɪlaɪzə/

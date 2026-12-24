@@ -1,3 +1,7 @@
+![](./upheaval.webp)
+
+---
+
 - upheaval
   - 发音
     - 英 /ʌp'hiːvl/

@@ -1,3 +1,7 @@
+![](./partner.webp)
+
+---
+
 - partner
   - 发音
     - 英 /'pɑːtnə/

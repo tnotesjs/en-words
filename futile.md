@@ -1,3 +1,7 @@
+![](./futile.webp)
+
+---
+
 - futile
   - 发音
     - 英 /'fjuːtl/

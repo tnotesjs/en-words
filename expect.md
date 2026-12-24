@@ -1,3 +1,7 @@
+![](./expect.webp)
+
+---
+
 - expect
   - 发音
     - 英 /ɪkˈspekt/

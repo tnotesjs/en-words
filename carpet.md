@@ -1,3 +1,7 @@
+![](./carpet.webp)
+
+---
+
 - carpet
   - 发音
     - 英 /'kɑːpɪt/

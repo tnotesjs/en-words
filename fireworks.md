@@ -1,3 +1,7 @@
+![](./fireworks.webp)
+
+---
+
 - fireworks
   - 发音
     - 英 / 'faɪəwɜːks /

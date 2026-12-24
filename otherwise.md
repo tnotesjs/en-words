@@ -1,3 +1,7 @@
+![](./otherwise.webp)
+
+---
+
 - otherwise
   - 发音
     - 英 /'ʌðərwaɪz/

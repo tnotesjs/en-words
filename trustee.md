@@ -1,3 +1,7 @@
+![](./trustee.webp)
+
+---
+
 - trustee
   - 发音
     - 英 /trʌs'tiː/

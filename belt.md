@@ -1,3 +1,7 @@
+![](./belt.webp)
+
+---
+
 - belt
   - 发音
     - 英 /belt/

@@ -1,3 +1,7 @@
+![](./pilgrim.webp)
+
+---
+
 - pilgrim
   - 发音
     - 英 /'pɪlgrɪm/

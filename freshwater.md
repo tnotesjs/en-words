@@ -1,3 +1,7 @@
+![](./freshwater.webp)
+
+---
+
 - freshwater
   - 发音
     - 英 /'freʃwɔːtə/

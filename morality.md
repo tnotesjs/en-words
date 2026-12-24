@@ -1,3 +1,7 @@
+![](./morality.webp)
+
+---
+
 - morality
   - 发音
     - 英 /məˈræləti/

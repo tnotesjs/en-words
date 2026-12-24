@@ -1,3 +1,7 @@
+![](./actress.webp)
+
+---
+
 - actress
   - 发音
     - 英 /'æktrɪs/

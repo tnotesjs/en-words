@@ -1,3 +1,7 @@
+![](./marvelous.webp)
+
+---
+
 - marvelous
   - 发音
     - 英 /ˈmɑːvələs/

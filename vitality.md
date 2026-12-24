@@ -1,3 +1,7 @@
+![](./vitality.webp)
+
+---
+
 - vitality
   - 发音
     - 英 /vaɪ'tælɪtɪ/

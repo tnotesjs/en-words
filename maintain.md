@@ -1,3 +1,7 @@
+![](./maintain.webp)
+
+---
+
 - maintain
   - 发音
     - 英 /meɪn'teɪn/

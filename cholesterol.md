@@ -1,3 +1,7 @@
+![](./cholesterol.webp)
+
+---
+
 - cholesterol
   - 发音
     - 英 /kə'lestərɔːl/

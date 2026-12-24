@@ -1,3 +1,7 @@
+![](./hardwood.webp)
+
+---
+
 - hardwood
   - 发音
     - 英 /'hɑːdwʊd/

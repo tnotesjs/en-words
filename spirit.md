@@ -1,3 +1,7 @@
+![](./spirit.webp)
+
+---
+
 - spirit
   - 发音
     - 英 /'spɪrɪt/

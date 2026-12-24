@@ -1,3 +1,7 @@
+![](./punishment.webp)
+
+---
+
 - punishment
   - 发音
     - 英 /'pʌnɪʃm(ə)nt/

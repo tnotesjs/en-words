@@ -1,3 +1,7 @@
+![](./embargo.webp)
+
+---
+
 - embargo
   - 发音
     - 英 /ɪm'bɑːrgou/

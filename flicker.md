@@ -1,9 +1,14 @@
+![](./flicker.webp)
+
+---
+
 - flicker
   - 发音
     - 英 /'flɪkə/
     - 美 /'flɪkɚ/
   - 词义
-    - n&v. 闪烁,摇曳
+    - n. 闪烁
+    - v. 摇曳
       - to burn or shine with an unsteady light that goes on and off quickly
   - 同根词
     - adj. flickering 闪烁的，忽隐忽现的；摇曳的

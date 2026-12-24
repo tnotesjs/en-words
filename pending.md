@@ -1,3 +1,7 @@
+![](./pending.webp)
+
+---
+
 - pending
   - 发音
     - 英 /'pendɪŋ/

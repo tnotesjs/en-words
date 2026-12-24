@@ -1,7 +1,11 @@
+![](./interaction.webp)
+
+---
+
 - interaction
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˌɪntərˈækʃn/
+    - 美 /ˌɪntərˈækʃn/
   - 词义
     - n. 交互作用
       - a process by which two or more things affect each other

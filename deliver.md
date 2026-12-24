@@ -1,3 +1,7 @@
+![](./deliver.webp)
+
+---
+
 - deliver
   - 发音
     - 英 /dɪ'lɪvər/

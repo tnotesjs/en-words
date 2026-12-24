@@ -1,3 +1,7 @@
+![](./handsome.webp)
+
+---
+
 - handsome
   - 发音
     - 英 /'hæns(ə)m/

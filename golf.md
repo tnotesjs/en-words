@@ -1,9 +1,14 @@
+![](./golf.webp)
+
+---
+
 - golf
   - 发音
     - 英 /gɒlf/
     - 美 /gɔlf/
   - 词义
-    - n. 高尔夫球vi打高尔夫球
+    - n. 高尔夫球
+    - vi. 打高尔夫球
       - a game in which the players hit a small white ball into holes in the ground with a set of golf clubs, using as few hits as possible
   - 同根词
     - n. golfer 打高尔夫球的人

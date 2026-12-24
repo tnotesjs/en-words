@@ -1,3 +1,7 @@
+![](./participant.webp)
+
+---
+
 - participant
   - 发音
     - 英 /pɑːr'tɪsɪpənt/

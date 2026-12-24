@@ -1,3 +1,7 @@
+![](./cabinet.webp)
+
+---
+
 - cabinet
   - 发音
     - 英 /'kæbɪnət/

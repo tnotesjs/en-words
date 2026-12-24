@@ -1,3 +1,7 @@
+![](./posture.webp)
+
+---
+
 - posture
   - 发音
     - 英 /'pɒstʃə/

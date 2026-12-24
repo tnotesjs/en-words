@@ -1,3 +1,7 @@
+![](./biology.webp)
+
+---
+
 - biology
   - 发音
     - 英 /baɪ'ɒlədʒɪ/

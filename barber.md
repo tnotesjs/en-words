@@ -1,3 +1,7 @@
+![](./barber.webp)
+
+---
+
 - barber
   - 发音
     - 英 /'bɑːrbər/

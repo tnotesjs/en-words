@@ -1,3 +1,7 @@
+![](./drugstore.webp)
+
+---
+
 - drugstore
   - 发音
     - 英 /'drʌgstɔː/
@@ -9,4 +13,6 @@
     - n. [药]药房（常兼售化妆品、杂志等杂货）；（美）杂货店
       - pharmacy
       - dispensary
+  - 例句
+    - I bought toothpaste at the drugstore. 我在药店买了牙膏。
   - 补充

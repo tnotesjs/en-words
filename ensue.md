@@ -1,3 +1,7 @@
+![](./ensue.webp)
+
+---
+
 - ensue
   - 发音
     - 英 /ɪn'suː/

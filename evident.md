@@ -1,3 +1,7 @@
+![](./evident.webp)
+
+---
+
 - evident
   - 发音
     - 英 /'evɪd(ə)nt/

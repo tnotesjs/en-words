@@ -1,3 +1,7 @@
+![](./hence.webp)
+
+---
+
 - hence
   - 发音
     - 英 /hens/

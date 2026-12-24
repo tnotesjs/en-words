@@ -1,3 +1,7 @@
+![](./generalize.webp)
+
+---
+
 - generalize
   - 发音
     - 英 /'dʒenrəlaɪz/

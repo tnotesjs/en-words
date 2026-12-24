@@ -1,3 +1,7 @@
+![](./village.webp)
+
+---
+
 - village
   - 发音
     - 英 /'vɪlɪdʒ/

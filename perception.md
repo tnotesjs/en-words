@@ -1,3 +1,7 @@
+![](./perception.webp)
+
+---
+
 - perception
   - 发音
     - 英 /pər'sepʃn/

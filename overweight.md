@@ -1,8 +1,14 @@
+![](./overweight.webp)
+
+---
+
 - overweight
   - 发音
     - 英 /əuvə'weit/
     - 美 /'ovə'wet/
   - 词义
+    - adj. 超重的
+      - weighing more than is normal or allowed
     - n. 超重
   - 记忆
     - over (超过) + weight (重量， 体重) → 超重

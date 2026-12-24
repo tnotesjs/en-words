@@ -1,3 +1,7 @@
+![](./bathtub.webp)
+
+---
+
 - bathtub
   - 发音
     - 英 /'bɑːθtʌb/

@@ -1,3 +1,7 @@
+![](./kin.webp)
+
+---
+
 - kin
   - 发音
     - 英 /kɪn/
@@ -19,4 +23,6 @@
     - of kin ◎有亲戚关系的
     - next of kin 最近的血亲，最亲的亲戚
     - kith and kin 朋友和亲属
+  - 例句
+    - He lives with his kin. 他和亲属住在一起。
   - 补充

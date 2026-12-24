@@ -1,3 +1,7 @@
+![](./ticket.webp)
+
+---
+
 - ticket
   - 发音
     - 英 /'tɪkɪt/

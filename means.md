@@ -1,3 +1,7 @@
+![](./means.webp)
+
+---
+
 - means
   - 发音
     - 英 /miːnz/

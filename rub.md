@@ -1,9 +1,14 @@
+![](./rub.webp)
+
+---
+
 - rub
   - 发音
     - 英 /rʌb/
     - 美 /rʌb/
   - 词义
-    - n&v. 擦，摩擦
+    - n. 擦
+    - v. 摩擦
       - to move your hand, or something such as a cloth, backwards and forwards over a surface while pressing firmly
   - 记忆
     - rubber(n. 橡皮)就是来自这个词

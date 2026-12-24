@@ -1,3 +1,7 @@
+![](./spill.webp)
+
+---
+
 - spill
   - 发音
     - 英 /spɪl/

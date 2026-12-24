@@ -1,8 +1,14 @@
+![](./point.webp)
+
+---
+
 - Point
   - 发音
     - 英 /pɒɪnt/
     - 美 /pɔɪnt/
   - 词义
+    - n. 点；要点
+      - an idea or opinion among several others
     - n. 比分
       - one of the marks or numbers that shows your score in a game or sport
   - 同根词

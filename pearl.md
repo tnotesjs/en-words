@@ -1,3 +1,7 @@
+![](./pearl.webp)
+
+---
+
 - pearl
   - 发音
     - 英 /pɜːl/
@@ -35,5 +39,5 @@
     - pearl earring 珍珠耳环
   - 例句
     - a pearl necklace 珍珠项链
-    - {"GLOSS":["a necklace made of pearls"],"COLLOINEXA":["a string of pearls"]} 一串珍珠
+    - a string of pearls 一串珍珠
   - 补充

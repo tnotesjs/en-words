@@ -1,3 +1,7 @@
+![](./flex.webp)
+
+---
+
 - flex
   - 发音
     - 英 /fleks/
@@ -28,4 +32,6 @@
       - buckling
   - 短语
     - flex fatigue 挠曲疲劳
+  - 例句
+    - Flex your knees before you jump. 跳之前先屈膝。
   - 补充

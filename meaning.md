@@ -1,3 +1,7 @@
+![](./meaning.webp)
+
+---
+
 - meaning
   - 发音
     - 英 /'miːnɪŋ/

@@ -1,3 +1,7 @@
+![](./caregiver.webp)
+
+---
+
 - caregiver
   - 发音
     - 英 /'keəgɪvə/

@@ -1,3 +1,7 @@
+![](./reliance.webp)
+
+---
+
 - reliance
   - 发音
     - 英 /rɪ'laɪəns/

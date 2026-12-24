@@ -1,9 +1,14 @@
+![](./hunt.webp)
+
+---
+
 - hunt
   - 发音
     - 英 /hʌnt/
     - 美 /hʌnt/
   - 词义
-    - n&v. 狩猎,追捕,搜寻
+    - n. 狩猎
+    - v. 追捕,搜寻
       - to look for someone or something very carefully
   - 同根词
     - adj. hunting 打猎的；振荡的

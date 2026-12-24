@@ -1,3 +1,7 @@
+![](./indicative.webp)
+
+---
+
 - indicative
   - 发音
     - 英 /ɪn'dɪkətɪv/

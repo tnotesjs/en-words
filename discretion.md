@@ -1,3 +1,7 @@
+![](./discretion.webp)
+
+---
+
 - discretion
   - 发音
     - 英 /dis'kreʃən/

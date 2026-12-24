@@ -1,3 +1,7 @@
+![](./depend.webp)
+
+---
+
 - depend
   - 发音
     - 英 /dɪ'pend/

@@ -1,3 +1,7 @@
+![](./commonly.webp)
+
+---
+
 - commonly
   - 发音
     - 英 /'kɒmənlɪ/

@@ -1,3 +1,7 @@
+![](./consultation.webp)
+
+---
+
 - consultation
   - 发音
     - 英 /kɒnsəl'teɪʃ(ə)n/

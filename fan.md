@@ -1,8 +1,14 @@
+![](./fan.webp)
+
+---
+
 - fan
   - 发音
     - 英 /fæn/
     - 美 /fæn/
   - 词义
+    - n. 风扇；迷，粉丝
+      - a machine that moves air, or someone who admires a person or sport
     - n. 扇子
       - a machine with turning blades that is used to cool the air in a room by moving it around
   - 记忆

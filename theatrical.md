@@ -1,3 +1,7 @@
+![](./theatrical.webp)
+
+---
+
 - theatrical
   - 发音
     - 英 /θɪ'ætrɪk(ə)l/

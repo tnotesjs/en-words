@@ -1,3 +1,7 @@
+![](./vinegar.webp)
+
+---
+
 - vinegar
   - 发音
     - 英 /'vɪnɪgə/

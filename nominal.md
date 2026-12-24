@@ -1,3 +1,7 @@
+![](./nominal.webp)
+
+---
+
 - nominal
   - 发音
     - 英 /'nɑːmɪnl/

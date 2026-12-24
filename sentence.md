@@ -1,8 +1,14 @@
+![](./sentence.webp)
+
+---
+
 - sentence
   - 发音
     - 英 /'sent(ə)ns/
     - 美 /'sɛntəns/
   - 词义
+    - v. 判决；宣判
+      - if a judge sentences someone found guilty of a crime, they officially say what the punishment will be
     - n. 句子
       - a group of words that usually contains a subject and a verb, and expresses a complete idea. Sentences written in English begin with a capital letter and usually end with a  full stop  or a  question mark 
   - 同根词

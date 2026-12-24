@@ -1,8 +1,13 @@
+![](./mean.webp)
+
+---
+
 - mean
   - 发音
     - 英 /miːn/
     - 美 /min/
   - 词义
+    - adj. 吝啬的；卑鄙的
     - v. 意思是；意味着
       - to have or represent a particular meaning
   - 同根词

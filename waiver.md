@@ -1,3 +1,7 @@
+![](./waiver.webp)
+
+---
+
 - waiver
   - 发音
     - 英 /'weivə/

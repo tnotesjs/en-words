@@ -1,3 +1,7 @@
+![](./mirror.webp)
+
+---
+
 - mirror
   - 发音
     - 英 /'mɪrə/

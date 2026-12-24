@@ -1,3 +1,7 @@
+![](./chant.webp)
+
+---
+
 - chant
   - 发音
     - 英 /tʃænt/

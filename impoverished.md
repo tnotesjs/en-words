@@ -1,3 +1,7 @@
+![](./impoverished.webp)
+
+---
+
 - impoverished
   - 发音
     - 英 /ɪm'pɒvərɪʃt/
@@ -12,4 +16,6 @@
   - 近义词
     - adj. 穷困的；用尽了的，无创造性的
       - destitute
+  - 例句
+    - They grew up in an impoverished village. 他们在一个贫困的村庄长大。
   - 补充

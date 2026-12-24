@@ -1,3 +1,7 @@
+![](./unlike.webp)
+
+---
+
 - unlike
   - 发音
     - 英 /ʌn'laɪk/
@@ -5,7 +9,7 @@
   - 词义
     - adj. 不同的
       - not alike
-    - prep. 不象…
+    - prep. 不像…
       - completely different from a particular person or thing
   - 同根词
     - adj. unlikely 不太可能的；没希望的

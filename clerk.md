@@ -1,3 +1,7 @@
+![](./clerk.webp)
+
+---
+
 - clerk
   - 发音
     - 英 /klɑːk/

@@ -1,9 +1,14 @@
+![](./saw.webp)
+
+---
+
 - saw
   - 发音
     - 英 /sɔː/
     - 美 /sɔ/
   - 词义
-    - n. 锯v锯,锯开
+    - n. 锯
+    - v. 锯,锯开
       - a tool that you use for cutting wood. It has a flat blade with an edge cut into many V shapes.
   - 同根词
     - n. sawer 锯工；锯木工
@@ -34,4 +39,6 @@
     - frame saw n. 框锯
     - hole saw （锯孔用的）孔锯
     - hand saw 手锯
+  - 例句
+    - He cut the board with a saw. 他用锯子锯开木板。
   - 补充

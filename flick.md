@@ -1,3 +1,7 @@
+![](./flick.webp)
+
+---
+
 - flick
   - 发音
     - 英 /flɪk/

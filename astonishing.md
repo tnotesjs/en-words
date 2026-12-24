@@ -1,3 +1,7 @@
+![](./astonishing.webp)
+
+---
+
 - astonishing
   - 发音
     - 英 /ə'stɒnɪʃɪŋ/

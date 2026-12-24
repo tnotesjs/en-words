@@ -1,3 +1,7 @@
+![](./geography.webp)
+
+---
+
 - geography
   - 发音
     - 英 /dʒɪ'ɒgrəfɪ/

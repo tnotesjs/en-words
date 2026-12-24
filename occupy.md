@@ -1,3 +1,7 @@
+![](./occupy.webp)
+
+---
+
 - occupy
   - 发音
     - 英 /'ɑːkjupaɪ/

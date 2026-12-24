@@ -1,8 +1,14 @@
+![](./waste.webp)
+
+---
+
 - waste
   - 发音
     - 英 /weɪst/
     - 美 /west/
   - 词义
+    - v. 浪费
+      - to use more of something than is necessary, or to use it in a way that does not produce the best results
     - n. 废料；废弃物
       - unwanted materials or substances that are left after you have used something
   - 同根词

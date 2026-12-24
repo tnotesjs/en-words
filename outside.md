@@ -1,3 +1,7 @@
+![](./outside.webp)
+
+---
+
 - outside
   - 发音
     - 英 /aʊt'saɪd; 'aʊtsaɪd/

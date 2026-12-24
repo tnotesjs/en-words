@@ -1,3 +1,7 @@
+![](./psychic.webp)
+
+---
+
 - psychic
   - 发音
     - 英 /'saikik/

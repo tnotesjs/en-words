@@ -1,3 +1,7 @@
+![](./quantity.webp)
+
+---
+
 - quantity
   - 发音
     - 英 /'kwɒntɪtɪ/

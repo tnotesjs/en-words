@@ -1,3 +1,7 @@
+![](./settle.webp)
+
+---
+
 - settle
   - 发音
     - 英 /'setl/

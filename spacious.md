@@ -1,3 +1,7 @@
+![](./spacious.webp)
+
+---
+
 - spacious
   - 发音
     - 英 /'speɪʃəs/

@@ -1,3 +1,7 @@
+![](./augment.webp)
+
+---
+
 - augment
   - 发音
     - 英 /ɔːg'ment/

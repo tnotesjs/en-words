@@ -1,3 +1,7 @@
+![](./invite.webp)
+
+---
+
 - invite
   - 发音
     - 英 /ɪn'vaɪt/

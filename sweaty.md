@@ -1,3 +1,7 @@
+![](./sweaty.webp)
+
+---
+
 - sweaty
   - 发音
     - 英 /'swetɪ/

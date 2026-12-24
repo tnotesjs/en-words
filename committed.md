@@ -1,3 +1,7 @@
+![](./committed.webp)
+
+---
+
 - committed
   - 发音
     - 英 /kə'mɪtɪd/

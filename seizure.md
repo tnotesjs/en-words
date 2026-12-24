@@ -1,3 +1,7 @@
+![](./seizure.webp)
+
+---
+
 - seizure
   - 发音
     - 英 /'siːʒə/

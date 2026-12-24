@@ -1,3 +1,7 @@
+![](./prison.webp)
+
+---
+
 - prison
   - 发音
     - 英 /'prɪz(ə)n/

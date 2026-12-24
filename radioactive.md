@@ -1,3 +1,7 @@
+![](./radioactive.webp)
+
+---
+
 - radioactive
   - 发音
     - 英 /'reɪdiou'æktɪv/

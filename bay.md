@@ -1,7 +1,11 @@
+![](./bay.webp)
+
+---
+
 - bay
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /beɪ/
+    - 美 /beɪ/
   - 词义
     - n. 海湾
       - a part of the sea that is partly enclosed by a curve in the land

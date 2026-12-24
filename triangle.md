@@ -1,3 +1,7 @@
+![](./triangle.webp)
+
+---
+
 - triangle
   - 发音
     - 英 /'traɪæŋgl/

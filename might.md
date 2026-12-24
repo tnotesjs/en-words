@@ -1,3 +1,7 @@
+![](./might.webp)
+
+---
+
 - might
   - 发音
     - 英 /maɪt/

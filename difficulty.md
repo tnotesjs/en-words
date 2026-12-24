@@ -1,3 +1,7 @@
+![](./difficulty.webp)
+
+---
+
 - difficulty
   - 发音
     - 英 /'dɪfɪk(ə)ltɪ/

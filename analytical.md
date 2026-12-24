@@ -1,9 +1,13 @@
+![](./analytical.webp)
+
+---
+
 - analytical
   - 发音
     - 英 /ænə'lɪtɪk(ə)l/
     - 美 /,ænə'lɪtɪkl/
   - 词义
-    - adj. 头脑周密的
+    - adj. 分析的；头脑周密的
       - thinking about things in a detailed and intelligent way, so that you can examine and understand things
   - 同根词
     - adj. analytic 分析的；解析的；善于分析的

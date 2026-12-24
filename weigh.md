@@ -1,3 +1,7 @@
+![](./weigh.webp)
+
+---
+
 - weigh
   - 发音
     - 英 /weɪ/

@@ -1,3 +1,7 @@
+![](./example.webp)
+
+---
+
 - example
   - 发音
     - 英 /ɪg'zɑːmp(ə)l; eg-/

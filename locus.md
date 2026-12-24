@@ -1,9 +1,13 @@
+![](./locus.webp)
+
+---
+
 - locus
   - 发音
     - 英 /'ləukəs/
     - 美 /'lokəs/
   - 词义
-    - n. 基因座
+    - n. 地点；轨迹；基因座
   - 近义词
     - n. [数]轨迹；地点，所在地
       - location
@@ -17,4 +21,6 @@
     - external locus of control 外控点，外控制点
     - internal locus of control 内控点
     - locus coeruleus [解]蓝斑
+  - 例句
+    - The gene is at this locus. 这个基因位于这个基因座。
   - 补充

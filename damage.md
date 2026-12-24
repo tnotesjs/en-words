@@ -1,9 +1,14 @@
+![](./damage.webp)
+
+---
+
 - damage
   - 发音
     - 英 /'dæmɪdʒ/
     - 美 /'dæmɪdʒ/
   - 词义
-    - v&n. 损害,毁坏
+    - v. 损害
+    - n. 毁坏
       - physical harm that is done to something or to a part of someone’s body, so that it is broken or injured
   - 同根词
     - adj. damaged 被损坏的

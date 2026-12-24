@@ -1,8 +1,14 @@
+![](./finish.webp)
+
+---
+
 - Finish
   - 发音
     - 英 /'fɪnɪʃ/
     - 美 /'fɪnɪʃ/
   - 词义
+    - v. 完成；结束
+      - to complete something
     - v. 吃完；喝完；用尽
       - to complete the last part of something that you are doing
   - 同根词

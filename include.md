@@ -1,3 +1,7 @@
+![](./include.webp)
+
+---
+
 - include
   - 发音
     - 英 /ɪn'kluːd/

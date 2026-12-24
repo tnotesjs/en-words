@@ -1,3 +1,7 @@
+![](./prose.webp)
+
+---
+
 - prose
   - 发音
     - 英 /prouz/

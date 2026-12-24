@@ -1,3 +1,7 @@
+![](./astrophysics.webp)
+
+---
+
 - astrophysics
   - 发音
     - 英 /æstrə(ʊ)'fɪzɪks/

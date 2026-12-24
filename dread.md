@@ -1,3 +1,7 @@
+![](./dread.webp)
+
+---
+
 - dread
   - 发音
     - 英 /dred/

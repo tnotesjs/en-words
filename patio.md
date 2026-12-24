@@ -1,3 +1,7 @@
+![](./patio.webp)
+
+---
+
 - patio
   - 发音
     - 英 /'pætɪəʊ/
@@ -9,4 +13,6 @@
     - n. 露台；天井
       - courtyard
       - gazebo
+  - 例句
+    - We ate dinner on the patio. 我们在露台上吃晚饭。
   - 补充

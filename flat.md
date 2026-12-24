@@ -1,8 +1,14 @@
+![](./flat.webp)
+
+---
+
 - flat
   - 发音
     - 英 /flæt/
     - 美 /flæt/
   - 词义
+    - adj. 平的；平坦的
+      - smooth and level, without raised or hollow areas
     - n. 套房；公寓
       - a place for people to live that consists of a set of rooms that are part of a larger building
   - 记忆

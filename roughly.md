@@ -1,3 +1,7 @@
+![](./roughly.webp)
+
+---
+
 - roughly
   - 发音
     - 英 /'rʌflɪ/

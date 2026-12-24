@@ -1,3 +1,7 @@
+![](./tailor.webp)
+
+---
+
 - tailor
   - 发音
     - 英 /'teɪlə/

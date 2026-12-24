@@ -1,3 +1,7 @@
+![](./flank.webp)
+
+---
+
 - flank
   - 发音
     - 英 /flæŋk/

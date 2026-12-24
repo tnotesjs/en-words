@@ -1,3 +1,7 @@
+![](./northeast.webp)
+
+---
+
 - northeast
   - 发音
     - 英 /,nɔ:θ'i:st/

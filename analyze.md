@@ -1,3 +1,7 @@
+![](./analyze.webp)
+
+---
+
 - analyze
   - 发音
     - 英 /'ænəlaɪz/

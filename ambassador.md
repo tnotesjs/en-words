@@ -1,3 +1,7 @@
+![](./ambassador.webp)
+
+---
+
 - ambassador
   - 发音
     - 英 /æm'bæsədə(r)/

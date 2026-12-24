@@ -1,3 +1,7 @@
+![](./confession.webp)
+
+---
+
 - confession
   - 发音
     - 英 /kən'feʃn/

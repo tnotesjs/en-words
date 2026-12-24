@@ -1,3 +1,7 @@
+![](./inclusion.webp)
+
+---
+
 - inclusion
   - 发音
     - 英 /ɪn'kluːʒ(ə)n/

@@ -1,3 +1,7 @@
+![](./marijuana.webp)
+
+---
+
 - marijuana
   - 发音
     - 英 /,mærɪ'hwɑːnə/

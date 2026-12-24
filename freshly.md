@@ -1,7 +1,11 @@
+![](./freshly.webp)
+
+---
+
 - freshly
   - 发音
     - 英 /'freʃlɪ/
-    - 美 /undefined/
+    - 美 /'freʃlɪ/
   - 词义
     - adv. 新近，刚才
       - If something is freshly made or done, it has been recently made or done

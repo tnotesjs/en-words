@@ -1,3 +1,7 @@
+![](./rumor.webp)
+
+---
+
 - rumor
   - 发音
     - 英 /'ruːmər/

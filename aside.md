@@ -1,3 +1,7 @@
+![](./aside.webp)
+
+---
+
 - aside
   - 发音
     - 英 /ə'saɪd/

@@ -1,3 +1,7 @@
+![](./bake.webp)
+
+---
+
 - bake
   - 发音
     - 英 /beɪk/
@@ -11,7 +15,7 @@
     - n. bakery 面包店
     - n. baker 面包师；面包工人；（便携式）烘炉
     - n. baking 烘焙，烘烤；一次烘焙的量
-    - v. baked 烘培；烧制（bake的过去分词）
+    - v. baked 烘焙；烧制（bake的过去分词）
     - v. baking 烤，烘焙；烧硬，烘干（bake的ing形式）
   - 近义词
     - vt. 烤，烘焙

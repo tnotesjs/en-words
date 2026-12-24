@@ -1,3 +1,7 @@
+![](./understand.webp)
+
+---
+
 - understand
   - 发音
     - 英 /ʌndə'stænd/

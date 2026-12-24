@@ -1,3 +1,7 @@
+![](./glimpse.webp)
+
+---
+
 - glimpse
   - 发音
     - 英 /glɪmps/

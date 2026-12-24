@@ -1,3 +1,7 @@
+![](./staircase.webp)
+
+---
+
 - staircase
   - 发音
     - 英 /'steəkeɪs/

@@ -1,3 +1,7 @@
+![](./fridge.webp)
+
+---
+
 - fridge
   - 发音
     - 英 /frɪdʒ/

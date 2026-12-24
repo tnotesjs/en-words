@@ -1,3 +1,7 @@
+![](./magnitude.webp)
+
+---
+
 - magnitude
   - 发音
     - 英 /'mægnɪtjuːd/

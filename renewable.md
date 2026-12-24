@@ -1,3 +1,7 @@
+![](./renewable.webp)
+
+---
+
 - renewable
   - 发音
     - 英 /rɪ'njuːəbəl/

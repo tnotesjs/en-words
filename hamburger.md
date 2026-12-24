@@ -1,3 +1,7 @@
+![](./hamburger.webp)
+
+---
+
 - hamburger
   - 发音
     - 英 /ˈhæmbɜ:gə/

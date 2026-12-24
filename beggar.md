@@ -1,3 +1,7 @@
+![](./beggar.webp)
+
+---
+
 - beggar
   - 发音
     - 英 /'begə/

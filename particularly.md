@@ -1,3 +1,7 @@
+![](./particularly.webp)
+
+---
+
 - particularly
   - 发音
     - 英 /pə'tɪkjʊləlɪ/

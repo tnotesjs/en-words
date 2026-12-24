@@ -1,3 +1,7 @@
+![](./hairy.webp)
+
+---
+
 - hairy
   - 发音
     - 英 /'heərɪ/

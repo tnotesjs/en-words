@@ -1,3 +1,7 @@
+![](./gadget.webp)
+
+---
+
 - gadget
   - 发音
     - 英 /'gædʒɪt/

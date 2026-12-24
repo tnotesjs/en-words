@@ -1,0 +1,39 @@
+![](./closer.webp)
+
+---
+
+- closer
+  - 发音
+    - 英 /ˈkləʊsə(r)/（比较级）；/ˈkləʊzə(r)/（名词）
+    - 美 /ˈkloʊsər/（比较级）；/ˈkloʊzər/（名词）
+  - 词义
+    - adj. 靠近的，更近的；更密切的；更仔细的（close 的比较级）
+    - adv. 更近地，靠近些（close 的比较级）
+      - (comparative of `near' or `close') within a shorter distance
+    - n. 闭合器，自动关闭装置；负责收尾或促成交易的人；（棒球）终结投手；（演出等的）最后的节目，压轴节目
+      - a person who closes something
+  - 记忆
+    - clos（关闭）+ e（表示动词）→ 关闭，结束
+  - 同根词
+    - adj. closed 关着的；不公开的
+    - adj. close 紧密的；亲密的；亲近的
+    - adj. closest 最靠近的（close的最高级）
+    - adj. closing 收盘的；结束的；结尾的
+    - adv. close 紧密地
+    - adv. closely 紧密地；接近地；严密地；亲近地
+    - n. close 结束
+    - n. closure 关闭；终止，结束
+    - n. closing 结尾辞
+    - n. closeness 亲密；接近；密闭；严密
+    - v. closed 关；结束；接近（close的过去分词）
+    - v. closing 关闭（close的ing形式）
+  - 短语
+    - come closer 向内靠拢；靠近一些
+    - closer ties 更密切的关系
+    - door closer 闭门器；门掣，门气鼓
+    - draw closer v. 临近
+  - 例句
+    - Don't you come any closer! 你不要过来呀！
+    - She moved a step closer to me. 她朝我靠近一步。
+    - She edged a little closer to me. 她慢慢地向我靠近了一些。
+  - 补充

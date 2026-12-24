@@ -1,3 +1,7 @@
+![](./tightly.webp)
+
+---
+
 - tightly
   - 发音
     - 英 /'taɪtlɪ/
@@ -16,4 +20,6 @@
       - fast
   - 短语
     - tightly coupled 紧耦合的；紧密耦合
+  - 例句
+    - She answered tightly. 她紧紧地地回答。
   - 补充

@@ -1,3 +1,7 @@
+![](./clearly.webp)
+
+---
+
 - clearly
   - 发音
     - 英 /'klɪəlɪ/

@@ -1,3 +1,7 @@
+![](./eventual.webp)
+
+---
+
 - eventual
   - 发音
     - 英 /ɪ'ven(t)ʃʊəl/

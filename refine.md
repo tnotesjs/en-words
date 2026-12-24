@@ -1,3 +1,7 @@
+![](./refine.webp)
+
+---
+
 - refine
   - 发音
     - 英 /rɪ'faɪn/

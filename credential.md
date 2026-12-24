@@ -1,3 +1,7 @@
+![](./credential.webp)
+
+---
+
 - credential
   - 发音
     - 英 /krə'denʃl/
@@ -10,4 +14,6 @@
     - n. 证书；凭据；国书
       - certificate
       - letter
+  - 例句
+    - Please show your credentials at the door. 请在门口出示证件。
   - 补充

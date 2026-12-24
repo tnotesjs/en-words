@@ -1,3 +1,7 @@
+![](./nervous.webp)
+
+---
+
 - nervous
   - 发音
     - 英 /'nɜːvəs/

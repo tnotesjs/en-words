@@ -1,3 +1,7 @@
+![](./wander.webp)
+
+---
+
 - wander
   - 发音
     - 英 /'wɒndə/

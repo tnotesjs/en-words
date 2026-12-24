@@ -1,3 +1,7 @@
+![](./exemption.webp)
+
+---
+
 - exemption
   - 发音
     - 英 /ɪɡ'zempʃn/

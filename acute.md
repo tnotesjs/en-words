@@ -1,3 +1,7 @@
+![](./acute.webp)
+
+---
+
 - acute
   - 发音
     - 英 /ə'kjuːt/

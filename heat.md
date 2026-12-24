@@ -1,8 +1,14 @@
+![](./heat.webp)
+
+---
+
 - Heat
   - 发音
     - 英 /hiːt/
     - 美 /hit/
   - 词义
+    - n. 热；热量
+      - the quality of being hot, or the temperature of something
     - v. 使变热；给⋯⋯加热
       - to make something become warm or hot
   - 记忆

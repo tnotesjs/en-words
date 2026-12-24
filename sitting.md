@@ -1,3 +1,7 @@
+![](./sitting.webp)
+
+---
+
 - sitting
   - 发音
     - 英 /ˈsɪtɪŋ/

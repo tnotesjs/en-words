@@ -1,3 +1,7 @@
+![](./reluctance.webp)
+
+---
+
 - reluctance
   - 发音
     - 英 /rɪ'lʌkt(ə)ns/

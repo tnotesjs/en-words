@@ -1,3 +1,7 @@
+![](./radiation.webp)
+
+---
+
 - radiation
   - 发音
     - 英 /ˌreɪdi'eɪʃn/

@@ -1,3 +1,7 @@
+![](./remind.webp)
+
+---
+
 - remind
   - 发音
     - 英 /rɪ'maɪnd/

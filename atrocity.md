@@ -1,3 +1,7 @@
+![](./atrocity.webp)
+
+---
+
 - atrocity
   - 发音
     - 英 /ə'trɔsiti/

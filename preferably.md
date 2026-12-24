@@ -1,3 +1,7 @@
+![](./preferably.webp)
+
+---
+
 - preferably
   - 发音
     - 英 /'prefrəblɪ/
@@ -13,4 +17,6 @@
       - soon
       - rather
       - first
+  - 例句
+    - She answered preferably. 她更好地地回答。
   - 补充

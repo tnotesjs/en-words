@@ -1,3 +1,7 @@
+![](./moist.webp)
+
+---
+
 - moist
   - 发音
     - 英 /mɔɪst/

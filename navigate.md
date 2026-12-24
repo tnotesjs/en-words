@@ -1,3 +1,7 @@
+![](./navigate.webp)
+
+---
+
 - navigate
   - 发音
     - 英 /'nævɪgeɪt/

@@ -1,9 +1,13 @@
+![](./tornado.webp)
+
+---
+
 - tornado
   - 发音
     - 英 /tɔːr'neɪdou/
     - 美 /tɔr'nedo/
   - 词义
-    - n. 飓风，龙卷风
+    - n. 龙卷风
       - an extremely violent storm consisting of air that spins very quickly and causes a lot of damage
   - 记忆
     - torn(转动) + ado → 能转动万物的风 → 飓风， 龙卷风

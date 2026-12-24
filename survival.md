@@ -1,3 +1,7 @@
+![](./survival.webp)
+
+---
+
 - survival
   - 发音
     - 英 /sə'vaɪv(ə)l/

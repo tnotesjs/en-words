@@ -1,3 +1,7 @@
+![](./routine.webp)
+
+---
+
 - routine
   - 发音
     - 英 /ruː'tiːn/

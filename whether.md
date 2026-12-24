@@ -1,3 +1,7 @@
+![](./whether.webp)
+
+---
+
 - whether
   - 发音
     - 英 /'weðə/

@@ -1,3 +1,7 @@
+![](./residential.webp)
+
+---
+
 - residential
   - 发音
     - 英 /rezɪ'denʃ(ə)l/

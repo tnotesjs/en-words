@@ -1,3 +1,7 @@
+![](./humiliate.webp)
+
+---
+
 - humiliate
   - 发音
     - 英 /hjʊ'mɪlɪeɪt/

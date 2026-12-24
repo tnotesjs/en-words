@@ -1,3 +1,7 @@
+![](./enable.webp)
+
+---
+
 - enable
   - 发音
     - 英 /ɪn'eɪb(ə)l; en-/

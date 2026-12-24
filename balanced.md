@@ -1,0 +1,38 @@
+![](./balanced.webp)
+
+---
+
+- balanced
+  - 发音
+    - 英 /ˈbælənst/
+    - 美 /ˈbælənst/
+  - 词义
+    - adj. 平衡的，均衡的，和谐的；（指报道、文章等）全面公正的，公允的；（指人）沉着冷静的，安定的；（会计）收支相抵的，已结平的
+      - being in a state of proper balance or equilibrium
+    - v. 用天平称；保持平衡，保持稳定；使平衡，使……相称；权衡；结算（balance 的过去式和过去分词）
+  - 记忆
+    - bal（双）+ lance（碟子）→ 天平 → 平衡
+  - 同根词
+    - n. balance 平衡；余额；匀称
+    - n. balancing 平衡；结算；调零装置
+    - n. balancer 平衡器；秤称的人；走钢丝者
+    - vi. balance 保持平衡；相称；抵销
+    - vt. balance 使平衡；结算；使相称
+  - 近义词
+    - adj. 平衡的；和谐的；安定的
+      - harmonious
+      - quiet
+  - 短语
+    - balanced development 均衡发展
+    - well balanced 均衡的，匀称的
+    - balanced diet 均衡饮食
+    - balanced scorecard 平衡计分卡；综合评价卡
+    - balanced growth 平衡增长
+    - balanced budget 平衡预算
+    - balanced system 平衡系统
+    - balanced equation 平衡方程
+  - 例句
+    - It is essential that your diet is varied and balanced. 重要的是你的饮食应当是多样而平衡的。
+    - He cut down on coffee and cigarettes, and ate a balanced diet. 他少喝咖啡，少抽烟，饮食均衡。
+    - Most of us need to lead more balanced lives to be healthy and happy. 我们中的多数人需要过更平衡的生活，从而达到健康和快乐。
+  - 补充

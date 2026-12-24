@@ -1,3 +1,7 @@
+![](./prestige.webp)
+
+---
+
 - prestige
   - 发音
     - 英 /pre'stiːʒ/

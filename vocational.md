@@ -1,3 +1,7 @@
+![](./vocational.webp)
+
+---
+
 - vocational
   - 发音
     - 英 /və(ʊ)'keɪʃ(ə)n(ə)l/

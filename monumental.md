@@ -1,3 +1,7 @@
+![](./monumental.webp)
+
+---
+
 - monumental
   - 发音
     - 英 /ˌmɑːnju'mentl/

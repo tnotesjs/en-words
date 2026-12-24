@@ -1,3 +1,7 @@
+![](./legally.webp)
+
+---
+
 - legally
   - 发音
     - 英 /'li:gəli/

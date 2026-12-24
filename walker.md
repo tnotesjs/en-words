@@ -1,3 +1,7 @@
+![](./walker.webp)
+
+---
+
 - walker
   - 发音
     - 英 /'wɔːkə/

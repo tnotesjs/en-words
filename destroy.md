@@ -1,3 +1,7 @@
+![](./destroy.webp)
+
+---
+
 - destroy
   - 发音
     - 英 /dɪ'strɒɪ/

@@ -1,3 +1,7 @@
+![](./terms.webp)
+
+---
+
 - terms
   - 发音
     - 英 /'təːmz/

@@ -1,3 +1,7 @@
+![](./firmly.webp)
+
+---
+
 - firmly
   - 发音
     - 英 /fɜːmli/
@@ -9,4 +13,6 @@
       - surely
       - steadily
       - tightly
+  - 例句
+    - She answered firmly. 她坚固地地回答。
   - 补充

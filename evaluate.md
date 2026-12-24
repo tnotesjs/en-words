@@ -1,3 +1,7 @@
+![](./evaluate.webp)
+
+---
+
 - evaluate
   - 发音
     - 英 /ɪ'væljueɪt/

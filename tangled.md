@@ -1,3 +1,7 @@
+![](./tangled.webp)
+
+---
+
 - tangled
   - 发音
     - 英 /'tæŋɡld/

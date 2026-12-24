@@ -1,3 +1,7 @@
+![](./fatigue.webp)
+
+---
+
 - fatigue
   - 发音
     - 英 /fə'tiːg/
@@ -40,5 +44,5 @@
     - mental fatigue 心理疲劳；精神疲劳
     - visual fatigue 视觉疲劳
   - 例句
-    - {"COLLOINEXA":["metal fatigue"]} 金属疲劳
+    - metal fatigue 金属疲劳
   - 补充

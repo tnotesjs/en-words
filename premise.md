@@ -1,3 +1,7 @@
+![](./premise.webp)
+
+---
+
 - premise
   - 发音
     - 英 /'premɪs/

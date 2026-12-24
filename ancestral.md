@@ -1,3 +1,7 @@
+![](./ancestral.webp)
+
+---
+
 - ancestral
   - 发音
     - 英 /æn'sestr(ə)l/

@@ -1,3 +1,7 @@
+![](./dutiful.webp)
+
+---
+
 - dutiful
   - 发音
     - 英 /'djuːtɪfʊl; -f(ə)l/

@@ -1,3 +1,7 @@
+![](./irresistible.webp)
+
+---
+
 - irresistible
   - 发音
     - 英 /ˌɪrɪ'zɪstəbl/

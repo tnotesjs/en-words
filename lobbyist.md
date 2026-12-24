@@ -1,3 +1,7 @@
+![](./lobbyist.webp)
+
+---
+
 - lobbyist
   - 发音
     - 英 /'lɒbɪɪst/

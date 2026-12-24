@@ -1,3 +1,7 @@
+![](./ammunition.webp)
+
+---
+
 - ammunition
   - 发音
     - 英 /æmjʊ'nɪʃ(ə)n/

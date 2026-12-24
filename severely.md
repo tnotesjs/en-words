@@ -1,3 +1,7 @@
+![](./severely.webp)
+
+---
+
 - severely
   - 发音
     - 英 /sɪ'vɪəlɪ/

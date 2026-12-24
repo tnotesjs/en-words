@@ -1,3 +1,7 @@
+![](./constituent.webp)
+
+---
+
 - constituent
   - 发音
     - 英 /kən'stɪtʃuənt/

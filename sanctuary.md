@@ -1,3 +1,7 @@
+![](./sanctuary.webp)
+
+---
+
 - sanctuary
   - 发音
     - 英 /'sæŋktʃueri/

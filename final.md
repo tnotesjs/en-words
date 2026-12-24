@@ -1,3 +1,7 @@
+![](./final.webp)
+
+---
+
 - final
   - 发音
     - 英 /'faɪn(ə)l/

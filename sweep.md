@@ -1,3 +1,7 @@
+![](./sweep.webp)
+
+---
+
 - sweep
   - 发音
     - 英 /swiːp/

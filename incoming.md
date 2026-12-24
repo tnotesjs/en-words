@@ -1,3 +1,7 @@
+![](./incoming.webp)
+
+---
+
 - incoming
   - 发音
     - 英 /'ɪnkʌmɪŋ/

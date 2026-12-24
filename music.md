@@ -1,3 +1,7 @@
+![](./music.webp)
+
+---
+
 - music
   - 发音
     - 英 /'mjuːzɪk/

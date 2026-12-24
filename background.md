@@ -1,3 +1,7 @@
+![](./background.webp)
+
+---
+
 - background
   - 发音
     - 英 /'bækgraʊnd/

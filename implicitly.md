@@ -1,3 +1,7 @@
+![](./implicitly.webp)
+
+---
+
 - implicitly
   - 发音
     - 英 /ɪm'plɪsɪtlɪ/
@@ -11,4 +15,6 @@
     - adv. 含蓄地；暗中地
       - furtively
       - clandestinely
+  - 例句
+    - She answered implicitly. 她含蓄地地回答。
   - 补充

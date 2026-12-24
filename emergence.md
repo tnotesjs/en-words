@@ -1,3 +1,7 @@
+![](./emergence.webp)
+
+---
+
 - emergence
   - 发音
     - 英 /ɪ'mɜːdʒ(ə)ns/

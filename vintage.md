@@ -1,3 +1,7 @@
+![](./vintage.webp)
+
+---
+
 - vintage
   - 发音
     - 英 /'vɪntɪdʒ/

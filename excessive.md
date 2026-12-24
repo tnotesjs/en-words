@@ -1,3 +1,7 @@
+![](./excessive.webp)
+
+---
+
 - excessive
   - 发音
     - 英 /ɪk'sesɪv; ek-/

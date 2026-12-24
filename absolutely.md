@@ -1,3 +1,7 @@
+![](./absolutely.webp)
+
+---
+
 - absolutely
   - 发音
     - 英 /'æbsəluːtlɪ/

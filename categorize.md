@@ -1,3 +1,7 @@
+![](./categorize.webp)
+
+---
+
 - categorize
   - 发音
     - 英 /'kætəgəraɪz/

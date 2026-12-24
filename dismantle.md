@@ -1,3 +1,7 @@
+![](./dismantle.webp)
+
+---
+
 - dismantle
   - 发音
     - 英 /dɪs'mænt(ə)l/

@@ -1,3 +1,7 @@
+![](./suppose.webp)
+
+---
+
 - suppose
   - 发音
     - 英 /sə'pəʊz/

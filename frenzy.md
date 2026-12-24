@@ -1,3 +1,7 @@
+![](./frenzy.webp)
+
+---
+
 - frenzy
   - 发音
     - 英 /'frenzi/

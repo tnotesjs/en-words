@@ -1,3 +1,7 @@
+![](./locomotive.webp)
+
+---
+
 - locomotive
   - 发音
     - 英 /ˌloukə'moutɪv/

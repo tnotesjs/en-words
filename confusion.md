@@ -1,3 +1,7 @@
+![](./confusion.webp)
+
+---
+
 - confusion
   - 发音
     - 英 /kən'fjuːʒn/

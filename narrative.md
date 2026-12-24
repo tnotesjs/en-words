@@ -1,3 +1,7 @@
+![](./narrative.webp)
+
+---
+
 - narrative
   - 发音
     - 英 /'nærətɪv/

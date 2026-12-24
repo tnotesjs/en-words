@@ -1,3 +1,7 @@
+![](./circulate.webp)
+
+---
+
 - circulate
   - 发音
     - 英 /'sɜːrkjəleɪt/

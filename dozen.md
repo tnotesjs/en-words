@@ -1,3 +1,7 @@
+![](./dozen.webp)
+
+---
+
 - dozen
   - 发音
     - 英 /'dʌzn/

@@ -1,8 +1,14 @@
+![](./just.webp)
+
+---
+
 - Just
   - 发音
     - 英 /dʒʌst/
     - 美 /dʒʌst/
   - 词义
+    - adj. 公正的；正义的
+      - fair and morally right
     - adv. 只是；仅仅
       - nothing more than the thing, amount, action etc that you are mentioning
   - 记忆

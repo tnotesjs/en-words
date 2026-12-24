@@ -1,3 +1,7 @@
+![](./pleasant.webp)
+
+---
+
 - pleasant
   - 发音
     - 英 /'plez(ə)nt/

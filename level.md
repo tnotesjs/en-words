@@ -1,3 +1,7 @@
+![](./level.webp)
+
+---
+
 - level
   - 发音
     - 英 /'lev(ə)l/

@@ -1,3 +1,7 @@
+![](./remarkably.webp)
+
+---
+
 - remarkably
   - 发音
     - 英 /rɪ'mɑːkəblɪ/

@@ -1,3 +1,7 @@
+![](./summarize.webp)
+
+---
+
 - summarize
   - 发音
     - 英 /'sʌməraɪz/

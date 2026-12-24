@@ -1,3 +1,7 @@
+![](./dividend.webp)
+
+---
+
 - dividend
   - 发音
     - 英 /'dɪvɪdend/

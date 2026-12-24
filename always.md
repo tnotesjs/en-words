@@ -1,3 +1,7 @@
+![](./always.webp)
+
+---
+
 - always
   - 发音
     - 英 /ˈɔ:lweɪz/

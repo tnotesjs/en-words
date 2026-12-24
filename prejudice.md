@@ -1,3 +1,7 @@
+![](./prejudice.webp)
+
+---
+
 - prejudice
   - 发音
     - 英 /'predʒudɪs/

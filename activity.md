@@ -1,3 +1,7 @@
+![](./activity.webp)
+
+---
+
 - activity
   - 发音
     - 英 /ækˈtɪvətɪ/

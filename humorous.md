@@ -1,3 +1,7 @@
+![](./humorous.webp)
+
+---
+
 - humorous
   - 发音
     - 英 /'hjuːm(ə)rəs/

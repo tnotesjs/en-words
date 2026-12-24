@@ -1,3 +1,7 @@
+![](./tolerance.webp)
+
+---
+
 - tolerance
   - 发音
     - 英 /'tɒl(ə)r(ə)ns/

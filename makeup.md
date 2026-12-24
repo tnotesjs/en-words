@@ -1,3 +1,7 @@
+![](./makeup.webp)
+
+---
+
 - makeup
   - 发音
     - 英 /meɪkʌp/

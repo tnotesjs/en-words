@@ -1,3 +1,7 @@
+![](./detector.webp)
+
+---
+
 - detector
   - 发音
     - 英 /dɪ'tektə/

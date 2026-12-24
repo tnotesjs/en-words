@@ -1,3 +1,7 @@
+![](./picture.webp)
+
+---
+
 - picture
   - 发音
     - 英 /'pɪktʃə/

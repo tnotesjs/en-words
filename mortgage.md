@@ -1,3 +1,7 @@
+![](./mortgage.webp)
+
+---
+
 - mortgage
   - 发音
     - 英 /'mɔːrgɪdʒ/

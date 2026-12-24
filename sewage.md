@@ -1,3 +1,7 @@
+![](./sewage.webp)
+
+---
+
 - sewage
   - 发音
     - 英 /'suːɪdʒ/

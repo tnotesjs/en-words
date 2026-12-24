@@ -1,9 +1,14 @@
+![](./streak.webp)
+
+---
+
 - streak
   - 发音
     - 英 /striːk/
     - 美 /strik/
   - 词义
-    - n. 条纹vi疾驶vt加条纹
+    - n. 条纹
+    - vi. 疾驶vt加条纹
       - a coloured line, especially one that is not straight or has been made accidentally
   - 同根词
     - adj. streaky 有条纹的；有斑点的；容易变的；焦躁不安的

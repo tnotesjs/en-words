@@ -1,3 +1,7 @@
+![](./rehearsal.webp)
+
+---
+
 - rehearsal
   - 发音
     - 英 /rɪ'hɜːs(ə)l/

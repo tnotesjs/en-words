@@ -1,3 +1,7 @@
+![](./descend.webp)
+
+---
+
 - descend
   - 发音
     - 英 /dɪ'send/

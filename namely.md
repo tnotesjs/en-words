@@ -1,3 +1,7 @@
+![](./namely.webp)
+
+---
+
 - namely
   - 发音
     - 英 /'neɪmlɪ/

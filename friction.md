@@ -1,3 +1,7 @@
+![](./friction.webp)
+
+---
+
 - friction
   - 发音
     - 英 /'frɪkʃn/

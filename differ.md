@@ -1,3 +1,7 @@
+![](./differ.webp)
+
+---
+
 - differ
   - 发音
     - 英 /'dɪfə/

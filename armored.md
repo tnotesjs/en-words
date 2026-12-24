@@ -1,3 +1,7 @@
+![](./armored.webp)
+
+---
+
 - armored
   - 发音
     - 英 /'ɑːrmərd/

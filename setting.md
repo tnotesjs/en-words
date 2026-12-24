@@ -1,3 +1,7 @@
+![](./setting.webp)
+
+---
+
 - setting
   - 发音
     - 英 /'setɪŋ/

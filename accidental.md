@@ -1,3 +1,7 @@
+![](./accidental.webp)
+
+---
+
 - accidental
   - 发音
     - 英 /æksɪ'dent(ə)l/

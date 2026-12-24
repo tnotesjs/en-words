@@ -1,3 +1,7 @@
+![](./opposition.webp)
+
+---
+
 - opposition
   - 发音
     - 英 /ɒpə'zɪʃ(ə)n/

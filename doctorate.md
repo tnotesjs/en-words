@@ -1,3 +1,7 @@
+![](./doctorate.webp)
+
+---
+
 - doctorate
   - 发音
     - 英 /'dɒkt(ə)rət/

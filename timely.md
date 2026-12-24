@@ -1,3 +1,7 @@
+![](./timely.webp)
+
+---
+
 - timely
   - 发音
     - 英 /'taɪmlɪ/

@@ -1,3 +1,7 @@
+![](./gloom.webp)
+
+---
+
 - gloom
   - 发音
     - 英 /gluːm/

@@ -1,3 +1,7 @@
+![](./news.webp)
+
+---
+
 - news
   - 发音
     - 英 /njuːz/

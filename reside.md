@@ -1,3 +1,7 @@
+![](./reside.webp)
+
+---
+
 - reside
   - 发音
     - 英 /rɪ'zaɪd/

@@ -1,9 +1,13 @@
+![](./although.webp)
+
+---
+
 - although
   - 发音
     - 英 /ɔːl'ðəʊ; ɒl-/
     - 美 /ɔl'ðo/
   - 词义
-    - conj. 然而；尽管
+    - conj. 尽管；虽然
       - used to introduce a statement that makes your main statement seem surprising or unlikely
   - 记忆
     - 和though(conj. 尽管)一起记

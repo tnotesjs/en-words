@@ -1,3 +1,7 @@
+![](./student.webp)
+
+---
+
 - student
   - 发音
     - 英 /'stjuːd(ə)nt/

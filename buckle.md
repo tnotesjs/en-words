@@ -1,7 +1,11 @@
+![](./buckle.webp)
+
+---
+
 - buckle
   - 发音
     - 英 /'bʌkl/
-    - 美 /undefined/
+    - 美 /'bʌkl/
   - 词义
     - v. 扣紧；变形，弯曲
       - to become bent or curved because of heat or pressure, or to make something bend or curve in this way

@@ -1,8 +1,14 @@
+![](./fair.webp)
+
+---
+
 - fair
   - 发音
     - 英 /feə/
     - 美 /fɛr/
   - 词义
+    - n. 集市；博览会
+      - an outdoor event with games and rides, or a large show where companies show their products
     - adj. 公平的；合理的
       - a fair situation, system, way of treating people, or judgment seems reasonable, acceptable, and right
   - 记忆

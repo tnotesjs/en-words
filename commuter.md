@@ -1,3 +1,7 @@
+![](./commuter.webp)
+
+---
+
 - commuter
   - 发音
     - 英 /kə'mjuːtə(r)/
@@ -13,4 +17,6 @@
     - vt. commute 减刑；交换；用……交换；使……变成
   - 短语
     - commuter train 市郊往返列车
+  - 例句
+    - The train was full of commuters. 火车上挤满了通勤者。
   - 补充

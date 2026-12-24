@@ -1,3 +1,7 @@
+![](./devoted.webp)
+
+---
+
 - devoted
   - 发音
     - 英 /dɪ'votɪd/

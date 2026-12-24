@@ -1,9 +1,13 @@
+![](./suburban.webp)
+
+---
+
 - suburban
   - 发音
     - 英 /sə'bɜːb(ə)n/
     - 美 /sə'bɝbən/
   - 词义
-    - adj. 郊外的,偏远的
+    - adj. 郊区的；郊外的
       - related to a suburb, or in a suburb
   - 同根词
     - vi. suburbanize 变成市郊

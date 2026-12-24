@@ -1,3 +1,7 @@
+![](./embody.webp)
+
+---
+
 - embody
   - 发音
     - 英 /ɪm'bɑːdi/

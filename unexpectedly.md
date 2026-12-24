@@ -1,3 +1,7 @@
+![](./unexpectedly.webp)
+
+---
+
 - unexpectedly
   - 发音
     - 英 /'ʌnik'spektidli/
@@ -11,4 +15,6 @@
     - adv. 出乎意料地，意外地
       - accidentally
       - precipitously
+  - 例句
+    - She answered unexpectedly. 她出乎意料地地回答。
   - 补充

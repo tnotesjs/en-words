@@ -1,3 +1,7 @@
+![](./hypocrisy.webp)
+
+---
+
 - hypocrisy
   - 发音
     - 英 /hi'pɔkrəsi/

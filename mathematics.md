@@ -1,3 +1,7 @@
+![](./mathematics.webp)
+
+---
+
 - mathematics
   - 发音
     - 英 /ˌmæθə'mætɪks/

@@ -1,8 +1,14 @@
+![](./once.webp)
+
+---
+
 - once
   - 发音
     - 英 /wʌns/
     - 美 /wʌns/
   - 词义
+    - adv. 曾经；从前
+      - at some time in the past, but not now
     - adv. 一次；一回
       - on one occasion only
   - 近义词

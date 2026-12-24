@@ -1,3 +1,7 @@
+![](./sample.webp)
+
+---
+
 - sample
   - 发音
     - 英 /'sæmpl/

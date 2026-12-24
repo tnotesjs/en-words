@@ -1,0 +1,51 @@
+![](./changing.webp)
+
+---
+
+- changing
+  - 发音
+    - 英 /ˈtʃeɪndʒɪŋ/
+    - 美 /ˈtʃeɪndʒɪŋ/
+  - 词义
+    - adj. 变化中的，改变中的
+      - marked by continuous change or effective action
+    - v. 改变，变化；更换，替换；换乘（change 的现在分词）
+  - 同根词
+    - adj. changeable 无常的；可改变的；易变的；不定的
+    - adj. changed 改变的；变化的
+    - adj. changeful 易变的；富于变化的；不稳定的
+    - adj. changeless 不变的；稳定的；单调的
+    - n. change 变化；找回的零钱
+    - n. changeover 转换；逆转；（方针的）转变
+    - n. changer 转换开关装置；改变者（change的名词形式）
+    - n. changeability 可变性；易变性
+    - n. changeableness 易变性
+    - n. changelessness 不变性
+    - v. changed 改变（change的过去式和过去分词）
+    - vi. change 改变；兑换
+  - 近义词
+    - v. 改变（change的ing形式）；交换；兑换
+      - trading
+      - varying
+    - n. 改变；转换；替换
+      - conversion
+      - modification
+      - transformation
+      - switching
+      - alteration
+    - adj. 变化的；发展的
+      - growing
+      - developmental
+      - sliding
+      - varying
+      - metabolic
+  - 短语
+    - changing world 变化中的世界
+    - changing room 更衣室
+    - changing load 交变负载，交变荷重
+    - tap changing 抽头切换
+  - 例句
+    - There is little chance that we will succeed in changing the law. Nevertheless, it is important that we try. 我们几乎没有可能改变法律。不过，重要的是我们努力争取。
+    - Now the world seemed to be changing and getting nicer. 现在，世界似乎在改变，变得越来越美好。
+    - In fact, changing the world should begin with changing yourself. 其实，改变世界应该先从改变自己开始。
+  - 补充

@@ -1,3 +1,7 @@
+![](./decidedly.webp)
+
+---
+
 - decidedly
   - 发音
     - 英 /dɪ'saɪdɪdlɪ/

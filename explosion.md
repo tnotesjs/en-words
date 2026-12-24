@@ -1,3 +1,7 @@
+![](./explosion.webp)
+
+---
+
 - explosion
   - 发音
     - 英 /ɪk'splouʒn/

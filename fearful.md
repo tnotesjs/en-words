@@ -1,3 +1,7 @@
+![](./fearful.webp)
+
+---
+
 - fearful
   - 发音
     - 英 /'fɪəfʊl; -f(ə)l/

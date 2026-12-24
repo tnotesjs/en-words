@@ -1,3 +1,7 @@
+![](./sentimental.webp)
+
+---
+
 - sentimental
   - 发音
     - 英 /ˌsentɪ'mentl/

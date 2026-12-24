@@ -1,3 +1,7 @@
+![](./danger.webp)
+
+---
+
 - danger
   - 发音
     - 英 /ˈdeɪndʒə(r)/

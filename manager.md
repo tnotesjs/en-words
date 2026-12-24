@@ -1,3 +1,7 @@
+![](./manager.webp)
+
+---
+
 - manager
   - 发音
     - 英 /'mænɪdʒə/

@@ -1,3 +1,7 @@
+![](./ultimate.webp)
+
+---
+
 - ultimate
   - 发音
     - 英 /'ʌltɪmət/

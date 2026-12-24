@@ -1,8 +1,14 @@
+![](./serve.webp)
+
+---
+
 - serve
   - 发音
     - 英 /sɜːv/
     - 美 /sɝv/
   - 词义
+    - v. 为……服务；服役；端上
+      - to work for a person, organization, or country
     - v. 端上（食物和饮料）；服侍⋯⋯进餐
       - to give someone food or drink, especially as part of a meal or in a restaurant, bar etc
   - 同根词

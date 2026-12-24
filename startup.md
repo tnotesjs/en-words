@@ -1,8 +1,14 @@
+![](./startup.webp)
+
+---
+
 - startup
   - 发音
     - 英 /stɑ:tʌp/
     - 美 /'stɑrt'ʌp/
   - 词义
+    - n. 初创公司；启动
+      - a new small company, especially one whose work involves computers or the Internet
     - n. 启动，开办
   - 近义词
     - n. 启动；开办

@@ -1,3 +1,7 @@
+![](./residency.webp)
+
+---
+
 - residency
   - 发音
     - 英 /'rezɪd(ə)nsɪ/

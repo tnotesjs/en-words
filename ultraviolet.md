@@ -1,3 +1,7 @@
+![](./ultraviolet.webp)
+
+---
+
 - ultraviolet
   - 发音
     - 英 /ˌʌltrə'vaɪələt/

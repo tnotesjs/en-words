@@ -1,3 +1,7 @@
+![](./virtual.webp)
+
+---
+
 - virtual
   - 发音
     - 英 /'vɜːrtʃuəl/

@@ -1,3 +1,7 @@
+![](./casual.webp)
+
+---
+
 - casual
   - 发音
     - 英 /'kæʒuəl/

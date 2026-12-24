@@ -1,3 +1,7 @@
+![](./towards.webp)
+
+---
+
 - towards
   - 发音
     - 英 /tə'wɔːdz; twɔːdz; 'tɔːdz/

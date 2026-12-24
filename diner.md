@@ -1,3 +1,7 @@
+![](./diner.webp)
+
+---
+
 - diner
   - 发音
     - 英 /'daɪnə/

@@ -1,8 +1,14 @@
+![](./show.webp)
+
+---
+
 - show
   - 发音
     - 英 /ʃəʊ/
     - 美 /ʃo/
   - 词义
+    - v. 给……看；表明；展示
+      - to let someone see something
     - v. 引领；带领
       - to go with someone and guide them to a place
   - 同根词

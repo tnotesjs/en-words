@@ -1,3 +1,7 @@
+![](./confident.webp)
+
+---
+
 - confident
   - 发音
     - 英 /'kɒnfɪd(ə)nt/

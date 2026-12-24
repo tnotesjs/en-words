@@ -1,3 +1,7 @@
+![](./respect.webp)
+
+---
+
 - respect
   - 发音
     - 英 /rɪ'spekt/

@@ -1,3 +1,7 @@
+![](./bureaucracy.webp)
+
+---
+
 - bureaucracy
   - 发音
     - 英 /bju'rɑːkrəsi/

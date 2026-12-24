@@ -1,3 +1,7 @@
+![](./submarine.webp)
+
+---
+
 - submarine
   - 发音
     - 英 /ˌsʌbmə'riːn/

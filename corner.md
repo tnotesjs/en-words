@@ -1,3 +1,7 @@
+![](./corner.webp)
+
+---
+
 - corner
   - 发音
     - 英 /'kɔːnə/

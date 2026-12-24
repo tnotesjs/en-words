@@ -1,3 +1,7 @@
+![](./nevertheless.webp)
+
+---
+
 - nevertheless
   - 发音
     - 英 /ˌnevərðə'les/

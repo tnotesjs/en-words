@@ -1,3 +1,7 @@
+![](./dreadful.webp)
+
+---
+
 - dreadful
   - 发音
     - 英 /'dredfʊl; -f(ə)l/

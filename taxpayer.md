@@ -1,3 +1,7 @@
+![](./taxpayer.webp)
+
+---
+
 - taxpayer
   - 发音
     - 英 /'tækspeɪə/

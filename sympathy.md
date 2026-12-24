@@ -1,3 +1,7 @@
+![](./sympathy.webp)
+
+---
+
 - sympathy
   - 发音
     - 英 /'sɪmpəθi/

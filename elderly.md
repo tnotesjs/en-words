@@ -1,3 +1,7 @@
+![](./elderly.webp)
+
+---
+
 - elderly
   - 发音
     - 英 /'eldəlɪ/

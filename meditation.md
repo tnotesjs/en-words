@@ -1,3 +1,7 @@
+![](./meditation.webp)
+
+---
+
 - meditation
   - 发音
     - 英 /medɪ'teɪʃ(ə)n/

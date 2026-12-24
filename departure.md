@@ -1,3 +1,7 @@
+![](./departure.webp)
+
+---
+
 - departure
   - 发音
     - 英 /dɪ'pɑːtʃə/

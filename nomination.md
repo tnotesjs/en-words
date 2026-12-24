@@ -1,3 +1,7 @@
+![](./nomination.webp)
+
+---
+
 - nomination
   - 发音
     - 英 /nɒmɪ'neɪʃ(ə)n/

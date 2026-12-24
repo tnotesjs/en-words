@@ -1,3 +1,7 @@
+![](./delegation.webp)
+
+---
+
 - delegation
   - 发音
     - 英 /delɪ'geɪʃ(ə)n/

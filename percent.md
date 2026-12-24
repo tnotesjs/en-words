@@ -1,10 +1,16 @@
+![](./percent.webp)
+
+---
+
 - percent
   - 发音
     - 英 /pə'sent/
     - 美 /pɚ'sɛnt/
   - 词义
-    - adj. 百分之百的
-      - completely
+    - n. 百分之一
+      - one part in every hundred
+    - adj. 百分之…的
+      - for or out of every hundred
   - 记忆
     - per(每)+cent(百)→每个一百里有多少→百分之…， 也可写作per cent
   - 同根词

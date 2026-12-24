@@ -1,3 +1,7 @@
+![](./glow.webp)
+
+---
+
 - glow
   - 发音
     - 英 /glou/

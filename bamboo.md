@@ -1,3 +1,7 @@
+![](./bamboo.webp)
+
+---
+
 - bamboo
   - 发音
     - 英 /bæm'buː/

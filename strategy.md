@@ -1,3 +1,7 @@
+![](./strategy.webp)
+
+---
+
 - strategy
   - 发音
     - 英 /'strætədʒi/

@@ -1,3 +1,7 @@
+![](./practitioner.webp)
+
+---
+
 - practitioner
   - 发音
     - 英 /præk'tɪʃ(ə)nə/

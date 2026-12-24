@@ -1,3 +1,7 @@
+![](./prominent.webp)
+
+---
+
 - prominent
   - 发音
     - 英 /'prɑːmɪnənt/

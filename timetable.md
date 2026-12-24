@@ -1,3 +1,7 @@
+![](./timetable.webp)
+
+---
+
 - timetable
   - 发音
     - 英 /'taɪmteɪb(ə)l/

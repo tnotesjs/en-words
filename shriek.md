@@ -1,3 +1,7 @@
+![](./shriek.webp)
+
+---
+
 - shriek
   - 发音
     - 英 /ʃriːk/

@@ -1,3 +1,7 @@
+![](./compelling.webp)
+
+---
+
 - compelling
   - 发音
     - 英 /kəm'peliŋ/

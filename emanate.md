@@ -1,3 +1,7 @@
+![](./emanate.webp)
+
+---
+
 - emanate
   - 发音
     - 英 /'eməneɪt/

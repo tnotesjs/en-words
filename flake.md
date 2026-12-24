@@ -1,3 +1,7 @@
+![](./flake.webp)
+
+---
+
 - flake
   - 发音
     - 英 /fleɪk/

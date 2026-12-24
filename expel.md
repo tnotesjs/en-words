@@ -1,3 +1,7 @@
+![](./expel.webp)
+
+---
+
 - expel
   - 发音
     - 英 /ɪk'spel/

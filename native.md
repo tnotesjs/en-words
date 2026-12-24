@@ -1,3 +1,7 @@
+![](./native.webp)
+
+---
+
 - native
   - 发音
     - 英 /'neɪtɪv/

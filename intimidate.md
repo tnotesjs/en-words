@@ -1,3 +1,7 @@
+![](./intimidate.webp)
+
+---
+
 - intimidate
   - 发音
     - 英 /ɪn'tɪmɪdeɪt/

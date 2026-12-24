@@ -1,8 +1,14 @@
+![](./march.webp)
+
+---
+
 - March
   - 发音
     - 英 /mɑːtʃ/
     - 美 /mɑrtʃ/
   - 词义
+    - v. 行进；游行
+      - to walk with regular steps, often as a group
     - n. 3月
       - the third month of the year, between February and April
   - 同根词

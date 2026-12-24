@@ -1,3 +1,7 @@
+![](./route.webp)
+
+---
+
 - route
   - 发音
     - 英 /ruːt/

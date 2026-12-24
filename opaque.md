@@ -1,3 +1,7 @@
+![](./opaque.webp)
+
+---
+
 - opaque
   - 发音
     - 英 /ou'peɪk/

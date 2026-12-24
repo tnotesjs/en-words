@@ -1,3 +1,7 @@
+![](./disapproval.webp)
+
+---
+
 - disapproval
   - 发音
     - 英 /dɪsə'pruːvl/

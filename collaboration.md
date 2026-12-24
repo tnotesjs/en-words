@@ -1,3 +1,7 @@
+![](./collaboration.webp)
+
+---
+
 - collaboration
   - 发音
     - 英 /kəlæbə'reɪʃn/

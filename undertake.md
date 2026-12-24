@@ -1,3 +1,7 @@
+![](./undertake.webp)
+
+---
+
 - undertake
   - 发音
     - 英 /ˌʌndər'teɪk/

@@ -1,3 +1,7 @@
+![](./lighten.webp)
+
+---
+
 - lighten
   - 发音
     - 英 /'laɪt(ə)n/

@@ -1,3 +1,7 @@
+![](./render.webp)
+
+---
+
 - render
   - 发音
     - 英 /'rendər/

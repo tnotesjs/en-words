@@ -1,3 +1,7 @@
+![](./inappropriate.webp)
+
+---
+
 - inappropriate
   - 发音
     - 英 /ɪnə'prəʊprɪət/

@@ -1,3 +1,7 @@
+![](./constitution.webp)
+
+---
+
 - constitution
   - 发音
     - 英 /ˌkɑːnstə'tuːʃn/

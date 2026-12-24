@@ -1,3 +1,7 @@
+![](./displace.webp)
+
+---
+
 - displace
   - 发音
     - 英 /dɪs'pleɪs/

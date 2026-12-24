@@ -1,3 +1,7 @@
+![](./plenty.webp)
+
+---
+
 - plenty
   - 发音
     - 英 /'plentɪ/

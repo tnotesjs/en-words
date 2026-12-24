@@ -1,3 +1,7 @@
+![](./accuracy.webp)
+
+---
+
 - accuracy
   - 发音
     - 英 /'ækjərəsi/

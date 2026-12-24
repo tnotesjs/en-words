@@ -1,3 +1,7 @@
+![](./wholly.webp)
+
+---
+
 - wholly
   - 发音
     - 英 /'həʊllɪ; 'həʊlɪ/

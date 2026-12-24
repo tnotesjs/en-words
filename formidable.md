@@ -1,3 +1,7 @@
+![](./formidable.webp)
+
+---
+
 - formidable
   - 发音
     - 英 /'fɔːmɪdəb(ə)l; fɔː'mɪd-/

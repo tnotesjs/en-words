@@ -1,3 +1,7 @@
+![](./persist.webp)
+
+---
+
 - persist
   - 发音
     - 英 /pər'sɪst/

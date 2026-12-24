@@ -1,3 +1,7 @@
+![](./psychiatric.webp)
+
+---
+
 - psychiatric
   - 发音
     - 英 /ˌsaɪki'ætrɪk/

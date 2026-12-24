@@ -1,3 +1,7 @@
+![](./lessen.webp)
+
+---
+
 - lessen
   - 发音
     - 英 /'lesn/

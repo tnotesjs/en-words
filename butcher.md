@@ -1,3 +1,7 @@
+![](./butcher.webp)
+
+---
+
 - butcher
   - 发音
     - 英 /ˈbʊtʃə(r)/

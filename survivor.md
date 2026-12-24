@@ -1,3 +1,7 @@
+![](./survivor.webp)
+
+---
+
 - survivor
   - 发音
     - 英 /sə'vaɪvə/

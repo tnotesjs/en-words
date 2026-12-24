@@ -1,3 +1,7 @@
+![](./republic.webp)
+
+---
+
 - republic
   - 发音
     - 英 /rɪ'pʌblɪk/

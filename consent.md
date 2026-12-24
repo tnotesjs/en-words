@@ -1,9 +1,14 @@
+![](./consent.webp)
+
+---
+
 - consent
   - 发音
     - 英 /kən'sent/
     - 美 /kən'sɛnt/
   - 词义
-    - vi&n. 同意，赞成，准许
+    - vi. 同意
+    - n. 赞成，准许
       - agreement about something
   - 记忆
     - con(共同) + sent(感觉) → 有共同的感觉 → 同意， 赞成， 准许

@@ -1,3 +1,7 @@
+![](./religious.webp)
+
+---
+
 - religious
   - 发音
     - 英 /rɪ'lɪdʒəs/

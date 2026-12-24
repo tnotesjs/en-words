@@ -1,3 +1,7 @@
+![](./powerful.webp)
+
+---
+
 - powerful
   - 发音
     - 英 /'paʊəfʊl; -f(ə)l/
@@ -8,7 +12,6 @@
   - 记忆
     - 来自power(n. 力量)
   - 同根词
-    - undefined. powerlessly 麻痹地
     - adj. power 借影响有权势人物以操纵权力的
     - adj. powered 有动力装置的；以…为动力的
     - adj. powerless 无力的；[劳经] 无能力的，无权的

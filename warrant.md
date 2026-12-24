@@ -1,3 +1,7 @@
+![](./warrant.webp)
+
+---
+
 - warrant
   - 发音
     - 英 /'wɔːrənt/

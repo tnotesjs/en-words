@@ -1,7 +1,11 @@
+![](./bull.webp)
+
+---
+
 - bull
   - 发音
     - 英 /bʊl/
-    - 美 /undefined/
+    - 美 /bʊl/
   - 词义
     - n. [动]公牛,粗壮如牛的人
       - an adult male animal of the cattle family

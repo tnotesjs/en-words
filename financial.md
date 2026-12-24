@@ -1,3 +1,7 @@
+![](./financial.webp)
+
+---
+
 - financial
   - 发音
     - 英 /faɪ'nænʃl/

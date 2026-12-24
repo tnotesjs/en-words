@@ -1,3 +1,7 @@
+![](./sniper.webp)
+
+---
+
 - sniper
   - 发音
     - 英 /'snaɪpə/

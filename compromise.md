@@ -1,9 +1,14 @@
+![](./compromise.webp)
+
+---
+
 - compromise
   - 发音
     - 英 /'kɑːmprəmaɪz/
     - 美 /'kɑmprəmaɪz/
   - 词义
-    - n&v. 妥协，折中
+    - n. 妥协
+    - v. 折中
       - an agreement that is achieved after everyone involved accepts less than what they wanted at first, or the act of making this agreement
   - 记忆
     - com + promise(保证) → 相互保证 → 妥协， 折中

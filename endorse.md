@@ -1,3 +1,7 @@
+![](./endorse.webp)
+
+---
+
 - endorse
   - 发音
     - 英 /ɪn'dɔːrs/

@@ -1,3 +1,7 @@
+![](./ingenious.webp)
+
+---
+
 - ingenious
   - 发音
     - 英 /ɪn'dʒiːniəs/

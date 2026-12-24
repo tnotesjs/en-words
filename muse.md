@@ -1,3 +1,7 @@
+![](./muse.webp)
+
+---
+
 - muse
   - 发音
     - 英 /mjuːz/

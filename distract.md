@@ -1,3 +1,7 @@
+![](./distract.webp)
+
+---
+
 - distract
   - 发音
     - 英 /dɪ'strækt/

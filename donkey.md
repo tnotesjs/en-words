@@ -1,3 +1,7 @@
+![](./donkey.webp)
+
+---
+
 - donkey
   - 发音
     - 英 /'dɒŋkɪ/
@@ -9,4 +13,6 @@
     - n. 驴子；傻瓜；顽固的人
       - ass
       - stupid
+  - 例句
+    - The donkey carried the bags. 驴驮着那些袋子。
   - 补充

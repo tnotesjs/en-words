@@ -1,3 +1,7 @@
+![](./sufficient.webp)
+
+---
+
 - sufficient
   - 发音
     - 英 /sə'fɪʃnt/

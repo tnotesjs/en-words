@@ -1,3 +1,7 @@
+![](./genetic.webp)
+
+---
+
 - genetic
   - 发音
     - 英 /dʒə'netɪk/

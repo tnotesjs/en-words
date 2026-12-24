@@ -1,3 +1,7 @@
+![](./astronaut.webp)
+
+---
+
 - astronaut
   - 发音
     - 英 /'æstrənɔːt/

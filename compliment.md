@@ -1,3 +1,7 @@
+![](./compliment.webp)
+
+---
+
 - compliment
   - 发音
     - 英 /'kɒmplɪm(ə)nt/

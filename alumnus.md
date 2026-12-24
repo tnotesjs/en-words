@@ -1,3 +1,7 @@
+![](./alumnus.webp)
+
+---
+
 - alumnus
   - 发音
     - 英 /ə'lʌmnəs/

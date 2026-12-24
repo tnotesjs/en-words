@@ -1,3 +1,7 @@
+![](./maternal.webp)
+
+---
+
 - maternal
   - 发音
     - 英 /mə'tɜːrnl/

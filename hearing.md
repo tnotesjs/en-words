@@ -1,3 +1,7 @@
+![](./hearing.webp)
+
+---
+
 - hearing
   - 发音
     - 英 /'hɪərɪŋ/

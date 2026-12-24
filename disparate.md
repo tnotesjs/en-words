@@ -1,3 +1,7 @@
+![](./disparate.webp)
+
+---
+
 - disparate
   - 发音
     - 英 /'dɪspərət/

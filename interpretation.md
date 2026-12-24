@@ -1,3 +1,7 @@
+![](./interpretation.webp)
+
+---
+
 - interpretation
   - 发音
     - 英 /ɪntɜːprɪ'teɪʃ(ə)n/

@@ -1,8 +1,14 @@
+![](./will.webp)
+
+---
+
 - will
   - 发音
     - 英 /wɪl/
     - 美 /wɪl/
   - 词义
+    - v aux. 将；会；愿意
+      - used to talk about the future or willingness
     - n. 意志；决心
       - determination to do something that you have decided to do, even if this is difficult
   - 同根词

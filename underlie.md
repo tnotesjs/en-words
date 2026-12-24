@@ -1,3 +1,7 @@
+![](./underlie.webp)
+
+---
+
 - underlie
   - 发音
     - 英 /ʌndə'laɪ/

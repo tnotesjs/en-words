@@ -1,3 +1,7 @@
+![](./coward.webp)
+
+---
+
 - coward
   - 发音
     - 英 /'kaʊəd/

@@ -1,3 +1,7 @@
+![](./frontier.webp)
+
+---
+
 - frontier
   - 发音
     - 英 /'frʌntɪə; frʌn'tɪə/

@@ -1,3 +1,7 @@
+![](./merit.webp)
+
+---
+
 - merit
   - 发音
     - 英 /'merɪt/

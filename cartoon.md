@@ -1,3 +1,7 @@
+![](./cartoon.webp)
+
+---
+
 - cartoon
   - 发音
     - 英 /kɑː'tuːn/

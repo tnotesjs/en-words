@@ -1,3 +1,7 @@
+![](./peanut.webp)
+
+---
+
 - peanut
   - 发音
     - 英 /'piːnʌt/

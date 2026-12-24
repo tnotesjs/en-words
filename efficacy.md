@@ -1,3 +1,7 @@
+![](./efficacy.webp)
+
+---
+
 - efficacy
   - 发音
     - 英 /'efɪkəsɪ/

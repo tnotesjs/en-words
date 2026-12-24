@@ -1,10 +1,14 @@
+![](./band.webp)
+
+---
+
 - band
   - 发音
     - 英 /bænd/
     - 美 /bænd/
   - 词义
-    - n. 乐队
-      - a group of musicians, especially a group that plays popular music
+    - n. 乐队；带子
+      - a group of musicians, or a thin flat piece of material
   - 记忆
     - 乐队(band)成员手(hand)敲键盘
   - 同根词

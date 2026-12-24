@@ -1,3 +1,7 @@
+![](./prairie.webp)
+
+---
+
 - prairie
   - 发音
     - 英 /'preri/

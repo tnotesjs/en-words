@@ -1,3 +1,7 @@
+![](./tempt.webp)
+
+---
+
 - tempt
   - 发音
     - 英 /tempt/

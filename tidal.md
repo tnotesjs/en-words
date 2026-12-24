@@ -1,3 +1,7 @@
+![](./tidal.webp)
+
+---
+
 - tidal
   - 发音
     - 英 /'taɪd(ə)l/

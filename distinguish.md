@@ -1,3 +1,7 @@
+![](./distinguish.webp)
+
+---
+
 - distinguish
   - 发音
     - 英 /dɪ'stɪŋgwɪʃ/

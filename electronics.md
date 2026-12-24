@@ -1,3 +1,7 @@
+![](./electronics.webp)
+
+---
+
 - electronics
   - 发音
     - 英 /ɪlek'trɒnɪks; el-/

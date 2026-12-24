@@ -1,3 +1,7 @@
+![](./groove.webp)
+
+---
+
 - groove
   - 发音
     - 英 /gruːv/

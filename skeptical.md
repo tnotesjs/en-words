@@ -1,3 +1,7 @@
+![](./skeptical.webp)
+
+---
+
 - skeptical
   - 发音
     - 英 /'skeptɪkl/

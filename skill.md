@@ -1,3 +1,7 @@
+![](./skill.webp)
+
+---
+
 - skill
   - 发音
     - 英 /skɪl/

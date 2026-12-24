@@ -1,3 +1,7 @@
+![](./lineage.webp)
+
+---
+
 - lineage
   - 发音
     - 英 /'lɪniɪdʒ/

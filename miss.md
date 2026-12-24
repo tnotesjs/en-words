@@ -1,8 +1,14 @@
+![](./miss.webp)
+
+---
+
 - miss
   - 发音
     - 英 /mɪs/
     - 美 /mɪs/
   - 词义
+    - v. 错过；想念
+      - to fail to hit, catch, or see something; to feel sad because someone is absent
     - v. 未出席；未出现
   - 同根词
     - adj. missing 失踪的；缺少的

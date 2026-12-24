@@ -1,3 +1,7 @@
+![](./grocery.webp)
+
+---
+
 - grocery
   - 发音
     - 英 /'grousəri/

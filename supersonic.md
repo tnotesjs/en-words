@@ -1,3 +1,7 @@
+![](./supersonic.webp)
+
+---
+
 - supersonic
   - 发音
     - 英 /ˌsuːpər'sɑːnɪk/

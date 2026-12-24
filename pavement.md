@@ -1,3 +1,7 @@
+![](./pavement.webp)
+
+---
+
 - pavement
   - 发音
     - 英 /'peɪvm(ə)nt/

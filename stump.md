@@ -1,3 +1,7 @@
+![](./stump.webp)
+
+---
+
 - stump
   - 发音
     - 英 /stʌmp/

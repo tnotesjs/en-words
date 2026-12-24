@@ -1,3 +1,7 @@
+![](./enclose.webp)
+
+---
+
 - enclose
   - 发音
     - 英 /ɪn'klouz/

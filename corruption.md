@@ -1,3 +1,7 @@
+![](./corruption.webp)
+
+---
+
 - corruption
   - 发音
     - 英 /kə'rʌpʃ(ə)n/

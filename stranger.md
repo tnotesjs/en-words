@@ -1,3 +1,7 @@
+![](./stranger.webp)
+
+---
+
 - stranger
   - 发音
     - 英 /'streɪn(d)ʒə/

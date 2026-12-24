@@ -1,9 +1,13 @@
+![](./nice.webp)
+
+---
+
 - nice
   - 发音
     - 英 /naɪs/
     - 美 /naɪs/
   - 词义
-    - adj. 友好的；亲切的
+    - adj. 好的；令人愉快的；友好的
       - pleasant, attractive, or enjoyable
   - 同根词
     - adv. nicely 漂亮地；恰好地；精细地

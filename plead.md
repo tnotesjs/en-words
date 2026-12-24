@@ -1,3 +1,7 @@
+![](./plead.webp)
+
+---
+
 - plead
   - 发音
     - 英 /pliːd/

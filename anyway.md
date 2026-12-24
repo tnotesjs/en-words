@@ -1,3 +1,7 @@
+![](./anyway.webp)
+
+---
+
 - anyway
   - 发音
     - 英 /'enɪweɪ/

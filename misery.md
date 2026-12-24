@@ -1,3 +1,7 @@
+![](./misery.webp)
+
+---
+
 - misery
   - 发音
     - 英 /'mɪz(ə)rɪ/

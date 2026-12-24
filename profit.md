@@ -1,3 +1,7 @@
+![](./profit.webp)
+
+---
+
 - profit
   - 发音
     - 英 /'prɒfɪt/

@@ -1,3 +1,7 @@
+![](./continental.webp)
+
+---
+
 - continental
   - 发音
     - 英 /kɒntɪ'nent(ə)l/

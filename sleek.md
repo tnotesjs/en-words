@@ -1,3 +1,7 @@
+![](./sleek.webp)
+
+---
+
 - sleek
   - 发音
     - 英 /sliːk/

@@ -1,3 +1,7 @@
+![](./economical.webp)
+
+---
+
 - economical
   - 发音
     - 英 /ˌiːkə'nɑːmɪkl/

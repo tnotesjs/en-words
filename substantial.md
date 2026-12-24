@@ -1,3 +1,7 @@
+![](./substantial.webp)
+
+---
+
 - substantial
   - 发音
     - 英 /sʌb'stænʃl/

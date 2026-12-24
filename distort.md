@@ -1,3 +1,7 @@
+![](./distort.webp)
+
+---
+
 - distort
   - 发音
     - 英 /dɪ'stɔːrt/

@@ -1,3 +1,7 @@
+![](./retaliation.webp)
+
+---
+
 - retaliation
   - 发音
     - 英 /rɪˌtæli'eɪʃn/

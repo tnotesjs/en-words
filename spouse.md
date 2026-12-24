@@ -1,3 +1,7 @@
+![](./spouse.webp)
+
+---
+
 - spouse
   - 发音
     - 英 /spaʊz; -s/

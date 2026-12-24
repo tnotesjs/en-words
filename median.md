@@ -1,3 +1,7 @@
+![](./median.webp)
+
+---
+
 - median
   - 发音
     - 英 /'miːdiən/
@@ -18,4 +22,6 @@
     - median age 中位数年龄；中值年龄
     - median value 中位數，中值
     - median eminence 正中隆起；中突
+  - 例句
+    - The median age is 35. 年龄中位数是35岁。
   - 补充

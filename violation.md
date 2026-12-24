@@ -1,3 +1,7 @@
+![](./violation.webp)
+
+---
+
 - violation
   - 发音
     - 英 /ˌvaiə'leiʃən/

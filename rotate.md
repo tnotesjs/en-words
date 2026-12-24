@@ -1,3 +1,7 @@
+![](./rotate.webp)
+
+---
+
 - rotate
   - 发音
     - 英 /'routeɪt/

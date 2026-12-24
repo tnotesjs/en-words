@@ -1,3 +1,7 @@
+![](./conspiracy.webp)
+
+---
+
 - conspiracy
   - 发音
     - 英 /kən'spɪrəsi/

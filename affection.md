@@ -1,3 +1,7 @@
+![](./affection.webp)
+
+---
+
 - affection
   - 发音
     - 英 /ə'fekʃn/

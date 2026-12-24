@@ -1,3 +1,7 @@
+![](./minus.webp)
+
+---
+
 - minus
   - 发音
     - 英 /'maɪnəs/

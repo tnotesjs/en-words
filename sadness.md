@@ -1,3 +1,7 @@
+![](./sadness.webp)
+
+---
+
 - sadness
   - 发音
     - 英 /'sædnəs/

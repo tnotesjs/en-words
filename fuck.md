@@ -1,0 +1,34 @@
+![](./fuck.webp)
+
+---
+
+- fuck
+  - 发音
+    - 英 /fʌk/
+    - 美 /fʌk/
+  - 词义
+    - v. 与……性交；破坏，搞糟；欺骗（粗俗用语）
+      - have sexual intercourse with
+    - n. 性交；（用于强调）丝毫，一点（the fuck）；讨厌的人（粗俗用语）
+      - slang for sexual intercourse
+    - int. 他妈的，该死（表示气愤、厌恶或惊奇的粗话）
+  - 同根词
+    - adj. fucking 该死的；用以加强语气（粗俗）
+    - adv. fucking 非常，极其（粗俗）
+    - v. fucking fuck 的现在分词
+  - 近义词
+    - v. 性交；搞糟
+      - screw
+    - int. 该死
+      - damn
+  - 短语
+    - fuck off 滚开；走开
+    - fuck up 搞砸；弄糟
+    - fuck all 什么也没有
+    - what the fuck 到底怎么回事
+  - 例句
+    - Fuck, I missed the train. 该死，我没赶上火车。
+    - What the fuck are you doing? 你到底在干什么？
+    - He told them to fuck off. 他叫他们滚开。
+  - 补充
+    - 粗俗禁忌语，正式场合应避免使用。

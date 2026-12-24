@@ -1,7 +1,11 @@
+![](./unwanted.webp)
+
+---
+
 - unwanted
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ʌnˈwɒntɪd/
+    - 美 /ʌnˈwɑːntɪd/
   - 词义
     - adj. 不必要的，多余的
       - not wanted or needed

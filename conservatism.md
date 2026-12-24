@@ -1,3 +1,7 @@
+![](./conservatism.webp)
+
+---
+
 - conservatism
   - 发音
     - 英 /kən'sɜːvə,tɪzəm/

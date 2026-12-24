@@ -1,3 +1,7 @@
+![](./somewhat.webp)
+
+---
+
 - somewhat
   - 发音
     - 英 /'sʌmwʌt/

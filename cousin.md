@@ -1,3 +1,7 @@
+![](./cousin.webp)
+
+---
+
 - cousin
   - 发音
     - 英 /'kʌz(ə)n/

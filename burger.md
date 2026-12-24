@@ -1,7 +1,11 @@
+![](./burger.webp)
+
+---
+
 - burger
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈbɜːɡə(r)/
+    - 美 /ˈbɜːrɡər/
   - 词义
     - n. (hamburger)汉堡包
       - a flat round piece of finely cut  beef  , which is cooked and eaten, or one of these served in a bread  bun

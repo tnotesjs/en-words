@@ -1,3 +1,7 @@
+![](./turtle.webp)
+
+---
+
 - turtle
   - 发音
     - 英 /'tɜːrtl/

@@ -1,3 +1,7 @@
+![](./offender.webp)
+
+---
+
 - offender
   - 发音
     - 英 /ə'fendə(r)/

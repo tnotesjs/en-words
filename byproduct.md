@@ -1,3 +1,7 @@
+![](./byproduct.webp)
+
+---
+
 - byproduct
   - 发音
     - 英 /'baɪ,prɒdʌkt/

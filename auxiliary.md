@@ -1,3 +1,7 @@
+![](./auxiliary.webp)
+
+---
+
 - auxiliary
   - 发音
     - 英 /ɔːg'zɪliəri/

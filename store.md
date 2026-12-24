@@ -1,8 +1,15 @@
+![](./store.webp)
+
+---
+
 - store
   - 发音
     - 英 /stɔː/
     - 美 /stɔr/
   - 词义
+    - n. 商店
+      - a place where goods are sold
+    - v. 储存
     - v. 存储；储藏
       - to put things away and keep them until you need them
   - 同根词

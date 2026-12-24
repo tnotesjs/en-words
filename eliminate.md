@@ -1,3 +1,7 @@
+![](./eliminate.webp)
+
+---
+
 - eliminate
   - 发音
     - 英 /ɪ'lɪmɪneɪt/

@@ -1,3 +1,7 @@
+![](./reportedly.webp)
+
+---
+
 - reportedly
   - 发音
     - 英 /rɪ'pɔːtɪdlɪ/

@@ -1,0 +1,48 @@
+![](./specialized.webp)
+
+---
+
+- specialized
+  - 发音
+    - 英 /ˈspeʃəlaɪzd/
+    - 美 /ˈspeʃəlaɪzd/
+  - 词义
+    - adj. 专业的，专门的
+      - developed or designed for a special activity or function
+    - v. 专门研究（或从事），专攻；专营；（生）使（器官）专化，使特化（specialize 的过去式和过去分词）
+  - 记忆
+    - special（专门的）+ ize（表示动词使）→ 使专门化，专门从事
+  - 同根词
+    - adj. specific 特殊的，特定的；明确的；详细的；[药] 具有特效的
+    - adj. special 特别的；专门的，专用的
+    - adj. specialist 专家的；专业的
+    - adj. specialty 特色的；专门的；独立的
+    - adj. specialised 专门的；特别的（等于specialized）
+    - adj. specialistic 专家的；专攻的；专门学科的
+    - adv. specially 特别地；专门地
+    - n. specific 特性；细节；特效药
+    - n. special 特使，特派人员；特刊；特色菜；专车；特价商品
+    - n. specialist 专家；专门医师
+    - n. specialty 专业，专长；特产；特性；招牌菜
+    - n. speciality 专业，专长；特性
+  - 近义词
+    - adj. 专业的；专门的
+      - professional
+      - technical
+      - expert
+    - v. 专攻（specialize的过去分词）；使…专门化；详细说明
+      - concentrated
+  - 短语
+    - specialized knowledge 专业知识；专门知识
+    - specialized company 专业公司
+    - specialized course 专业课；专门课程
+    - specialized training 特种培训，专门训练
+    - specialized field 专业领域
+    - specialized english 专业英语，专业外语
+    - specialized agency 专门机构
+    - secondary specialized school 中等专科学校
+  - 例句
+    - He specialized in criminal law. 他专攻刑法。
+    - Different countries specialized in different products. 不同的国家专门生产各不相同的产品。
+    - Some species of tuna have specialized grooves in their tongue. 有些品种的金枪鱼的舌头上有专门的凹槽。
+  - 补充

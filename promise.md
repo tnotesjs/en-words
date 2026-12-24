@@ -1,3 +1,7 @@
+![](./promise.webp)
+
+---
+
 - promise
   - 发音
     - 英 /'prɒmɪs/

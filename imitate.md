@@ -1,3 +1,7 @@
+![](./imitate.webp)
+
+---
+
 - imitate
   - 发音
     - 英 /'ɪmɪteɪt/

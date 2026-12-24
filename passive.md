@@ -1,3 +1,7 @@
+![](./passive.webp)
+
+---
+
 - passive
   - 发音
     - 英 /'pæsɪv/

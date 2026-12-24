@@ -1,3 +1,7 @@
+![](./internet.webp)
+
+---
+
 - Internet
   - 发音
     - 英 /'ɪntənet/

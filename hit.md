@@ -1,8 +1,14 @@
+![](./hit.webp)
+
+---
+
 - hit
   - 发音
     - 英 /hɪt/
     - 美 /hɪt/
   - 词义
+    - v. 打；击中
+      - to touch someone or something quickly and hard with your hand, a stick etc
     - v. (hit)（使）碰撞
       - to move into something or someone quickly and with force
   - 记忆

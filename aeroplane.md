@@ -1,3 +1,7 @@
+![](./aeroplane.webp)
+
+---
+
 - aeroplane
   - 发音
     - 英 /'eərəpleɪn/

@@ -1,3 +1,7 @@
+![](./farming.webp)
+
+---
+
 - farming
   - 发音
     - 英 /'fɑːmɪŋ/

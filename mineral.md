@@ -1,3 +1,7 @@
+![](./mineral.webp)
+
+---
+
 - mineral
   - 发音
     - 英 /'mɪn(ə)r(ə)l/

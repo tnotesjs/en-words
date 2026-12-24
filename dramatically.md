@@ -1,3 +1,7 @@
+![](./dramatically.webp)
+
+---
+
 - dramatically
   - 发音
     - 英 /drə'mætɪkəlɪ/
@@ -19,4 +23,6 @@
     - adv. 戏剧地；引人注目地
       - remarkably
       - markedly
+  - 例句
+    - She answered dramatically. 她戏剧地地回答。
   - 补充

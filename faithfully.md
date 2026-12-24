@@ -1,3 +1,7 @@
+![](./faithfully.webp)
+
+---
+
 - faithfully
   - 发音
     - 英 /'feɪθfʊlɪ; -f(ə)lɪ/

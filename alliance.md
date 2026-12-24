@@ -1,3 +1,7 @@
+![](./alliance.webp)
+
+---
+
 - alliance
   - 发音
     - 英 /ə'laiəns/

@@ -1,3 +1,7 @@
+![](./checkpoint.webp)
+
+---
+
 - checkpoint
   - 发音
     - 英 /'tʃekpɒɪnt/

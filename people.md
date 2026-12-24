@@ -1,3 +1,7 @@
+![](./people.webp)
+
+---
+
 - people
   - 发音
     - 英 /'piːp(ə)l/

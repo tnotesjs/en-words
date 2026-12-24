@@ -1,3 +1,7 @@
+![](./consortium.webp)
+
+---
+
 - consortium
   - 发音
     - 英 /kən'sɔːtɪəm/

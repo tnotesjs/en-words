@@ -1,8 +1,14 @@
+![](./chip.webp)
+
+---
+
 - chip
   - 发音
     - 英 /tʃɪp/
     - 美 /tʃɪp/
   - 词义
+    - n. 芯片；碎片
+      - a small piece of silicon used in computers, or a thin piece broken from something
     - n. 炸土豆条；炸薯条
       - a long thin piece of potato cooked in oil
   - 记忆

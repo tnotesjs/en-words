@@ -1,3 +1,7 @@
+![](./teen.webp)
+
+---
+
 - teen
   - 发音
     - 英 /tiːn/
@@ -17,4 +21,6 @@
       - sadness
       - youths
       - wrath
+  - 例句
+    - The magazine is popular with teens. 这本杂志很受青少年欢迎。
   - 补充

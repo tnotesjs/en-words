@@ -1,3 +1,7 @@
+![](./advocate.webp)
+
+---
+
 - advocate
   - 发音
     - 英 /'ædvəkeɪt；-ət/

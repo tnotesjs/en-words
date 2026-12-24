@@ -1,3 +1,7 @@
+![](./swear.webp)
+
+---
+
 - swear
   - 发音
     - 英 /swer/

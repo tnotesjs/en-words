@@ -1,10 +1,14 @@
+![](./bag.webp)
+
+---
+
 - bag
   - 发音
     - 英 /bæg/
     - 美 /bæɡ/
   - 词义
     - n. 包，书包
-      - a person or animal who is too thin
+      - a container made of paper, plastic, cloth etc, used for carrying things
   - 同根词
     - adj. baggy 袋状的，膨胀的；宽松而下垂的
     - n. bagger 装袋工；装袋机；垒打
@@ -37,4 +41,6 @@
     - laundry bag 洗衣袋
     - vacuum bag 真空袋；真空加压袋
     - ice bag 冰袋（用于身体消肿，镇痛）
+  - 例句
+    - She put the books in her bag. 她把书放进包里。
   - 补充

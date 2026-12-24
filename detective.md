@@ -1,3 +1,7 @@
+![](./detective.webp)
+
+---
+
 - detective
   - 发音
     - 英 /dɪ'tektɪv/

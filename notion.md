@@ -1,3 +1,7 @@
+![](./notion.webp)
+
+---
+
 - notion
   - 发音
     - 英 /'nouʃn/

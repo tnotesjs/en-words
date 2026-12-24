@@ -1,3 +1,7 @@
+![](./anthropology.webp)
+
+---
+
 - anthropology
   - 发音
     - 英 /ˌænθrə'pɑːlədʒi/

@@ -1,12 +1,17 @@
+![](./power.webp)
+
+---
+
 - power
   - 发音
     - 英 /'paʊə/
     - 美 /'paʊɚ/
   - 词义
+    - n. 权力；力量；电力
+      - the ability to control people or events
     - n. 电；电力
       - electricity that is used in houses, factories etc
   - 同根词
-    - undefined. powerlessly 麻痹地
     - adj. powerful 强大的；强有力的
     - adj. powered 有动力装置的；以…为动力的
     - adj. powerless 无力的；[劳经] 无能力的，无权的

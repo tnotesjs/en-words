@@ -1,3 +1,7 @@
+![](./squash.webp)
+
+---
+
 - squash
   - 发音
     - 英 /skwɑːʃ/

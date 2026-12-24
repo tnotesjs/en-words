@@ -1,3 +1,7 @@
+![](./correspondent.webp)
+
+---
+
 - correspondent
   - 发音
     - 英 /ˌkɔːrə'spɑːndənt/

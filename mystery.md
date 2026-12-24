@@ -1,3 +1,7 @@
+![](./mystery.webp)
+
+---
+
 - mystery
   - 发音
     - 英 /ˈmɪstri/

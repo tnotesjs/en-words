@@ -1,3 +1,7 @@
+![](./disintegration.webp)
+
+---
+
 - disintegration
   - 发音
     - 英 /dɪs,ɪntɪ'greɪʃ(ə)n/
@@ -13,4 +17,6 @@
       - analysis
       - decomposition
       - crash
+  - 例句
+    - The war led to the disintegration of the empire. 战争导致了帝国的瓦解。
   - 补充

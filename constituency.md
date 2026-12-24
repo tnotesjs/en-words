@@ -1,3 +1,7 @@
+![](./constituency.webp)
+
+---
+
 - constituency
   - 发音
     - 英 /kən'stɪtjʊənsɪ/

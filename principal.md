@@ -1,3 +1,7 @@
+![](./principal.webp)
+
+---
+
 - principal
   - 发音
     - 英 /'prɪnsəpl/

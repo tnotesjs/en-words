@@ -1,3 +1,7 @@
+![](./progress.webp)
+
+---
+
 - progress
   - 发音
     - 英 /'prəʊgres/

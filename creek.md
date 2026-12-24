@@ -1,3 +1,7 @@
+![](./creek.webp)
+
+---
+
 - creek
   - 发音
     - 英 /kriːk/

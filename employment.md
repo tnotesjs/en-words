@@ -1,8 +1,14 @@
+![](./employment.webp)
+
+---
+
 - employment
   - 发音
     - 英 /ɪm'plɒɪm(ə)nt; em-/
     - 美 /ɪm'plɔɪmənt/
   - 词义
+    - n. 就业；雇用
+      - work that you are paid to do
     - n. 雇用
       - the condition of having a paid job
   - 同根词

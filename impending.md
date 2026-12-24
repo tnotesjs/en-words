@@ -1,3 +1,7 @@
+![](./impending.webp)
+
+---
+
 - impending
   - 发音
     - 英 /ɪm'pendɪŋ/

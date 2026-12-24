@@ -1,9 +1,14 @@
+![](./boast.webp)
+
+---
+
 - boast
   - 发音
     - 英 /boust/
     - 美 /bost/
   - 词义
-    - v&n. 自我夸耀
+    - v. 自我夸耀
+    - n. 自我夸耀
       - to talk too proudly about your abilities, achievements, or possessions
   - 记忆
     - 面包师傅夸耀(boast)自己的面包烤(roast)得好

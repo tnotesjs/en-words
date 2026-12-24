@@ -1,3 +1,7 @@
+![](./chicken.webp)
+
+---
+
 - chicken
   - 发音
     - 英 /'tʃɪkɪn/

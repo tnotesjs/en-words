@@ -1,9 +1,14 @@
+![](./hike.webp)
+
+---
+
 - hike
   - 发音
     - 英 /haɪk/
     - 美 /haɪk/
   - 词义
-    - v&n. 徒步旅行，远足
+    - v. 徒步旅行
+    - n. 远足
       - a long walk in the mountains or countryside
   - 记忆
     - 穿着Nike鞋去远足(hike)

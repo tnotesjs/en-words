@@ -1,3 +1,7 @@
+![](./integrity.webp)
+
+---
+
 - integrity
   - 发音
     - 英 /ɪn'tegrəti/

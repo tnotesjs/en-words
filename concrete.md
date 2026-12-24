@@ -1,3 +1,7 @@
+![](./concrete.webp)
+
+---
+
 - concrete
   - 发音
     - 英 /'kɑːŋkriːt/

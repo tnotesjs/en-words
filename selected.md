@@ -1,0 +1,36 @@
+![](./selected.webp)
+
+---
+
+- selected
+  - 发音
+    - 英 /sɪˈlektɪd/
+    - 美 /səˈlektɪd; sɪˈlektɪd/
+  - 词义
+    - v. select 的过去式和过去分词：挑选，选择，选拔；（在计算机屏幕上）选定；（从菜单中）选择
+    - adj. 挑选出来的；精选的
+      - chosen in preference to another
+  - 同根词
+    - adj. select 精选的；挑选出来的；极好的
+    - adj. selective 选择性的
+    - adv. selectively 有选择地
+    - n. select 被挑选者；精萃
+    - n. selection 选择，挑选；选集；精选品
+    - n. selector 选择器；挑选者
+    - n. selectivity 选择性；分离性；选择度
+    - vi. select 挑选
+    - vt. select 挑选；选拔
+  - 近义词
+    - adj. 挑选出来的
+      - chosen
+  - 短语
+    - selected works 选集
+    - selected materials 选用材料；精选材料
+    - selected group 选择组，限制团体
+    - selected quality 上选品质；精选品
+    - selected course 选修课
+  - 例句
+    - She not only wrote the text but also selected the illustrations. 她不仅写了正文部分，而且还挑选了插图。
+    - Applicants are selected for jobs on the results of a competitive examination. 竞聘者按遴选考试结果择优录用。
+    - Six theatre companies have been selected to take part in this year's festival. 已选定六个剧团参加今年的戏剧节。
+  - 补充

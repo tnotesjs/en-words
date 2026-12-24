@@ -1,3 +1,7 @@
+![](./narrow.webp)
+
+---
+
 - narrow
   - 发音
     - 英 /'nærəʊ/

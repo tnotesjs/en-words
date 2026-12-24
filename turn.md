@@ -1,8 +1,14 @@
+![](./turn.webp)
+
+---
+
 - turn
   - 发音
     - 英 /tɜːn/
     - 美 /tɝn/
   - 词义
+    - v. 转动；转弯
+      - to move around a central point, or change direction
     - v. 换方向
       - to go in a new direction when you are walking, driving etc, or to make the vehicle you are using do this
   - 同根词

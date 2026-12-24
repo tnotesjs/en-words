@@ -1,3 +1,7 @@
+![](./crouch.webp)
+
+---
+
 - crouch
   - 发音
     - 英 /kraʊtʃ/

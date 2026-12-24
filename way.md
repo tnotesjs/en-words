@@ -1,8 +1,14 @@
+![](./way.webp)
+
+---
+
 - way
   - 发音
     - 英 /weɪ/
     - 美 /we/
   - 词义
+    - n. 路；方法
+      - a road, path, or method of doing something
     - n. 方面；态度
       - a method that you use to do or achieve something
   - 近义词

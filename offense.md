@@ -1,9 +1,13 @@
+![](./offense.webp)
+
+---
+
 - offense
   - 发音
     - 英 /ə'fens/
     - 美 /ə'fɛns/
   - 词义
-    - n. 进攻
+    - n. 进攻；冒犯；违法行为
   - 同根词
     - adj. offensive 攻击的；冒犯的；无礼的；讨厌的
     - adj. offending 不愉快的；厌恶的

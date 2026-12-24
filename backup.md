@@ -1,3 +1,7 @@
+![](./backup.webp)
+
+---
+
 - backup
   - 发音
     - 英 /'bækʌp/

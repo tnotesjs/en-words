@@ -1,3 +1,7 @@
+![](./steal.webp)
+
+---
+
 - steal
   - 发音
     - 英 /stiːl/

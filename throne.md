@@ -1,3 +1,7 @@
+![](./throne.webp)
+
+---
+
 - throne
   - 发音
     - 英 /θrəʊn/

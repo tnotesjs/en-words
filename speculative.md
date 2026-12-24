@@ -1,3 +1,7 @@
+![](./speculative.webp)
+
+---
+
 - speculative
   - 发音
     - 英 /'spekjʊlətɪv/

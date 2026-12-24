@@ -1,3 +1,7 @@
+![](./beforehand.webp)
+
+---
+
 - beforehand
   - 发音
     - 英 /bɪ'fɔːhænd/

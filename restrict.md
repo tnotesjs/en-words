@@ -1,3 +1,7 @@
+![](./restrict.webp)
+
+---
+
 - restrict
   - 发音
     - 英 /rɪ'strɪkt/

@@ -1,3 +1,7 @@
+![](./scenic.webp)
+
+---
+
 - scenic
   - 发音
     - 英 /'siːnɪk/

@@ -1,8 +1,14 @@
+![](./count.webp)
+
+---
+
 - count
   - 发音
     - 英 /kaʊnt/
     - 美 /kaʊnt/
   - 词义
+    - v. 数；算得上
+      - to say numbers in order, or to be important
     - v. 数；清点
       - to calculate the total number of things or people in a group
   - 同根词

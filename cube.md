@@ -1,3 +1,7 @@
+![](./cube.webp)
+
+---
+
 - cube
   - 发音
     - 英 /kjuːb/

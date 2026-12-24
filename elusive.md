@@ -1,3 +1,7 @@
+![](./elusive.webp)
+
+---
+
 - elusive
   - 发音
     - 英 /i'luːsɪv/

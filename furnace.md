@@ -1,3 +1,7 @@
+![](./furnace.webp)
+
+---
+
 - furnace
   - 发音
     - 英 /'fɜːrnɪs/

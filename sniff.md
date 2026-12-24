@@ -1,3 +1,7 @@
+![](./sniff.webp)
+
+---
+
 - sniff
   - 发音
     - 英 /snɪf/

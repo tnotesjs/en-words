@@ -1,3 +1,7 @@
+![](./monarch.webp)
+
+---
+
 - monarch
   - 发音
     - 英 /'mɑːnərk/

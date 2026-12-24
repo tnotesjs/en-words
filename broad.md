@@ -1,9 +1,13 @@
+![](./broad.webp)
+
+---
+
 - broad
   - 发音
     - 英 /brɔːd/
     - 美 /brɔd/
   - 词义
-    - adv. 在国外；到国外
+    - adj. 宽的，宽阔的；广泛的
   - 记忆
     - b + road(公路) → 公路都很宽→宽广的
   - 同根词
@@ -33,4 +37,6 @@
     - broad jump 跳远
     - broad bean paste 豆瓣酱
     - broad spectrum antibiotic 广谱抗菌素
+  - 例句
+    - The river is very broad here. 这条河在这里很宽。
   - 补充

@@ -1,3 +1,7 @@
+![](./cancer.webp)
+
+---
+
 - cancer
   - 发音
     - 英 /'kænsə/

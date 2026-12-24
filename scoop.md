@@ -1,3 +1,7 @@
+![](./scoop.webp)
+
+---
+
 - scoop
   - 发音
     - 英 /skuːp/

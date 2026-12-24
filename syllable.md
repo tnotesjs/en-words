@@ -1,3 +1,7 @@
+![](./syllable.webp)
+
+---
+
 - syllable
   - 发音
     - 英 /'sɪləbl/

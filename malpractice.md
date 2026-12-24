@@ -1,3 +1,7 @@
+![](./malpractice.webp)
+
+---
+
 - malpractice
   - 发音
     - 英 /mæl'præktɪs/

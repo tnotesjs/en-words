@@ -1,3 +1,7 @@
+![](./morning.webp)
+
+---
+
 - morning
   - 发音
     - 英 /'mɔːnɪŋ/

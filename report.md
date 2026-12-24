@@ -1,8 +1,14 @@
+![](./report.webp)
+
+---
+
 - report
   - 发音
     - 英 /rɪ'pɔːt/
     - 美 /rɪ'pɔrt/
   - 词义
+    - v. 报告；报道
+      - to give people information about something that happened
     - n. 报告；汇报
       - a written or spoken description of a situation or event, giving people the information they need
   - 同根词

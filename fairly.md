@@ -1,3 +1,7 @@
+![](./fairly.webp)
+
+---
+
 - fairly
   - 发音
     - 英 /'feəlɪ/

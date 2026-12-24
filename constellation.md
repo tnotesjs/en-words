@@ -1,3 +1,7 @@
+![](./constellation.webp)
+
+---
+
 - constellation
   - 发音
     - 英 /,kɒnstə'leɪʃ(ə)n/

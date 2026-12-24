@@ -1,3 +1,7 @@
+![](./retire.webp)
+
+---
+
 - retire
   - 发音
     - 英 /rɪ'taɪər/

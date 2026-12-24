@@ -1,3 +1,7 @@
+![](./affair.webp)
+
+---
+
 - affair
   - 发音
     - 英 /ə'feə/

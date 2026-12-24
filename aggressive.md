@@ -1,3 +1,7 @@
+![](./aggressive.webp)
+
+---
+
 - aggressive
   - 发音
     - 英 /ə'gresɪv/

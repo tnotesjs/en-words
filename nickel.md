@@ -1,3 +1,7 @@
+![](./nickel.webp)
+
+---
+
 - nickel
   - 发音
     - 英 /'nɪkl/

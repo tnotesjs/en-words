@@ -1,3 +1,7 @@
+![](./census.webp)
+
+---
+
 - census
   - 发音
     - 英 /'sensəs/

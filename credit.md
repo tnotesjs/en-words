@@ -1,3 +1,7 @@
+![](./credit.webp)
+
+---
+
 - credit
   - 发音
     - 英 /'kredɪt/

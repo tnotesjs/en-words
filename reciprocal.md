@@ -1,3 +1,7 @@
+![](./reciprocal.webp)
+
+---
+
 - reciprocal
   - 发音
     - 英 /rɪ'sɪprəkl/

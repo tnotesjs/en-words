@@ -1,3 +1,7 @@
+![](./float.webp)
+
+---
+
 - float
   - 发音
     - 英 /flout/

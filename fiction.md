@@ -1,3 +1,7 @@
+![](./fiction.webp)
+
+---
+
 - fiction
   - 发音
     - 英 /'fɪkʃn/

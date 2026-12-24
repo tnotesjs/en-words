@@ -1,3 +1,7 @@
+![](./accuse.webp)
+
+---
+
 - accuse
   - 发音
     - 英 /ə'kjuːz/

@@ -1,3 +1,7 @@
+![](./predictable.webp)
+
+---
+
 - predictable
   - 发音
     - 英 /prɪ'dɪktəbl/

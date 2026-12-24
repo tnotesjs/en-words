@@ -1,3 +1,7 @@
+![](./super.webp)
+
+---
+
 - super
   - 发音
     - 英 /'suːpə; 'sjuː-/

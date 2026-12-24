@@ -1,3 +1,7 @@
+![](./common.webp)
+
+---
+
 - common
   - 发音
     - 英 /'kɒmən/

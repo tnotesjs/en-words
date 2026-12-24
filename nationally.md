@@ -1,7 +1,11 @@
+![](./nationally.webp)
+
+---
+
 - nationally
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈnæʃnəli/
+    - 美 /ˈnæʃnəli/
   - 词义
     - adv. 全国性地,在全国范围内
       - by or to everyone in the nation

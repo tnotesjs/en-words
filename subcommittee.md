@@ -1,3 +1,7 @@
+![](./subcommittee.webp)
+
+---
+
 - subcommittee
   - 发音
     - 英 /'sʌbkəˌmiti/

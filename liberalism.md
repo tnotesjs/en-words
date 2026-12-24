@@ -1,3 +1,7 @@
+![](./liberalism.webp)
+
+---
+
 - liberalism
   - 发音
     - 英 /'lɪbərəlɪzəm/

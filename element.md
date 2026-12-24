@@ -1,3 +1,7 @@
+![](./element.webp)
+
+---
+
 - element
   - 发音
     - 英 /'elɪmənt/

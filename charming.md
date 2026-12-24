@@ -1,3 +1,7 @@
+![](./charming.webp)
+
+---
+
 - charming
   - 发音
     - 英 /'tʃɑːmiŋ/

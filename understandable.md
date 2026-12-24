@@ -1,3 +1,7 @@
+![](./understandable.webp)
+
+---
+
 - understandable
   - 发音
     - 英 /ʌndə'stændəbl/

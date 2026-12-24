@@ -1,3 +1,7 @@
+![](./strip.webp)
+
+---
+
 - strip
   - 发音
     - 英 /strɪp/

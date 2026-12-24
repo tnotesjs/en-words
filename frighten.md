@@ -1,3 +1,7 @@
+![](./frighten.webp)
+
+---
+
 - frighten
   - 发音
     - 英 /'fraɪt(ə)n/

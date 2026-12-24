@@ -1,3 +1,7 @@
+![](./prefer.webp)
+
+---
+
 - prefer
   - 发音
     - 英 /prɪ'fɜː/

@@ -1,8 +1,13 @@
+![](./elder.webp)
+
+---
+
 - elder
   - 发音
     - 英 /'eldə/
     - 美 /'ɛldɚ/
   - 词义
+    - n. 长者
     - adj. 年长的
       - the elder of two people, especially brothers and sisters, is the one who was born first
   - 同根词

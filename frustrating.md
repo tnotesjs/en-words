@@ -1,3 +1,7 @@
+![](./frustrating.webp)
+
+---
+
 - frustrating
   - 发音
     - 英 /frʌˈstreɪtɪŋ/

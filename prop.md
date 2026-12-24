@@ -1,7 +1,11 @@
+![](./prop.webp)
+
+---
+
 - prop
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /prɒp/
+    - 美 /prɑːp/
   - 词义
     - n. （小）道具
       - a small object such as a book, weapon etc, used by actors in a play or film

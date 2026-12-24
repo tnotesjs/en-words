@@ -1,3 +1,7 @@
+![](./measurement.webp)
+
+---
+
 - measurement
   - 发音
     - 英 /'meʒəm(ə)nt/

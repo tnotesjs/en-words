@@ -1,3 +1,7 @@
+![](./nutrition.webp)
+
+---
+
 - nutrition
   - 发音
     - 英 /nu'trɪʃn/

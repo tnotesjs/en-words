@@ -1,8 +1,15 @@
+![](./work.webp)
+
+---
+
 - work
   - 发音
     - 英 /wɜːk/
     - 美 /wɝk/
   - 词义
+    - n. 工作
+      - a job or activity that you do regularly to earn money
+    - v. 工作；运转
     - n. 作品；著作
       - something that you produce as a result of doing your job or doing an activity
   - 记忆

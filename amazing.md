@@ -1,3 +1,7 @@
+![](./amazing.webp)
+
+---
+
 - amazing
   - 发音
     - 英 /ə'meɪzɪŋ/

@@ -1,3 +1,7 @@
+![](./probe.webp)
+
+---
+
 - probe
   - 发音
     - 英 /proub/

@@ -1,9 +1,13 @@
+![](./drawer.webp)
+
+---
+
 - drawer
   - 发音
     - 英 /drɔ:(r)/
     - 美 /drɔr/
   - 词义
-    - n. 抽屉；开票人；出票人；起草者；酒馆侍
+    - n. 抽屉；开票人；出票人；起草者
       - part of a piece of furniture, such as a desk, that you pull out and push in and use to keep things in
   - 同根词
     - n. draw 平局；抽签

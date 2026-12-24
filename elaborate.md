@@ -1,3 +1,7 @@
+![](./elaborate.webp)
+
+---
+
 - elaborate
   - 发音
     - 英 /ɪ'læb(ə)rət/

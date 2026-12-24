@@ -1,3 +1,7 @@
+![](./semiconductor.webp)
+
+---
+
 - semiconductor
   - 发音
     - 英 /ˌsemikən'dʌktə/

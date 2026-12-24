@@ -1,3 +1,7 @@
+![](./invade.webp)
+
+---
+
 - invade
   - 发音
     - 英 /ɪn'veɪd/

@@ -1,3 +1,7 @@
+![](./noodle.webp)
+
+---
+
 - noodle
   - 发音
     - 英 /'nuːd(ə)l/

@@ -1,3 +1,7 @@
+![](./spontaneous.webp)
+
+---
+
 - spontaneous
   - 发音
     - 英 /spɑːn'teɪniəs/

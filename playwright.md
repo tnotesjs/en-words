@@ -1,3 +1,7 @@
+![](./playwright.webp)
+
+---
+
 - playwright
   - 发音
     - 英 /'pleɪraɪt/

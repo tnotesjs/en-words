@@ -1,3 +1,7 @@
+![](./winter.webp)
+
+---
+
 - winter
   - 发音
     - 英 /'wɪntə/

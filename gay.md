@@ -1,8 +1,15 @@
+![](./gay.webp)
+
+---
+
 - gay
   - 发音
     - 英 /geɪ/
     - 美 /ɡe/
   - 词义
+    - adj. 同性恋的
+      - sexually attracted to people of the same sex
+    - n. 同性恋者
     - adj. 快乐的；欢快的
       - cheerful and excited
   - 同根词

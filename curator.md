@@ -1,3 +1,7 @@
+![](./curator.webp)
+
+---
+
 - curator
   - 发音
     - 英 /kjʊ(ə)'reɪtə/

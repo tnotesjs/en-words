@@ -1,3 +1,7 @@
+![](./variety.webp)
+
+---
+
 - variety
   - 发音
     - 英 /və'raɪətɪ/

@@ -1,3 +1,7 @@
+![](./oneself.webp)
+
+---
+
 - oneself
   - 发音
     - 英 /wʌn'self/

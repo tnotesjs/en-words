@@ -1,7 +1,11 @@
+![](./racially.webp)
+
+---
+
 - racially
   - 发音
     - 英 /'reʃəli/
-    - 美 /undefined/
+    - 美 /'reʃəli/
   - 词义
     - adv. 种族上地
   - 同根词

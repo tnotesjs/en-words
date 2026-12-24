@@ -1,8 +1,13 @@
+![](./class.webp)
+
+---
+
 - class
   - 发音
     - 英 /klɑːs/
     - 美 /klæs/
   - 词义
+    - n. 课；班级；种类
     - n. 同学；班级
       - a group into which people or things are divided according to their quality or abilities
   - 同根词

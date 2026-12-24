@@ -1,3 +1,7 @@
+![](./qualification.webp)
+
+---
+
 - qualification
   - 发音
     - 英 /,kwɒlɪfɪ'keɪʃ(ə)n/

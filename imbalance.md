@@ -1,3 +1,7 @@
+![](./imbalance.webp)
+
+---
+
 - imbalance
   - 发音
     - 英 /ɪm'bæl(ə)ns/

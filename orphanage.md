@@ -1,3 +1,7 @@
+![](./orphanage.webp)
+
+---
+
 - orphanage
   - 发音
     - 英 /'ɔːf(ə)nɪdʒ/

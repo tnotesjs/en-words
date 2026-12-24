@@ -1,3 +1,7 @@
+![](./empower.webp)
+
+---
+
 - empower
   - 发音
     - 英 /ɪm'pauər/

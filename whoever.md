@@ -1,3 +1,7 @@
+![](./whoever.webp)
+
+---
+
 - whoever
   - 发音
     - 英 /huːˈɛvə/

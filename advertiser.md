@@ -1,3 +1,7 @@
+![](./advertiser.webp)
+
+---
+
 - advertiser
   - 发音
     - 英 /'ædvə,taizə/

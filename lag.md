@@ -1,9 +1,14 @@
+![](./lag.webp)
+
+---
+
 - lag
   - 发音
     - 英 /læg/
     - 美 /læɡ/
   - 词义
-    - v. 落后n滞后
+    - v. 落后
+    - n. 滞后
       - to move or develop more slowly than others
   - 同根词
     - adj. lagging 落后的

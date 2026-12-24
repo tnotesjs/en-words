@@ -1,3 +1,7 @@
+![](./wilderness.webp)
+
+---
+
 - wilderness
   - 发音
     - 英 /'wɪldənɪs/

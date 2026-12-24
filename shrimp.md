@@ -1,3 +1,7 @@
+![](./shrimp.webp)
+
+---
+
 - shrimp
   - 发音
     - 英 /ʃrɪmp/

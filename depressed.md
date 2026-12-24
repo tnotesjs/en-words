@@ -1,3 +1,7 @@
+![](./depressed.webp)
+
+---
+
 - depressed
   - 发音
     - 英 /dɪ'prest/

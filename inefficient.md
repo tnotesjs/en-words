@@ -1,3 +1,7 @@
+![](./inefficient.webp)
+
+---
+
 - inefficient
   - 发音
     - 英 /ɪnɪ'fɪʃ(ə)nt/

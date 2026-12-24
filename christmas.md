@@ -1,7 +1,11 @@
+![](./christmas.webp)
+
+---
+
 - Christmas
   - 发音
     - 英 /ˈkrɪsməs/
-    - 美 /undefined/
+    - 美 /ˈkrɪsməs/
   - 词义
     - n. 圣诞节
       - the period of time around December 25th, the day when Christians celebrate the birth of Christ

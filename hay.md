@@ -1,7 +1,11 @@
+![](./hay.webp)
+
+---
+
 - hay
   - 发音
     - 英 /heɪ/
-    - 美 /undefined/
+    - 美 /heɪ/
   - 词义
     - n. 干草
       - long grass that has been cut and dried, used as food for cattle

@@ -1,3 +1,7 @@
+![](./squat.webp)
+
+---
+
 - squat
   - 发音
     - 英 /skwɒt/

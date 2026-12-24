@@ -1,3 +1,7 @@
+![](./fairness.webp)
+
+---
+
 - fairness
   - 发音
     - 英 /'feənɪs/

@@ -1,8 +1,14 @@
+![](./chemical.webp)
+
+---
+
 - chemical
   - 发音
     - 英 /'kemɪk(ə)l/
     - 美 /'kɛmɪkl/
   - 词义
+    - n. 化学品
+      - a substance used in or produced by chemistry
     - adj. 化学的；关于化学的
       - relating to substances, the study of substances, or processes involving changes in substances
   - 同根词

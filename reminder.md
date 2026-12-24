@@ -1,3 +1,7 @@
+![](./reminder.webp)
+
+---
+
 - reminder
   - 发音
     - 英 /rɪ'maɪndə/

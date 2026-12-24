@@ -1,3 +1,7 @@
+![](./hospitality.webp)
+
+---
+
 - hospitality
   - 发音
     - 英 /hɒspɪ'tælɪtɪ/

@@ -1,9 +1,15 @@
+![](./ferry.webp)
+
+---
+
 - ferry
   - 发音
     - 英 /'ferɪ/
     - 美 /'fɛri/
   - 词义
+    - n. 渡船，轮渡
       - a boat that carries people or goods across a river or a narrow area of water
+    - v. 渡运，运送
   - 记忆
     - fer(带来， 拿来) ＋ ry → 渡运
   - 同根词

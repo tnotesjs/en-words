@@ -1,3 +1,7 @@
+![](./pathogen.webp)
+
+---
+
 - pathogen
   - 发音
     - 英 /'pæθədʒ(ə)n/

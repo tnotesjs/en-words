@@ -1,3 +1,7 @@
+![](./negotiate.webp)
+
+---
+
 - negotiate
   - 发音
     - 英 /nɪ'gouʃieɪt/

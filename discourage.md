@@ -1,3 +1,7 @@
+![](./discourage.webp)
+
+---
+
 - discourage
   - 发音
     - 英 /dɪs'kɜːrɪdʒ/

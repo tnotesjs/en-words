@@ -1,8 +1,14 @@
+![](./influence.webp)
+
+---
+
 - influence
   - 发音
     - 英 /'ɪnflʊəns/
     - 美 /'ɪnfluəns/
   - 词义
+    - n. 影响
+      - the power to affect the way someone or something develops, behaves, or thinks
     - v. 影响；作用于
       - to affect the way someone or something develops, behaves, thinks etc without directly forcing or ordering them
   - 记忆

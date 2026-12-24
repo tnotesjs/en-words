@@ -1,3 +1,7 @@
+![](./legislation.webp)
+
+---
+
 - legislation
   - 发音
     - 英 /ledʒɪs'leɪʃ(ə)n/

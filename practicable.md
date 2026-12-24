@@ -1,3 +1,7 @@
+![](./practicable.webp)
+
+---
+
 - practicable
   - 发音
     - 英 /'præktɪkəbl/

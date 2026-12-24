@@ -1,3 +1,7 @@
+![](./battalion.webp)
+
+---
+
 - battalion
   - 发音
     - 英 /bə'tæljən/

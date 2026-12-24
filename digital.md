@@ -1,3 +1,7 @@
+![](./digital.webp)
+
+---
+
 - digital
   - 发音
     - 英 /'dɪdʒɪt(ə)l/

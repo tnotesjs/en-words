@@ -1,3 +1,7 @@
+![](./mural.webp)
+
+---
+
 - mural
   - 发音
     - 英 /'mjurəl/

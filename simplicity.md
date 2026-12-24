@@ -1,3 +1,7 @@
+![](./simplicity.webp)
+
+---
+
 - simplicity
   - 发音
     - 英 /sɪm'plɪsəti/

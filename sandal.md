@@ -1,3 +1,7 @@
+![](./sandal.webp)
+
+---
+
 - sandal
   - 发音
     - 英 /'sænd(ə)l/

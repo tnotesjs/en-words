@@ -1,3 +1,7 @@
+![](./modern.webp)
+
+---
+
 - modern
   - 发音
     - 英 /'mɒd(ə)n/

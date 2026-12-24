@@ -1,3 +1,7 @@
+![](./surpass.webp)
+
+---
+
 - surpass
   - 发音
     - 英 /sər'pæs/

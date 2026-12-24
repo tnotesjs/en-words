@@ -1,3 +1,7 @@
+![](./glamour.webp)
+
+---
+
 - glamour
   - 发音
     - 英 /'ɡlæmə/

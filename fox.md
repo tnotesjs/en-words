@@ -1,9 +1,14 @@
+![](./fox.webp)
+
+---
+
 - fox
   - 发音
     - 英 /fɒks/
     - 美 /fɑks/
   - 词义
-    - n. 狐狸v奸狡地行动
+    - n. 狐狸
+    - v. 奸狡地行动
       - a wild animal like a dog with reddish-brown fur, a pointed face, and a thick tail
   - 同根词
     - adj. foxy 狡猾的；赤褐色的；如狐的

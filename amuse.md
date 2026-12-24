@@ -1,3 +1,7 @@
+![](./amuse.webp)
+
+---
+
 - amuse
   - 发音
     - 英 /ə'mjuːz/

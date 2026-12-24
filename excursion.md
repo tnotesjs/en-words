@@ -1,3 +1,7 @@
+![](./excursion.webp)
+
+---
+
 - excursion
   - 发音
     - 英 /ɪk'skɜːrʒn/

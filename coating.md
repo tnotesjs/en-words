@@ -1,9 +1,13 @@
+![](./coating.webp)
+
+---
+
 - coating
   - 发音
     - 英 /'kəʊtɪŋ/
     - 美 /'kotɪŋ/
   - 词义
-    - n. 被覆,衣料
+    - n. 涂层；覆盖层
   - 同根词
     - adj. coated 上涂料的，上胶的；穿外套的，覆盖着的
     - n. coat 外套
@@ -34,4 +38,6 @@
     - metal coating 金属镀层法；金属镀层；包镀金属；金属敷层
     - plastic coating 塑料涂层；塑料涂膜
     - electrophoretic coating 电镀；电泳涂敷；电泳喷涂
+  - 例句
+    - The pan has a non-stick coating. 这口锅有一层不粘涂层。
   - 补充

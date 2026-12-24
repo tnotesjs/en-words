@@ -1,3 +1,7 @@
+![](./illustrate.webp)
+
+---
+
 - illustrate
   - 发音
     - 英 /'ɪləstreɪt/

@@ -1,3 +1,7 @@
+![](./loyalty.webp)
+
+---
+
 - loyalty
   - 发音
     - 英 /'lɒɪəltɪ/

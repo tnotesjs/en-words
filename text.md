@@ -1,3 +1,7 @@
+![](./text.webp)
+
+---
+
 - text
   - 发音
     - 英 /tekst/

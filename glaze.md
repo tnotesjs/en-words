@@ -1,3 +1,7 @@
+![](./glaze.webp)
+
+---
+
 - glaze
   - 发音
     - 英 /gleɪz/

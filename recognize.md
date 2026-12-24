@@ -1,3 +1,7 @@
+![](./recognize.webp)
+
+---
+
 - recognize
   - 发音
     - 英 /'rekəgnaɪz/

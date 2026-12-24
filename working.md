@@ -1,3 +1,7 @@
+![](./working.webp)
+
+---
+
 - working
   - 发音
     - 英 /'wɜːkɪŋ/

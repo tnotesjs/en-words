@@ -1,3 +1,7 @@
+![](./disadvantaged.webp)
+
+---
+
 - disadvantaged
   - 发音
     - 英 /dɪsəd'vɑːntɪdʒd/

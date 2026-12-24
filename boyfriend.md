@@ -1,3 +1,7 @@
+![](./boyfriend.webp)
+
+---
+
 - boyfriend
   - 发音
     - 英 /'bɒɪfrend/

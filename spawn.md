@@ -1,3 +1,7 @@
+![](./spawn.webp)
+
+---
+
 - spawn
   - 发音
     - 英 /spɔːn/

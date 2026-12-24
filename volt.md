@@ -1,3 +1,7 @@
+![](./volt.webp)
+
+---
+
 - volt
   - 发音
     - 英 /vəʊlt; vɒlt/

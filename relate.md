@@ -1,3 +1,7 @@
+![](./relate.webp)
+
+---
+
 - relate
   - 发音
     - 英 /rɪ'leɪt/

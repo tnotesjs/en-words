@@ -1,3 +1,7 @@
+![](./cordial.webp)
+
+---
+
 - cordial
   - 发音
     - 英 /'kɔːrdʒəl/

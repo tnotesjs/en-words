@@ -1,3 +1,7 @@
+![](./rejoice.webp)
+
+---
+
 - rejoice
   - 发音
     - 英 /rɪ'dʒɒɪs/

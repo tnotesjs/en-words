@@ -1,3 +1,7 @@
+![](./cardinal.webp)
+
+---
+
 - cardinal
   - 发音
     - 英 /'kɑːrdɪnl/

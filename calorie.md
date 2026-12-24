@@ -1,3 +1,7 @@
+![](./calorie.webp)
+
+---
+
 - calorie
   - 发音
     - 英 /'kælərɪ/

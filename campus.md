@@ -1,3 +1,7 @@
+![](./campus.webp)
+
+---
+
 - campus
   - 发音
     - 英 /'kæmpəs/

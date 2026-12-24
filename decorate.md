@@ -1,3 +1,7 @@
+![](./decorate.webp)
+
+---
+
 - decorate
   - 发音
     - 英 /'dekəreɪt/

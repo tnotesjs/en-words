@@ -1,3 +1,7 @@
+![](./moving.webp)
+
+---
+
 - moving
   - 发音
     - 英 /'muːvɪŋ/

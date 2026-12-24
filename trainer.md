@@ -1,3 +1,7 @@
+![](./trainer.webp)
+
+---
+
 - trainer
   - 发音
     - 英 /'treɪnə/

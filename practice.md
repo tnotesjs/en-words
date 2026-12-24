@@ -1,8 +1,14 @@
+![](./practice.webp)
+
+---
+
 - practice
   - 发音
     - 英 /'præktɪs/
     - 美 /'præktɪs/
   - 词义
+    - v. 练习；实践
+      - to do an activity regularly in order to improve your skill
     - n. 练习
       - when you do a particular thing, often regularly, in order to improve your skill at it
   - 同根词

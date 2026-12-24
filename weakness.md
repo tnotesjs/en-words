@@ -1,3 +1,7 @@
+![](./weakness.webp)
+
+---
+
 - weakness
   - 发音
     - 英 /ˈwiːknəs/

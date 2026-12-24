@@ -1,3 +1,7 @@
+![](./farmer.webp)
+
+---
+
 - farmer
   - 发音
     - 英 /'fɑːmə/

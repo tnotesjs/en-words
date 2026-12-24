@@ -1,3 +1,7 @@
+![](./pattern.webp)
+
+---
+
 - pattern
   - 发音
     - 英 /'pætərn/

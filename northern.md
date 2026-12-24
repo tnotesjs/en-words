@@ -1,3 +1,7 @@
+![](./northern.webp)
+
+---
+
 - northern
   - 发音
     - 英 /'nɔːð(ə)n/

@@ -1,3 +1,7 @@
+![](./especially.webp)
+
+---
+
 - especially
   - 发音
     - 英 /ɪˈspeʃəlɪ/

@@ -1,3 +1,7 @@
+![](./blossom.webp)
+
+---
+
 - blossom
   - 发音
     - 英 /'blɑːsəm/

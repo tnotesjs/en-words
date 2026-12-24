@@ -1,3 +1,7 @@
+![](./detection.webp)
+
+---
+
 - detection
   - 发音
     - 英 /dɪ'tekʃ(ə)n/

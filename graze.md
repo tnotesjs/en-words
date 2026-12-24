@@ -1,3 +1,7 @@
+![](./graze.webp)
+
+---
+
 - graze
   - 发音
     - 英 /greɪz/

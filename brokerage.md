@@ -1,3 +1,7 @@
+![](./brokerage.webp)
+
+---
+
 - brokerage
   - 发音
     - 英 /'brəukəridʒ/

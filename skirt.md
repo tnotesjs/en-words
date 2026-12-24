@@ -1,3 +1,7 @@
+![](./skirt.webp)
+
+---
+
 - skirt
   - 发音
     - 英 /skɜːt/

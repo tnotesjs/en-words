@@ -1,3 +1,7 @@
+![](./deceased.webp)
+
+---
+
 - deceased
   - 发音
     - 英 /dɪ'siːst/

@@ -1,9 +1,13 @@
+![](./reduction.webp)
+
+---
+
 - reduction
   - 发音
     - 英 /rɪ'dʌkʃ(ə)n/
     - 美 /rɪ'dʌkʃən/
   - 词义
-    - n. 减少,缩影
+    - n. 减少；降低
       - a decrease in the size, price, or amount of something, or the act of decreasing something
   - 同根词
     - adj. reduced 减少的；[数] 简化的；缩减的

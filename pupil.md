@@ -1,3 +1,7 @@
+![](./pupil.webp)
+
+---
+
 - pupil
   - 发音
     - 英 /'pjuːpɪl; -p(ə)l/

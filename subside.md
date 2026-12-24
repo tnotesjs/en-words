@@ -1,3 +1,7 @@
+![](./subside.webp)
+
+---
+
 - subside
   - 发音
     - 英 /səb'saɪd/

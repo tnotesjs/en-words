@@ -1,3 +1,7 @@
+![](./cereal.webp)
+
+---
+
 - cereal
   - 发音
     - 英 /'sɪriəl/

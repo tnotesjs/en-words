@@ -1,3 +1,7 @@
+![](./diagnostic.webp)
+
+---
+
 - diagnostic
   - 发音
     - 英 /ˌdaiəg'nɔstik/

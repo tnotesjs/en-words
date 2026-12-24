@@ -1,9 +1,13 @@
+![](./provided.webp)
+
+---
+
 - provided
   - 发音
     - 英 /prə'vaɪdɪd/
     - 美 /prə'vaɪdɪd/
   - 词义
-    - conj. 倘若，只要，假如<
+    - conj. 倘若；只要；假如
   - 近义词
     - conj. 假如；倘若
       - if

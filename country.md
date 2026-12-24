@@ -1,10 +1,15 @@
+![](./country.webp)
+
+---
+
 - country
   - 发音
     - 英 /'kʌntrɪ/
     - 美 /'kʌntri/
   - 词义
+    - n. 国家
     - n. 乡下；乡村
-      - country and western music
+      - land that is outside towns and cities
   - 记忆
     - 和county(n. 县)一起记
   - 同根词

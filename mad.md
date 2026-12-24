@@ -1,10 +1,14 @@
+![](./mad.webp)
+
+---
+
 - mad
   - 发音
     - 英 /mæd/
     - 美 /mæd/
   - 词义
-    - adj. 生气的；恼火的
-      - angry
+    - adj. 发疯的；生气的
+      - mentally ill, or very angry
   - 记忆
     - 坏(bad)人装疯(mad)卖傻
   - 同根词

@@ -1,9 +1,13 @@
+![](./surge.webp)
+
+---
+
 - surge
   - 发音
     - 英 /sɜːrdʒ/
     - 美 /sɝdʒ/
   - 词义
-    - v. 涌动；蜂拥而出；飞涨，
+    - v. 涌动；蜂拥而出；飞涨
       - to suddenly move very quickly in a particular direction
   - 记忆
     - surg(升起) + e → 涌动

@@ -1,3 +1,7 @@
+![](./guarantee.webp)
+
+---
+
 - guarantee
   - 发音
     - 英 /ˌgærən'tiː/

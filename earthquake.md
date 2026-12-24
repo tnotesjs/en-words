@@ -1,3 +1,7 @@
+![](./earthquake.webp)
+
+---
+
 - earthquake
   - 发音
     - 英 /'ɜːθkweɪk/

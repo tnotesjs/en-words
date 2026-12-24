@@ -1,3 +1,7 @@
+![](./covert.webp)
+
+---
+
 - covert
   - 发音
     - 英 /'kʌvət/

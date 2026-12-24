@@ -1,3 +1,7 @@
+![](./hesitant.webp)
+
+---
+
 - hesitant
   - 发音
     - 英 /'hezɪtənt/

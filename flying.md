@@ -1,0 +1,41 @@
+![](./flying.webp)
+
+---
+
+- flying
+  - 发音
+    - 英 /ˈflaɪɪŋ/
+    - 美 /ˈflaɪɪŋ/
+  - 词义
+    - adj. 能飞的，会飞的；飞身做出的，腾空做出的；飞速的，快速运动的；短暂的，匆忙的
+      - capable of or engaged in flight
+    - n. 飞行，航空
+      - an instance of traveling by air
+    - v. 飞；飞行，航行；驾驶（飞行器）；快速移动；（时间）飞逝（fly 的现在分词）
+  - 同根词
+    - adj. fly 敏捷的
+    - n. fly 飞行；苍蝇；两翼昆虫
+    - n. flyer 传单；飞鸟；飞行物；飞跳；孤注一掷
+    - vi. fly 飞；驾驶飞机；飘扬
+    - vt. fly 飞行；飞越；使飘扬
+  - 近义词
+    - adj. 飞行的
+      - winged
+      - aero
+    - n. 飞行
+      - flight
+      - aviation
+  - 短语
+    - flying visit 短暂访问
+    - flying shear 飞剪；飞剪机；随动剪机
+    - flying high 高飞；翱翔
+    - flying saucer 飞碟
+    - flying fish n. [动]飞鱼；科鱼；文鹞鱼
+    - flying colors n. 成功；飘扬的旗帜；胜利
+    - with flying colors 成功地；出色地
+    - flying kites 放风筝
+  - 例句
+    - I'm flying to Hong Kong tomorrow. 明天我要乘飞机去香港。
+    - She took to flying like a natural. 她迷上了飞行，仿佛天生就会似的。
+    - He was flying in formation with seven other jets. 他和另外7架喷气式飞机编队飞行。
+  - 补充

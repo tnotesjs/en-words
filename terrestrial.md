@@ -1,3 +1,7 @@
+![](./terrestrial.webp)
+
+---
+
 - terrestrial
   - 发音
     - 英 /tə'restriəl/

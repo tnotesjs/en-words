@@ -1,3 +1,7 @@
+![](./canvas.webp)
+
+---
+
 - canvas
   - 发音
     - 英 /'kænvəs/

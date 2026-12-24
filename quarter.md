@@ -1,3 +1,7 @@
+![](./quarter.webp)
+
+---
+
 - quarter
   - 发音
     - 英 /'kwɔːtə/

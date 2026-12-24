@@ -1,3 +1,7 @@
+![](./indirectly.webp)
+
+---
+
 - indirectly
   - 发音
     - 英 /,ɪndɪ'rek(t)lɪ/

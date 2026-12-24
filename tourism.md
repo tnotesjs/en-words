@@ -1,3 +1,7 @@
+![](./tourism.webp)
+
+---
+
 - tourism
   - 发音
     - 英 /'tʊərɪz(ə)m/

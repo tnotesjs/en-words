@@ -1,3 +1,7 @@
+![](./submerge.webp)
+
+---
+
 - submerge
   - 发音
     - 英 /səb'mɜːrdʒ/

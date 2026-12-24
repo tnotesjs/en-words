@@ -1,3 +1,7 @@
+![](./muted.webp)
+
+---
+
 - muted
   - 发音
     - 英 /'mjuːtɪd/

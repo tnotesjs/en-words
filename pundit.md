@@ -1,3 +1,7 @@
+![](./pundit.webp)
+
+---
+
 - pundit
   - 发音
     - 英 /'pʌndit/

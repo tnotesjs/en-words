@@ -1,9 +1,14 @@
+![](./boil.webp)
+
+---
+
 - boil
   - 发音
     - 英 /bɒɪl/
     - 美 /bɔɪl/
   - 词义
-    - n. 沸点v煮沸,激动
+    - v. 煮沸；沸腾
+    - n. 沸点；疖
       - the act or state of boiling
   - 同根词
     - adj. boiled 煮沸的，煮熟的

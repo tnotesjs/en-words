@@ -1,3 +1,7 @@
+![](./berry.webp)
+
+---
+
 - berry
   - 发音
     - 英 /'berɪ/

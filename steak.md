@@ -1,3 +1,7 @@
+![](./steak.webp)
+
+---
+
 - steak
   - 发音
     - 英 /steɪk/

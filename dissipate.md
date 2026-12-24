@@ -1,3 +1,7 @@
+![](./dissipate.webp)
+
+---
+
 - dissipate
   - 发音
     - 英 /'dɪsɪpeɪt/

@@ -1,3 +1,7 @@
+![](./thread.webp)
+
+---
+
 - thread
   - 发音
     - 英 /θred/

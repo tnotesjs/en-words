@@ -1,3 +1,7 @@
+![](./curriculum.webp)
+
+---
+
 - curriculum
   - 发音
     - 英 /kə'rɪkjələm/

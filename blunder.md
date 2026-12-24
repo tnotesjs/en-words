@@ -1,3 +1,7 @@
+![](./blunder.webp)
+
+---
+
 - blunder
   - 发音
     - 英 /'blʌndə/

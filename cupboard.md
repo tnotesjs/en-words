@@ -1,3 +1,7 @@
+![](./cupboard.webp)
+
+---
+
 - cupboard
   - 发音
     - 英 /'kʌbəd/

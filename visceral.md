@@ -1,3 +1,7 @@
+![](./visceral.webp)
+
+---
+
 - visceral
   - 发音
     - 英 /'visərəl/

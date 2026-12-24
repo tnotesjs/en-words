@@ -1,3 +1,7 @@
+![](./victorian.webp)
+
+---
+
 - Victorian
   - 发音
     - 英 /vik'tɔ:riən/

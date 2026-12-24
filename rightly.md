@@ -1,3 +1,7 @@
+![](./rightly.webp)
+
+---
+
 - rightly
   - 发音
     - 英 /'raɪtlɪ/

@@ -1,8 +1,13 @@
+![](./echo.webp)
+
+---
+
 - echo
   - 发音
     - 英 /'ekəu/
     - 美 /'ɛko/
   - 词义
+    - v. 发出回声；重复
     - n. 回声
       - a sound that you hear again after a loud noise, because it was made near something such as a wall
   - 同根词

@@ -1,3 +1,7 @@
+![](./feeling.webp)
+
+---
+
 - feeling
   - 发音
     - 英 /'fiːlɪŋ/

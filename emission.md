@@ -1,3 +1,7 @@
+![](./emission.webp)
+
+---
+
 - emission
   - 发音
     - 英 /i'mɪʃn/

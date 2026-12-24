@@ -1,3 +1,7 @@
+![](./characterize.webp)
+
+---
+
 - characterize
   - 发音
     - 英 /'kærəktəraɪz/

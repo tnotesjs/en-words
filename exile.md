@@ -1,3 +1,7 @@
+![](./exile.webp)
+
+---
+
 - exile
   - 发音
     - 英 /'eksaɪl; 'egz-/

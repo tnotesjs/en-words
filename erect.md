@@ -1,3 +1,7 @@
+![](./erect.webp)
+
+---
+
 - erect
   - 发音
     - 英 /ɪ'rekt/

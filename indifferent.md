@@ -1,3 +1,7 @@
+![](./indifferent.webp)
+
+---
+
 - indifferent
   - 发音
     - 英 /ɪn'dɪf(ə)r(ə)nt/

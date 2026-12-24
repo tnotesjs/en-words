@@ -1,8 +1,14 @@
+![](./love.webp)
+
+---
+
 - love
   - 发音
     - 英 /lʌv/
     - 美 /lʌv/
   - 词义
+    - n. 爱；热爱
+    - v. 爱；热爱
     - n. （用于信尾）爱你的……
       - used at the end of a letter to a friend, a member of your family, or someone you love
   - 记忆

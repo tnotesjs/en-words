@@ -1,3 +1,7 @@
+![](./persecution.webp)
+
+---
+
 - persecution
   - 发音
     - 英 /ˌpəːsi'kjuːʃən/

@@ -1,3 +1,7 @@
+![](./barracks.webp)
+
+---
+
 - barracks
   - 发音
     - 英 /'bærəks/

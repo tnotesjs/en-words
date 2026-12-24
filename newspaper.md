@@ -1,3 +1,7 @@
+![](./newspaper.webp)
+
+---
+
 - newspaper
   - 发音
     - 英 /'njuːzpeɪpə; 'njuːs-/

@@ -1,9 +1,13 @@
+![](./theoretical.webp)
+
+---
+
 - theoretical
   - 发音
     - 英 /ˌθiːə'retɪkl/
     - 美 /,θiə'rɛtɪkəl/
   - 词义
-    - adj. 不切实际的；理论的
+    - adj. 理论的；理论上的
       - relating to the study of ideas, especially scientific ideas, rather than with practical uses of the ideas or practical experience
   - 同根词
     - adj. theoretic 理论上的；空谈的

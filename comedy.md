@@ -1,3 +1,7 @@
+![](./comedy.webp)
+
+---
+
 - comedy
   - 发音
     - 英 /'kɑːmədi/

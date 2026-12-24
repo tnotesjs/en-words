@@ -1,3 +1,7 @@
+![](./cute.webp)
+
+---
+
 - cute
   - 发音
     - 英 /kjuːt/

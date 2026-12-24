@@ -1,3 +1,7 @@
+![](./sneak.webp)
+
+---
+
 - sneak
   - 发音
     - 英 /sniːk/

@@ -1,3 +1,7 @@
+![](./statutory.webp)
+
+---
+
 - statutory
   - 发音
     - 英 /'stætjʊt(ə)rɪ; -tʃʊ-/

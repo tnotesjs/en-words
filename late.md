@@ -1,12 +1,16 @@
+![](./late.webp)
+
+---
+
 - late
   - 发音
     - 英 /leɪt/
     - 美 /let/
   - 词义
+    - adj. 晚的；迟到的
+      - after the expected time
     - adv. 迟；晚
       - after the usual time
-    - adj. 迟的；晚的
-      - arriving, happening, or done after the time that was expected, agreed, or arranged
   - 同根词
     - adj. latish 稍迟的；稍后的
     - adv. lately 近来，不久前

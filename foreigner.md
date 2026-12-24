@@ -1,3 +1,7 @@
+![](./foreigner.webp)
+
+---
+
 - foreigner
   - 发音
     - 英 /'fɒrɪnə/

@@ -1,3 +1,7 @@
+![](./migration.webp)
+
+---
+
 - migration
   - 发音
     - 英 /maɪ'greɪʃ(ə)n/

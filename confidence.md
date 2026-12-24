@@ -1,3 +1,7 @@
+![](./confidence.webp)
+
+---
+
 - confidence
   - 发音
     - 英 /'kɑːnfɪdəns/

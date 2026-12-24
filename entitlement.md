@@ -1,3 +1,7 @@
+![](./entitlement.webp)
+
+---
+
 - entitlement
   - 发音
     - 英 /in'taitlmənt/

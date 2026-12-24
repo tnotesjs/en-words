@@ -1,3 +1,7 @@
+![](./hospital.webp)
+
+---
+
 - hospital
   - 发音
     - 英 /'hɒspɪt(ə)l/

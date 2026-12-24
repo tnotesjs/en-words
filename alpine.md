@@ -1,7 +1,11 @@
+![](./alpine.webp)
+
+---
+
 - alpine
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈælpaɪn/
+    - 美 /ˈælpaɪn/
   - 词义
     - adj. 高山的,阿尔卑斯山的
       - relating to the Alps (=  a mountain range in central Europe  ) or to mountains in general

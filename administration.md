@@ -1,3 +1,7 @@
+![](./administration.webp)
+
+---
+
 - administration
   - 发音
     - 英 /ədmɪnɪ'streɪʃ(ə)n/

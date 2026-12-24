@@ -1,3 +1,7 @@
+![](./brink.webp)
+
+---
+
 - brink
   - 发音
     - 英 /brɪŋk/

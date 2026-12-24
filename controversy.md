@@ -1,3 +1,7 @@
+![](./controversy.webp)
+
+---
+
 - controversy
   - 发音
     - 英 /'kɑːntrəvɜːrsi/

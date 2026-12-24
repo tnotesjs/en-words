@@ -1,3 +1,7 @@
+![](./hunter.webp)
+
+---
+
 - hunter
   - 发音
     - 英 /'hʌntə/

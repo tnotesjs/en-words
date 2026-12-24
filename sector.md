@@ -1,3 +1,7 @@
+![](./sector.webp)
+
+---
+
 - sector
   - 发音
     - 英 /'sektə/

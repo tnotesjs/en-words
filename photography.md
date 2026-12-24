@@ -1,3 +1,7 @@
+![](./photography.webp)
+
+---
+
 - photography
   - 发音
     - 英 /fə'tɒgrəfɪ/

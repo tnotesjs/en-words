@@ -1,3 +1,7 @@
+![](./revenue.webp)
+
+---
+
 - revenue
   - 发音
     - 英 /'revənjuː/

@@ -1,3 +1,7 @@
+![](./outstanding.webp)
+
+---
+
 - outstanding
   - 发音
     - 英 /aut'stændɪŋ/

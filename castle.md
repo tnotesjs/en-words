@@ -1,3 +1,7 @@
+![](./castle.webp)
+
+---
+
 - castle
   - 发音
     - 英 /'kɑːs(ə)l/

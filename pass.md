@@ -1,8 +1,13 @@
+![](./pass.webp)
+
+---
+
 - pass
   - 发音
     - 英 /pɑːs/
     - 美 /pæs/
   - 词义
+    - v. 经过；传递
     - v. 及格；通过（考试或检查）
       - a road, river, or railway line that passes a place goes through or near the place
   - 同根词

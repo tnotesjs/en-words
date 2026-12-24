@@ -1,3 +1,7 @@
+![](./autumn.webp)
+
+---
+
 - autumn
   - 发音
     - 英 /'ɔːtəm/

@@ -1,3 +1,7 @@
+![](./cutter.webp)
+
+---
+
 - cutter
   - 发音
     - 英 /'kʌtə/

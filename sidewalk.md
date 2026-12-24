@@ -1,3 +1,7 @@
+![](./sidewalk.webp)
+
+---
+
 - sidewalk
   - 发音
     - 英 /'saɪdwɔːk/

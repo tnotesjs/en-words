@@ -1,3 +1,7 @@
+![](./ceremony.webp)
+
+---
+
 - ceremony
   - 发音
     - 英 /'serəmouni/

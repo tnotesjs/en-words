@@ -1,3 +1,7 @@
+![](./abnormal.webp)
+
+---
+
 - abnormal
   - 发音
     - 英 /æb'nɔːrml/

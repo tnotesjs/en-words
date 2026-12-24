@@ -1,3 +1,7 @@
+![](./planet.webp)
+
+---
+
 - planet
   - 发音
     - 英 /'plænɪt/

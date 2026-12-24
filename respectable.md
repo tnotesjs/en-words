@@ -1,3 +1,7 @@
+![](./respectable.webp)
+
+---
+
 - respectable
   - 发音
     - 英 /rɪ'spektəb(ə)l/

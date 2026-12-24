@@ -1,3 +1,7 @@
+![](./prestigious.webp)
+
+---
+
 - prestigious
   - 发音
     - 英 /pre'stɪdʒəs/

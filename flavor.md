@@ -1,3 +1,7 @@
+![](./flavor.webp)
+
+---
+
 - flavor
   - 发音
     - 英 /'fleɪvər/
@@ -22,4 +26,6 @@
     - natural flavor 天然香辛料；天然调味料
     - local flavor 地方风味
     - artificial flavor 人造香味剂
+  - 例句
+    - The soup has a rich flavor. 这汤味道很浓。
   - 补充

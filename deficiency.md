@@ -1,3 +1,7 @@
+![](./deficiency.webp)
+
+---
+
 - deficiency
   - 发音
     - 英 /dɪ'fɪʃnsi/

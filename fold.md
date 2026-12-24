@@ -1,3 +1,7 @@
+![](./fold.webp)
+
+---
+
 - fold
   - 发音
     - 英 /fould/

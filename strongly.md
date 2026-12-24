@@ -1,3 +1,7 @@
+![](./strongly.webp)
+
+---
+
 - strongly
   - 发音
     - 英 /'strɒŋlɪ/

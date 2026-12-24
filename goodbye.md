@@ -1,7 +1,11 @@
+![](./goodbye.webp)
+
+---
+
 - goodbye
   - 发音
     - 英 /gʊd'baɪ/
-    - 美 /undefined/
+    - 美 /gʊd'baɪ/
   - 词义
     - int. 再见
   - 近义词

@@ -1,3 +1,7 @@
+![](./motive.webp)
+
+---
+
 - motive
   - 发音
     - 英 /'moutɪv/

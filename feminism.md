@@ -1,3 +1,7 @@
+![](./feminism.webp)
+
+---
+
 - feminism
   - 发音
     - 英 /'femɪnɪz(ə)m/

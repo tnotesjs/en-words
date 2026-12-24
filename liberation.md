@@ -1,3 +1,7 @@
+![](./liberation.webp)
+
+---
+
 - liberation
   - 发音
     - 英 /lɪbə'reɪʃ(ə)n/

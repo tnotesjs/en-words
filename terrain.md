@@ -1,3 +1,7 @@
+![](./terrain.webp)
+
+---
+
 - terrain
   - 发音
     - 英 /tə'reɪn/

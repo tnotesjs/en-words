@@ -1,7 +1,11 @@
+![](./hue.webp)
+
+---
+
 - hue
   - 发音
     - 英 /hjuː/
-    - 美 /undefined/
+    - 美 /hjuː/
   - 词义
     - n. 颜色；色度，色调；信仰，观点；形式，样子
       - a colour or type of colour

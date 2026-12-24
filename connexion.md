@@ -1,3 +1,7 @@
+![](./connexion.webp)
+
+---
+
 - connexion
   - 发音
     - 英 /kə'nekʃn/

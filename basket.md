@@ -1,3 +1,7 @@
+![](./basket.webp)
+
+---
+
 - basket
   - 发音
     - 英 /'bɑːskɪt/

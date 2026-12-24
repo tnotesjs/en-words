@@ -1,3 +1,7 @@
+![](./fourth.webp)
+
+---
+
 - fourth
   - 发音
     - 英 /fɔːθ/

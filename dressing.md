@@ -1,3 +1,7 @@
+![](./dressing.webp)
+
+---
+
 - dressing
   - 发音
     - 英 /'dresɪŋ/

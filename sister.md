@@ -1,3 +1,7 @@
+![](./sister.webp)
+
+---
+
 - sister
   - 发音
     - 英 /'sɪstə/

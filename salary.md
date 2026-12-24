@@ -1,3 +1,7 @@
+![](./salary.webp)
+
+---
+
 - salary
   - 发音
     - 英 /'sælərɪ/

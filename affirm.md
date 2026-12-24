@@ -1,3 +1,7 @@
+![](./affirm.webp)
+
+---
+
 - affirm
   - 发音
     - 英 /ə'fɜːrm/

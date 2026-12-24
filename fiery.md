@@ -1,3 +1,7 @@
+![](./fiery.webp)
+
+---
+
 - fiery
   - 发音
     - 英 /'faɪəri/

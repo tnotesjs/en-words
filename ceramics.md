@@ -1,3 +1,7 @@
+![](./ceramics.webp)
+
+---
+
 - ceramics
   - 发音
     - 英 /sə'ræmɪks/

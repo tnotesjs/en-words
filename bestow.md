@@ -1,3 +1,7 @@
+![](./bestow.webp)
+
+---
+
 - bestow
   - 发音
     - 英 /bɪ'stou/

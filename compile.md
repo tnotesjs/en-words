@@ -1,3 +1,7 @@
+![](./compile.webp)
+
+---
+
 - compile
   - 发音
     - 英 /kəm'paɪl/

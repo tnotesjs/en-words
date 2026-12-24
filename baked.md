@@ -1,3 +1,7 @@
+![](./baked.webp)
+
+---
+
 - baked
   - 发音
     - 英 /beɪkt/
@@ -19,4 +23,6 @@
   - 短语
     - baked potato 烤马铃薯；烘马铃薯
     - baked beans （加番茄酱等制的）烘豆
+  - 例句
+    - We had baked potatoes for dinner. 我们晚餐吃了烤土豆。
   - 补充

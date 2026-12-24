@@ -1,3 +1,7 @@
+![](./largely.webp)
+
+---
+
 - largely
   - 发音
     - 英 /'lɑːdʒlɪ/

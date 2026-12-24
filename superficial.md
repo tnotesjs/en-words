@@ -1,3 +1,7 @@
+![](./superficial.webp)
+
+---
+
 - superficial
   - 发音
     - 英 /ˌsuːpər'fɪʃl/

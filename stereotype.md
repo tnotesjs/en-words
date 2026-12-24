@@ -1,3 +1,7 @@
+![](./stereotype.webp)
+
+---
+
 - stereotype
   - 发音
     - 英 /'steriətaɪp/

@@ -1,3 +1,7 @@
+![](./nylon.webp)
+
+---
+
 - nylon
   - 发音
     - 英 /'naɪlɒn/

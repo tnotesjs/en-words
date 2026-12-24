@@ -1,3 +1,7 @@
+![](./wardrobe.webp)
+
+---
+
 - wardrobe
   - 发音
     - 英 /'wɔːdrəʊb/

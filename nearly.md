@@ -1,3 +1,7 @@
+![](./nearly.webp)
+
+---
+
 - nearly
   - 发音
     - 英 /'nɪəlɪ/

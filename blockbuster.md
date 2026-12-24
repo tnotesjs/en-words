@@ -1,3 +1,7 @@
+![](./blockbuster.webp)
+
+---
+
 - blockbuster
   - 发音
     - 英 /'blɔkˌbʌstə/

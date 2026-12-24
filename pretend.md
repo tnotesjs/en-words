@@ -1,3 +1,7 @@
+![](./pretend.webp)
+
+---
+
 - pretend
   - 发音
     - 英 /prɪ'tend/

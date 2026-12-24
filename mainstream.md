@@ -1,3 +1,7 @@
+![](./mainstream.webp)
+
+---
+
 - mainstream
   - 发音
     - 英 /'meɪnstriːm/

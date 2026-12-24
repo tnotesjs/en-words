@@ -1,3 +1,7 @@
+![](./construct.webp)
+
+---
+
 - construct
   - 发音
     - 英 /kən'strʌkt/

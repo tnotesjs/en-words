@@ -1,8 +1,14 @@
+![](./down.webp)
+
+---
+
 - down
   - 发音
     - 英 /daʊn/
     - 美 /daʊn/
   - 词义
+    - adv. 向下
+      - towards a lower place or position
     - prep. 沿着
   - 同根词
     - adj. downward 向下的，下降的
@@ -43,4 +49,6 @@
     - down to the wire 等到最后一刻才开始做事，最后关头
     - have someone down 把某人请来作客(从城市到农村，从河流上游到下游，从北到南等用 down，反之 用 up)
     - do down 欺骗；胜过；说…坏话
+  - 例句
+    - Please sit down. 请坐下。
   - 补充

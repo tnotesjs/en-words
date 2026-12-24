@@ -1,6 +1,10 @@
+![](./modernist.webp)
+
+---
+
 - modernist
   - 发音
-    - 英 /undefined/
+    - 英 /'mɑdɚnɪst/
     - 美 /'mɑdɚnɪst/
   - 词义
     - n. 现代主义者,现代人

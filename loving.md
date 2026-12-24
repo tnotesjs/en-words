@@ -1,3 +1,7 @@
+![](./loving.webp)
+
+---
+
 - loving
   - 发音
     - 英 /'lʌvɪŋ/

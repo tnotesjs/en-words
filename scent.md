@@ -1,3 +1,7 @@
+![](./scent.webp)
+
+---
+
 - scent
   - 发音
     - 英 /sent/

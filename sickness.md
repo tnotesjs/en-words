@@ -1,3 +1,7 @@
+![](./sickness.webp)
+
+---
+
 - sickness
   - 发音
     - 英 /'sɪknɪs/

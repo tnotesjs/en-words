@@ -1,3 +1,7 @@
+![](./graduation.webp)
+
+---
+
 - graduation
   - 发音
     - 英 /grædʒʊ'eɪʃ(ə)n; -djʊ-/

@@ -1,3 +1,7 @@
+![](./integral.webp)
+
+---
+
 - integral
   - 发音
     - 英 /'ɪntɪgrəl/

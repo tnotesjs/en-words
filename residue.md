@@ -1,3 +1,7 @@
+![](./residue.webp)
+
+---
+
 - residue
   - 发音
     - 英 /'rezɪduː/

@@ -1,9 +1,14 @@
+![](./deterrent.webp)
+
+---
+
 - deterrent
   - 发音
     - 英 /dɪ'ter(ə)nt/
     - 美 /dɪ'tɝənt/
   - 词义
-    - n. 威慑a遏制的
+    - n. 威慑
+    - adj. 遏制的
       - something that makes someone less likely to do something, by making them realize it will be difficult or have bad results
   - 同根词
     - adj. determinative 决定的；限定的

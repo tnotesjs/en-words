@@ -1,3 +1,7 @@
+![](./expenditure.webp)
+
+---
+
 - expenditure
   - 发音
     - 英 /ek'spendɪtʃər/
@@ -39,5 +43,5 @@
   - 例句
     - huge cuts in public expenditure  大幅度削减公共开支
     - government expenditure on education 政府的教育开支
-    - {"GLOSS":["spending by a company on buildings, machinery, equipment etc"],"COLLOINEXA":["capital expenditure"]} 〔公司的〕资本开支
+    - capital expenditure 〔公司的〕资本开支
   - 补充

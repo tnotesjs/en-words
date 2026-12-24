@@ -1,3 +1,7 @@
+![](./entitle.webp)
+
+---
+
 - entitle
   - 发音
     - 英 /ɪn'taɪtl/

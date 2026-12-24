@@ -1,3 +1,7 @@
+![](./cruel.webp)
+
+---
+
 - cruel
   - 发音
     - 英 /krʊəl/

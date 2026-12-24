@@ -1,3 +1,7 @@
+![](./confer.webp)
+
+---
+
 - confer
   - 发音
     - 英 /kən'fɜːr/

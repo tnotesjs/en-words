@@ -1,3 +1,7 @@
+![](./maximum.webp)
+
+---
+
 - maximum
   - 发音
     - 英 /'mæksɪməm/

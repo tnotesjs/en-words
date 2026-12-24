@@ -1,3 +1,7 @@
+![](./designate.webp)
+
+---
+
 - designate
   - 发音
     - 英 /'dezɪgneɪt/

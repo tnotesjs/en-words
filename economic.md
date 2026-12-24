@@ -1,3 +1,7 @@
+![](./economic.webp)
+
+---
+
 - economic
   - 发音
     - 英 /ˌiːkə'nɑːmɪk/

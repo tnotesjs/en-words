@@ -1,3 +1,7 @@
+![](./civic.webp)
+
+---
+
 - civic
   - 发音
     - 英 /'sɪvɪk/

@@ -1,7 +1,11 @@
+![](./punch.webp)
+
+---
+
 - punch
   - 发音
     - 英 /pʌntʃ/
-    - 美 /undefined/
+    - 美 /pʌntʃ/
   - 词义
     - vt. 拳打；打孔；按，压
       - to make a hole in something, using a metal tool or other sharp object

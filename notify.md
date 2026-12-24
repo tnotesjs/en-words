@@ -1,3 +1,7 @@
+![](./notify.webp)
+
+---
+
 - notify
   - 发音
     - 英 /'noutɪfaɪ/

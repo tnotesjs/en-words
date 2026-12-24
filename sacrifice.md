@@ -1,3 +1,7 @@
+![](./sacrifice.webp)
+
+---
+
 - sacrifice
   - 发音
     - 英 /'sækrɪfaɪs/

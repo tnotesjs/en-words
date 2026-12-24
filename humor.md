@@ -1,3 +1,7 @@
+![](./humor.webp)
+
+---
+
 - humor
   - 发音
     - 英 /ˈhjuːmə/

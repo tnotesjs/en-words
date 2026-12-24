@@ -1,3 +1,7 @@
+![](./presume.webp)
+
+---
+
 - presume
   - 发音
     - 英 /prɪ'zjuːm/

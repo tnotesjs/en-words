@@ -1,0 +1,47 @@
+![](./closed.webp)
+
+---
+
+- closed
+  - 发音
+    - 英 /kləʊzd/
+    - 美 /kloʊzd/
+  - 词义
+    - adj. 关着的，闭合的；闭关自守的，不愿接受新思想的；（部件、成员或答案的数量）有限定的，固定的；（商家）（尤指短时间）歇业的；（数）（集合）封闭的；（数）（集合）包含所有极限值的；（曲线，图形）闭合的；不公开的，保密的；形成完整环形的，封闭的；结束的，不再继续的
+      - not open or affording passage or access
+    - v. 关，闭；结束，终止；封锁，封闭（close 的过去式和过去分词）
+  - 记忆
+    - clos（关闭）+ e（表示动词）→ 关闭，结束
+  - 同根词
+    - adj. close 紧密的；亲密的；亲近的
+    - adj. closer 靠近的
+    - adj. closing 收盘的；结束的；结尾的
+    - adv. close 紧密地
+    - adv. closely 紧密地；接近地；严密地；亲近地
+    - n. close 结束
+    - n. closure 关闭；终止，结束
+    - n. closer [自] 闭合器；最后的节目
+    - n. closing 结尾辞
+    - n. closeness 亲密；接近；密闭；严密
+    - v. closing 关闭（close的ing形式）
+    - vi. close 关；结束；关闭
+  - 近义词
+    - adj. 关着的；不公开的
+      - shut
+    - v. 关；结束；接近（close的过去分词）
+      - concluded
+      - finished
+  - 短语
+    - closed loop 闭环，闭合环路
+    - closed circuit 闭合线路，闭合电路
+    - behind closed doors 暗中地；与外界隔绝地
+    - closed system n. 封闭系统
+    - closed form 关闭形式；闭型
+    - closed loop system [计]闭循环系统
+    - closed loop control system 闭环控制系统
+    - closed cycle 闭合循环
+  - 例句
+    - The moment I closed my eyes, I fell asleep. 我一闭上眼睛就睡着了。
+    - He closed out his career, fittingly, by hitting a home run. 他以一记本垒打恰当地结束了自己的棒球生涯。
+    - As she closed the door, she heard Tom exchanging good-natured banter with Jane. 她关门时听见汤姆与简在开着善意的玩笑。
+  - 补充

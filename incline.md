@@ -1,3 +1,7 @@
+![](./incline.webp)
+
+---
+
 - incline
   - 发音
     - 英 /ɪn'klaɪn/

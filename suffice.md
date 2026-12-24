@@ -1,3 +1,7 @@
+![](./suffice.webp)
+
+---
+
 - suffice
   - 发音
     - 英 /sə'faɪs/

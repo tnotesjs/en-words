@@ -1,9 +1,14 @@
+![](./dodge.webp)
+
+---
+
 - dodge
   - 发音
     - 英 /dɒdʒ/
     - 美 /dɑdʒ/
   - 词义
-    - v. /n避开,躲避
+    - v. 避开
+    - n. 躲避
       - to move quickly to avoid someone or something
   - 同根词
     - adj. dodgy 狡猾的，逃避的；善于骗人的；躲闪的

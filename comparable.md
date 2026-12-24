@@ -1,3 +1,7 @@
+![](./comparable.webp)
+
+---
+
 - comparable
   - 发音
     - 英 /'kɑːmpərəbl/

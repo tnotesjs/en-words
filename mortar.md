@@ -1,9 +1,14 @@
+![](./mortar.webp)
+
+---
+
 - mortar
   - 发音
     - 英 /'mɔːtə/
     - 美 /'mɔrtɚ/
   - 词义
-    - n. 灰泥,迫击炮vt用灰泥结合
+    - n. 灰泥,迫击炮
+    - vt. 用灰泥结合
       - a heavy gun that fires bombs or  shell s  in a high curve
   - 近义词
     - n. [军]迫击炮；臼，研钵；灰泥

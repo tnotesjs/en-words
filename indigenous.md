@@ -1,3 +1,7 @@
+![](./indigenous.webp)
+
+---
+
 - indigenous
   - 发音
     - 英 /ɪn'dɪdʒənəs/

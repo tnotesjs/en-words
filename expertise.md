@@ -1,3 +1,7 @@
+![](./expertise.webp)
+
+---
+
 - expertise
   - 发音
     - 英 /ˌekspɜːr'tiːz/

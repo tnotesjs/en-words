@@ -1,3 +1,7 @@
+![](./exact.webp)
+
+---
+
 - exact
   - 发音
     - 英 /ɪg'zækt; eg-/

@@ -1,3 +1,7 @@
+![](./unacceptable.webp)
+
+---
+
 - unacceptable
   - 发音
     - 英 /ʌnək'septəb(ə)l/

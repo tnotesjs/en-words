@@ -1,3 +1,7 @@
+![](./surgeon.webp)
+
+---
+
 - surgeon
   - 发音
     - 英 /'sɜːrdʒən/

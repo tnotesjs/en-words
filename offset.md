@@ -1,3 +1,7 @@
+![](./offset.webp)
+
+---
+
 - offset
   - 发音
     - 英 /'ɔːfset/

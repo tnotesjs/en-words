@@ -1,3 +1,7 @@
+![](./write.webp)
+
+---
+
 - write
   - 发音
     - 英 /raɪt/

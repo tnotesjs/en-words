@@ -1,3 +1,7 @@
+![](./stroll.webp)
+
+---
+
 - stroll
   - 发音
     - 英 /strəʊl/
@@ -18,4 +22,6 @@
     - vt. 散步；闲逛
       - roam around
       - have a walk
+  - 例句
+    - We took a stroll after dinner. 晚饭后我们散了步。
   - 补充

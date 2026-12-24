@@ -1,3 +1,7 @@
+![](./antiquity.webp)
+
+---
+
 - antiquity
   - 发音
     - 英 /æn'tɪkwɪtɪ/

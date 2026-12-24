@@ -1,3 +1,7 @@
+![](./preferable.webp)
+
+---
+
 - preferable
   - 发音
     - 英 /'pref(ə)rəb(ə)l/

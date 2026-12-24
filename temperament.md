@@ -1,3 +1,7 @@
+![](./temperament.webp)
+
+---
+
 - temperament
   - 发音
     - 英 /'temp(ə)rəm(ə)nt/

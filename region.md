@@ -1,3 +1,7 @@
+![](./region.webp)
+
+---
+
 - region
   - 发音
     - 英 /'riːdʒən/

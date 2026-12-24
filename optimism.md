@@ -1,3 +1,7 @@
+![](./optimism.webp)
+
+---
+
 - optimism
   - 发音
     - 英 /'ɔptimizəm/

@@ -1,3 +1,7 @@
+![](./luxury.webp)
+
+---
+
 - luxury
   - 发音
     - 英 /'lʌkʃəri/

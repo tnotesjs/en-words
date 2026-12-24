@@ -1,3 +1,7 @@
+![](./paragraph.webp)
+
+---
+
 - paragraph
   - 发音
     - 英 /'pærəgrɑːf/

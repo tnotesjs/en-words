@@ -1,3 +1,7 @@
+![](./legend.webp)
+
+---
+
 - legend
   - 发音
     - 英 /'ledʒənd/

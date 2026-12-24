@@ -1,3 +1,7 @@
+![](./would.webp)
+
+---
+
 - would
   - 发音
     - 英 /wʊd; wəd/

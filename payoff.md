@@ -1,3 +1,7 @@
+![](./payoff.webp)
+
+---
+
 - payoff
   - 发音
     - 英 /'peɪɔːf/

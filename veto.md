@@ -1,3 +1,7 @@
+![](./veto.webp)
+
+---
+
 - veto
   - 发音
     - 英 /'viːtou/

@@ -1,3 +1,7 @@
+![](./memoir.webp)
+
+---
+
 - memoir
   - 发音
     - 英 /'memwɑː/

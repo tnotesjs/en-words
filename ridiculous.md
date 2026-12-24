@@ -1,3 +1,7 @@
+![](./ridiculous.webp)
+
+---
+
 - ridiculous
   - 发音
     - 英 /rɪ'dɪkjələs/

@@ -1,3 +1,7 @@
+![](./anniversary.webp)
+
+---
+
 - anniversary
   - 发音
     - 英 /ænɪ'vɜːs(ə)rɪ/

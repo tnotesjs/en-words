@@ -1,3 +1,7 @@
+![](./brain.webp)
+
+---
+
 - brain
   - 发音
     - 英 /breɪn/

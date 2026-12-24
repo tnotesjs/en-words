@@ -1,3 +1,7 @@
+![](./crystal.webp)
+
+---
+
 - crystal
   - 发音
     - 英 /'krɪstl/

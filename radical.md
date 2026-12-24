@@ -1,3 +1,7 @@
+![](./radical.webp)
+
+---
+
 - radical
   - 发音
     - 英 /'rædɪkl/

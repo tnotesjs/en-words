@@ -1,3 +1,7 @@
+![](./novelty.webp)
+
+---
+
 - novelty
   - 发音
     - 英 /'nɑːvlti/

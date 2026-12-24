@@ -1,3 +1,7 @@
+![](./linger.webp)
+
+---
+
 - linger
   - 发音
     - 英 /'lɪŋgər/

@@ -1,8 +1,14 @@
+![](./warm.webp)
+
+---
+
 - warm
   - 发音
     - 英 /wɔːm/
     - 美 /wɔrm/
   - 词义
+    - adj. 温暖的
+      - slightly hot in a pleasant way
     - v. 使暖和；使温暖
       - to make someone or something warm or warmer, or to become warm or warmer
   - 同根词

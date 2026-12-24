@@ -1,3 +1,7 @@
+![](./countryside.webp)
+
+---
+
 - countryside
   - 发音
     - 英 /'kʌntrɪsaɪd/

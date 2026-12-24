@@ -1,3 +1,7 @@
+![](./index.webp)
+
+---
+
 - index
   - 发音
     - 英 /'ɪndeks/

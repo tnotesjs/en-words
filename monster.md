@@ -1,3 +1,7 @@
+![](./monster.webp)
+
+---
+
 - monster
   - 发音
     - 英 /'mɑːnstər/

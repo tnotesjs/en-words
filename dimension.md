@@ -1,3 +1,7 @@
+![](./dimension.webp)
+
+---
+
 - dimension
   - 发音
     - 英 /dɪ'menʃn/

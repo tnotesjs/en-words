@@ -1,3 +1,7 @@
+![](./spine.webp)
+
+---
+
 - spine
   - 发音
     - 英 /spaɪn/

@@ -1,3 +1,7 @@
+![](./sightseeing.webp)
+
+---
+
 - sightseeing
   - 发音
     - 英 /'saɪtsiːɪŋ/

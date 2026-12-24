@@ -1,3 +1,7 @@
+![](./unemployment.webp)
+
+---
+
 - unemployment
   - 发音
     - 英 /ʌnɪm'plɒɪm(ə)nt; -em-/

@@ -1,8 +1,14 @@
+![](./speaker.webp)
+
+---
+
 - speaker
   - 发音
     - 英 /'spiːkə/
     - 美 /'spikɚ/
   - 词义
+    - n. 演讲者；说话者；扬声器
+      - someone who speaks, or the part of a radio that sound comes from
     - n. 说某种语言的人
       - someone who speaks a particular language
   - 同根词

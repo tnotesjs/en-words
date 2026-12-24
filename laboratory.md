@@ -1,3 +1,7 @@
+![](./laboratory.webp)
+
+---
+
 - laboratory
   - 发音
     - 英 /'læbrətɔːri/

@@ -1,3 +1,7 @@
+![](./eight.webp)
+
+---
+
 - eight
   - 发音
     - 英 /eɪt/

@@ -1,3 +1,7 @@
+![](./every.webp)
+
+---
+
 - every
   - 发音
     - 英 /'evrɪ/

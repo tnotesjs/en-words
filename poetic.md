@@ -1,3 +1,7 @@
+![](./poetic.webp)
+
+---
+
 - poetic
   - 发音
     - 英 /pou'etɪk/

@@ -1,3 +1,7 @@
+![](./personal.webp)
+
+---
+
 - personal
   - 发音
     - 英 /'pɜːs(ə)n(ə)l/

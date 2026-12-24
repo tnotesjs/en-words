@@ -1,3 +1,7 @@
+![](./imitation.webp)
+
+---
+
 - imitation
   - 发音
     - 英 /ˌɪmɪ'teɪʃn/

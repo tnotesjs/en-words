@@ -1,3 +1,7 @@
+![](./calcium.webp)
+
+---
+
 - calcium
   - 发音
     - 英 /'kælsɪəm/

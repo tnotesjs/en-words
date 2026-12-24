@@ -1,3 +1,7 @@
+![](./orchestrate.webp)
+
+---
+
 - orchestrate
   - 发音
     - 英 /'ɔːkɪstreɪt/

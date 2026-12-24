@@ -1,3 +1,7 @@
+![](./vantage.webp)
+
+---
+
 - vantage
   - 发音
     - 英 /'vɑːntɪdʒ/

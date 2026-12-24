@@ -1,3 +1,7 @@
+![](./generous.webp)
+
+---
+
 - generous
   - 发音
     - 英 /'dʒenərəs/

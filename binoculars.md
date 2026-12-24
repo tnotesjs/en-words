@@ -1,3 +1,7 @@
+![](./binoculars.webp)
+
+---
+
 - binoculars
   - 发音
     - 英 /bɪ'nɒkjʊləz/
@@ -7,4 +11,6 @@
       - a pair of special glasses, that you hold up to your eyes to look at objects that are a long distance away
   - 短语
     - binocular vision 双眼视觉；双目镜观察
+  - 例句
+    - We watched the birds through binoculars. 我们用双筒望远镜观察那些鸟。
   - 补充

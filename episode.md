@@ -1,3 +1,7 @@
+![](./episode.webp)
+
+---
+
 - episode
   - 发音
     - 英 /'epɪsoud/

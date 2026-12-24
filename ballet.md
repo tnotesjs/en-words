@@ -1,3 +1,7 @@
+![](./ballet.webp)
+
+---
+
 - ballet
   - 发音
     - 英 /'bæleɪ; -lɪ/

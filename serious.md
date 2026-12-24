@@ -1,3 +1,7 @@
+![](./serious.webp)
+
+---
+
 - serious
   - 发音
     - 英 /'sɪərɪəs/

@@ -1,3 +1,7 @@
+![](./registration.webp)
+
+---
+
 - registration
   - 发音
     - 英 /redʒɪ'streɪʃ(ə)n/

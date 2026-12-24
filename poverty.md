@@ -1,3 +1,7 @@
+![](./poverty.webp)
+
+---
+
 - poverty
   - 发音
     - 英 /'pɑːvərti/

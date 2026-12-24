@@ -1,3 +1,7 @@
+![](./weaken.webp)
+
+---
+
 - weaken
   - 发音
     - 英 /'wiːk(ə)n/

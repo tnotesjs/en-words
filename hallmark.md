@@ -1,3 +1,7 @@
+![](./hallmark.webp)
+
+---
+
 - hallmark
   - 发音
     - 英 /'hɔːlmɑːk/

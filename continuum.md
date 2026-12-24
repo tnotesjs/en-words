@@ -1,3 +1,7 @@
+![](./continuum.webp)
+
+---
+
 - continuum
   - 发音
     - 英 /kən'tɪnjuəm/

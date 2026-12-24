@@ -1,3 +1,7 @@
+![](./waterway.webp)
+
+---
+
 - waterway
   - 发音
     - 英 /'wɔːtəweɪ/
@@ -14,4 +18,6 @@
   - 短语
     - inland waterway 内陆航道；内陆水路；内陆水道
     - intracoastal waterway 近岸内航道（美国大西洋沿岸）
+  - 例句
+    - The river is an important waterway. 这条河是一条重要的水路。
   - 补充

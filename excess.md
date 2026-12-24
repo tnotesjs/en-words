@@ -1,3 +1,7 @@
+![](./excess.webp)
+
+---
+
 - excess
   - 发音
     - 英 /ɪk'ses; ek-; 'ekses/

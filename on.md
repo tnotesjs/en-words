@@ -1,8 +1,14 @@
+![](./on.webp)
+
+---
+
 - on
   - 发音
     - 英 /ɒn/
     - 美 /ɑn/
   - 词义
+    - prep. 在……上面；在（某一天）
+      - touching a surface, or during a particular day
     - prep. 在（播放）中；关于……
       - used to say what part of someone or something is hit or touched
   - 同根词

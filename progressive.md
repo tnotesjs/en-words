@@ -1,3 +1,7 @@
+![](./progressive.webp)
+
+---
+
 - progressive
   - 发音
     - 英 /prə'gresɪv/

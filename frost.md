@@ -1,3 +1,7 @@
+![](./frost.webp)
+
+---
+
 - frost
   - 发音
     - 英 /frɔːst/

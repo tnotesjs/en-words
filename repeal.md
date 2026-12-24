@@ -1,3 +1,7 @@
+![](./repeal.webp)
+
+---
+
 - repeal
   - 发音
     - 英 /ri'piːl/

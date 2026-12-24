@@ -1,3 +1,7 @@
+![](./appetite.webp)
+
+---
+
 - appetite
   - 发音
     - 英 /'æpɪtaɪt/

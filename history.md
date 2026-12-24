@@ -1,3 +1,7 @@
+![](./history.webp)
+
+---
+
 - history
   - 发音
     - 英 /'hɪst(ə)rɪ/

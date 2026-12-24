@@ -1,3 +1,7 @@
+![](./magnetic.webp)
+
+---
+
 - magnetic
   - 发音
     - 英 /mæg'netɪk/

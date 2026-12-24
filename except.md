@@ -1,3 +1,7 @@
+![](./except.webp)
+
+---
+
 - except
   - 发音
     - 英 /ɪkˈsept/
@@ -26,4 +30,6 @@
   - 短语
     - except for 除了…以外；要不是由于
     - except as 除…之外
+  - 例句
+    - Everyone came except Tom. 除了汤姆，大家都来了。
   - 补充

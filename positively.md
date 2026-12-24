@@ -1,9 +1,13 @@
+![](./positively.webp)
+
+---
+
 - positively
   - 发音
     - 英 /'pɒzətɪvlɪ/
     - 美 /'pɑzətɪvli/
   - 词义
-    - adv. 确定的，断然
+    - adv. 确定地；断然
       - used to emphasize that something is true, especially when this seems surprising
   - 同根词
     - adj. positive 积极的；[数] 正的，[化学][医] 阳性的；确定的，肯定的；实际的，真实的；绝对的

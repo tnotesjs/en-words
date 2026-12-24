@@ -1,3 +1,7 @@
+![](./salad.webp)
+
+---
+
 - salad
   - 发音
     - 英 /'sæləd/

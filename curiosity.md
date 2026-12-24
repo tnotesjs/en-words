@@ -1,3 +1,7 @@
+![](./curiosity.webp)
+
+---
+
 - curiosity
   - 发音
     - 英 /ˌkjuri'ɑːsəti/

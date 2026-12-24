@@ -1,3 +1,7 @@
+![](./scrap.webp)
+
+---
+
 - scrap
   - 发音
     - 英 /skræp/

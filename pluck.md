@@ -1,9 +1,14 @@
+![](./pluck.webp)
+
+---
+
 - pluck
   - 发音
     - 英 /plʌk/
     - 美 /plʌk/
   - 词义
-    - n. 勇气v拔,采集
+    - n. 勇气
+    - v. 拔,采集
       - courage and determination
   - 同根词
     - adj. plucky 有勇气的，大胆的

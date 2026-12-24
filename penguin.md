@@ -1,3 +1,7 @@
+![](./penguin.webp)
+
+---
+
 - penguin
   - 发音
     - 英 /'peŋgwɪn/

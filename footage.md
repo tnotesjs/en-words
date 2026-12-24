@@ -1,3 +1,7 @@
+![](./footage.webp)
+
+---
+
 - footage
   - 发音
     - 英 /'fʊtɪdʒ/

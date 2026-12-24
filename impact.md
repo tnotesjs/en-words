@@ -1,3 +1,7 @@
+![](./impact.webp)
+
+---
+
 - impact
   - 发音
     - 英 /'ɪmpækt/

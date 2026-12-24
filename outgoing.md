@@ -1,3 +1,7 @@
+![](./outgoing.webp)
+
+---
+
 - outgoing
   - 发音
     - 英 /'aʊtgəʊɪŋ/

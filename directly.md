@@ -1,3 +1,7 @@
+![](./directly.webp)
+
+---
+
 - directly
   - 发音
     - 英 /dɪ'rektlɪ; daɪ-/

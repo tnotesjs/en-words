@@ -1,3 +1,7 @@
+![](./pleasing.webp)
+
+---
+
 - pleasing
   - 发音
     - 英 /'pliːzɪŋ/

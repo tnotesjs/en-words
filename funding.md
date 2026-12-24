@@ -1,3 +1,7 @@
+![](./funding.webp)
+
+---
+
 - funding
   - 发音
     - 英 /'fʌndɪŋ/

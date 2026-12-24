@@ -1,3 +1,7 @@
+![](./column.webp)
+
+---
+
 - column
   - 发音
     - 英 /'kɑːləm/

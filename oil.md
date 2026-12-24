@@ -1,9 +1,13 @@
+![](./oil.webp)
+
+---
+
 - oil
   - 发音
     - 英 /ɒɪl/
     - 美 /ɔɪl/
   - 词义
-    - n. 石油
+    - n. 油；石油
       - the thick dark liquid from under the ground from which petrol is produced
   - 记忆
     - “哦！油”→油， 石油

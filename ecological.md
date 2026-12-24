@@ -1,3 +1,7 @@
+![](./ecological.webp)
+
+---
+
 - ecological
   - 发音
     - 英 /ˌiːkə'lɑːdʒɪkl/

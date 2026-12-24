@@ -1,3 +1,7 @@
+![](./bind.webp)
+
+---
+
 - bind
   - 发音
     - 英 /baɪnd/

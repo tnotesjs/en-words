@@ -1,3 +1,7 @@
+![](./prescribe.webp)
+
+---
+
 - prescribe
   - 发音
     - 英 /prɪ'skraɪb/

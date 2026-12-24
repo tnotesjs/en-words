@@ -1,3 +1,7 @@
+![](./psyche.webp)
+
+---
+
 - psyche
   - 发音
     - 英 /'saɪki/

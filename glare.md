@@ -1,3 +1,7 @@
+![](./glare.webp)
+
+---
+
 - glare
   - 发音
     - 英 /gler/

@@ -1,0 +1,41 @@
+![](./electoral.webp)
+
+---
+
+- electoral
+  - 发音
+    - 英 /ɪˈlektərəl/
+    - 美 /ɪˈlektərəl/
+  - 词义
+    - adj. 选举的；由选民组成的
+      - of or relating to elections
+  - 记忆
+    - elector（选举人）+ al（表示形容词）→ 选举人的
+  - 同根词
+    - adj. elect 选出的；当选的；卓越的
+    - adj. elective 选修的；选举的；选任的
+    - adj. electioneering 竞选活动的
+    - n. election 选举；当选；选择权；上帝的选拔
+    - n. elect 被选的人；特殊阶层；上帝的选民
+    - n. elective 选修课程
+    - n. elector 选举人；有选举权的人；总统选举人
+    - n. electioneer 从事选举活动；积极竞选的人
+    - n. electioneering 竞选活动
+    - v. electioneering 从事选举活动（electioneer的ing形式）
+    - vi. elect 作出选择；进行选举
+    - vi. electioneer 从事选举活动；积极参加竞选
+  - 近义词
+    - adj. 选举的；选举人的
+      - constituent
+  - 短语
+    - electoral system 选举制度
+    - electoral college 总统选举团（由各州选举人选出的538名选举人组成的选举团履行选举总统和副总统职责）
+    - electoral law 选举法
+    - electoral commission 选举委员会
+    - electoral roll 选民名册
+    - electoral register 选民登记册
+  - 例句
+    - The party had risen, like a phoenix, from the ashes of electoral disaster. 该党像长生鸟一样，从选举惨败的灰烬中重新崛起。
+    - The electoral council announced that all eligible people would get a chance to vote. 选举委员会曾宣布所有符合条件者都将获得投票机会。
+    - The Freedom Party's electoral support surged from just under 10 percent to nearly 17 percent. 自由党的选举支持率从只有不到10%剧增到近17%。
+  - 补充

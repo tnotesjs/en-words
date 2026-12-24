@@ -1,3 +1,7 @@
+![](./excellent.webp)
+
+---
+
 - excellent
   - 发音
     - 英 /ˈeksələnt/

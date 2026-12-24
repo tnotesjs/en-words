@@ -1,3 +1,7 @@
+![](./bilateral.webp)
+
+---
+
 - bilateral
   - 发音
     - 英 /ˌbaɪ'lætərəl/

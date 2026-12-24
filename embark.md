@@ -1,8 +1,13 @@
+![](./embark.webp)
+
+---
+
 - embark
   - 发音
     - 英 /ɪm'bɑːrk/
     - 美 /ɪm'bɑrk/
   - 词义
+    - v. 开始从事；着手
     - v. 上船
       - to go onto a ship or a plane, or to put or take something onto a ship or plane
   - 记忆

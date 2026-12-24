@@ -1,3 +1,7 @@
+![](./upbeat.webp)
+
+---
+
 - upbeat
   - 发音
     - 英 /'ʌpbiːt/

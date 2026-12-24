@@ -1,3 +1,7 @@
+![](./liability.webp)
+
+---
+
 - liability
   - 发音
     - 英 /ˌlaɪə'bɪləti/

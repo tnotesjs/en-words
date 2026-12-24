@@ -1,3 +1,7 @@
+![](./input.webp)
+
+---
+
 - input
   - 发音
     - 英 /'ɪnpʊt/

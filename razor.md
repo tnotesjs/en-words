@@ -1,3 +1,7 @@
+![](./razor.webp)
+
+---
+
 - razor
   - 发音
     - 英 /'reɪzə/

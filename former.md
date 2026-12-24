@@ -1,3 +1,7 @@
+![](./former.webp)
+
+---
+
 - former
   - 发音
     - 英 /'fɔːrmər/

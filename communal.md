@@ -1,3 +1,7 @@
+![](./communal.webp)
+
+---
+
 - communal
   - 发音
     - 英 /kə'mjuːnl/

@@ -1,8 +1,14 @@
+![](./party.webp)
+
+---
+
 - party
   - 发音
     - 英 /'pɑːtɪ/
     - 美 /'pɑrti/
   - 词义
+    - n. 政党；聚会
+      - a political organization, or a social event
     - n. 晚会；聚会
       - a social event when a lot of people meet together to enjoy themselves by eating, drinking, dancing etc
   - 同根词

@@ -1,3 +1,7 @@
+![](./technology.webp)
+
+---
+
 - technology
   - 发音
     - 英 /tek'nɒlədʒɪ/

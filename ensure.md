@@ -1,3 +1,7 @@
+![](./ensure.webp)
+
+---
+
 - ensure
   - 发音
     - 英 /ɪn'ʃur/

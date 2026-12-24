@@ -1,3 +1,7 @@
+![](./diligent.webp)
+
+---
+
 - diligent
   - 发音
     - 英 /'dɪlɪdʒənt/

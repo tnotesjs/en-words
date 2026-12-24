@@ -1,3 +1,7 @@
+![](./landing.webp)
+
+---
+
 - landing
   - 发音
     - 英 /'lændɪŋ/

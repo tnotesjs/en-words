@@ -1,3 +1,7 @@
+![](./kingdom.webp)
+
+---
+
 - kingdom
   - 发音
     - 英 /'kɪŋdəm/

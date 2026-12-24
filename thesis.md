@@ -1,3 +1,7 @@
+![](./thesis.webp)
+
+---
+
 - thesis
   - 发音
     - 英 /'θiːsɪs/

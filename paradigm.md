@@ -1,3 +1,7 @@
+![](./paradigm.webp)
+
+---
+
 - paradigm
   - 发音
     - 英 /'pærədaɪm/

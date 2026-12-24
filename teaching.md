@@ -1,0 +1,38 @@
+![](./teaching.webp)
+
+---
+
+- teaching
+  - 发音
+    - 英 /ˈtiːtʃɪŋ/
+    - 美 /ˈtiːtʃɪŋ/
+  - 词义
+    - n. 教学工作，授课；教义，学说
+      - the profession of a teacher
+    - adj. 教学的，与教学有关的
+    - v. 教学；教训；教导（teach 的现在分词形式）
+  - 同根词
+    - adj. teachable 可教的；驯良的
+    - n. teacher 教师；导师
+    - vi. teach 教授；讲授；当老师
+    - vt. teach 教；教授；教导
+  - 近义词
+    - n. 教学；教义
+      - belief
+      - doctrine
+    - v. 教学；教导（teach的ing形式）
+      - tutoring
+  - 短语
+    - teaching method 教学方法；教学方式
+    - teaching practice 教学实习；试教
+    - classroom teaching 课堂教学
+    - teaching material 教学内容；教学资料
+    - teaching model 教学模式
+    - practice teaching 教学实习（师范院校学生的）；试教
+    - bilingual teaching 双语教学
+    - teaching staff 教育工作者（总称）
+  - 例句
+    - The calibre of teaching was very high. 教学质量非常高。
+    - Structured teaching facilitates learning. 有条理的教导有利于学习。
+    - For us, research and teaching go hand in hand. 对于我们来说，研究与教学密切相关。
+  - 补充

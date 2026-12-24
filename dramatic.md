@@ -1,3 +1,7 @@
+![](./dramatic.webp)
+
+---
+
 - dramatic
   - 发音
     - 英 /drə'mætɪk/

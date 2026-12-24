@@ -1,3 +1,7 @@
+![](./correlation.webp)
+
+---
+
 - correlation
   - 发音
     - 英 /,kɒrə'leɪʃ(ə)n; -rɪ-/

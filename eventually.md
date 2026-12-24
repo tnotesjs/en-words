@@ -1,3 +1,7 @@
+![](./eventually.webp)
+
+---
+
 - eventually
   - 发音
     - 英 /ɪ'ventʃʊəlɪ/

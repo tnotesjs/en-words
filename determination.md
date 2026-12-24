@@ -1,3 +1,7 @@
+![](./determination.webp)
+
+---
+
 - determination
   - 发音
     - 英 /dɪ,tɜːmɪ'neɪʃ(ə)n/

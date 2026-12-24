@@ -1,3 +1,7 @@
+![](./anecdote.webp)
+
+---
+
 - anecdote
   - 发音
     - 英 /'ænɪkdout/

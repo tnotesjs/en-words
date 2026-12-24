@@ -1,3 +1,7 @@
+![](./dilemma.webp)
+
+---
+
 - dilemma
   - 发音
     - 英 /dɪ'lemə/

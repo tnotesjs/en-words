@@ -1,3 +1,7 @@
+![](./senior.webp)
+
+---
+
 - senior
   - 发音
     - 英 /'siːniər/

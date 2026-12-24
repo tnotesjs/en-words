@@ -1,9 +1,13 @@
+![](./great.webp)
+
+---
+
 - great
   - 发音
     - 英 /greɪt/
     - 美 /ɡret/
   - 词义
-    - adj. 太好了；巨大的；超乎寻常的
+    - adj. 伟大的；巨大的；极好的
       - very good
   - 同根词
     - adj. greater 较大的（great的比较级）

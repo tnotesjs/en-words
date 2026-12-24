@@ -1,3 +1,7 @@
+![](./calculator.webp)
+
+---
+
 - calculator
   - 发音
     - 英 /'kælkjʊleɪtə/

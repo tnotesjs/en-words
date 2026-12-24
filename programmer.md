@@ -1,3 +1,7 @@
+![](./programmer.webp)
+
+---
+
 - programmer
   - 发音
     - 英 /'prəʊgræmə/

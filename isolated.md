@@ -1,3 +1,7 @@
+![](./isolated.webp)
+
+---
+
 - isolated
   - 发音
     - 英 /'aɪsəleɪtɪd/

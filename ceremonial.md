@@ -1,3 +1,7 @@
+![](./ceremonial.webp)
+
+---
+
 - ceremonial
   - 发音
     - 英 /ˌserɪ'mouniəl/

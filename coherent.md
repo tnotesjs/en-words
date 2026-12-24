@@ -1,3 +1,7 @@
+![](./coherent.webp)
+
+---
+
 - coherent
   - 发音
     - 英 /kou'hɪrənt/

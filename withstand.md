@@ -1,3 +1,7 @@
+![](./withstand.webp)
+
+---
+
 - withstand
   - 发音
     - 英 /wɪð'stænd/

@@ -1,3 +1,7 @@
+![](./sailor.webp)
+
+---
+
 - sailor
   - 发音
     - 英 /'seɪlə/

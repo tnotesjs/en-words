@@ -1,3 +1,7 @@
+![](./obvious.webp)
+
+---
+
 - obvious
   - 发音
     - 英 /'ɒbvɪəs/

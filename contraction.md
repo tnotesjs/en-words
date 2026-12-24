@@ -1,3 +1,7 @@
+![](./contraction.webp)
+
+---
+
 - contraction
   - 发音
     - 英 /kən'trækʃ(ə)n/

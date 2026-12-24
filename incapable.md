@@ -1,3 +1,7 @@
+![](./incapable.webp)
+
+---
+
 - incapable
   - 发音
     - 英 /ɪn'keɪpəb(ə)l/

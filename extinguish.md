@@ -1,3 +1,7 @@
+![](./extinguish.webp)
+
+---
+
 - extinguish
   - 发音
     - 英 /ɪk'stɪŋgwɪʃ/

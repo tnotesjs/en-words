@@ -1,9 +1,14 @@
+![](./helmet.webp)
+
+---
+
 - helmet
   - 发音
     - 英 /'helmɪt/
     - 美 /'hɛlmɪt/
   - 词义
-      - a strong hard hat that soldiers,  motorcycle  riders, the police etc wear to protect their heads
+    - n. 头盔，防护帽
+      - a strong hard hat that soldiers, motorcycle riders, the police etc wear to protect their heads
   - 同根词
     - adj. helmeted 佩戴头盔的
     - v. helmeted 给…戴上（helmet的过去式）

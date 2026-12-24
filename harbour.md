@@ -1,3 +1,7 @@
+![](./harbour.webp)
+
+---
+
 - Harbour
   - 发音
     - 英 /ˈhɑ:bə(r)/

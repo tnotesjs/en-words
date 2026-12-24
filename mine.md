@@ -1,8 +1,14 @@
+![](./mine.webp)
+
+---
+
 - mine
   - 发音
     - 英 /maɪn/
     - 美 /maɪn/
   - 词义
+    - n. 矿；矿山
+      - a deep hole or holes in the ground that people dig so that they can remove coal, gold etc
     - pron. 我的
       - used by the person speaking or writing to refer to something that belongs to or is connected with himself or herself
   - 同根词

@@ -1,3 +1,7 @@
+![](./hybrid.webp)
+
+---
+
 - hybrid
   - 发音
     - 英 /'haɪbrɪd/

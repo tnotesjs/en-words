@@ -1,3 +1,7 @@
+![](./darken.webp)
+
+---
+
 - darken
   - 发音
     - 英 /'dɑːk(ə)n/

@@ -1,3 +1,7 @@
+![](./transitional.webp)
+
+---
+
 - transitional
   - 发音
     - 英 /træn'zɪʃ(ə)n(ə)l; -'sɪʃ-/

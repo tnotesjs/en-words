@@ -1,3 +1,7 @@
+![](./stagger.webp)
+
+---
+
 - stagger
   - 发音
     - 英 /'stægə/

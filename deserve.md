@@ -1,3 +1,7 @@
+![](./deserve.webp)
+
+---
+
 - deserve
   - 发音
     - 英 /dɪ'zɜːrv/

@@ -1,3 +1,7 @@
+![](./crown.webp)
+
+---
+
 - crown
   - 发音
     - 英 /kraun/

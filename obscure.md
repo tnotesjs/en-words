@@ -1,3 +1,7 @@
+![](./obscure.webp)
+
+---
+
 - obscure
   - 发音
     - 英 /əb'skjur/

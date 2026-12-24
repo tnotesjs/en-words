@@ -1,7 +1,11 @@
+![](./beautifully.webp)
+
+---
+
 - beautifully
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈbjuːtɪfli/
+    - 美 /ˈbjuːtɪfli/
   - 词义
     - adv. 美丽地；完美地；
   - 同根词
@@ -14,4 +18,6 @@
     - adv. 漂亮地；美好地
       - nicely
       - handsomely
+  - 例句
+    - She answered beautifully. 她美丽地地回答。
   - 补充

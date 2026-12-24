@@ -1,3 +1,7 @@
+![](./election.webp)
+
+---
+
 - election
   - 发音
     - 英 /ɪ'lekʃ(ə)n/

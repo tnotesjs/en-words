@@ -1,3 +1,7 @@
+![](./spell.webp)
+
+---
+
 - spell
   - 发音
     - 英 /spel/

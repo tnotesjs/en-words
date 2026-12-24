@@ -1,3 +1,7 @@
+![](./unaware.webp)
+
+---
+
 - unaware
   - 发音
     - 英 /ʌnə'weə/

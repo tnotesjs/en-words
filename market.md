@@ -1,3 +1,7 @@
+![](./market.webp)
+
+---
+
 - market
   - 发音
     - 英 /'mɑːkɪt/

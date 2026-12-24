@@ -1,3 +1,7 @@
+![](./revolt.webp)
+
+---
+
 - revolt
   - 发音
     - 英 /rɪ'voult/

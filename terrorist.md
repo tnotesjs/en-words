@@ -1,3 +1,7 @@
+![](./terrorist.webp)
+
+---
+
 - terrorist
   - 发音
     - 英 /'terərɪst/

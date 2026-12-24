@@ -1,3 +1,7 @@
+![](./crude.webp)
+
+---
+
 - crude
   - 发音
     - 英 /krud/

@@ -1,3 +1,7 @@
+![](./columnist.webp)
+
+---
+
 - columnist
   - 发音
     - 英 /'kɒləm(n)ɪst/

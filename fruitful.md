@@ -1,3 +1,7 @@
+![](./fruitful.webp)
+
+---
+
 - fruitful
   - 发音
     - 英 /'fruːtfʊl; -f(ə)l/
@@ -20,4 +24,6 @@
     - adj. 富有成效的；多产的；果实结得多的
       - productive
       - prolific
+  - 例句
+    - The meeting was very fruitful. 这次会议很有成果。
   - 补充

@@ -1,3 +1,7 @@
+![](./transient.webp)
+
+---
+
 - transient
   - 发音
     - 英 /'trænziənt/

@@ -1,3 +1,7 @@
+![](./massage.webp)
+
+---
+
 - massage
   - 发音
     - 英 /'mæsɑːʒ; mə'sɑːʒ; -dʒ/

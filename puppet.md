@@ -1,3 +1,7 @@
+![](./puppet.webp)
+
+---
+
 - puppet
   - 发音
     - 英 /'pʌpɪt/

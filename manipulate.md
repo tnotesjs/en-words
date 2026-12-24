@@ -1,3 +1,7 @@
+![](./manipulate.webp)
+
+---
+
 - manipulate
   - 发音
     - 英 /mə'nɪpjuleɪt/

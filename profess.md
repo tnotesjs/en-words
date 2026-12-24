@@ -1,3 +1,7 @@
+![](./profess.webp)
+
+---
+
 - profess
   - 发音
     - 英 /prə'fes/

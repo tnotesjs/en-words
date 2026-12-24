@@ -1,3 +1,7 @@
+![](./continue.webp)
+
+---
+
 - continue
   - 发音
     - 英 /kən'tɪnjuː/

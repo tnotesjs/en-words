@@ -1,3 +1,7 @@
+![](./alcoholic.webp)
+
+---
+
 - alcoholic
   - 发音
     - 英 /ælkə'hɒlɪk/

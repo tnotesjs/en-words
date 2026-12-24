@@ -1,3 +1,7 @@
+![](./chance.webp)
+
+---
+
 - chance
   - 发音
     - 英 /tʃɑːns/

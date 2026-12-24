@@ -1,3 +1,7 @@
+![](./closely.webp)
+
+---
+
 - closely
   - 发音
     - 英 /'kləʊslɪ/

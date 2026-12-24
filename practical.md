@@ -1,3 +1,7 @@
+![](./practical.webp)
+
+---
+
 - practical
   - 发音
     - 英 /'præktɪkl/

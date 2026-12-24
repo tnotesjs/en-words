@@ -1,3 +1,7 @@
+![](./ambulance.webp)
+
+---
+
 - ambulance
   - 发音
     - 英 /'æmbjuləns/

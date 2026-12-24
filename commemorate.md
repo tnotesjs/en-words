@@ -1,3 +1,7 @@
+![](./commemorate.webp)
+
+---
+
 - commemorate
   - 发音
     - 英 /kə'meməreɪt/

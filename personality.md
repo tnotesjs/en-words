@@ -1,3 +1,7 @@
+![](./personality.webp)
+
+---
+
 - personality
   - 发音
     - 英 /ˌpɜːrsə'næləti/

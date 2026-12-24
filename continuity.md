@@ -1,3 +1,7 @@
+![](./continuity.webp)
+
+---
+
 - continuity
   - 发音
     - 英 /ˌkɑːntə'njuːəti/

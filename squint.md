@@ -1,3 +1,7 @@
+![](./squint.webp)
+
+---
+
 - squint
   - 发音
     - 英 /skwɪnt/

@@ -1,0 +1,36 @@
+![](./turkish.webp)
+
+---
+
+- Turkish
+  - 发音
+    - 英 /ˈtɜːkɪʃ/
+    - 美 /ˈtɜːrkɪʃ/
+  - 词义
+    - adj. 土耳其的；土耳其人的，土耳其语的；土耳其文化的；（广义）突厥诸语言的，突厥民族的
+      - of or relating to or characteristic of Turkey or its people or language
+    - n. 土耳其语；the Turkish 土耳其人（总称）
+      - a Turkic language spoken by the Turks
+  - 同根词
+    - adj. Turkic 突厥语的；突厥民族的
+    - n. Turkey 土耳其（横跨欧亚两洲的国家）
+    - n. Turk 土耳其马；土耳其人
+    - n. Turkestan 土耳其斯坦（等于Turkistan）
+    - n. Turki 突厥语族的；南土耳其语系
+    - n. Turkic 突厥语（即土耳其语）；突厥语系者
+    - n. Turkistan 土耳其斯坦；突厥斯坦
+    - n. Turkophil 亲土耳其者；偏爱土耳其风尚的人
+    - n. Turkophobe 恐土耳其者
+  - 近义词
+    - adj. 土耳其人的，土耳其语的；土耳其的；突厥诸语言的
+      - Ottoman
+    - n. 土耳其语
+      - Osmanli
+  - 短语
+    - turkish bath 土耳其浴；蒸汽浴
+    - turkish delight n. 土耳其软糖（等于Turkish paste）
+  - 例句
+    - The Turkish security forces have started searching for the missing men. 土耳其安全部队已经开始搜寻失踪人员。
+    - The new Turkish republic he helped to build emerged from the ruins of a great empire. 他帮助创建的新土耳其共和国是在大帝国残存的领土上建立起来的。
+    - The Turkish captain and his men took us to Sallee in Morocco. 土耳其船长和他的手下把我们带到摩洛哥的萨里。
+  - 补充

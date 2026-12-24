@@ -1,3 +1,7 @@
+![](./pharmaceutical.webp)
+
+---
+
 - pharmaceutical
   - 发音
     - 英 /,fɑːmə'suːtɪk(ə)l; -'sjuː-/

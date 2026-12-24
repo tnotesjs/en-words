@@ -1,3 +1,7 @@
+![](./oval.webp)
+
+---
+
 - oval
   - 发音
     - 英 /'ouvl/

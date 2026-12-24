@@ -1,3 +1,7 @@
+![](./straw.webp)
+
+---
+
 - straw
   - 发音
     - 英 /strɔː/

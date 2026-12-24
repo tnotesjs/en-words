@@ -1,3 +1,7 @@
+![](./regulator.webp)
+
+---
+
 - regulator
   - 发音
     - 英 /'regjʊleɪtə/

@@ -1,3 +1,7 @@
+![](./debris.webp)
+
+---
+
 - debris
   - 发音
     - 英 /də'briː/

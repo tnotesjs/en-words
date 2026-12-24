@@ -1,3 +1,7 @@
+![](./discomfort.webp)
+
+---
+
 - discomfort
   - 发音
     - 英 /dɪs'kʌmfərt/

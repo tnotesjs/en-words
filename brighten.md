@@ -1,3 +1,7 @@
+![](./brighten.webp)
+
+---
+
 - brighten
   - 发音
     - 英 /'braɪtn/

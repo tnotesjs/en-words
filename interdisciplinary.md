@@ -1,3 +1,7 @@
+![](./interdisciplinary.webp)
+
+---
+
 - interdisciplinary
   - 发音
     - 英 /ˌɪntər'dɪsəplɪneri/

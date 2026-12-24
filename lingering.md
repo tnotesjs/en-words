@@ -1,3 +1,7 @@
+![](./lingering.webp)
+
+---
+
 - lingering
   - 发音
     - 英 /'lɪŋgərɪŋ/

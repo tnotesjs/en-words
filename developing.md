@@ -1,0 +1,35 @@
+![](./developing.webp)
+
+---
+
+- developing
+  - 发音
+    - 英 /dɪˈveləpɪŋ/
+    - 美 /dɪˈveləpɪŋ/
+  - 词义
+    - adj. （国家）发展中的；正在生长的，正在发展的
+      - relating to societies in which capital needed to industrialize is in short supply
+    - v. （使）成长，发展；研制，研发；形成（观点）（develop 的现在分词）
+  - 记忆
+    - de（表示否定）+ velop（围住）→ 从包围自己的茧中挣脱，获得成长 → 发展
+  - 同根词
+    - adj. developed 发达的（国家或地区）；成熟的
+    - adj. developmental 发展的；启发的
+    - n. development 发展；开发；发育；住宅小区（专指由同一开发商开发的）；[摄] 显影
+    - n. developer 开发者；[摄] 显影剂
+    - vi. develop 发育；生长；进化；显露
+    - vt. develop 开发；进步；使成长；使显影
+  - 短语
+    - developing country 发展中国家
+    - developing process 发展过程；展开法
+    - developing time 显像时间，显影时间
+    - developing nation n. 发展中国家
+    - developing agent 展开剂；显影剂
+    - developing equipment 显影设备
+    - developing solvent [化]展开剂；显影溶剂
+    - film developing 冲洗胶卷；影片显影
+  - 例句
+    - Their economy is the envy of the developing world. 他们的经济令发展中国家羡慕。
+    - Engineers spend much time and energy developing brilliant solutions. 工程师们花大量时间和精力开发出色的解决方案。
+    - On balance, biotechnology should be good news for developing countries. 总的来说，生物技术对发展中国家来说应该是好消息。
+  - 补充

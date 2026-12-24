@@ -1,3 +1,7 @@
+![](./extent.webp)
+
+---
+
 - extent
   - 发音
     - 英 /ɪk'stent/

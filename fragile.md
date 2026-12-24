@@ -1,3 +1,7 @@
+![](./fragile.webp)
+
+---
+
 - fragile
   - 发音
     - 英 /'frædʒl/

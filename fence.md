@@ -1,9 +1,14 @@
+![](./fence.webp)
+
+---
+
 - fence
   - 发音
     - 英 /fens/
     - 美 /fɛns/
   - 词义
-    - n. 栅栏v用篱笆围住
+    - n. 栅栏
+    - v. 用篱笆围住
       - a structure made of wood, metal etc that surrounds a piece of land
   - 同根词
     - n. fencing 剑术；围墙；筑栅栏的材料

@@ -1,3 +1,7 @@
+![](./certain.webp)
+
+---
+
 - certain
   - 发音
     - 英 /'sɜːt(ə)n; -tɪn/

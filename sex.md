@@ -1,7 +1,11 @@
+![](./sex.webp)
+
+---
+
 - sex
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /seks/
+    - 美 /seks/
   - 词义
     - n. 性别,性
       - the physical activity that two people do together in order to produce babies, or for pleasure

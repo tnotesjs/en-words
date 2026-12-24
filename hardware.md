@@ -1,3 +1,7 @@
+![](./hardware.webp)
+
+---
+
 - hardware
   - 发音
     - 英 /'hɑːrdwer/

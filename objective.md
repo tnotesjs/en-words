@@ -1,3 +1,7 @@
+![](./objective.webp)
+
+---
+
 - objective
   - 发音
     - 英 /əb'dʒektɪv/

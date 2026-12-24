@@ -1,3 +1,7 @@
+![](./sergeant.webp)
+
+---
+
 - sergeant
   - 发音
     - 英 /'sɑːdʒ(ə)nt/
@@ -12,4 +16,6 @@
   - 短语
     - staff sergeant （美）参谋军士；（英）陆军上士
     - police sergeant n. 警佐
+  - 例句
+    - The sergeant gave the order. 军士下达了命令。
   - 补充

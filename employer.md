@@ -1,3 +1,7 @@
+![](./employer.webp)
+
+---
+
 - employer
   - 发音
     - 英 /ɪm'plɒɪə; em-/

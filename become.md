@@ -1,3 +1,7 @@
+![](./become.webp)
+
+---
+
 - become
   - 发音
     - 英 /bɪ'kʌm/

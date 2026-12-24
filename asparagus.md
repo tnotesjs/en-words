@@ -1,3 +1,7 @@
+![](./asparagus.webp)
+
+---
+
 - asparagus
   - 发音
     - 英 /ə'spærəgəs/

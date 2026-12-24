@@ -1,3 +1,7 @@
+![](./beating.webp)
+
+---
+
 - beating
   - 发音
     - 英 /'biːtɪŋ/

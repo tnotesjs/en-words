@@ -1,3 +1,7 @@
+![](./normal.webp)
+
+---
+
 - normal
   - 发音
     - 英 /'nɔːm(ə)l/

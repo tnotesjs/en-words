@@ -1,3 +1,7 @@
+![](./depart.webp)
+
+---
+
 - depart
   - 发音
     - 英 /dɪ'pɑːrt/

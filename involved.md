@@ -1,3 +1,7 @@
+![](./involved.webp)
+
+---
+
 - involved
   - 发音
     - 英 /ɪn'vɒlvd/

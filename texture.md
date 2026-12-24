@@ -1,3 +1,7 @@
+![](./texture.webp)
+
+---
+
 - texture
   - 发音
     - 英 /'tekstʃər/

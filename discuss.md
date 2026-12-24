@@ -1,3 +1,7 @@
+![](./discuss.webp)
+
+---
+
 - discuss
   - 发音
     - 英 /dɪ'skʌs/

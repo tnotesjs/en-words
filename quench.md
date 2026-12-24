@@ -1,9 +1,13 @@
+![](./quench.webp)
+
+---
+
 - quench
   - 发音
     - 英 /kwentʃ/
     - 美 /kwɛntʃ/
   - 词义
-    - vt. 扑灭，熄灭；解
+    - vt. 扑灭，熄灭；解（渴）
       - to stop a fire from burning
   - 记忆
     - quen(看做queen， 女王) + ch → 扑灭女王的嚣张气焰 → 扑灭， 熄灭

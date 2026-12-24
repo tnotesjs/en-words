@@ -1,3 +1,7 @@
+![](./heritage.webp)
+
+---
+
 - heritage
   - 发音
     - 英 /'herɪtɪdʒ/

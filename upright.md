@@ -1,9 +1,13 @@
+![](./upright.webp)
+
+---
+
 - upright
   - 发音
     - 英 /'ʌpraɪt/
     - 美 /'ʌpraɪt/
   - 词义
-    - adj. 正直的
+    - adj. 直立的；正直的
       - standing or sitting straight up
     - n. 垂直,竖立
       - a long piece of wood or metal that stands straight up and supports something

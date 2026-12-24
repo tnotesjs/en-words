@@ -1,3 +1,7 @@
+![](./granddaughter.webp)
+
+---
+
 - granddaughter
   - 发音
     - 英 /'grændɔːtə/

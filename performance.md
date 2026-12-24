@@ -1,3 +1,7 @@
+![](./performance.webp)
+
+---
+
 - performance
   - 发音
     - 英 /pə'fɔːm(ə)ns/

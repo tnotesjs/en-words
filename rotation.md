@@ -1,3 +1,7 @@
+![](./rotation.webp)
+
+---
+
 - rotation
   - 发音
     - 英 /rə(ʊ)'teɪʃ(ə)n/

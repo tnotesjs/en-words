@@ -1,3 +1,7 @@
+![](./concept.webp)
+
+---
+
 - concept
   - 发音
     - 英 /'kɑːnsept/

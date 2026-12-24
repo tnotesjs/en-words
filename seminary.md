@@ -1,3 +1,7 @@
+![](./seminary.webp)
+
+---
+
 - seminary
   - 发音
     - 英 /'seminəri/

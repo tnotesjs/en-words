@@ -1,3 +1,7 @@
+![](./ourselves.webp)
+
+---
+
 - ourselves
   - 发音
     - 英 /aʊə'selvz/

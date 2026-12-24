@@ -1,3 +1,7 @@
+![](./obedient.webp)
+
+---
+
 - obedient
   - 发音
     - 英 /ə'biːdɪənt/

@@ -1,3 +1,7 @@
+![](./musician.webp)
+
+---
+
 - musician
   - 发音
     - 英 /mjuː'zɪʃ(ə)n/

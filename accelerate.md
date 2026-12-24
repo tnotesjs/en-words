@@ -1,3 +1,7 @@
+![](./accelerate.webp)
+
+---
+
 - accelerate
   - 发音
     - 英 /ək'seləreɪt/

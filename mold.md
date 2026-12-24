@@ -1,3 +1,7 @@
+![](./mold.webp)
+
+---
+
 - mold
   - 发音
     - 英 /mould/

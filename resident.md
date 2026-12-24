@@ -1,3 +1,7 @@
+![](./resident.webp)
+
+---
+
 - resident
   - 发音
     - 英 /'rezɪdənt/

@@ -1,3 +1,7 @@
+![](./basement.webp)
+
+---
+
 - basement
   - 发音
     - 英 /'beɪsmənt/

@@ -1,8 +1,14 @@
+![](./graduate.webp)
+
+---
+
 - graduate
   - 发音
     - 英 /ˈɡradʒʊeɪt/
     - 美 /ˈɡrædʒuˌet/
   - 词义
+    - v. 毕业
+      - to complete a university degree or, in the US, a school course
     - n. 毕业生
       - someone who has completed a university degree, especially a first degree
   - 同根词

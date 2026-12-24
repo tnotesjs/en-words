@@ -1,3 +1,7 @@
+![](./medical.webp)
+
+---
+
 - medical
   - 发音
     - 英 /'medɪk(ə)l/

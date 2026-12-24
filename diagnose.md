@@ -1,3 +1,7 @@
+![](./diagnose.webp)
+
+---
+
 - diagnose
   - 发音
     - 英 /ˌdaɪəg'nous/

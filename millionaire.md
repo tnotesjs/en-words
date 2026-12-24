@@ -1,3 +1,7 @@
+![](./millionaire.webp)
+
+---
+
 - millionaire
   - 发音
     - 英 /mɪljə'neə/

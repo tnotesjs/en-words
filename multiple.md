@@ -1,3 +1,7 @@
+![](./multiple.webp)
+
+---
+
 - multiple
   - 发音
     - 英 /'mʌltɪpl/

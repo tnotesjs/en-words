@@ -1,3 +1,7 @@
+![](./concede.webp)
+
+---
+
 - concede
   - 发音
     - 英 /kən'siːd/

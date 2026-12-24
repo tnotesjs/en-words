@@ -1,8 +1,13 @@
+![](./control.webp)
+
+---
+
 - control
   - 发音
     - 英 /kən'trəʊl/
     - 美 /kən'trol/
   - 词义
+    - v. 控制
     - v. 操作；操纵
       - to make someone or something do what you want, or make something happen in the way that you want
   - 记忆

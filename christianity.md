@@ -1,3 +1,7 @@
+![](./christianity.webp)
+
+---
+
 - Christianity
   - 发音
     - 英 /,kristi'ænəti/

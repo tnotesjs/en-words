@@ -1,3 +1,7 @@
+![](./service.webp)
+
+---
+
 - service
   - 发音
     - 英 /'sɜːvɪs/
@@ -51,5 +55,5 @@
     - the prison service 监狱系统
     - Workers in the emergency services (= the police, hospital, and the fire service ) are forbidden from striking. 紧急服务机构的工作人员是禁止罢工的。
     - There has been a decline in public services in recent years. 近年来公共服务减少了。
-    - {"GLOSS":["the police, hospitals, fire service, and organizations that provide basic things such as water, gas, or electricity"],"COLLOINEXA":["the essential services"]} 基础服务部门
+    - the essential services 基础服务部门
   - 补充

@@ -1,3 +1,7 @@
+![](./assistance.webp)
+
+---
+
 - assistance
   - 发音
     - 英 /ə'sɪstəns/

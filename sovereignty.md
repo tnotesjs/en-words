@@ -1,9 +1,13 @@
+![](./sovereignty.webp)
+
+---
+
 - sovereignty
   - 发音
     - 英 /'sɒvrɪntɪ/
     - 美 /'sɑvrənti/
   - 词义
-    - n. 君主,主权
+    - n. 主权
       - complete freedom and power to govern
   - 同根词
     - adj. sovereign 至高无上的；有主权的；拥有最高统治权的；不折不扣的；极好的

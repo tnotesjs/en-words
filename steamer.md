@@ -1,3 +1,7 @@
+![](./steamer.webp)
+
+---
+
 - steamer
   - 发音
     - 英 /'stiːmə/
@@ -25,4 +29,6 @@
     - n. 轮船；蒸汽机；蒸笼
       - boat
       - streamboat
+  - 例句
+    - The steamer left the harbor. 汽船离开了港口。
   - 补充

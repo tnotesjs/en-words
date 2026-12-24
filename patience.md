@@ -1,3 +1,7 @@
+![](./patience.webp)
+
+---
+
 - patience
   - 发音
     - 英 /'peɪʃ(ə)ns/

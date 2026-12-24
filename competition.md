@@ -1,3 +1,7 @@
+![](./competition.webp)
+
+---
+
 - competition
   - 发音
     - 英 /ˌkɒmpəˈtɪʃn/

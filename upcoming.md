@@ -1,3 +1,7 @@
+![](./upcoming.webp)
+
+---
+
 - upcoming
   - 发音
     - 英 /ʌp'kʌmɪŋ/

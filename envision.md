@@ -1,3 +1,7 @@
+![](./envision.webp)
+
+---
+
 - envision
   - 发音
     - 英 /ɪn'vɪʒn/

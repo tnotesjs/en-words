@@ -1,3 +1,7 @@
+![](./copper.webp)
+
+---
+
 - copper
   - 发音
     - 英 /'kɑːpər/

@@ -1,3 +1,7 @@
+![](./applause.webp)
+
+---
+
 - applause
   - 发音
     - 英 /ə'plɔːz/

@@ -1,3 +1,7 @@
+![](./intentional.webp)
+
+---
+
 - intentional
   - 发音
     - 英 /ɪn'tenʃ(ə)n(ə)l/

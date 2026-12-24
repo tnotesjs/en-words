@@ -1,3 +1,7 @@
+![](./mitigate.webp)
+
+---
+
 - mitigate
   - 发音
     - 英 /'mɪtɪgeɪt/

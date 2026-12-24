@@ -1,3 +1,7 @@
+![](./auditorium.webp)
+
+---
+
 - auditorium
   - 发音
     - 英 /ˌɔːdɪ'tɔːriəm/

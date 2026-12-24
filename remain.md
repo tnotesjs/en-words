@@ -1,3 +1,7 @@
+![](./remain.webp)
+
+---
+
 - remain
   - 发音
     - 英 /rɪ'meɪn/

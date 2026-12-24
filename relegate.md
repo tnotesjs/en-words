@@ -1,3 +1,7 @@
+![](./relegate.webp)
+
+---
+
 - relegate
   - 发音
     - 英 /'relɪgeɪt/

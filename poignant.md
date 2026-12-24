@@ -1,3 +1,7 @@
+![](./poignant.webp)
+
+---
+
 - poignant
   - 发音
     - 英 /'pɔinjənt/

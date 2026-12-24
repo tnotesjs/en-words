@@ -1,3 +1,7 @@
+![](./syndrome.webp)
+
+---
+
 - syndrome
   - 发音
     - 英 /'sɪndroum/

@@ -1,8 +1,13 @@
+![](./rest.webp)
+
+---
+
 - rest
   - 发音
     - 英 /rest/
     - 美 /rɛst/
   - 词义
+    - n. 其余；剩余部分
     - v. 休息；睡眠
       - to stop working or doing an activity for a time and sit down or lie down to relax
   - 同根词

@@ -1,3 +1,7 @@
+![](./deflect.webp)
+
+---
+
 - deflect
   - 发音
     - 英 /dɪ'flekt/

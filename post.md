@@ -1,9 +1,15 @@
+![](./post.webp)
+
+---
+
 - post
   - 发音
     - 英 /pəʊst/
     - 美 /post/
   - 词义
-    - n & v. 邮寄
+    - n. 职位；柱子
+    - n. 邮寄
+    - v. 邮寄
       - the official system for carrying letters, packages etc from one place to another
   - 记忆
     - 台湾人经常说“把…PO上网”， PO就是post的缩写， 表示上传

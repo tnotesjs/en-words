@@ -1,3 +1,7 @@
+![](./pollute.webp)
+
+---
+
 - pollute
   - 发音
     - 英 /pə'luːt/

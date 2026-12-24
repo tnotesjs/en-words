@@ -1,8 +1,14 @@
+![](./tie.webp)
+
+---
+
 - tie
   - 发音
     - 英 /taɪ/
     - 美 /taɪ/
   - 词义
+    - v. 系；扎
+    - n. 联系；平局
     - n. 领带
       - a long narrow piece of cloth tied in a knot around the neck, worn by men
   - 记忆

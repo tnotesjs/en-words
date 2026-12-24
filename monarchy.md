@@ -1,3 +1,7 @@
+![](./monarchy.webp)
+
+---
+
 - monarchy
   - 发音
     - 英 /'mɑːnərki/

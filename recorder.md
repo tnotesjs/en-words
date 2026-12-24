@@ -1,3 +1,7 @@
+![](./recorder.webp)
+
+---
+
 - recorder
   - 发音
     - 英 /rɪ'kɔːdə/

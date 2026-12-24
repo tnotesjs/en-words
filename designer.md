@@ -1,3 +1,7 @@
+![](./designer.webp)
+
+---
+
 - designer
   - 发音
     - 英 /dɪ'zaɪnə/

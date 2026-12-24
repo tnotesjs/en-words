@@ -1,3 +1,7 @@
+![](./drought.webp)
+
+---
+
 - drought
   - 发音
     - 英 /draut/

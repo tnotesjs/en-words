@@ -1,3 +1,7 @@
+![](./specification.webp)
+
+---
+
 - specification
   - 发音
     - 英 /,spesɪfɪ'keɪʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./snapshot.webp)
+
+---
+
 - snapshot
   - 发音
     - 英 /'snæpʃɒt/

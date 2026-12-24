@@ -1,3 +1,7 @@
+![](./asian.webp)
+
+---
+
 - Asian
   - 发音
     - 英 /'eiʃən/
@@ -11,4 +15,6 @@
     - asian american 亚裔美国人
     - asian business 亚洲商业（杂志）
     - asian values 亚洲价值观
+  - 例句
+    - Asian countries have different cultures. 亚洲国家有不同的文化。
   - 补充

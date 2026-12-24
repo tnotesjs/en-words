@@ -1,3 +1,7 @@
+![](./royalty.webp)
+
+---
+
 - royalty
   - 发音
     - 英 /'rɒɪəltɪ/

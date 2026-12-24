@@ -1,3 +1,7 @@
+![](./infantry.webp)
+
+---
+
 - infantry
   - 发音
     - 英 /'ɪnf(ə)ntrɪ/

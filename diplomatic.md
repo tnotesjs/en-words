@@ -1,3 +1,7 @@
+![](./diplomatic.webp)
+
+---
+
 - diplomatic
   - 发音
     - 英 /ˌdɪplə'mætɪk/

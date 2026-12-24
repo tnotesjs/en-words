@@ -1,3 +1,7 @@
+![](./aroma.webp)
+
+---
+
 - aroma
   - 发音
     - 英 /ə'roumə/

@@ -1,3 +1,7 @@
+![](./inferiority.webp)
+
+---
+
 - inferiority
   - 发音
     - 英 /ɪn,fɪərɪ'ɒrɪtɪ/

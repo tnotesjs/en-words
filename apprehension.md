@@ -1,3 +1,7 @@
+![](./apprehension.webp)
+
+---
+
 - apprehension
   - 发音
     - 英 /æprɪ'henʃ(ə)n/

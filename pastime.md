@@ -1,3 +1,7 @@
+![](./pastime.webp)
+
+---
+
 - pastime
   - 发音
     - 英 /'pɑːstaɪm/

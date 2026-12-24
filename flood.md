@@ -1,3 +1,7 @@
+![](./flood.webp)
+
+---
+
 - flood
   - 发音
     - 英 /flʌd/

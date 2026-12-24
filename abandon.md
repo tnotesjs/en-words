@@ -1,3 +1,7 @@
+![](./abandon.webp)
+
+---
+
 - abandon
   - 发音
     - 英 /ə'bændən/

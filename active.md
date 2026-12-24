@@ -1,3 +1,7 @@
+![](./active.webp)
+
+---
+
 - active
   - 发音
     - 英 /'æktɪv/

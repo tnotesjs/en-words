@@ -1,3 +1,7 @@
+![](./bruise.webp)
+
+---
+
 - bruise
   - 发音
     - 英 /bruːz/

@@ -1,3 +1,7 @@
+![](./happiness.webp)
+
+---
+
 - happiness
   - 发音
     - 英 /ˈhæpinəs/

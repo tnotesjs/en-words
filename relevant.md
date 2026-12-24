@@ -1,3 +1,7 @@
+![](./relevant.webp)
+
+---
+
 - relevant
   - 发音
     - 英 /'reləvənt/

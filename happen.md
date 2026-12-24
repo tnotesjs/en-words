@@ -1,3 +1,7 @@
+![](./happen.webp)
+
+---
+
 - happen
   - 发音
     - 英 /'hæp(ə)n/

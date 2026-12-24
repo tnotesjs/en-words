@@ -1,3 +1,7 @@
+![](./developmental.webp)
+
+---
+
 - developmental
   - 发音
     - 英 /dɪ,veləp'ment(ə)l/

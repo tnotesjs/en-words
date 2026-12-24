@@ -1,7 +1,11 @@
+![](./christ.webp)
+
+---
+
 - Christ
   - 发音
     - 英 /kraɪst/
-    - 美 /undefined/
+    - 美 /kraɪst/
   - 词义
     - n. 基督；救世主
       - the man who is worshipped by Christians as the son of God

@@ -1,3 +1,7 @@
+![](./soothe.webp)
+
+---
+
 - soothe
   - 发音
     - 英 /suːð/

@@ -1,3 +1,7 @@
+![](./summit.webp)
+
+---
+
 - summit
   - 发音
     - 英 /'sʌmɪt/

@@ -1,9 +1,15 @@
+![](./playing.webp)
+
+---
+
 - playing
   - 发音
     - 英 /'pleɪŋ/
     - 美 /'pleɪŋ/
   - 词义
+    - n. 玩耍；演奏
       - When children, animals, or adults play, they spend time doing enjoyable things, such as using toys and taking part in games
+    - v. 玩，演奏（play 的现在分词）
   - 近义词
     - n. 比赛；演奏
       - competition

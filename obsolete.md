@@ -1,3 +1,7 @@
+![](./obsolete.webp)
+
+---
+
 - obsolete
   - 发音
     - 英 /ˌɑːbsə'liːt/

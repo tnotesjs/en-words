@@ -1,3 +1,7 @@
+![](./linguistic.webp)
+
+---
+
 - linguistic
   - 发音
     - 英 /lɪŋ'gwɪstɪk/

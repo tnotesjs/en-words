@@ -1,3 +1,7 @@
+![](./buffer.webp)
+
+---
+
 - buffer
   - 发音
     - 英 /'bʌfə/

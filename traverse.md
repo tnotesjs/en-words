@@ -1,3 +1,7 @@
+![](./traverse.webp)
+
+---
+
 - traverse
   - 发音
     - 英 /trə'vɜːrs/

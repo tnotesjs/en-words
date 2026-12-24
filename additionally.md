@@ -1,3 +1,7 @@
+![](./additionally.webp)
+
+---
+
 - additionally
   - 发音
     - 英 /ə'dɪʃənəlɪ/

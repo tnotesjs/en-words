@@ -1,9 +1,14 @@
+![](./scam.webp)
+
+---
+
 - scam
   - 发音
     - 英 /skæm/
     - 美 /skæm/
   - 词义
-    - n. 诡计v诓骗
+    - n. 诡计
+    - v. 诓骗
       - a clever but dishonest way to get money
   - 同根词
     - n. scammer 调情的人；骗子

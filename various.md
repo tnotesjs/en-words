@@ -1,3 +1,7 @@
+![](./various.webp)
+
+---
+
 - various
   - 发音
     - 英 /'veərɪəs/

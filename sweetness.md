@@ -1,6 +1,10 @@
+![](./sweetness.webp)
+
+---
+
 - sweetness
   - 发音
-    - 英 /undefined/
+    - 英 /'switnəs/
     - 美 /'switnəs/
   - 词义
     - n. 甜蜜，芬芳；愉悦，美好

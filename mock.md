@@ -1,9 +1,13 @@
+![](./mock.webp)
+
+---
+
 - mock
   - 发音
     - 英 /mɑːk/
     - 美 /mɑk/
   - 词义
-    - v. 嘲笑，嘲弄；模仿；蔑视，
+    - v. 嘲笑，嘲弄；模仿
       - to laugh at someone or something and try to make them look stupid by saying unkind things about them or by copying them
     - n. 模拟考试
       - school examinations taken as practice before official examinations

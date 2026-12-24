@@ -1,3 +1,7 @@
+![](./wartime.webp)
+
+---
+
 - wartime
   - 发音
     - 英 /'wɔːtaɪm/

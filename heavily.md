@@ -1,3 +1,7 @@
+![](./heavily.webp)
+
+---
+
 - heavily
   - 发音
     - 英 /'hevɪlɪ/

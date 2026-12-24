@@ -1,3 +1,7 @@
+![](./dismay.webp)
+
+---
+
 - dismay
   - 发音
     - 英 /dɪs'meɪ/

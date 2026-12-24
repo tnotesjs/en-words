@@ -1,3 +1,7 @@
+![](./conjunction.webp)
+
+---
+
 - conjunction
   - 发音
     - 英 /kən'dʒʌŋ(k)ʃ(ə)n/

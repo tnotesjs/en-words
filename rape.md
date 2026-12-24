@@ -1,9 +1,14 @@
+![](./rape.webp)
+
+---
+
 - rape
   - 发音
     - 英 /reɪp/
     - 美 /rep/
   - 词义
-    - vt&n. 强奸；肆意破坏
+    - vt. 强奸；肆意破坏
+    - n. 强奸；肆意破坏
       - to force someone to have sex, especially by using violence
   - 记忆
     - r + ape(猿) → 禽兽之举 → 强奸

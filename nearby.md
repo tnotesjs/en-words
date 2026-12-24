@@ -1,3 +1,7 @@
+![](./nearby.webp)
+
+---
+
 - nearby
   - 发音
     - 英 /'nɪəbaɪ/

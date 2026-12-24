@@ -1,3 +1,7 @@
+![](./evacuation.webp)
+
+---
+
 - evacuation
   - 发音
     - 英 /ɪˌvækju'eɪʃn/

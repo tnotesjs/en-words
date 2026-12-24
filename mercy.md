@@ -1,3 +1,7 @@
+![](./mercy.webp)
+
+---
+
 - mercy
   - 发音
     - 英 /'mɜːrsi/

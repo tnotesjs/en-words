@@ -1,3 +1,7 @@
+![](./neighborhood.webp)
+
+---
+
 - neighborhood
   - 发音
     - 英 /'neɪbə,hʊd/

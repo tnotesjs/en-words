@@ -1,3 +1,7 @@
+![](./curious.webp)
+
+---
+
 - curious
   - 发音
     - 英 /'kjʊərɪəs/

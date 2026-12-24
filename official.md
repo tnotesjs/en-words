@@ -1,3 +1,7 @@
+![](./official.webp)
+
+---
+
 - official
   - 发音
     - 英 /ə'fɪʃ(ə)l/

@@ -1,3 +1,7 @@
+![](./bizarre.webp)
+
+---
+
 - bizarre
   - 发音
     - 英 /bɪ'zɑːr/

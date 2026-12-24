@@ -1,9 +1,13 @@
+![](./desk.webp)
+
+---
+
 - desk
   - 发音
     - 英 /desk/
     - 美 /dɛsk/
   - 词义
-    - n. 桌子
+    - n. 书桌；办公桌
       - a piece of furniture like a table, usually with drawers in it, that you sit at to write and work
   - 近义词
     - n. [家具]办公桌；服务台；编辑部；（美）讲道台；乐谱架

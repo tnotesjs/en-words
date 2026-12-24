@@ -1,3 +1,7 @@
+![](./significant.webp)
+
+---
+
 - significant
   - 发音
     - 英 /sɪg'nɪfɪkənt/

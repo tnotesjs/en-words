@@ -1,3 +1,7 @@
+![](./seemingly.webp)
+
+---
+
 - seemingly
   - 发音
     - 英 /'siːmɪŋlɪ/

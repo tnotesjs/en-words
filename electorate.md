@@ -1,3 +1,7 @@
+![](./electorate.webp)
+
+---
+
 - electorate
   - 发音
     - 英 /ɪ'lekt(ə)rət/

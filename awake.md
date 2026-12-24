@@ -1,3 +1,7 @@
+![](./awake.webp)
+
+---
+
 - awake
   - 发音
     - 英 /ə'weɪk/

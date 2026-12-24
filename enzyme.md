@@ -1,3 +1,7 @@
+![](./enzyme.webp)
+
+---
+
 - enzyme
   - 发音
     - 英 /'enzaɪm/
@@ -26,4 +30,6 @@
     - enzyme kinetics 酶动力学
     - proteolytic enzyme 蛋白酶；蛋白水解酶；解朊酶
     - hydrolytic enzyme [化]水解酶；水解酵素
+  - 例句
+    - This enzyme helps digest food. 这种酶有助于消化食物。
   - 补充

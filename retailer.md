@@ -1,3 +1,7 @@
+![](./retailer.webp)
+
+---
+
 - retailer
   - 发音
     - 英 /'riːteɪlə/

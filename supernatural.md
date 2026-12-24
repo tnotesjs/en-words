@@ -1,9 +1,14 @@
+![](./supernatural.webp)
+
+---
+
 - supernatural
   - 发音
     - 英 /,suːpə'nætʃ(ə)r(ə)l; ,sjuː-/
     - 美 /,supɚ'nætʃrəl/
   - 词义
-    - a&n. 超自然(的),神奇(的)
+    - adj. 超自然的
+    - n. 超自然现象；神奇的事物
       - events, powers, and creatures that cannot be explained, and seem to involve gods or magic
   - 同根词
     - adj. supernal 高的；神的；天上的；超自然的

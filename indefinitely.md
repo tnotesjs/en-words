@@ -1,3 +1,7 @@
+![](./indefinitely.webp)
+
+---
+
 - indefinitely
   - 发音
     - 英 /ɪn'defɪnɪtlɪ/

@@ -1,3 +1,7 @@
+![](./stomach.webp)
+
+---
+
 - stomach
   - 发音
     - 英 /'stʌmək/

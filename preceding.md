@@ -1,3 +1,7 @@
+![](./preceding.webp)
+
+---
+
 - preceding
   - 发音
     - 英 /priː'siːdiŋ/

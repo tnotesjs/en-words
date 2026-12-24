@@ -1,3 +1,7 @@
+![](./vault.webp)
+
+---
+
 - vault
   - 发音
     - 英 /vɔːlt/

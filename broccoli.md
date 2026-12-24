@@ -1,3 +1,7 @@
+![](./broccoli.webp)
+
+---
+
 - broccoli
   - 发音
     - 英 /'brɒkəlɪ/

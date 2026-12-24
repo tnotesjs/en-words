@@ -1,3 +1,7 @@
+![](./archaeologist.webp)
+
+---
+
 - archaeologist
   - 发音
     - 英 /,ɑːkɪ'ɒlədʒɪst/

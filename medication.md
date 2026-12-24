@@ -1,3 +1,7 @@
+![](./medication.webp)
+
+---
+
 - medication
   - 发音
     - 英 /ˌmedɪ'keɪʃn/

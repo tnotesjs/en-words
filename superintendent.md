@@ -1,3 +1,7 @@
+![](./superintendent.webp)
+
+---
+
 - superintendent
   - 发音
     - 英 /ˌsuːpərɪn'tendənt/

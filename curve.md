@@ -1,3 +1,7 @@
+![](./curve.webp)
+
+---
+
 - curve
   - 发音
     - 英 /kɜːrv/

@@ -1,3 +1,7 @@
+![](./factor.webp)
+
+---
+
 - factor
   - 发音
     - 英 /'fæktər/

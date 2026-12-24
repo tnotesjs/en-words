@@ -1,3 +1,7 @@
+![](./conflict.webp)
+
+---
+
 - conflict
   - 发音
     - 英 /'kɒnflɪkt/

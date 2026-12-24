@@ -1,3 +1,7 @@
+![](./aspirin.webp)
+
+---
+
 - aspirin
   - 发音
     - 英 /'æsp(ə)rɪn/

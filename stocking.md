@@ -1,3 +1,7 @@
+![](./stocking.webp)
+
+---
+
 - stocking
   - 发音
     - 英 /'stɒkɪŋ/

@@ -1,3 +1,7 @@
+![](./prudent.webp)
+
+---
+
 - prudent
   - 发音
     - 英 /'pruːdnt/

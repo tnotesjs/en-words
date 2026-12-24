@@ -1,3 +1,7 @@
+![](./border.webp)
+
+---
+
 - border
   - 发音
     - 英 /'bɔːdə/

@@ -1,3 +1,7 @@
+![](./subsidy.webp)
+
+---
+
 - subsidy
   - 发音
     - 英 /'sʌbsədi/

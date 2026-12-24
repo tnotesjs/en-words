@@ -1,3 +1,7 @@
+![](./desirable.webp)
+
+---
+
 - desirable
   - 发音
     - 英 /dɪ'zaɪərəb(ə)l/

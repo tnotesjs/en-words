@@ -1,3 +1,7 @@
+![](./incredible.webp)
+
+---
+
 - incredible
   - 发音
     - 英 /ɪn'kredəbl/

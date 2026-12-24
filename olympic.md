@@ -1,3 +1,7 @@
+![](./olympic.webp)
+
+---
+
 - Olympic
   - 发音
     - 英 /əˈlɪmpɪk/

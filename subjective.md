@@ -1,3 +1,7 @@
+![](./subjective.webp)
+
+---
+
 - subjective
   - 发音
     - 英 /səb'dʒektɪv/

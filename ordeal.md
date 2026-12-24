@@ -1,3 +1,7 @@
+![](./ordeal.webp)
+
+---
+
 - ordeal
   - 发音
     - 英 /ɔːr'diːl/

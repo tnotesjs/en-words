@@ -1,3 +1,7 @@
+![](./industrialize.webp)
+
+---
+
 - industrialize
   - 发音
     - 英 /ɪnˈdʌstrɪəlʌɪz/

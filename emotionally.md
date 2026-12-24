@@ -1,3 +1,7 @@
+![](./emotionally.webp)
+
+---
+
 - emotionally
   - 发音
     - 英 /ɪˈməʊʃənəli/
@@ -16,4 +20,6 @@
     - adv. 感情上；情绪上；令人激动地；情绪冲动地
       - thrillingly
       - breathtakingly
+  - 例句
+    - She answered emotionally. 她感情上地地回答。
   - 补充

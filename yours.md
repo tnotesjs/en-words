@@ -1,3 +1,7 @@
+![](./yours.webp)
+
+---
+
 - yours
   - 发音
     - 英 /jɔːz; jʊəz/

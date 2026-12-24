@@ -1,3 +1,7 @@
+![](./ruthless.webp)
+
+---
+
 - ruthless
   - 发音
     - 英 /'ruːθləs/

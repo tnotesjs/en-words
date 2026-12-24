@@ -1,3 +1,7 @@
+![](./function.webp)
+
+---
+
 - function
   - 发音
     - 英 /'fʌŋkʃn/

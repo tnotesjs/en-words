@@ -1,3 +1,7 @@
+![](./evolutionary.webp)
+
+---
+
 - evolutionary
   - 发音
     - 英 /,iːvə'luːʃənərɪ/

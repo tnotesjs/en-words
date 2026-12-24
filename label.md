@@ -1,3 +1,7 @@
+![](./label.webp)
+
+---
+
 - label
   - 发音
     - 英 /'leɪbl/

@@ -1,3 +1,7 @@
+![](./foreign.webp)
+
+---
+
 - foreign
   - 发音
     - 英 /'fɒrɪn/

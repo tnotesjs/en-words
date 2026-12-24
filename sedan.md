@@ -1,3 +1,7 @@
+![](./sedan.webp)
+
+---
+
 - Sedan
   - 发音
     - 英 /sɪ'dæn/
@@ -11,4 +15,6 @@
   - 短语
     - sedan chair 轿子
     - sedan car 小轿车
+  - 例句
+    - They bought a new sedan. 他们买了一辆新轿车。
   - 补充

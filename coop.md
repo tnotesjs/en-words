@@ -1,8 +1,14 @@
+![](./coop.webp)
+
+---
+
 - coop
   - 发音
     - 英 /kuːp/
     - 美 /kʊp/
   - 词义
+    - n. 合作社（co-op）
+      - a business or organization owned and run by the people who work in it or use its services
     - vt. 把…关进笼子里；限制；拘禁
       - to confine in a restricted area 
     - vi. 值勤警察在警车里打瞌睡

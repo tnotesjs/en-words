@@ -1,8 +1,14 @@
+![](./up.webp)
+
+---
+
 - up
   - 发音
     - 英 /ʌp/
     - 美 /ʌp/
   - 词义
+    - adv. 向上
+      - towards a higher place or position
     - prep. 沿着⋯⋯而去
   - 同根词
     - adj. upward 向上的；上升的
@@ -34,4 +40,6 @@
     - up and coming ◎前途大有希望的
     - up and doing 敏捷；忙碌；活泼
     - up stage 舞台上的显要位置
+  - 例句
+    - She looked up and smiled. 她抬起头笑了。
   - 补充

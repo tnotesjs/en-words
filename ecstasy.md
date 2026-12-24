@@ -1,3 +1,7 @@
+![](./ecstasy.webp)
+
+---
+
 - ecstasy
   - 发音
     - 英 /'ekstəsɪ/

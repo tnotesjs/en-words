@@ -1,3 +1,7 @@
+![](./thou.webp)
+
+---
+
 - thou
   - 发音
     - 英 /ðaʊ/
@@ -6,4 +10,6 @@
     - pron. 你；尔，汝（古时候的叫法）
       - a word meaning ‘you’, used as the subject of a sentence
     - n. (Thou)人名；(法、柬)图
+  - 例句
+    - Thou is used in this sentence. 这个句子用到了“thou”。
   - 补充

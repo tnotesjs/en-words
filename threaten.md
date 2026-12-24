@@ -1,3 +1,7 @@
+![](./threaten.webp)
+
+---
+
 - threaten
   - 发音
     - 英 /'θret(ə)n/

@@ -1,3 +1,7 @@
+![](./eligible.webp)
+
+---
+
 - eligible
   - 发音
     - 英 /'elɪdʒəbl/

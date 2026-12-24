@@ -1,3 +1,7 @@
+![](./theological.webp)
+
+---
+
 - theological
   - 发音
     - 英 /θɪə'lɒdʒɪk(ə)l/

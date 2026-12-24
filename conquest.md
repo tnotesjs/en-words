@@ -1,3 +1,7 @@
+![](./conquest.webp)
+
+---
+
 - conquest
   - 发音
     - 英 /'kɒŋkwest/

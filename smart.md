@@ -1,3 +1,7 @@
+![](./smart.webp)
+
+---
+
 - smart
   - 发音
     - 英 /smɑːt/

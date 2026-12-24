@@ -1,3 +1,7 @@
+![](./forefront.webp)
+
+---
+
 - forefront
   - 发音
     - 英 /'fɔːrfrʌnt/

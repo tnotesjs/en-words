@@ -1,3 +1,7 @@
+![](./drift.webp)
+
+---
+
 - drift
   - 发音
     - 英 /drɪft/

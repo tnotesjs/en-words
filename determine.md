@@ -1,3 +1,7 @@
+![](./determine.webp)
+
+---
+
 - determine
   - 发音
     - 英 /dɪ'tɜːrmɪn/

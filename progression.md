@@ -1,3 +1,7 @@
+![](./progression.webp)
+
+---
+
 - progression
   - 发音
     - 英 /prə'greʃ(ə)n/
@@ -20,4 +24,6 @@
   - 短语
     - arithmetic progression 等差级数，等差数列；算术级数，算术数列
     - geometric progression 几何级数；等比级数
+  - 例句
+    - The disease showed a slow progression. 这种疾病进展缓慢。
   - 补充

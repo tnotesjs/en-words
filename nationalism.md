@@ -1,3 +1,7 @@
+![](./nationalism.webp)
+
+---
+
 - nationalism
   - 发音
     - 英 /'næʃnəlɪzəm/

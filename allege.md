@@ -1,3 +1,7 @@
+![](./allege.webp)
+
+---
+
 - allege
   - 发音
     - 英 /ə'ledʒ/

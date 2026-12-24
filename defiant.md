@@ -1,3 +1,7 @@
+![](./defiant.webp)
+
+---
+
 - defiant
   - 发音
     - 英 /dɪ'faɪənt/

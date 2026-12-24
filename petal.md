@@ -1,3 +1,7 @@
+![](./petal.webp)
+
+---
+
 - petal
   - 发音
     - 英 /'pet(ə)l/

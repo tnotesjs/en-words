@@ -1,3 +1,7 @@
+![](./loose.webp)
+
+---
+
 - loose
   - 发音
     - 英 /luːs/

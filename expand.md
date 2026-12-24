@@ -1,3 +1,7 @@
+![](./expand.webp)
+
+---
+
 - expand
   - 发音
     - 英 /ɪk'spænd/

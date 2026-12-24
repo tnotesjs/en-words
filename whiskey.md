@@ -1,3 +1,7 @@
+![](./whiskey.webp)
+
+---
+
 - whiskey
   - 发音
     - 英 /'hwiski/

@@ -1,7 +1,11 @@
+![](./media.webp)
+
+---
+
 - media
   - 发音
     - 英 /'miːdiə/
-    - 美 /undefined/
+    - 美 /'miːdiə/
   - 词义
     - n. 媒介，媒体
       - all the organizations, such as television, radio, and newspapers, that provide news and information for the public, or the people who do this work

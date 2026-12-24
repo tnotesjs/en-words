@@ -1,3 +1,7 @@
+![](./rinse.webp)
+
+---
+
 - rinse
   - 发音
     - 英 /rɪns/

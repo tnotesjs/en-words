@@ -1,3 +1,7 @@
+![](./brochure.webp)
+
+---
+
 - brochure
   - 发音
     - 英 /brou'ʃur/

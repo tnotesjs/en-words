@@ -1,3 +1,7 @@
+![](./secondary.webp)
+
+---
+
 - secondary
   - 发音
     - 英 /'sek(ə)nd(ə)rɪ/

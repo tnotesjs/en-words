@@ -1,3 +1,7 @@
+![](./garnish.webp)
+
+---
+
 - garnish
   - 发音
     - 英 /'gɑːniʃ/

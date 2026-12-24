@@ -1,9 +1,14 @@
+![](./pile.webp)
+
+---
+
 - pile
   - 发音
     - 英 /paɪl/
     - 美 /paɪl/
   - 词义
-    - n. 一堆，一叠v堆积
+    - n. 一堆，一叠
+    - v. 堆积
       - a group of several things of the same type that are put on top of each other
   - 同根词
     - adj. piled 有细毛的

@@ -1,3 +1,7 @@
+![](./inability.webp)
+
+---
+
 - inability
   - 发音
     - 英 /ɪnə'bɪlɪtɪ/

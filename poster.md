@@ -1,3 +1,7 @@
+![](./poster.webp)
+
+---
+
 - poster
   - 发音
     - 英 /'poustər/

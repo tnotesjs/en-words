@@ -1,3 +1,7 @@
+![](./weird.webp)
+
+---
+
 - weird
   - 发音
     - 英 /wɪrd/

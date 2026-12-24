@@ -1,3 +1,7 @@
+![](./motorcycle.webp)
+
+---
+
 - motorcycle
   - 发音
     - 英 /'məʊtəsaɪk(ə)l/

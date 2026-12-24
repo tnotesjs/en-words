@@ -1,3 +1,7 @@
+![](./accommodate.webp)
+
+---
+
 - accommodate
   - 发音
     - 英 /ə'kɑːmədeɪt/

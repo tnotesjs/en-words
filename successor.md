@@ -1,3 +1,7 @@
+![](./successor.webp)
+
+---
+
 - successor
   - 发音
     - 英 /sək'sesə/

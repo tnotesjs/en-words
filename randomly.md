@@ -1,3 +1,7 @@
+![](./randomly.webp)
+
+---
+
 - randomly
   - 发音
     - 英 /'rændəmlɪ/
@@ -17,4 +21,6 @@
     - adv. 随便地，任意地；无目的，胡乱地；未加计划地
       - wild
       - casually
+  - 例句
+    - She answered randomly. 她随便地地回答。
   - 补充

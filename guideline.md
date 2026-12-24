@@ -1,3 +1,7 @@
+![](./guideline.webp)
+
+---
+
 - guideline
   - 发音
     - 英 /'gaɪdlaɪn/

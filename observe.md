@@ -1,3 +1,7 @@
+![](./observe.webp)
+
+---
+
 - observe
   - 发音
     - 英 /əb'zɜːrv/

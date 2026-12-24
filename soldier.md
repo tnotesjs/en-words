@@ -1,3 +1,7 @@
+![](./soldier.webp)
+
+---
+
 - soldier
   - 发音
     - 英 /'səʊldʒə/

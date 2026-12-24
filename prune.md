@@ -1,3 +1,7 @@
+![](./prune.webp)
+
+---
+
 - prune
   - 发音
     - 英 /pruːn/

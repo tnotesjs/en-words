@@ -1,3 +1,7 @@
+![](./democrat.webp)
+
+---
+
 - democrat
   - 发音
     - 英 /'deməkræt/

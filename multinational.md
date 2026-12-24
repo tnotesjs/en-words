@@ -1,3 +1,7 @@
+![](./multinational.webp)
+
+---
+
 - multinational
   - 发音
     - 英 /mʌltɪ'næʃ(ə)n(ə)l/

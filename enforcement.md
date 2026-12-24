@@ -1,0 +1,35 @@
+![](./enforcement.webp)
+
+---
+
+- enforcement
+  - 发音
+    - 英 /ɪnˈfɔːsmənt/
+    - 美 /ɪnˈfɔːrsmənt/
+  - 词义
+    - n. 执行，实施
+      - the act of enforcing; insuring observance of or obedience to
+  - 记忆
+    - enforce（实施）+ ment（表示名词）→ 实施
+  - 同根词
+    - adj. enforceable 可实施的；可强行的；可强迫的
+    - adj. enforced 实施的；强制执行的
+    - n. enforcer 实施者；强制执行者
+    - v. enforced 执行（enforce的过去分词）
+    - vt. enforce 实施，执行；强迫，强制
+  - 近义词
+    - n. 执行，实施；强制
+      - execution
+      - implementing
+      - administration
+      - performance
+      - conduct
+  - 短语
+    - law enforcement 法律的实施
+    - law enforcement agency 执法机构
+    - enforcement action 执法行动
+  - 例句
+    - The doctors want stricter enforcement of existing laws. 医生们希望现行法律的执行能更严格。
+    - In law enforcement, we have to make split-second decisions. 在执法中我们不得不做瞬间决定。
+    - We need to restore respect for the law enforcement agencies. 我们需要重建对于执法机关的尊重。
+  - 补充

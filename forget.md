@@ -1,3 +1,7 @@
+![](./forget.webp)
+
+---
+
 - forget
   - 发音
     - 英 /fə'get/

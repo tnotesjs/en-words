@@ -1,11 +1,15 @@
+![](./tuck.webp)
+
+---
+
 - tuck
   - 发音
     - 英 /tʌk/
     - 美 /tʌk/
   - 词义
-    - n. 缝摺,活力
+    - n. 缝褶；打褶
       - a pleat or fold in a part of a garment, usually stitched down so as to make it a better fit or as decoration 
-    - v. 卷起,大口的吃
+    - v. 塞进；卷起
   - 同根词
     - n. tucker 领布；打褶装置；打横褶的人
     - vt. tucker 使…疲倦；使…衰弱

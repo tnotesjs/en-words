@@ -1,3 +1,7 @@
+![](./contain.webp)
+
+---
+
 - contain
   - 发音
     - 英 /kən'teɪn/

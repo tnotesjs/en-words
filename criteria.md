@@ -1,9 +1,13 @@
+![](./criteria.webp)
+
+---
+
 - criteria
   - 发音
     - 英 /kraɪ'tɪriə/
     - 美 /kraɪ'tɪrɪə/
   - 词义
-    - n. [criterion的复数形式]标准，准则
+    - n. 标准，准则（criterion的复数）
       - A criterion is a factor on which you judge or decide something
   - 记忆
     - crit(判断) + eria → 根据一定标准做判断 → 标准， 准则

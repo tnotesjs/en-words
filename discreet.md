@@ -1,3 +1,7 @@
+![](./discreet.webp)
+
+---
+
 - discreet
   - 发音
     - 英 /dis'kriːt/

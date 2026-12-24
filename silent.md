@@ -1,3 +1,7 @@
+![](./silent.webp)
+
+---
+
 - silent
   - 发音
     - 英 /'saɪlənt/

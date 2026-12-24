@@ -1,3 +1,7 @@
+![](./gospel.webp)
+
+---
+
 - gospel
   - 发音
     - 英 /'gɑːspl/

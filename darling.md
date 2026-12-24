@@ -1,3 +1,7 @@
+![](./darling.webp)
+
+---
+
 - darling
   - 发音
     - 英 /'dɑːlɪŋ/

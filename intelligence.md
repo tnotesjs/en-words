@@ -1,3 +1,7 @@
+![](./intelligence.webp)
+
+---
+
 - intelligence
   - 发音
     - 英 /ɪn'telɪdʒəns/

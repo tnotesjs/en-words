@@ -1,3 +1,7 @@
+![](./specific.webp)
+
+---
+
 - specific
   - 发音
     - 英 /spə'sɪfɪk/

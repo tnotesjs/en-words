@@ -1,0 +1,34 @@
+![](./shared.webp)
+
+---
+
+- shared
+  - 发音
+    - 英 /ʃeəd/
+    - 美 /ʃerd/
+  - 词义
+    - adj. 分享的，共有的
+      - have in common; held or experienced in common
+    - v. 共享，合用；分配；共同拥有（某种看法、特质或经历）（share 的过去式和过去分词形式）
+  - 同根词
+    - n. share 份额；股份
+    - n. sharing 公用，共享
+    - n. sharer 分配者；共同收受者；参与分配或分红者
+    - n. shareware 共享软件（等于freeware）
+    - v. sharing 分享；分担（share的ing形式）
+    - vi. share 共享；分担
+    - vt. share 分享，分担；分配
+  - 近义词
+    - n. 共享
+      - communion
+  - 短语
+    - shared memory 共享内存；共享存储器
+    - shared resource 共享资源；共有资源；共用资源
+    - shared experience 分享经验
+    - shared network 共享网络
+    - shared file 共用文件，共用外存储器
+  - 例句
+    - You naturally gravitate toward people with shared values. 你自然而然地被具有共同价值观的人吸引。
+    - Danny shared his knowledge freely with anyone interested. 丹尼自愿与任何感兴趣者共享他的知识。
+    - The president spoke of a shared commitment to world peace and economic development. 总统谈到了一项促进世界和平和经济发展的共同承诺。
+  - 补充

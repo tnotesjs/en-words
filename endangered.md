@@ -1,3 +1,7 @@
+![](./endangered.webp)
+
+---
+
 - endangered
   - 发音
     - 英 /ɪn'deɪndʒərd/

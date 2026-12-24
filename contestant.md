@@ -1,3 +1,7 @@
+![](./contestant.webp)
+
+---
+
 - contestant
   - 发音
     - 英 /kən'testənt/

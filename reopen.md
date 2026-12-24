@@ -1,3 +1,7 @@
+![](./reopen.webp)
+
+---
+
 - reopen
   - 发音
     - 英 /riː'əʊp(ə)n/

@@ -1,3 +1,7 @@
+![](./opportunity.webp)
+
+---
+
 - opportunity
   - 发音
     - 英 /ˌɑːpər'tuːnəti/

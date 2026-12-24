@@ -1,3 +1,7 @@
+![](./gross.webp)
+
+---
+
 - gross
   - 发音
     - 英 /grous/

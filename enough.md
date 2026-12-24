@@ -1,3 +1,7 @@
+![](./enough.webp)
+
+---
+
 - enough
   - 发音
     - 英 /ɪ'nʌf/

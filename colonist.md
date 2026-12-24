@@ -1,3 +1,7 @@
+![](./colonist.webp)
+
+---
+
 - colonist
   - 发音
     - 英 /'kɒlənɪst/

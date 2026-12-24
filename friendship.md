@@ -1,3 +1,7 @@
+![](./friendship.webp)
+
+---
+
 - friendship
   - 发音
     - 英 /'fren(d)ʃɪp/

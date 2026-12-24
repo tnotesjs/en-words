@@ -1,3 +1,7 @@
+![](./stigma.webp)
+
+---
+
 - stigma
   - 发音
     - 英 /'stɪgmə/

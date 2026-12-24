@@ -1,3 +1,7 @@
+![](./addict.webp)
+
+---
+
 - addict
   - 发音
     - 英 /'ædɪkt (for n.); əˈdɪkt (for v.)/

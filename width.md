@@ -1,3 +1,7 @@
+![](./width.webp)
+
+---
+
 - width
   - 发音
     - 英 /wɪtθ; wɪdθ/

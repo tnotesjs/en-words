@@ -1,3 +1,7 @@
+![](./whereas.webp)
+
+---
+
 - whereas
   - 发音
     - 英 /weər'æz/

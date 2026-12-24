@@ -1,3 +1,7 @@
+![](./length.webp)
+
+---
+
 - length
   - 发音
     - 英 /leŋθ/

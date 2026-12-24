@@ -1,3 +1,7 @@
+![](./technically.webp)
+
+---
+
 - technically
   - 发音
     - 英 /'teknɪklɪ/

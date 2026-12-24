@@ -1,3 +1,7 @@
+![](./informant.webp)
+
+---
+
 - informant
   - 发音
     - 英 /ɪn'fɔːrmənt/

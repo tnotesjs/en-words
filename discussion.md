@@ -1,3 +1,7 @@
+![](./discussion.webp)
+
+---
+
 - discussion
   - 发音
     - 英 /dɪ'skʌʃ(ə)n/

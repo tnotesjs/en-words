@@ -1,3 +1,7 @@
+![](./promotion.webp)
+
+---
+
 - promotion
   - 发音
     - 英 /prə'məʊʃn/

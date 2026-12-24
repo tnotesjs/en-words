@@ -1,3 +1,7 @@
+![](./gourmet.webp)
+
+---
+
 - gourmet
   - 发音
     - 英 /'gurmeɪ/

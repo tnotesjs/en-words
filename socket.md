@@ -1,3 +1,7 @@
+![](./socket.webp)
+
+---
+
 - socket
   - 发音
     - 英 /'sɒkɪt/

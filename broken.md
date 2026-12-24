@@ -1,3 +1,7 @@
+![](./broken.webp)
+
+---
+
 - broken
   - 发音
     - 英 /'brəʊk(ə)n/

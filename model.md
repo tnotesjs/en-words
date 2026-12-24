@@ -1,8 +1,14 @@
+![](./model.webp)
+
+---
+
 - model
   - 发音
     - 英 /'mɒdl/
     - 美 /'mɑdl/
   - 词义
+    - n. 模特；模范
+      - someone whose job is to wear clothes and show them to people, or a person or thing that is a good example
     - n. 模型
       - a small copy of a building, vehicle, machine etc, especially one that can be put together from separate parts
   - 同根词

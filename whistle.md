@@ -1,9 +1,14 @@
+![](./whistle.webp)
+
+---
+
 - whistle
   - 发音
     - 英 /'wɪs(ə)l/
     - 美 /'wɪsl/
   - 词义
-    - v. 吹口哨，鸣笛n哨子
+    - v. 吹口哨，鸣笛
+    - n. 哨子
       - to make a high or musical sound by blowing air out through your lips
   - 同根词
     - adj. whistling 发出哨声的；听起来像哨声的

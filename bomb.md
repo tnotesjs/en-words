@@ -1,9 +1,14 @@
+![](./bomb.webp)
+
+---
+
 - bomb
   - 发音
     - 英 /bɒm/
     - 美 /bɑm/
   - 词义
-    - n. 炸弹vt投弹于
+    - n. 炸弹
+    - vt. 投弹于
       - a weapon made of material that will explode
   - 同根词
     - n. bombardment 轰炸；炮击

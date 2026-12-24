@@ -1,3 +1,7 @@
+![](./orchid.webp)
+
+---
+
 - orchid
   - 发音
     - 英 /'ɔːrkɪd/

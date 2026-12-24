@@ -1,8 +1,14 @@
+![](./grow.webp)
+
+---
+
 - grow
   - 发音
     - 英 /grəʊ/
     - 美 /ɡro/
   - 词义
+    - v. 生长；长大；种植
+      - to become bigger or taller over time
     - v. 种植，栽培（植物）
       - to make plants or crops develop and produce fruit or flowers
   - 同根词

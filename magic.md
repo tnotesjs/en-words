@@ -1,8 +1,14 @@
+![](./magic.webp)
+
+---
+
 - magic
   - 发音
     - 英 /'mædʒɪk/
     - 美 /'mædʒɪk/
   - 词义
+    - n. 魔法；魔术
+      - a special power that can make impossible things happen, or the skill of doing tricks
     - adj. 魔术的；戏法的
       - in stories, a magic word or object has special powers that make the person using it able to do impossible things
   - 记忆

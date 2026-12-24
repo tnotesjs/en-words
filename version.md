@@ -1,3 +1,7 @@
+![](./version.webp)
+
+---
+
 - version
   - 发音
     - 英 /'vɜːrʒn/

@@ -1,8 +1,14 @@
+![](./lie.webp)
+
+---
+
 - lie
   - 发音
     - 英 /laɪ/
-    - 美 /undefined/
+    - 美 /laɪ/
   - 词义
+    - v. 说谎
+      - to deliberately tell someone something that is not true
     - v. 躺；平躺
       - to be in a position in which your body is flat on the floor, on a bed etc
   - 同根词

@@ -1,3 +1,7 @@
+![](./frequent.webp)
+
+---
+
 - frequent
   - 发音
     - 英 /'friːkw(ə)nt/

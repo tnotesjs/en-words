@@ -1,3 +1,7 @@
+![](./reflective.webp)
+
+---
+
 - reflective
   - 发音
     - 英 /rɪ'flektɪv/

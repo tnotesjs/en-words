@@ -1,3 +1,7 @@
+![](./contrast.webp)
+
+---
+
 - contrast
   - 发音
     - 英 /'kɒntrɑːst/

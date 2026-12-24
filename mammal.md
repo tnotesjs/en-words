@@ -1,3 +1,7 @@
+![](./mammal.webp)
+
+---
+
 - mammal
   - 发音
     - 英 /'mæml/

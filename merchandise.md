@@ -1,3 +1,7 @@
+![](./merchandise.webp)
+
+---
+
 - merchandise
   - 发音
     - 英 /'mɜːrtʃəndaɪs/

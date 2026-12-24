@@ -1,6 +1,10 @@
+![](./openly.webp)
+
+---
+
 - openly
   - 发音
-    - 英 /undefined/
+    - 英 /'opənli/
     - 美 /'opənli/
   - 词义
     - adv. 不隐瞒地,公然地

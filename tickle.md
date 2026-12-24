@@ -1,3 +1,7 @@
+![](./tickle.webp)
+
+---
+
 - tickle
   - 发音
     - 英 /'tɪkl/

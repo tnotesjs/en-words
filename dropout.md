@@ -1,3 +1,7 @@
+![](./dropout.webp)
+
+---
+
 - dropout
   - 发音
     - 英 /'drɑːpaut/

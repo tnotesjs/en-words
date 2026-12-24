@@ -1,3 +1,7 @@
+![](./wicked.webp)
+
+---
+
 - wicked
   - 发音
     - 英 /'wɪkɪd/

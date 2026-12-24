@@ -1,3 +1,7 @@
+![](./seize.webp)
+
+---
+
 - seize
   - 发音
     - 英 /siːz/

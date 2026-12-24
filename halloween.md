@@ -1,3 +1,7 @@
+![](./halloween.webp)
+
+---
+
 - Halloween
   - 发音
     - 英 /ˌhæləʊ'iːn/

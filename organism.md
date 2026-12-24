@@ -1,3 +1,7 @@
+![](./organism.webp)
+
+---
+
 - organism
   - 发音
     - 英 /'ɔːrgənɪzəm/

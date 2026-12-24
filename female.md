@@ -1,8 +1,14 @@
+![](./female.webp)
+
+---
+
 - female
   - 发音
     - 英 /'fiːmeɪl/
     - 美 /'fimel/
   - 词义
+    - adj. 女性的；雌性的
+      - belonging to the sex that can have babies or produce eggs
     - n. 女性
       - an animal that belongs to the sex that can have babies or produce eggs
   - 同根词

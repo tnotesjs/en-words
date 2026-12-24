@@ -1,3 +1,7 @@
+![](./franchise.webp)
+
+---
+
 - franchise
   - 发音
     - 英 /'fræntʃaɪz/

@@ -1,3 +1,7 @@
+![](./prevalence.webp)
+
+---
+
 - prevalence
   - 发音
     - 英 /'prev(ə)l(ə)ns; 'prevəl(ə)ns; 'prevələns/

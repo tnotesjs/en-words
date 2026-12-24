@@ -1,3 +1,7 @@
+![](./proponent.webp)
+
+---
+
 - proponent
   - 发音
     - 英 /prə'pounənt/

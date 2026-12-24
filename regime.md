@@ -1,3 +1,7 @@
+![](./regime.webp)
+
+---
+
 - regime
   - 发音
     - 英 /reɪ'ʒiːm/

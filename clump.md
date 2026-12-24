@@ -1,3 +1,7 @@
+![](./clump.webp)
+
+---
+
 - clump
   - 发音
     - 英 /klʌmp/

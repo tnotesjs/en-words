@@ -1,3 +1,7 @@
+![](./queen.webp)
+
+---
+
 - queen
   - 发音
     - 英 /kwiːn/

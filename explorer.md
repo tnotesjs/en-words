@@ -1,3 +1,7 @@
+![](./explorer.webp)
+
+---
+
 - explorer
   - 发音
     - 英 /ek'splɔːrə(r)/

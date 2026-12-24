@@ -1,3 +1,7 @@
+![](./gorilla.webp)
+
+---
+
 - gorilla
   - 发音
     - 英 /gə'rɪlə/

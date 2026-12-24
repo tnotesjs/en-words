@@ -1,3 +1,7 @@
+![](./knowledge.webp)
+
+---
+
 - knowledge
   - 发音
     - 英 /'nɒlɪdʒ/

@@ -1,3 +1,7 @@
+![](./assertion.webp)
+
+---
+
 - assertion
   - 发音
     - 英 /ə'səːʃən/

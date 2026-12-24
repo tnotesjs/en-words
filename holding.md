@@ -1,9 +1,13 @@
+![](./holding.webp)
+
+---
+
 - holding
   - 发音
     - 英 /'həʊldɪŋ/
     - 美 /'holdɪŋ/
   - 词义
-    - n. 保持，固定
+    - n. 持有；控股；保持
   - 同根词
     - n. hold 控制；保留
     - n. holder 持有人；所有人；固定器；（台、架等）支持物
@@ -36,4 +40,6 @@
     - stop holding 不许拉人
     - holding temperature 保持温度
     - holding point 暂留点；等待点
+  - 例句
+    - The company increased its holding in the bank. 该公司增加了在这家银行的控股。
   - 补充

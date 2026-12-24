@@ -1,3 +1,7 @@
+![](./autonomy.webp)
+
+---
+
 - autonomy
   - 发音
     - 英 /ɔː'tɑːnəmi/

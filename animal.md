@@ -1,3 +1,7 @@
+![](./animal.webp)
+
+---
+
 - animal
   - 发音
     - 英 /'ænɪm(ə)l/

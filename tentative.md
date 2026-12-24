@@ -1,3 +1,7 @@
+![](./tentative.webp)
+
+---
+
 - tentative
   - 发音
     - 英 /'tentətɪv/

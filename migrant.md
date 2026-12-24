@@ -1,3 +1,7 @@
+![](./migrant.webp)
+
+---
+
 - migrant
   - 发音
     - 英 /'maɪgr(ə)nt/

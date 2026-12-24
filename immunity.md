@@ -1,3 +1,7 @@
+![](./immunity.webp)
+
+---
+
 - immunity
   - 发音
     - 英 /ɪ'mjuːnəti/
@@ -39,4 +43,6 @@
     - sovereign immunity n. 主权豁免权
     - protective immunity 保护性免疫
     - transplantation immunity 移植免疫
+  - 例句
+    - Vaccines can provide immunity. 疫苗可以提供免疫力。
   - 补充

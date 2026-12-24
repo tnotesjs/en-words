@@ -1,3 +1,7 @@
+![](./advocacy.webp)
+
+---
+
 - advocacy
   - 发音
     - 英 /'ædvəkəsi/

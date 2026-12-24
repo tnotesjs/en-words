@@ -1,9 +1,13 @@
+![](./uniquely.webp)
+
+---
+
 - uniquely
   - 发音
     - 英 /ju:'ni:kli/
     - 美 /ju:'ni:kli/
   - 词义
-    - adv. adv独特地,唯一地
+    - adv. 独特地；唯一地
   - 同根词
     - adj. unique 独特的，稀罕的；[数] 唯一的，独一无二的
     - n. unique 独一无二的人或物
@@ -12,4 +16,6 @@
     - adv. 独特地；珍奇地
       - particularly
       - inimitably
+  - 例句
+    - She answered uniquely. 她独特地回答。
   - 补充

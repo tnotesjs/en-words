@@ -1,9 +1,14 @@
+![](./arab.webp)
+
+---
+
 - Arab
   - 发音
     - 英 /'ærəb/
     - 美 /'ærəb/
   - 词义
-    - n&a. 阿拉伯人(的)
+    - n. 阿拉伯人
+    - adj. 阿拉伯的；阿拉伯人的
       - someone whose language is Arabic and whose family comes from, or originally came from, the Middle East or North Africa
   - 短语
     - arab emirates n. 阿拉伯联合酋长国

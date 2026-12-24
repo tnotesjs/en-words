@@ -1,3 +1,7 @@
+![](./clearing.webp)
+
+---
+
 - clearing
   - 发音
     - 英 /'klɪərɪŋ/

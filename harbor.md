@@ -1,3 +1,7 @@
+![](./harbor.webp)
+
+---
+
 - harbor
   - 发音
     - 英 /'hɑːrbər/

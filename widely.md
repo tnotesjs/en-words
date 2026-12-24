@@ -1,3 +1,7 @@
+![](./widely.webp)
+
+---
+
 - widely
   - 发音
     - 英 /'waɪdlɪ/

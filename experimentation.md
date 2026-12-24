@@ -1,3 +1,7 @@
+![](./experimentation.webp)
+
+---
+
 - experimentation
   - 发音
     - 英 /ɪk,sperɪmen'teɪʃən/

@@ -1,3 +1,7 @@
+![](./distortion.webp)
+
+---
+
 - distortion
   - 发音
     - 英 /dɪ'stɔːʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./curtail.webp)
+
+---
+
 - curtail
   - 发音
     - 英 /kɜːr'teɪl/

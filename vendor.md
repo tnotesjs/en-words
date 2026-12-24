@@ -1,3 +1,7 @@
+![](./vendor.webp)
+
+---
+
 - vendor
   - 发音
     - 英 /'vendə/

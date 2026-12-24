@@ -1,3 +1,7 @@
+![](./rename.webp)
+
+---
+
 - rename
   - 发音
     - 英 /riː'neɪm/

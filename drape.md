@@ -1,3 +1,7 @@
+![](./drape.webp)
+
+---
+
 - drape
   - 发音
     - 英 /dreɪp/

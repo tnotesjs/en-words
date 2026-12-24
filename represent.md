@@ -1,3 +1,7 @@
+![](./represent.webp)
+
+---
+
 - represent
   - 发音
     - 英 /ˌreprɪ'zent/

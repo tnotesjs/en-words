@@ -1,3 +1,7 @@
+![](./gifted.webp)
+
+---
+
 - gifted
   - 发音
     - 英 /'gɪftɪd/

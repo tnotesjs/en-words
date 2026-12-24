@@ -1,3 +1,7 @@
+![](./prototype.webp)
+
+---
+
 - prototype
   - 发音
     - 英 /'proutətaɪp/

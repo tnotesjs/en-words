@@ -1,8 +1,14 @@
+![](./degree.webp)
+
+---
+
 - degree
   - 发音
     - 英 /dɪ'griː/
     - 美 /dɪ'ɡri/
   - 词义
+    - n. 程度；度数；学位
+      - the level or amount of something
     - n. 课程；学位
       - a course of study at a university or college, or the  qualification  that is given to you when you have successfully completed the course
   - 记忆

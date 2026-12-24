@@ -1,3 +1,7 @@
+![](./refrigerate.webp)
+
+---
+
 - refrigerate
   - 发音
     - 英 /rɪ'frɪdʒəreɪt/

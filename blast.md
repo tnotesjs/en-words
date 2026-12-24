@@ -1,3 +1,7 @@
+![](./blast.webp)
+
+---
+
 - blast
   - 发音
     - 英 /blæst/

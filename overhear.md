@@ -1,3 +1,7 @@
+![](./overhear.webp)
+
+---
+
 - overhear
   - 发音
     - 英 /əʊvə'hɪə/

@@ -1,3 +1,7 @@
+![](./regiment.webp)
+
+---
+
 - regiment
   - 发音
     - 英 /'redʒɪmənt/

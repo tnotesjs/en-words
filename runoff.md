@@ -1,3 +1,7 @@
+![](./runoff.webp)
+
+---
+
 - runoff
   - 发音
     - 英 /'rʌnɒf/

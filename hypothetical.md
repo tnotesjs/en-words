@@ -1,3 +1,7 @@
+![](./hypothetical.webp)
+
+---
+
 - hypothetical
   - 发音
     - 英 /ˌhaɪpə'θetɪkl/

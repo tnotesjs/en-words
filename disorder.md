@@ -1,3 +1,7 @@
+![](./disorder.webp)
+
+---
+
 - disorder
   - 发音
     - 英 /dɪs'ɔːrdər/

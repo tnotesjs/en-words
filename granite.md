@@ -1,3 +1,7 @@
+![](./granite.webp)
+
+---
+
 - granite
   - 发音
     - 英 /'grænɪt/

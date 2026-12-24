@@ -1,3 +1,7 @@
+![](./ingredient.webp)
+
+---
+
 - ingredient
   - 发音
     - 英 /ɪn'griːdiənt/

@@ -1,3 +1,7 @@
+![](./quake.webp)
+
+---
+
 - quake
   - 发音
     - 英 /kweɪk/

@@ -1,3 +1,7 @@
+![](./comprehensive.webp)
+
+---
+
 - comprehensive
   - 发音
     - 英 /ˌkɑːmprɪ'hensɪv/

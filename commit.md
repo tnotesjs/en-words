@@ -1,3 +1,7 @@
+![](./commit.webp)
+
+---
+
 - commit
   - 发音
     - 英 /kə'mɪt/

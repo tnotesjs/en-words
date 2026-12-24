@@ -1,3 +1,7 @@
+![](./trigger.webp)
+
+---
+
 - trigger
   - 发音
     - 英 /'trɪgər/

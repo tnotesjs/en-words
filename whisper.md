@@ -1,3 +1,7 @@
+![](./whisper.webp)
+
+---
+
 - whisper
   - 发音
     - 英 /'wɪspə/

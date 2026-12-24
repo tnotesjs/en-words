@@ -1,9 +1,13 @@
+![](./tack.webp)
+
+---
+
 - tack
   - 发音
     - 英 /tæk/
     - 美 /tæk/
   - 词义
-    - n. 大头钉,粗缝,行动方针,食物
+    - n. 大头钉；粗缝；行动方针
       - a long loose stitch used for fastening pieces of cloth together before sewing them
   - 同根词
     - adj. tacky 俗气的；发黏的；缺乏教养或风度的

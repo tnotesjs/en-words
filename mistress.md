@@ -1,3 +1,7 @@
+![](./mistress.webp)
+
+---
+
 - mistress
   - 发音
     - 英 /'mɪstrɪs/

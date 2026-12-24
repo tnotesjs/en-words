@@ -1,3 +1,7 @@
+![](./meeting.webp)
+
+---
+
 - meeting
   - 发音
     - 英 /'miːtɪŋ/

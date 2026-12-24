@@ -1,3 +1,7 @@
+![](./advertisement.webp)
+
+---
+
 - advertisement
   - 发音
     - 英 /əd'vɜːtɪzm(ə)nt; -tɪs-/

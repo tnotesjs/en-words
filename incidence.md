@@ -1,3 +1,7 @@
+![](./incidence.webp)
+
+---
+
 - incidence
   - 发音
     - 英 /'ɪnsɪd(ə)ns/

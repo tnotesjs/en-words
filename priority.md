@@ -1,3 +1,7 @@
+![](./priority.webp)
+
+---
+
 - priority
   - 发音
     - 英 /praɪ'ɔːrəti/

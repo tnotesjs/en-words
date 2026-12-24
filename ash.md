@@ -1,9 +1,13 @@
+![](./ash.webp)
+
+---
+
 - ash
   - 发音
     - 英 /æʃ/
     - 美 /æʃ/
   - 词义
-    - n. 灰(烬),[植]岑树
+    - n. 灰烬；[植]梣树
       - the ash that remains when a dead person’s body is burned
   - 同根词
     - adj. ashless 无灰的

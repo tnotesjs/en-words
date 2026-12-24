@@ -1,3 +1,7 @@
+![](./swamp.webp)
+
+---
+
 - swamp
   - 发音
     - 英 /swɑːmp/

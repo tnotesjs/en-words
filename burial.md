@@ -1,3 +1,7 @@
+![](./burial.webp)
+
+---
+
 - burial
   - 发音
     - 英 /'berɪəl/

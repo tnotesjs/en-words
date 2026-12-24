@@ -1,3 +1,7 @@
+![](./structural.webp)
+
+---
+
 - structural
   - 发音
     - 英 /'strʌktʃ(ə)r(ə)l/

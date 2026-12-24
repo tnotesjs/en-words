@@ -1,3 +1,7 @@
+![](./stem.webp)
+
+---
+
 - stem
   - 发音
     - 英 /stem/

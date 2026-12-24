@@ -1,3 +1,7 @@
+![](./compassion.webp)
+
+---
+
 - compassion
   - 发音
     - 英 /kəm'pæʃ(ə)n/

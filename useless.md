@@ -1,7 +1,11 @@
+![](./useless.webp)
+
+---
+
 - useless
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈjuːsləs/
+    - 美 /ˈjuːsləs/
   - 词义
     - adj. 无用的,无效的
   - 例句

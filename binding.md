@@ -1,3 +1,7 @@
+![](./binding.webp)
+
+---
+
 - binding
   - 发音
     - 英 /'baɪndɪŋ/

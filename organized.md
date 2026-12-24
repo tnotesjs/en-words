@@ -1,0 +1,43 @@
+![](./organized.webp)
+
+---
+
+- organized
+  - 发音
+    - 英 /ˈɔːɡənaɪzd/
+    - 美 /ˈɔːrɡənaɪzd/
+  - 词义
+    - adj. 有组织的，系统的；参加工会的；有条理的，有安排的；（人）有条理的，高效的
+      - formed into a structured or coherent whole
+    - v. 组织，筹备；安排，处理；规划，管理（organize 的过去式和过去分词）
+  - 记忆
+    - organ（组织）+ ize（表示动词，使……）→ 使有组织的 → 组织起来
+  - 同根词
+    - adj. organizational 组织的；编制的
+    - adj. organised 有组织的；组织起来的（等于organized）
+    - adj. organismal 生物的；有机体的
+    - n. organization 组织；机构；体制；团体
+    - n. organism 有机体；生物体；微生物
+    - n. organisation 组织；团体（等于organization）
+    - n. organizer 组织者；承办单位；[生物] 组织导体
+    - v. organised 组织；构成（organise的过去式）
+    - vi. organize 组织起来；成立组织
+    - vi. organise 组织起来；组织工会
+    - vt. organize 组织；使有系统化；给予生机；组织成立工会等
+    - vt. organise 组织（等于organize）；有机化；给予生机
+  - 近义词
+    - adj. [生物]有组织的；安排有秩序的；做事有条理的
+      - structured
+      - methodic
+    - v. 组织（organize的过去分词）
+      - structured
+  - 短语
+    - well organized 组织有序；有条理的
+    - organized crime 集团犯罪
+    - organized religion 有组织的宗教；组织宗教
+    - organized labor n. 隶属工会的工人
+  - 例句
+    - The conference was very well organized. 这次会议组织得很好。
+    - My roommate Kate was extremely organized. 我室友凯特是个很有条理的人。
+    - He's so organized, and we should learn from him. 他做事很有条理，我们应该向他学习。
+  - 补充

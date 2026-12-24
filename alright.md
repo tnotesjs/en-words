@@ -1,3 +1,7 @@
+![](./alright.webp)
+
+---
+
 - alright
   - 发音
     - 英 /ɔːl'raɪt/

@@ -1,3 +1,7 @@
+![](./western.webp)
+
+---
+
 - Western
   - 发音
     - 英 /'west(ə)n/

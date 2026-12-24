@@ -1,8 +1,14 @@
+![](./away.webp)
+
+---
+
 - away
   - 发音
     - 英 /ə'weɪ/
     - 美 /əˈwe/
   - 词义
+    - adv. 离开；不在
+      - to or at a distance from a place
     - adv. 在安全的地方；在通常存放的地方
       - if someone is away from school, work, or home, they are not there
   - 近义词

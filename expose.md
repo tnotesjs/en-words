@@ -1,3 +1,7 @@
+![](./expose.webp)
+
+---
+
 - expose
   - 发音
     - 英 /ɪk'spouz/

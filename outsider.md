@@ -1,3 +1,7 @@
+![](./outsider.webp)
+
+---
+
 - outsider
   - 发音
     - 英 /aʊt'saɪdə/

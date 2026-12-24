@@ -1,3 +1,7 @@
+![](./textile.webp)
+
+---
+
 - textile
   - 发音
     - 英 /'tekstaɪl/

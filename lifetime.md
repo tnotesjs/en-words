@@ -1,3 +1,7 @@
+![](./lifetime.webp)
+
+---
+
 - lifetime
   - 发音
     - 英 /'laɪftaɪm/

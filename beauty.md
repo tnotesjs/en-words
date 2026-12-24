@@ -1,3 +1,7 @@
+![](./beauty.webp)
+
+---
+
 - beauty
   - 发音
     - 英 /'bjuːtɪ/

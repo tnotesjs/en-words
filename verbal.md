@@ -1,3 +1,7 @@
+![](./verbal.webp)
+
+---
+
 - verbal
   - 发音
     - 英 /'vɜːrbl/

@@ -1,3 +1,7 @@
+![](./inspector.webp)
+
+---
+
 - inspector
   - 发音
     - 英 /ɪn'spektə/

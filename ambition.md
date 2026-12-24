@@ -1,3 +1,7 @@
+![](./ambition.webp)
+
+---
+
 - ambition
   - 发音
     - 英 /æm'bɪʃ(ə)n/

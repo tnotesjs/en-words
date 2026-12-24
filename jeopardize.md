@@ -1,3 +1,7 @@
+![](./jeopardize.webp)
+
+---
+
 - jeopardize
   - 发音
     - 英 /'dʒepərdaɪz/

@@ -1,3 +1,7 @@
+![](./swiftly.webp)
+
+---
+
 - swiftly
   - 发音
     - 英 /'swiftli/

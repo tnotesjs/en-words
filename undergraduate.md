@@ -1,17 +1,21 @@
+![](./undergraduate.webp)
+
+---
+
 - undergraduate
   - 发音
     - 英 /ˌʌndər'grædʒət/
     - 美 /,ʌndɚ'ɡrædʒuət/
   - 词义
-    - n. 大学肄业生；大学本科生
+    - n. 大学本科生
       - a student at college or university, who is working for their first degree
   - 记忆
-    - under(在…下面) + graduate(毕业生) → 还不是毕业生 → 大学肄业生
+    - under(未完成) + graduate(毕业生) → 尚未毕业的大学生 → 大学本科生
   - 同根词
     - adj. undergrad 大学生的（等于undergraduate）
-    - n. undergrad 大学肄业生
+    - n. undergrad 大学本科生
   - 近义词
-    - n. 大学生；大学肄业生
+    - n. 大学生；大学本科生
       - academic
       - college student
       - university student

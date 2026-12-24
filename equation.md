@@ -1,3 +1,7 @@
+![](./equation.webp)
+
+---
+
 - equation
   - 发音
     - 英 /ɪ'kweɪʒn/

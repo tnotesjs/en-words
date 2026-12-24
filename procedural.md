@@ -1,3 +1,7 @@
+![](./procedural.webp)
+
+---
+
 - procedural
   - 发音
     - 英 /prə'siːdʒərəl/

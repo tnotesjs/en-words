@@ -1,3 +1,7 @@
+![](./imply.webp)
+
+---
+
 - imply
   - 发音
     - 英 /ɪm'plaɪ/

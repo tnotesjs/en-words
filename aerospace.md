@@ -1,3 +1,7 @@
+![](./aerospace.webp)
+
+---
+
 - aerospace
   - 发音
     - 英 /'eərəspeɪs/

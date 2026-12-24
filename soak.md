@@ -1,3 +1,7 @@
+![](./soak.webp)
+
+---
+
 - soak
   - 发音
     - 英 /souk/

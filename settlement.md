@@ -1,3 +1,7 @@
+![](./settlement.webp)
+
+---
+
 - settlement
   - 发音
     - 英 /'set(ə)lm(ə)nt/

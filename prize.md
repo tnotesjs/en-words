@@ -1,3 +1,7 @@
+![](./prize.webp)
+
+---
+
 - prize
   - 发音
     - 英 /praɪz/

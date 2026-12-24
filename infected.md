@@ -1,3 +1,7 @@
+![](./infected.webp)
+
+---
+
 - infected
   - 发音
     - 英 /ɪn'fektɪd/

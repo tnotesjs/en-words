@@ -1,3 +1,7 @@
+![](./grease.webp)
+
+---
+
 - grease
   - 发音
     - 英 /griːs/

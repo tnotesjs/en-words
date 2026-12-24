@@ -1,3 +1,7 @@
+![](./resent.webp)
+
+---
+
 - resent
   - 发音
     - 英 /rɪ'zent/

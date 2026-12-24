@@ -1,3 +1,7 @@
+![](./bubble.webp)
+
+---
+
 - bubble
   - 发音
     - 英 /'bʌbl/

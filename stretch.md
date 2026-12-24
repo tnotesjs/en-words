@@ -1,3 +1,7 @@
+![](./stretch.webp)
+
+---
+
 - stretch
   - 发音
     - 英 /stretʃ/

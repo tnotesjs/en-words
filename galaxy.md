@@ -1,3 +1,7 @@
+![](./galaxy.webp)
+
+---
+
 - galaxy
   - 发音
     - 英 /'gæləksɪ/

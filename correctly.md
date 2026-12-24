@@ -1,3 +1,7 @@
+![](./correctly.webp)
+
+---
+
 - correctly
   - 发音
     - 英 /kə'rek(t)lɪ/

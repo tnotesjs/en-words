@@ -1,3 +1,7 @@
+![](./flour.webp)
+
+---
+
 - flour
   - 发音
     - 英 /'flaʊə/

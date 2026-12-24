@@ -1,3 +1,7 @@
+![](./operational.webp)
+
+---
+
 - operational
   - 发音
     - 英 /ɒpə'reɪʃ(ə)n(ə)l/

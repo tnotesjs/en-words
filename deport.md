@@ -1,3 +1,7 @@
+![](./deport.webp)
+
+---
+
 - deport
   - 发音
     - 英 /dɪ'pɔːrt/

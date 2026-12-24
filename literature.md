@@ -1,3 +1,7 @@
+![](./literature.webp)
+
+---
+
 - literature
   - 发音
     - 英 /'lɪtrətʃər/

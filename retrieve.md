@@ -1,3 +1,7 @@
+![](./retrieve.webp)
+
+---
+
 - retrieve
   - 发音
     - 英 /rɪ'triːv/

@@ -1,3 +1,7 @@
+![](./writer.webp)
+
+---
+
 - writer
   - 发音
     - 英 /'raɪtə/

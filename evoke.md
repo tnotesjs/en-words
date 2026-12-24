@@ -1,3 +1,7 @@
+![](./evoke.webp)
+
+---
+
 - evoke
   - 发音
     - 英 /ɪ'vouk/

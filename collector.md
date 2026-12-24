@@ -1,3 +1,7 @@
+![](./collector.webp)
+
+---
+
 - collector
   - 发音
     - 英 /kə'lektə/

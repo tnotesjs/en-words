@@ -1,3 +1,7 @@
+![](./decimal.webp)
+
+---
+
 - decimal
   - 发音
     - 英 /'desɪml/

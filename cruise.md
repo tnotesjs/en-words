@@ -1,9 +1,14 @@
+![](./cruise.webp)
+
+---
+
 - cruise
   - 发音
     - 英 /kruːz/
     - 美 /krʊz/
   - 词义
-    - vi&n. 巡游,漫游
+    - vi. 巡游
+    - n. 漫游
       - If a car, ship, or aircraft cruises somewhere, it moves there at a steady comfortable speed
   - 同根词
     - n. cruiser 巡洋舰；巡航飞机，警察巡逻车

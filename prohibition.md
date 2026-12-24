@@ -1,3 +1,7 @@
+![](./prohibition.webp)
+
+---
+
 - prohibition
   - 发音
     - 英 /ˌprəuhi'biʃən/

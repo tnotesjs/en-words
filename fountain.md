@@ -1,3 +1,7 @@
+![](./fountain.webp)
+
+---
+
 - fountain
   - 发音
     - 英 /'fauntn/

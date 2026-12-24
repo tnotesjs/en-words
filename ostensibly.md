@@ -1,3 +1,7 @@
+![](./ostensibly.webp)
+
+---
+
 - ostensibly
   - 发音
     - 英 /ɒ'stensɪblɪ/

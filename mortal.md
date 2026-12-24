@@ -1,3 +1,7 @@
+![](./mortal.webp)
+
+---
+
 - mortal
   - 发音
     - 英 /'mɔːt(ə)l/

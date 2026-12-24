@@ -1,12 +1,16 @@
+![](./intelligible.webp)
+
+---
+
 - intelligible
   - 发音
     - 英 /ɪn'telɪdʒəbl/
     - 美 /ɪn'tɛlɪdʒəbl/
   - 词义
-    - adj. 聪明的，理智的；易懂的，易理解的
+    - adj. 可理解的；明白易懂的
       - if speech, writing, or an idea is intelligible, it can be easily understood
   - 记忆
-    - intel(在…之间) + lig(选择) + ible(能…的) → 能作出选择的 → 聪明的
+    - intel(在…之间) + lig(选择) + ible(能…的) → 能被理解的 → 可理解的
   - 同根词
     - adj. intellectual 智力的；聪明的；理智的
     - adj. intelligent 智能的；聪明的；理解力强的

@@ -1,3 +1,7 @@
+![](./homosexuality.webp)
+
+---
+
 - homosexuality
   - 发音
     - 英 /ˌhouməˌsekʃu'æləti/

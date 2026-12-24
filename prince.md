@@ -1,3 +1,7 @@
+![](./prince.webp)
+
+---
+
 - prince
   - 发音
     - 英 /prɪns/

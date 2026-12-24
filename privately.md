@@ -1,9 +1,13 @@
+![](./privately.webp)
+
+---
+
 - privately
   - 发音
     - 英 /'praɪvɪtli/
     - 美 /'praɪvɪtli/
   - 词义
-    - adv. 秘密，一个人
+    - adv. 私下地；秘密地
   - 同根词
     - adj. private 私人的；私有的；私下的
     - adj. privy 私人的；不公开的；秘密参与的
@@ -23,4 +27,6 @@
       - secretly
   - 短语
     - privately owned 私营的；私人拥有的
+  - 例句
+    - She answered privately. 她秘密地回答。
   - 补充

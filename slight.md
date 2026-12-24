@@ -1,3 +1,7 @@
+![](./slight.webp)
+
+---
+
 - slight
   - 发音
     - 英 /slaɪt/

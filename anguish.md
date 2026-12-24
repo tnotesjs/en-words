@@ -1,3 +1,7 @@
+![](./anguish.webp)
+
+---
+
 - anguish
   - 发音
     - 英 /'æŋgwɪʃ/

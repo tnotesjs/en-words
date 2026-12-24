@@ -1,3 +1,7 @@
+![](./gorgeous.webp)
+
+---
+
 - gorgeous
   - 发音
     - 英 /'gɔːrdʒəs/

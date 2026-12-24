@@ -1,3 +1,7 @@
+![](./parachute.webp)
+
+---
+
 - parachute
   - 发音
     - 英 /'pærəʃuːt/

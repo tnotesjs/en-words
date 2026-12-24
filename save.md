@@ -1,8 +1,13 @@
+![](./save.webp)
+
+---
+
 - save
   - 发音
     - 英 /seɪv/
     - 美 /sev/
   - 词义
+    - v. 拯救；节省
     - v. 保存；储存
       - to keep money in a bank so that you can use it later, especially when you gradually add more money over a period of time
   - 同根词

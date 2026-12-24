@@ -1,3 +1,7 @@
+![](./pollutant.webp)
+
+---
+
 - pollutant
   - 发音
     - 英 /pə'luːtənt/

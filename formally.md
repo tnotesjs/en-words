@@ -1,3 +1,7 @@
+![](./formally.webp)
+
+---
+
 - formally
   - 发音
     - 英 /'fɔːməlɪ/

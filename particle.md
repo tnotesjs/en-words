@@ -1,3 +1,7 @@
+![](./particle.webp)
+
+---
+
 - particle
   - 发音
     - 英 /'pɑːrtɪkl/

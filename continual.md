@@ -1,3 +1,7 @@
+![](./continual.webp)
+
+---
+
 - continual
   - 发音
     - 英 /kən'tɪnjʊəl/

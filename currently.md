@@ -1,9 +1,13 @@
+![](./currently.webp)
+
+---
+
 - currently
   - 发音
     - 英 /'kʌrəntlɪ/
     - 美 /'kɝrəntlɪ/
   - 词义
-    - adv. 当前；一般地
+    - adv. 当前；目前
       - at the present time
   - 同根词
     - adj. current 现在的；流通的，通用的；最近的；草写的

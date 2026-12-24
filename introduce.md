@@ -1,3 +1,7 @@
+![](./introduce.webp)
+
+---
+
 - introduce
   - 发音
     - 英 /ɪntrə'djuːs/

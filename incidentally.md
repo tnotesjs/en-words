@@ -1,3 +1,7 @@
+![](./incidentally.webp)
+
+---
+
 - incidentally
   - 发音
     - 英 /ɪnsɪ'dent(ə)lɪ/

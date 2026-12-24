@@ -1,12 +1,16 @@
+![](./hard.webp)
+
+---
+
 - hard
   - 发音
     - 英 /hɑːd/
     - 美 /hɑrd/
   - 词义
+    - adj. 硬的；困难的
+      - firm and solid, or difficult
     - adv. 努力地
       - using a lot of effort, energy, or attention
-    - adj. 艰难的；困难的
-      - difficult to do or understand
   - 同根词
     - adj. hardened 变硬的；坚定的
     - adj. hardy 坚强的；勇敢的；能吃苦耐劳的；鲁莽的

@@ -1,3 +1,7 @@
+![](./mechanic.webp)
+
+---
+
 - mechanic
   - 发音
     - 英 /mə'kænɪk/

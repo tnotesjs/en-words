@@ -1,3 +1,7 @@
+![](./found.webp)
+
+---
+
 - found
   - 发音
     - 英 /faʊnd/

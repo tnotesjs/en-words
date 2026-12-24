@@ -1,3 +1,7 @@
+![](./bullet.webp)
+
+---
+
 - bullet
   - 发音
     - 英 /'bʊlɪt/

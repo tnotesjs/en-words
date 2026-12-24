@@ -1,3 +1,7 @@
+![](./braid.webp)
+
+---
+
 - braid
   - 发音
     - 英 /breɪd/

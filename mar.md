@@ -1,9 +1,14 @@
+![](./mar.webp)
+
+---
+
 - mar
   - 发音
     - 英 /mɑːr/
     - 美 /mɑr/
   - 词义
-    - vt&n. 损坏，损毁
+    - vt. 损坏
+    - n. 损毁
       - to make something less attractive or enjoyable
   - 记忆
     - “骂” → 弄坏了东西， 所以挨骂 → 损坏

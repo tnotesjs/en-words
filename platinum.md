@@ -1,3 +1,7 @@
+![](./platinum.webp)
+
+---
+
 - platinum
   - 发音
     - 英 /'plætɪnəm/

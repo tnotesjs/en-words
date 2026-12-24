@@ -1,3 +1,7 @@
+![](./induce.webp)
+
+---
+
 - induce
   - 发音
     - 英 /ɪn'djuːs/

@@ -1,3 +1,7 @@
+![](./translator.webp)
+
+---
+
 - translator
   - 发音
     - 英 /træns'leɪtə; trɑːns-; -nz-/

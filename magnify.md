@@ -1,3 +1,7 @@
+![](./magnify.webp)
+
+---
+
 - magnify
   - 发音
     - 英 /'mægnɪfaɪ/

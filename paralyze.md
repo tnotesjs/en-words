@@ -1,3 +1,7 @@
+![](./paralyze.webp)
+
+---
+
 - paralyze
   - 发音
     - 英 /'pærəlaɪz/

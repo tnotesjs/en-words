@@ -1,3 +1,7 @@
+![](./admiration.webp)
+
+---
+
 - admiration
   - 发音
     - 英 /ˌædmə'reɪʃn/

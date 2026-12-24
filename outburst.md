@@ -1,3 +1,7 @@
+![](./outburst.webp)
+
+---
+
 - outburst
   - 发音
     - 英 /'autbəːst/

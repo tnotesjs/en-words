@@ -1,3 +1,7 @@
+![](./pirate.webp)
+
+---
+
 - pirate
   - 发音
     - 英 /ˈpaɪərət/

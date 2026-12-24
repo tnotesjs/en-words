@@ -1,3 +1,7 @@
+![](./notorious.webp)
+
+---
+
 - notorious
   - 发音
     - 英 /nou'tɔːriəs/

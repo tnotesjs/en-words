@@ -1,3 +1,7 @@
+![](./screw.webp)
+
+---
+
 - screw
   - 发音
     - 英 /skruː/

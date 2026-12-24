@@ -1,3 +1,7 @@
+![](./policy.webp)
+
+---
+
 - policy
   - 发音
     - 英 /ˈpɒlɪsɪ/

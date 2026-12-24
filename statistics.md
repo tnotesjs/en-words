@@ -1,3 +1,7 @@
+![](./statistics.webp)
+
+---
+
 - statistics
   - 发音
     - 英 /stə'tɪstɪks/

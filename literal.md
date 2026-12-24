@@ -1,3 +1,7 @@
+![](./literal.webp)
+
+---
+
 - literal
   - 发音
     - 英 /'litərəl/

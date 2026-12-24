@@ -1,3 +1,7 @@
+![](./concur.webp)
+
+---
+
 - concur
   - 发音
     - 英 /kən'kɜːr/

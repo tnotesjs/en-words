@@ -1,3 +1,7 @@
+![](./postmodern.webp)
+
+---
+
 - postmodern
   - 发音
     - 英 /pəʊst'mɒdn/

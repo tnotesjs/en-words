@@ -1,9 +1,14 @@
+![](./favorite.webp)
+
+---
+
 - favorite
   - 发音
     - 英 /'feɪvərɪt/
     - 美 /'fevərɪt/
   - 词义
-    - adj. 喜爱的n特别喜爱的人(或物)
+    - adj. 最喜爱的
+    - n. 特别喜爱的人（或物）
   - 同根词
     - adj. favorable 有利的；良好的；赞成的，赞许的；讨人喜欢的
     - adj. favored 有利的；受到优待的；受到喜爱的
@@ -20,4 +25,6 @@
   - 短语
     - new favorite 新宠；新欢
     - favorite kind of 最喜爱的…种类
+  - 例句
+    - Blue is my favorite color. 蓝色是我最喜欢的颜色。
   - 补充

@@ -1,3 +1,7 @@
+![](./federal.webp)
+
+---
+
 - federal
   - 发音
     - 英 /'fedərəl/

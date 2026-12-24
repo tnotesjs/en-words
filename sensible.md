@@ -1,3 +1,7 @@
+![](./sensible.webp)
+
+---
+
 - sensible
   - 发音
     - 英 /'sensəbl/

@@ -1,7 +1,11 @@
+![](./ok.webp)
+
+---
+
 - OK
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˌəʊ ˈkeɪ/
+    - 美 /ˌoʊ ˈkeɪ/
   - 词义
     - int. 行，好（用于表示同意、赞成或理解）
       - used to show that you agree with something or give permission for someone to do something

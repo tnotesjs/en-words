@@ -1,3 +1,7 @@
+![](./pathway.webp)
+
+---
+
 - pathway
   - 发音
     - 英 /'pɑːθweɪ/

@@ -1,3 +1,7 @@
+![](./quantum.webp)
+
+---
+
 - quantum
   - 发音
     - 英 /'kwɑːntəm/

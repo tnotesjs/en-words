@@ -1,3 +1,7 @@
+![](./acquaint.webp)
+
+---
+
 - acquaint
   - 发音
     - 英 /ə'kweɪnt/

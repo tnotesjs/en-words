@@ -1,3 +1,7 @@
+![](./trick.webp)
+
+---
+
 - trick
   - 发音
     - 英 /trɪk/

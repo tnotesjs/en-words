@@ -1,3 +1,7 @@
+![](./stiff.webp)
+
+---
+
 - stiff
   - 发音
     - 英 /stɪf/

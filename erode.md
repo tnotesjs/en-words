@@ -1,3 +1,7 @@
+![](./erode.webp)
+
+---
+
 - erode
   - 发音
     - 英 /ɪ'roud/

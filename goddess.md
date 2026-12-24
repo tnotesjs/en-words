@@ -1,3 +1,7 @@
+![](./goddess.webp)
+
+---
+
 - goddess
   - 发音
     - 英 /ˈgɒdɪs/

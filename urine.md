@@ -1,3 +1,7 @@
+![](./urine.webp)
+
+---
+
 - urine
   - 发音
     - 英 /'juərin/

@@ -1,3 +1,7 @@
+![](./definitive.webp)
+
+---
+
 - definitive
   - 发音
     - 英 /dɪ'fɪnətɪv/

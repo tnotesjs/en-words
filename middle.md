@@ -1,3 +1,7 @@
+![](./middle.webp)
+
+---
+
 - middle
   - 发音
     - 英 /'mɪd(ə)l/

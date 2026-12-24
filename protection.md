@@ -1,3 +1,7 @@
+![](./protection.webp)
+
+---
+
 - protection
   - 发音
     - 英 /prə'tekʃ(ə)n/

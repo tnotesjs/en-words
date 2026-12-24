@@ -1,9 +1,14 @@
+![](./dash.webp)
+
+---
+
 - dash
   - 发音
     - 英 /dæʃ/
     - 美 /dæʃ/
   - 词义
-    - n. 冲撞,破折号v猛掷,冲撞
+    - n. 冲撞,破折号
+    - v. 猛掷,冲撞
       - an occasion when someone runs somewhere very quickly in order to get away from something or someone, or in order to reach them
   - 同根词
     - adj. dashing 时髦的，华丽的；雄纠纠的；劲头十足的

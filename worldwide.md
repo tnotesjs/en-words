@@ -1,3 +1,7 @@
+![](./worldwide.webp)
+
+---
+
 - worldwide
   - 发音
     - 英 /'wɜːl(d)waɪd; wɜːl(d)'waɪd/

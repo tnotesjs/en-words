@@ -1,9 +1,14 @@
+![](./mexican.webp)
+
+---
+
 - Mexican
   - 发音
     - 英 /'meksɪkən/
     - 美 /'mɛksɪkən/
   - 词义
-    - n&a. 墨西哥(的)，墨西哥人(的)
+    - n. 墨西哥人
+    - adj. 墨西哥的；墨西哥人的
       - someone from Mexico
   - 短语
     - mexican war 墨西哥战争

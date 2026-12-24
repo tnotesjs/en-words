@@ -1,3 +1,7 @@
+![](./prolong.webp)
+
+---
+
 - prolong
   - 发音
     - 英 /prə'lɔːŋ/

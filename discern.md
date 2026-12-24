@@ -1,3 +1,7 @@
+![](./discern.webp)
+
+---
+
 - discern
   - 发音
     - 英 /dɪ'sɜːrn/

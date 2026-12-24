@@ -1,3 +1,7 @@
+![](./originate.webp)
+
+---
+
 - originate
   - 发音
     - 英 /ə'rɪdʒɪneɪt/

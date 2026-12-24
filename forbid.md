@@ -1,3 +1,7 @@
+![](./forbid.webp)
+
+---
+
 - forbid
   - 发音
     - 英 /fə'bɪd/

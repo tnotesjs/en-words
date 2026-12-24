@@ -1,3 +1,7 @@
+![](./category.webp)
+
+---
+
 - category
   - 发音
     - 英 /'kætəgɔːri/

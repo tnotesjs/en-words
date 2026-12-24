@@ -1,3 +1,7 @@
+![](./diminish.webp)
+
+---
+
 - diminish
   - 发音
     - 英 /dɪ'mɪnɪʃ/

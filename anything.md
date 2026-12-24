@@ -1,3 +1,7 @@
+![](./anything.webp)
+
+---
+
 - anything
   - 发音
     - 英 /'enɪθɪŋ/

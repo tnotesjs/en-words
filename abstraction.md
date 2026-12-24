@@ -1,9 +1,13 @@
+![](./abstraction.webp)
+
+---
+
 - abstraction
   - 发音
     - 英 /əb'strækʃ(ə)n/
     - 美 /æb'strækʃən/
   - 词义
-    - n. 提取
+    - n. 抽象；提取
   - 同根词
     - adj. abstract 抽象的；深奥的
     - adj. abstracted 心不在焉的；出神的；分离出来的；抽出的
@@ -23,4 +27,6 @@
       - extracting
   - 短语
     - data abstraction 数据抽象
+  - 例句
+    - The idea is still an abstraction. 这个想法仍然只是一个抽象概念。
   - 补充

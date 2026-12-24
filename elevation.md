@@ -1,3 +1,7 @@
+![](./elevation.webp)
+
+---
+
 - elevation
   - 发音
     - 英 /,elɪ'veɪʃ(ə)n/

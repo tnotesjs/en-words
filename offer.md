@@ -1,9 +1,13 @@
+![](./offer.webp)
+
+---
+
 - offer
   - 发音
     - 英 /'ɒfə/
     - 美 /'ɔfɚ/
   - 词义
-    - v. 提议；提出
+    - v. 提供；提议
       - to ask someone if they would like to have something, or to hold something out to them so that they can take it
   - 同根词
     - n. offering 提供；祭品；奉献物；牲礼

@@ -1,3 +1,7 @@
+![](./dependence.webp)
+
+---
+
 - dependence
   - 发音
     - 英 /dɪ'pend(ə)ns/

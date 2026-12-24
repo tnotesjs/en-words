@@ -1,3 +1,7 @@
+![](./break.webp)
+
+---
+
 - break
   - 发音
     - 英 /breɪk/

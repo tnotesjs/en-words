@@ -1,3 +1,7 @@
+![](./press.webp)
+
+---
+
 - press
   - 发音
     - 英 /pres/

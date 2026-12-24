@@ -1,3 +1,7 @@
+![](./creditor.webp)
+
+---
+
 - creditor
   - 发音
     - 英 /'kredɪtə/

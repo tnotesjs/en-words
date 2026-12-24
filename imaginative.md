@@ -1,3 +1,7 @@
+![](./imaginative.webp)
+
+---
+
 - imaginative
   - 发音
     - 英 /ɪ'mædʒɪnətɪv/

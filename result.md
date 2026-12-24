@@ -1,8 +1,14 @@
+![](./result.webp)
+
+---
+
 - result
   - 发音
     - 英 /rɪ'zʌlt/
     - 美 /rɪ'zʌlt/
   - 词义
+    - n. 结果
+      - something that happens or exists because of something that happened before
     - v. （因⋯⋯而）产生；发生
       - if something results from something else, it is caused by it
   - 同根词

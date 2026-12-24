@@ -1,3 +1,7 @@
+![](./penalty.webp)
+
+---
+
 - penalty
   - 发音
     - 英 /'penəlti/

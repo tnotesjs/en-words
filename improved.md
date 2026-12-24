@@ -1,0 +1,38 @@
+![](./improved.webp)
+
+---
+
+- improved
+  - 发音
+    - 英 /ɪmˈpruːvd/
+    - 美 /ɪmˈpruːvd/
+  - 词义
+    - adj. 改良的，改进过的，改善的；（土地等）已开发整理并具备设施的
+      - made more desirable or valuable or profitable; especially made ready for use or marketing
+    - v. improve 的过去式和过去分词：改进，改善，提高；增加；变得更好
+  - 记忆
+    - im（进入，向内）+ prov（优势）+ e → 增加优势 → 改善，增进
+  - 同根词
+    - adj. improving 有启发的；有教育意义的
+    - adj. improvable 可改良的；可利用的；可改善的；可更好的
+    - n. improvement 改进，改善
+    - n. improver 改进者；改善者；改良物
+    - v. improving 提高；改善；利用（improve的ing形式）
+    - vi. improve 增加；变得更好
+    - vt. improve 改善，增进；提高…的价值
+  - 近义词
+    - adj. 改良的；改进过的
+      - modified
+      - reformative
+    - v. 改进；增加（improve的过去式和过去分词）；变得更好
+      - rose
+      - advanced
+  - 短语
+    - improved products 改进的产品
+    - improved technologies 改进过的技术
+    - improved land 有设施用地；改良地
+  - 例句
+    - Their French has improved enormously. 他们的法语水平提高了很多。
+    - The quality of the training has vastly improved. 训练的质量已经大幅度提高。
+    - Things improved when we got down to the specifics. 情况在我们开始认真讨论细节时有了改善。
+  - 补充

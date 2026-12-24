@@ -1,3 +1,7 @@
+![](./storm.webp)
+
+---
+
 - storm
   - 发音
     - 英 /stɔːm/

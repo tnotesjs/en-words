@@ -1,8 +1,14 @@
+![](./to.webp)
+
+---
+
 - To
   - 发音
     - 英 /tə;tu;tuː/
     - 美 /tə;tu;tuː/
   - 词义
+    - prep. 向；到；对；为了
+      - used to show direction, a destination, or a relationship
     - prep. （距整点时间）差⋯⋯
       - used to show a relationship with someone or something
   - 同根词

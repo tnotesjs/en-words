@@ -1,3 +1,7 @@
+![](./commodity.webp)
+
+---
+
 - commodity
   - 发音
     - 英 /kə'mɑːdəti/

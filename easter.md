@@ -1,3 +1,7 @@
+![](./easter.webp)
+
+---
+
 - Easter
   - 发音
     - 英 /'iːstər/

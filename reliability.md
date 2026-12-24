@@ -1,3 +1,7 @@
+![](./reliability.webp)
+
+---
+
 - reliability
   - 发音
     - 英 /rɪ,laɪə'bɪlətɪ/

@@ -1,3 +1,7 @@
+![](./burning.webp)
+
+---
+
 - burning
   - 发音
     - 英 /'bəːniŋ/

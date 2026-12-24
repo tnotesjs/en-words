@@ -1,3 +1,7 @@
+![](./enhancement.webp)
+
+---
+
 - enhancement
   - 发音
     - 英 /ɪn'hɑːnsm(ə)nt; en-/

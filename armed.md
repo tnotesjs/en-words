@@ -1,0 +1,36 @@
+![](./armed.webp)
+
+---
+
+- armed
+  - 发音
+    - 英 /ɑːmd/
+    - 美 /ɑːrmd/
+  - 词义
+    - adj. 武装的，持械的，携带武器的；使用武器的，涉及武器的（指攻击、冲突、抢劫等）；配备…的，拥有…的（armed with）；有臂的，…臂的（用于复合词）；有扶手的（指椅子等）；有防卫器官的（指动植物）
+      - (used of persons or the military) characterized by having or bearing arms
+    - n. （Armed）人名，阿米德（科摩）
+  - 同根词
+    - adj. armored 装甲的
+    - adj. armless 无扶手的；无臂的；无武器的
+    - n. arm 手臂；武器；袖子；装备
+    - n. armor [军] 装甲；盔甲
+    - n. arming 武装；装备；徽章
+    - vi. arm 武装起来
+    - vt. arm 武装；备战
+    - vt. armor 为…装甲
+  - 近义词
+    - adj. 武装的；有扶手的；有防卫器官的（指动物）
+      - armor-clad
+  - 短语
+    - armed with 配备有；携带着
+    - armed force 武装部队
+    - armed conflict 武装冲突
+    - armed robbery 持械抢劫
+    - armed services 陆海空三军（等于armed forces）
+    - senate armed services committee 参议院军事委员会；参议院武装部队委员会
+  - 例句
+    - Police were heavily armed. 警察全副武装。
+    - All the armed groups will be disbanded. 所有武装团体将被解散。
+    - Every member of the armed forces is a hero. 武装部队的每个人都是英雄。
+  - 补充

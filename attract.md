@@ -1,3 +1,7 @@
+![](./attract.webp)
+
+---
+
 - attract
   - 发音
     - 英 /ə'trækt/

@@ -1,7 +1,11 @@
+![](./teenage.webp)
+
+---
+
 - teenage
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈtiːneɪdʒ/
+    - 美 /ˈtiːneɪdʒ/
   - 词义
     - adj. 十几岁的
       - aged between 13 and 19

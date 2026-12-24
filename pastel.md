@@ -1,3 +1,7 @@
+![](./pastel.webp)
+
+---
+
 - pastel
   - 发音
     - 英 /pæ'stel/

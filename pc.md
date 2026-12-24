@@ -1,8 +1,13 @@
+![](./pc.webp)
+
+---
+
 - PC
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˌpiː ˈsiː/
+    - 美 /ˌpiː ˈsiː/
   - 词义
+    - n. 个人电脑
       - a computer that is used by one person at a time, either at home or at work
   - 短语
     - notebook pc 笔记本电脑；笔记本型个人计算机

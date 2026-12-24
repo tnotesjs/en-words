@@ -1,3 +1,7 @@
+![](./grand.webp)
+
+---
+
 - grand
   - 发音
     - 英 /grænd/

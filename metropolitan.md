@@ -1,3 +1,7 @@
+![](./metropolitan.webp)
+
+---
+
 - metropolitan
   - 发音
     - 英 /ˌmetrə'pɑːlɪtən/

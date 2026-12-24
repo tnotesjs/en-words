@@ -1,10 +1,16 @@
+![](./business.webp)
+
+---
+
 - business
   - 发音
     - 英 /ˈbɪznɪs/
     - 美 /ˈbɪznɪs/
   - 词义
+    - n. 商业；生意；公司
+      - the activity of buying and selling goods or services
     - n. 工作
-      - used to say that something is very good or works well
+      - the activity of making, buying, or selling goods or providing services in exchange for money
   - 同根词
     - n. businessmen 生意人
   - 近义词

@@ -1,3 +1,7 @@
+![](./educational.webp)
+
+---
+
 - educational
   - 发音
     - 英 /edʒʊ'keɪʃən(ə)l/

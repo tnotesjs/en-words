@@ -1,3 +1,7 @@
+![](./prosperity.webp)
+
+---
+
 - prosperity
   - 发音
     - 英 /prɑː'sperəti/

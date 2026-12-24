@@ -1,3 +1,7 @@
+![](./unsafe.webp)
+
+---
+
 - unsafe
   - 发音
     - 英 /ʌn'seɪf/

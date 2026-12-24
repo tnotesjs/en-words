@@ -1,8 +1,14 @@
+![](./exercise.webp)
+
+---
+
 - exercise
   - 发音
     - 英 /'eksəsaɪz/
     - 美 /'ɛksɚsaɪz/
   - 词义
+    - n. 练习；运动
+      - physical activity that you do to stay healthy, or a piece of work that helps you practise a skill
     - v. 运动；锻炼
       - to do sports or physical activities in order to stay healthy and become stronger
   - 同根词

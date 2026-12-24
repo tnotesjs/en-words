@@ -1,7 +1,11 @@
+![](./motivated.webp)
+
+---
+
 - motivated
   - 发音
     - 英 /'məutiveitid/
-    - 美 /undefined/
+    - 美 /'məutiveitid/
   - 词义
     - adj. 有动机的；有积极性的
       - very keen to do something or achieve something, especially because you find it interesting or exciting

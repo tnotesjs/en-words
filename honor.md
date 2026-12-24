@@ -1,9 +1,14 @@
+![](./honor.webp)
+
+---
+
 - honor
   - 发音
     - 英 /ˈɒnə(r)/
     - 美 /ɑnɚ/
   - 词义
-    - n&v. 尊敬
+    - n. 荣誉；尊敬
+    - v. 尊敬；给以荣誉
   - 同根词
     - adj. honored 受尊敬的；已承兑或付款的
     - adj. honorable 光荣的；可敬的；高贵的
@@ -42,4 +47,6 @@
     - honor guard 仪仗队；仪队兵
     - word of honor 诺言
     - do honor 尊敬对人
+  - 例句
+    - It is an honor to meet you. 见到你是一种荣幸。
   - 补充

@@ -1,3 +1,7 @@
+![](./cough.webp)
+
+---
+
 - cough
   - 发音
     - 英 /kɒf/

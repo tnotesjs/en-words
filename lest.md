@@ -1,3 +1,7 @@
+![](./lest.webp)
+
+---
+
 - lest
   - 发音
     - 英 /lest/

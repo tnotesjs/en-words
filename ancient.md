@@ -1,3 +1,7 @@
+![](./ancient.webp)
+
+---
+
 - ancient
   - 发音
     - 英 /ˈeɪnʃənt/

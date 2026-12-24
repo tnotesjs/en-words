@@ -1,9 +1,14 @@
+![](./disguise.webp)
+
+---
+
 - disguise
   - 发音
     - 英 /dɪs'gaɪz/
     - 美 /dɪs'ɡaɪz/
   - 词义
-    - vt&n. 掩饰；伪装，假装
+    - vt. 掩饰；伪装
+    - n. 假装
       - to change someone’s appearance so that people cannot recognize them
   - 记忆
     - dis(分离) + guise(外表) → 使看不到真实的外表 → 掩饰； 伪装

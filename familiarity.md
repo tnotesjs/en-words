@@ -1,3 +1,7 @@
+![](./familiarity.webp)
+
+---
+
 - familiarity
   - 发音
     - 英 /fəmɪlɪ'ærɪtɪ/

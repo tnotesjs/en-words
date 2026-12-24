@@ -1,3 +1,7 @@
+![](./fishery.webp)
+
+---
+
 - fishery
   - 发音
     - 英 /'fɪʃ(ə)rɪ/

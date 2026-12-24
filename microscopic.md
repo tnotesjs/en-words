@@ -1,3 +1,7 @@
+![](./microscopic.webp)
+
+---
+
 - microscopic
   - 发音
     - 英 /ˌmaɪkrə'skɑːpɪk/

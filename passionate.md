@@ -1,3 +1,7 @@
+![](./passionate.webp)
+
+---
+
 - passionate
   - 发音
     - 英 /'pæʃ(ə)nət/

@@ -1,3 +1,7 @@
+![](./patron.webp)
+
+---
+
 - patron
   - 发音
     - 英 /'peɪtrən/

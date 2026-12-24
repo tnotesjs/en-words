@@ -1,9 +1,14 @@
+![](./rescue.webp)
+
+---
+
 - rescue
   - 发音
     - 英 /'reskjuː/
     - 美 /'rɛskju/
   - 词义
-    - vt&n. 营救，搭救
+    - vt. 营救
+    - n. 搭救
       - to save someone or something from a situation of danger or harm
   - 记忆
     - res(看做rest， 休息) + cue(线索) → 放弃休息紧追线索， 进行营救 → 营救

@@ -1,3 +1,7 @@
+![](./caution.webp)
+
+---
+
 - caution
   - 发音
     - 英 /'kɔːʃ(ə)n/

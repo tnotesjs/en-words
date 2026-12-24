@@ -1,3 +1,7 @@
+![](./creativity.webp)
+
+---
+
 - creativity
   - 发音
     - 英 /ˌkriːeɪ'tɪvəti/

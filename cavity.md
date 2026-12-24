@@ -1,3 +1,7 @@
+![](./cavity.webp)
+
+---
+
 - cavity
   - 发音
     - 英 /'kævəti/

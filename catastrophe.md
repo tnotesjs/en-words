@@ -1,3 +1,7 @@
+![](./catastrophe.webp)
+
+---
+
 - catastrophe
   - 发音
     - 英 /kə'tæstrəfi/

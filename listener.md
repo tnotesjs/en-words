@@ -1,3 +1,7 @@
+![](./listener.webp)
+
+---
+
 - listener
   - 发音
     - 英 /'lɪs(ə)nə/

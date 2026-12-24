@@ -1,3 +1,7 @@
+![](./calculation.webp)
+
+---
+
 - calculation
   - 发音
     - 英 /kælkjʊ'leɪʃ(ə)n/

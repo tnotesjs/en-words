@@ -1,3 +1,7 @@
+![](./practically.webp)
+
+---
+
 - practically
   - 发音
     - 英 /'præktɪk(ə)lɪ/

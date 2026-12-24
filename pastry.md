@@ -1,3 +1,7 @@
+![](./pastry.webp)
+
+---
+
 - pastry
   - 发音
     - 英 /'peɪstrɪ/

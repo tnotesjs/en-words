@@ -1,3 +1,7 @@
+![](./crisp.webp)
+
+---
+
 - crisp
   - 发音
     - 英 /krɪsp/

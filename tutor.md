@@ -1,3 +1,7 @@
+![](./tutor.webp)
+
+---
+
 - tutor
   - 发音
     - 英 /'tuːtər/

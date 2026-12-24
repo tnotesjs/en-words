@@ -1,3 +1,7 @@
+![](./preparatory.webp)
+
+---
+
 - preparatory
   - 发音
     - 英 /pri'pærətəri/

@@ -1,3 +1,7 @@
+![](./distress.webp)
+
+---
+
 - distress
   - 发音
     - 英 /dɪ'stres/

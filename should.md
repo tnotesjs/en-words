@@ -1,3 +1,7 @@
+![](./should.webp)
+
+---
+
 - should
   - 发音
     - 英 /ʃəd; strong form ʃʊd/

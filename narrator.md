@@ -1,3 +1,7 @@
+![](./narrator.webp)
+
+---
+
 - narrator
   - 发音
     - 英 /nə'reɪtə/

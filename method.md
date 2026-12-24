@@ -1,3 +1,7 @@
+![](./method.webp)
+
+---
+
 - method
   - 发音
     - 英 /'meθəd/

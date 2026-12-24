@@ -1,3 +1,7 @@
+![](./overlook.webp)
+
+---
+
 - overlook
   - 发音
     - 英 /ˌouvər'luk/

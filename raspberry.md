@@ -1,3 +1,7 @@
+![](./raspberry.webp)
+
+---
+
 - raspberry
   - 发音
     - 英 /'rɑːzb(ə)rɪ/

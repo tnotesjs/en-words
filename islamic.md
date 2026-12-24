@@ -1,0 +1,33 @@
+![](./islamic.webp)
+
+---
+
+- Islamic
+  - 发音
+    - 英 /ɪzˈlæmɪk; ɪzˈlɑːmɪk/
+    - 美 /ɪzˈlæmɪk/
+  - 词义
+    - adj. 伊斯兰教的；伊斯兰世界的
+      - of or relating to Islam or Muslims
+  - 同根词
+    - adj. Islamite 穆斯林的；伊斯兰教的（等于Moslem）
+    - adj. Islamitic 伊斯兰教的
+    - n. Islamabad 伊斯兰堡（巴基斯坦首都）
+    - n. Islam 伊斯兰教
+    - n. Islamism 伊斯兰主义
+    - n. Islamist 伊斯兰教主义者；回教教徒
+    - n. Islamite 伊斯兰教徒
+    - n. Islamization 伊斯兰化
+    - vt. Islamise 使伊斯兰化；使皈依伊斯兰教（等于Islamize）
+  - 近义词
+    - adj. 穆斯林的；伊斯兰教的
+      - Moslemic
+      - Muslim
+  - 短语
+    - islamic jihad 伊斯兰圣战组织
+    - islamic republic of iran 伊朗伊斯兰共和国
+  - 例句
+    - The violence came amid increasing international concern about Islamic State extremists in Libya. 暴力事件发生之际，国际社会更加关注在利比亚的伊斯兰国极端分子。
+    - According to Iran's New Islamic Penal Code, prisoners can apply for conditional release after serving a third of their sentence. 根据伊朗的《新伊斯兰刑法典》，囚犯可以在服满三分之一刑期后申请有条件释放。
+    - From there, after high school, I went to New York University. I completed bachelors of Middle Eastern and Islamic studies and political science. 从那里，高中毕业后，我去了纽约大学。我完成了中东和伊斯兰研究以及政治科学的学士学位。
+  - 补充

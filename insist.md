@@ -1,3 +1,7 @@
+![](./insist.webp)
+
+---
+
 - insist
   - 发音
     - 英 /ɪn'sɪst/

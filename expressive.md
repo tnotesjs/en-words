@@ -1,3 +1,7 @@
+![](./expressive.webp)
+
+---
+
 - expressive
   - 发音
     - 英 /ɪk'spresɪv/

@@ -1,3 +1,7 @@
+![](./grateful.webp)
+
+---
+
 - grateful
   - 发音
     - 英 /'greɪtfʊl; -f(ə)l/

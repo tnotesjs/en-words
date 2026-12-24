@@ -1,3 +1,7 @@
+![](./unemployed.webp)
+
+---
+
 - unemployed
   - 发音
     - 英 /ʌnɪm'plɒɪd; -em-/

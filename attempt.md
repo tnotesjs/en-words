@@ -1,9 +1,14 @@
+![](./attempt.webp)
+
+---
+
 - attempt
   - 发音
     - 英 /ə'tempt/
     - 美 /ə'tɛmpt/
   - 词义
-    - n&vi. 尝试；努力
+    - n. 尝试；努力
+    - vi. 尝试；努力
       - an act of trying to do something, especially something difficult
   - 记忆
     - at(表加强) + tempt(诱惑) → 尝试； 努力

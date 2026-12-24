@@ -1,3 +1,7 @@
+![](./realistic.webp)
+
+---
+
 - realistic
   - 发音
     - 英 /ˌriːə'lɪstɪk/

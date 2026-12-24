@@ -1,3 +1,7 @@
+![](./partial.webp)
+
+---
+
 - partial
   - 发音
     - 英 /'pɑːrʃl/

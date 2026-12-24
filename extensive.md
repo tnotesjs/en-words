@@ -1,3 +1,7 @@
+![](./extensive.webp)
+
+---
+
 - extensive
   - 发音
     - 英 /ɪk'stensɪv/

@@ -1,3 +1,7 @@
+![](./irony.webp)
+
+---
+
 - irony
   - 发音
     - 英 /'aɪrəni/

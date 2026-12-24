@@ -1,3 +1,7 @@
+![](./holder.webp)
+
+---
+
 - holder
   - 发音
     - 英 /'həʊldə/

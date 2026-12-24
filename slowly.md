@@ -1,3 +1,7 @@
+![](./slowly.webp)
+
+---
+
 - slowly
   - 发音
     - 英 /'sləʊlɪ/

@@ -1,3 +1,7 @@
+![](./scare.webp)
+
+---
+
 - scare
   - 发音
     - 英 /skeə/

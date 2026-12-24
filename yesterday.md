@@ -1,3 +1,7 @@
+![](./yesterday.webp)
+
+---
+
 - yesterday
   - 发音
     - 英 /ˈjestədɪ;-deɪ/

@@ -1,3 +1,7 @@
+![](./variability.webp)
+
+---
+
 - variability
   - 发音
     - 英 /,veərɪə'bɪlətɪ/

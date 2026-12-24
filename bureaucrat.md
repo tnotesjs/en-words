@@ -1,3 +1,7 @@
+![](./bureaucrat.webp)
+
+---
+
 - bureaucrat
   - 发音
     - 英 /'bjʊərəkræt/
@@ -10,4 +14,6 @@
     - adv. bureaucratically 官僚主义地
     - n. bureaucracy 官僚主义；官僚机构；官僚政治
     - n. bureaucratism 官僚主义；官僚作风
+  - 例句
+    - The bureaucrat refused to change the rule. 那名官僚拒绝修改规定。
   - 补充

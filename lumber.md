@@ -1,3 +1,7 @@
+![](./lumber.webp)
+
+---
+
 - lumber
   - 发音
     - 英 /'lʌmbər/

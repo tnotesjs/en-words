@@ -1,3 +1,7 @@
+![](./facial.webp)
+
+---
+
 - facial
   - 发音
     - 英 /'feɪʃl/

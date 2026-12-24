@@ -1,3 +1,7 @@
+![](./pepper.webp)
+
+---
+
 - pepper
   - 发音
     - 英 /'pepər/

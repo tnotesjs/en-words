@@ -1,3 +1,7 @@
+![](./scandal.webp)
+
+---
+
 - scandal
   - 发音
     - 英 /'skændl/

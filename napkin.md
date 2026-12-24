@@ -1,3 +1,7 @@
+![](./napkin.webp)
+
+---
+
 - napkin
   - 发音
     - 英 /'næpkɪn/

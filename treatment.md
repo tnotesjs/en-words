@@ -1,9 +1,13 @@
+![](./treatment.webp)
+
+---
+
 - treatment
   - 发音
     - 英 /'triːtm(ə)nt/
     - 美 /'tritmənt/
   - 词义
-    - n. 待遇,对待
+    - n. 治疗；对待；处理
       - a particular way of behaving towards someone or of dealing with them
   - 同根词
     - n. treat 请客；款待

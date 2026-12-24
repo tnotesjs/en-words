@@ -1,3 +1,7 @@
+![](./truck.webp)
+
+---
+
 - truck
   - 发音
     - 英 /trʌk/

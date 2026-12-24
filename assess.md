@@ -1,3 +1,7 @@
+![](./assess.webp)
+
+---
+
 - assess
   - 发音
     - 英 /ə'ses/

@@ -1,3 +1,7 @@
+![](./discipline.webp)
+
+---
+
 - discipline
   - 发音
     - 英 /'dɪsəplɪn/

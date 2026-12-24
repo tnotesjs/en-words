@@ -1,3 +1,7 @@
+![](./distinctly.webp)
+
+---
+
 - distinctly
   - 发音
     - 英 /dɪ'stɪŋ(k)tlɪ/

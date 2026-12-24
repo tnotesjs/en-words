@@ -1,3 +1,7 @@
+![](./insider.webp)
+
+---
+
 - insider
   - 发音
     - 英 /ɪn'saɪdə/

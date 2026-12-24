@@ -1,3 +1,7 @@
+![](./windy.webp)
+
+---
+
 - windy
   - 发音
     - 英 /'wɪndɪ/

@@ -1,9 +1,13 @@
+![](./thinly.webp)
+
+---
+
 - thinly
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈθɪnli/
+    - 美 /ˈθɪnli/
   - 词义
-    - adv. 稀疏地,瘦
+    - adv. 稀疏地；薄薄地
       - scattered or spread over a large area, with a lot of space in between
   - 同根词
     - adj. thin 薄的；瘦的；稀薄的；微弱的

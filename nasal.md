@@ -1,3 +1,7 @@
+![](./nasal.webp)
+
+---
+
 - nasal
   - 发音
     - 英 /'neɪz(ə)l/

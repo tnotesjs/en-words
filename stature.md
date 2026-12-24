@@ -1,3 +1,7 @@
+![](./stature.webp)
+
+---
+
 - stature
   - 发音
     - 英 /'stætʃər/

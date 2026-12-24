@@ -1,9 +1,14 @@
+![](./release.webp)
+
+---
+
 - release
   - 发音
     - 英 /rɪ'liːs/
     - 美 /rɪ'lis/
   - 词义
-    - n&vt. 释放；发布，公开；发泄
+    - n. 释放；发布
+    - vt. 释放；发布；公开
       - to let someone go free, after having kept them somewhere
   - 同根词
     - n. releasing 释放；松释动作；脱扣释放

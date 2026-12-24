@@ -1,3 +1,7 @@
+![](./crossing.webp)
+
+---
+
 - crossing
   - 发音
     - 英 /'krɔːsɪŋ/

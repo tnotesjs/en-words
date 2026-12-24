@@ -1,3 +1,7 @@
+![](./commitment.webp)
+
+---
+
 - commitment
   - 发音
     - 英 /kə'mɪtm(ə)nt/

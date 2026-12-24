@@ -1,3 +1,7 @@
+![](./allocate.webp)
+
+---
+
 - allocate
   - 发音
     - 英 /'æləkeɪt/

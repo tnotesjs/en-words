@@ -1,3 +1,7 @@
+![](./restoration.webp)
+
+---
+
 - restoration
   - 发音
     - 英 /ˌrestə'reɪʃn/

@@ -1,3 +1,7 @@
+![](./mythology.webp)
+
+---
+
 - mythology
   - 发音
     - 英 /mɪ'θɑːlədʒi/

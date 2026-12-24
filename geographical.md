@@ -1,3 +1,7 @@
+![](./geographical.webp)
+
+---
+
 - geographical
   - 发音
     - 英 /dʒɪə'græfɪk(ə)l/

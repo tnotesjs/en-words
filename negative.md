@@ -1,3 +1,7 @@
+![](./negative.webp)
+
+---
+
 - negative
   - 发音
     - 英 /'negətɪv/

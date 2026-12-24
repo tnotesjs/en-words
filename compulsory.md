@@ -1,3 +1,7 @@
+![](./compulsory.webp)
+
+---
+
 - compulsory
   - 发音
     - 英 /kəm'pʌlsəri/

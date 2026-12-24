@@ -1,3 +1,7 @@
+![](./special.webp)
+
+---
+
 - special
   - 发音
     - 英 /'speʃ(ə)l/

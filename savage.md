@@ -1,3 +1,7 @@
+![](./savage.webp)
+
+---
+
 - savage
   - 发音
     - 英 /'sævɪdʒ/

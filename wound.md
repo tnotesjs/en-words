@@ -1,3 +1,7 @@
+![](./wound.webp)
+
+---
+
 - wound
   - 发音
     - 英 /wuːnd/

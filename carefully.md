@@ -1,3 +1,7 @@
+![](./carefully.webp)
+
+---
+
 - carefully
   - 发音
     - 英 /'keəfəlɪ/

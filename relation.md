@@ -1,3 +1,7 @@
+![](./relation.webp)
+
+---
+
 - relation
   - 发音
     - 英 /rɪ'leɪʃ(ə)n/

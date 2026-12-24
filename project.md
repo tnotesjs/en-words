@@ -1,8 +1,14 @@
+![](./project.webp)
+
+---
+
 - project
   - 发音
     - 英 /prəˈdʒekt; ˈprɒdʒekt/
     - 美 /prəˈdʒɛkt; prɑdʒɛkt/
   - 词义
+    - v. 投射；计划
+      - to plan something that will happen in the future, or to make light, an image etc appear on a surface
     - n. 计划；工程；项目
       - a carefully planned piece of work to get information about something, to build something, to improve something etc
   - 记忆

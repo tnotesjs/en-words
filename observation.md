@@ -1,3 +1,7 @@
+![](./observation.webp)
+
+---
+
 - observation
   - 发音
     - 英 /ɒbzə'veɪʃ(ə)n/

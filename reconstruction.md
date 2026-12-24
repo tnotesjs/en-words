@@ -1,3 +1,7 @@
+![](./reconstruction.webp)
+
+---
+
 - reconstruction
   - 发音
     - 英 /ˌriːkən'strʌkʃn/

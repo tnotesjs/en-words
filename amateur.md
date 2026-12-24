@@ -1,3 +1,7 @@
+![](./amateur.webp)
+
+---
+
 - amateur
   - 发音
     - 英 /'æmətər/

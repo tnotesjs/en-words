@@ -1,9 +1,14 @@
+![](./alongside.webp)
+
+---
+
 - alongside
   - 发音
     - 英 /əlɒŋ'saɪd/
     - 美 /ə'lɔŋ'saɪd/
   - 词义
-    - prep&ad. 在旁边
+    - prep. 在旁边
+    - adv. 在旁边
   - 近义词
     - adv. 在旁边
       - aside

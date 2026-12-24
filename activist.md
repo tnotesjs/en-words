@@ -1,3 +1,7 @@
+![](./activist.webp)
+
+---
+
 - activist
   - 发音
     - 英 /'æktɪvɪst/

@@ -1,3 +1,7 @@
+![](./redeem.webp)
+
+---
+
 - redeem
   - 发音
     - 英 /rɪ'diːm/

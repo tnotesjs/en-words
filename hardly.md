@@ -1,3 +1,7 @@
+![](./hardly.webp)
+
+---
+
 - hardly
   - 发音
     - 英 /'hɑːdlɪ/

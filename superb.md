@@ -1,7 +1,11 @@
+![](./superb.webp)
+
+---
+
 - superb
   - 发音
     - 英 /suː'pɜːrb/
-    - 美 //suːˈpɜːrb//
+    - 美 /suː'pɜːrb/suːˈpɜːrb//
   - 词义
     - adj. 极好的，高质量的，上乘的；华丽的
       - extremely good

@@ -1,3 +1,7 @@
+![](./ashamed.webp)
+
+---
+
 - ashamed
   - 发音
     - 英 /ə'ʃeɪmd/

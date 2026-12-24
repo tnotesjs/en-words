@@ -1,3 +1,7 @@
+![](./dubious.webp)
+
+---
+
 - dubious
   - 发音
     - 英 /'duːbiəs/

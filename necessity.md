@@ -1,3 +1,7 @@
+![](./necessity.webp)
+
+---
+
 - necessity
   - 发音
     - 英 /nə'sesəti/

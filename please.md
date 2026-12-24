@@ -1,3 +1,7 @@
+![](./please.webp)
+
+---
+
 - please
   - 发音
     - 英 /pliːz/

@@ -1,3 +1,7 @@
+![](./research.webp)
+
+---
+
 - research
   - 发音
     - 英 /rɪ'sɜːtʃ; 'riːsɜːtʃ/

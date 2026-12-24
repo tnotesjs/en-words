@@ -1,3 +1,7 @@
+![](./express.webp)
+
+---
+
 - express
   - 发音
     - 英 /ɪk'spres; ek-/

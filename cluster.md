@@ -1,3 +1,7 @@
+![](./cluster.webp)
+
+---
+
 - cluster
   - 发音
     - 英 /'klʌstər/

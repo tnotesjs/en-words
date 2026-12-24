@@ -1,3 +1,7 @@
+![](./periodical.webp)
+
+---
+
 - periodical
   - 发音
     - 英 /ˌpɪri'ɑːdɪkl/

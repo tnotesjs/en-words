@@ -1,3 +1,7 @@
+![](./absorption.webp)
+
+---
+
 - absorption
   - 发音
     - 英 /əb'sɔːrpʃn/

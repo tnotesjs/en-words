@@ -1,3 +1,7 @@
+![](./execute.webp)
+
+---
+
 - execute
   - 发音
     - 英 /'eksɪkjuːt/

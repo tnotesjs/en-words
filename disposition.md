@@ -1,3 +1,7 @@
+![](./disposition.webp)
+
+---
+
 - disposition
   - 发音
     - 英 /dɪspə'zɪʃ(ə)n/

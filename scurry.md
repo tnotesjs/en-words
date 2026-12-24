@@ -1,9 +1,14 @@
+![](./scurry.webp)
+
+---
+
 - scurry
   - 发音
     - 英 /'skɜːri/
     - 美 /'skɝi/
   - 词义
-    - vi&n. 急跑，疾行
+    - vi. 急跑
+    - n. 疾行
       - to move quickly with short steps, especially because you are in a hurry
   - 记忆
     - 上课时间快到了， 妈妈催促(hurry)孩子跑(scurry)去学校

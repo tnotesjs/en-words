@@ -1,3 +1,7 @@
+![](./particular.webp)
+
+---
+
 - particular
   - 发音
     - 英 /pər'tɪkjələr/

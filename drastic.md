@@ -1,3 +1,7 @@
+![](./drastic.webp)
+
+---
+
 - drastic
   - 发音
     - 英 /'dræstɪk/

@@ -1,3 +1,7 @@
+![](./intensity.webp)
+
+---
+
 - intensity
   - 发音
     - 英 /ɪn'tensɪtɪ/

@@ -1,3 +1,7 @@
+![](./affinity.webp)
+
+---
+
 - affinity
   - 发音
     - 英 /ə'fɪnəti/
@@ -20,4 +24,6 @@
   - 短语
     - affinity chromatography 亲和色谱法
     - electron affinity 电子亲合性
+  - 例句
+    - She felt an affinity with the local people. 她觉得自己与当地人很亲近。
   - 补充

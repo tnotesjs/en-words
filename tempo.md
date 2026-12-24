@@ -1,3 +1,7 @@
+![](./tempo.webp)
+
+---
+
 - tempo
   - 发音
     - 英 /'tempou/

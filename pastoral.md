@@ -1,3 +1,7 @@
+![](./pastoral.webp)
+
+---
+
 - pastoral
   - 发音
     - 英 /'pɑːst(ə)r(ə)l/

@@ -1,3 +1,7 @@
+![](./detention.webp)
+
+---
+
 - detention
   - 发音
     - 英 /dɪ'tenʃ(ə)n/

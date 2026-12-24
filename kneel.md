@@ -1,3 +1,7 @@
+![](./kneel.webp)
+
+---
+
 - kneel
   - 发音
     - 英 /niːl/

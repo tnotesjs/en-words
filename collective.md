@@ -1,3 +1,7 @@
+![](./collective.webp)
+
+---
+
 - collective
   - 发音
     - 英 /kə'lektɪv/

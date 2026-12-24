@@ -1,3 +1,7 @@
+![](./freedom.webp)
+
+---
+
 - freedom
   - 发音
     - 英 /'friːdəm/

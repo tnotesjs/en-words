@@ -1,3 +1,7 @@
+![](./misconduct.webp)
+
+---
+
 - misconduct
   - 发音
     - 英 /mɪs'kɒndʌkt/

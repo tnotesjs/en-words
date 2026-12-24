@@ -1,3 +1,7 @@
+![](./fluctuate.webp)
+
+---
+
 - fluctuate
   - 发音
     - 英 /'flʌktʃueɪt/

@@ -1,3 +1,7 @@
+![](./viewpoint.webp)
+
+---
+
 - viewpoint
   - 发音
     - 英 /'vjuːpɒɪnt/

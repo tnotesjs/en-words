@@ -1,3 +1,7 @@
+![](./regard.webp)
+
+---
+
 - regard
   - 发音
     - 英 /rɪ'gɑːd/

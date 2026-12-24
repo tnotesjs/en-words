@@ -1,3 +1,7 @@
+![](./graph.webp)
+
+---
+
 - graph
   - 发音
     - 英 /græf/

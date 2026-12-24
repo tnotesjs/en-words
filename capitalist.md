@@ -1,9 +1,14 @@
+![](./capitalist.webp)
+
+---
+
 - capitalist
   - 发音
     - 英 /'kæpɪt(ə)lɪst/
     - 美 /'kæpɪtəlɪst/
   - 词义
-    - adj. 资本主义的n资本家
+    - adj. 资本主义的
+    - n. 资本家
       - using or supporting capitalism
   - 同根词
     - adj. capital 首都的；重要的；大写的

@@ -1,3 +1,7 @@
+![](./grind.webp)
+
+---
+
 - grind
   - 发音
     - 英 /graɪnd/

@@ -1,0 +1,37 @@
+![](./resulting.webp)
+
+---
+
+- resulting
+  - 发音
+    - 英 /rɪˈzʌltɪŋ/
+    - 美 /rɪˈzʌltɪŋ/
+  - 词义
+    - v. 发生，产生；导致，致使（result 的现在分词）
+    - adj. 因而发生的，作为结果的（通常作定语）
+      - following as an effect or result
+  - 同根词
+    - adj. resultant 结果的；合成的
+    - adv. resultingly 由于
+    - n. result 结果；成绩；答案；比赛结果
+    - n. resultant 合力；结果；[化学] 生成物
+    - vi. result 结果；导致；产生
+  - 近义词
+    - adj. 作为结果的
+      - consequent
+    - v. 致使（result的ing形式）；产生
+      - giving
+  - 短语
+    - result of 是…结果；由于…结果
+    - as a result 结果
+    - as a result of adv. 因此，由于；作为…的结果
+    - result in 导致，结果是
+    - experimental result 实验结果
+    - test result 试验结果
+    - result from 起因于；由……造成
+    - final result 最终结果；决赛成绩
+  - 例句
+    - It can also turn down the body's stress response, resulting in an overall happier mood. 它还能降低身体的应激反应，从而使整个人的心情更加愉悦。
+    - The resulting smaller bubbles also yield a layer of foam whose texture is rich and creamy. 由此产生的较小的气泡也会产出一层质地浓郁、像奶油一般的泡沫。
+    - Opponents of this increase have argued that the resulting rise in wages will drive the inflation rate up. 反对加薪的人认为，由此导致的工资上涨将推高通货膨胀率。
+  - 补充

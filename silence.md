@@ -1,3 +1,7 @@
+![](./silence.webp)
+
+---
+
 - silence
   - 发音
     - 英 /'saɪləns/
@@ -27,4 +31,6 @@
     - dead silence 静默无声；死一般的沉寂
     - conspiracy of silence 保持缄默的密约
     - radio silence 无线电寂静
+  - 例句
+    - There was a long silence. 一阵长时间的沉默。
   - 补充

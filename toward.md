@@ -1,3 +1,7 @@
+![](./toward.webp)
+
+---
+
 - toward
   - 发音
     - 英 /tə'wɔːd; twɔːd; tɔːd/
@@ -18,4 +22,6 @@
   - 短语
     - go toward 朝...方向走去
     - make toward 向…延伸；向…前进
+  - 例句
+    - She walked toward the station. 她朝车站走去。
   - 补充

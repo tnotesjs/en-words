@@ -1,3 +1,7 @@
+![](./drown.webp)
+
+---
+
 - drown
   - 发音
     - 英 /draʊn/

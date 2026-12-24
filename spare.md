@@ -1,3 +1,7 @@
+![](./spare.webp)
+
+---
+
 - spare
   - 发音
     - 英 /speə/

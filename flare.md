@@ -1,3 +1,7 @@
+![](./flare.webp)
+
+---
+
 - flare
   - 发音
     - 英 /fleə/

@@ -1,3 +1,7 @@
+![](./delighted.webp)
+
+---
+
 - delighted
   - 发音
     - 英 /dɪ'laɪtɪd/

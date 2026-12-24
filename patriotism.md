@@ -1,3 +1,7 @@
+![](./patriotism.webp)
+
+---
+
 - patriotism
   - 发音
     - 英 /'pætriətizəm/

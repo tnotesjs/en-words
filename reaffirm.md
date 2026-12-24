@@ -1,3 +1,7 @@
+![](./reaffirm.webp)
+
+---
+
 - reaffirm
   - 发音
     - 英 /riːə'fɜːm/

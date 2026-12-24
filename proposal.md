@@ -1,3 +1,7 @@
+![](./proposal.webp)
+
+---
+
 - proposal
   - 发音
     - 英 /prə'pouzl/

@@ -1,3 +1,7 @@
+![](./agreement.webp)
+
+---
+
 - agreement
   - 发音
     - 英 /ə'griːm(ə)nt/

@@ -1,3 +1,7 @@
+![](./anonymity.webp)
+
+---
+
 - anonymity
   - 发音
     - 英 /ænə'nɪmɪtɪ/

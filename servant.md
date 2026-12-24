@@ -1,3 +1,7 @@
+![](./servant.webp)
+
+---
+
 - servant
   - 发音
     - 英 /'sɜːv(ə)nt/

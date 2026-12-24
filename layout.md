@@ -1,3 +1,7 @@
+![](./layout.webp)
+
+---
+
 - layout
   - 发音
     - 英 /'leɪaut/

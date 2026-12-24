@@ -1,3 +1,7 @@
+![](./support.webp)
+
+---
+
 - support
   - 发音
     - 英 /sə'pɔːt/

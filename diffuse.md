@@ -1,3 +1,7 @@
+![](./diffuse.webp)
+
+---
+
 - diffuse
   - 发音
     - 英 /dɪ'fjuːz/

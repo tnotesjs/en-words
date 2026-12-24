@@ -1,3 +1,7 @@
+![](./expansion.webp)
+
+---
+
 - expansion
   - 发音
     - 英 /ɪk'spænʃn/

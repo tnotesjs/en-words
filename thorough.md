@@ -1,3 +1,7 @@
+![](./thorough.webp)
+
+---
+
 - thorough
   - 发音
     - 英 /'θɜːrou/

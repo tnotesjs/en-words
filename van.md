@@ -1,9 +1,14 @@
+![](./van.webp)
+
+---
+
 - van
   - 发音
     - 英 /væn/
     - 美 /væn/
   - 词义
-    - n. 有篷货车,前驱vt用车搬运
+    - n. 有篷货车,前驱
+    - vt. 用车搬运
       - a vehicle used especially for carrying goods, which is smaller than a truck and has a roof and usually no windows at the sides
   - 近义词
     - n. 先锋；厢式货车；增值网

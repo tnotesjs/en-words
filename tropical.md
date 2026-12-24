@@ -1,3 +1,7 @@
+![](./tropical.webp)
+
+---
+
 - tropical
   - 发音
     - 英 /'trɒpɪk(ə)l/

@@ -1,3 +1,7 @@
+![](./helpful.webp)
+
+---
+
 - helpful
   - 发音
     - 英 /'helpfʊl; -f(ə)l/

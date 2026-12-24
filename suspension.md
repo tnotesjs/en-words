@@ -1,3 +1,7 @@
+![](./suspension.webp)
+
+---
+
 - suspension
   - 发音
     - 英 /sə'spenʃn/

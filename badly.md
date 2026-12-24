@@ -1,3 +1,7 @@
+![](./badly.webp)
+
+---
+
 - badly
   - 发音
     - 英 /'bædlɪ/

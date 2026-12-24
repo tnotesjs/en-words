@@ -1,3 +1,7 @@
+![](./asteroid.webp)
+
+---
+
 - asteroid
   - 发音
     - 英 /'æstərɔɪd/

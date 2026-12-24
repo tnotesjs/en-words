@@ -1,3 +1,7 @@
+![](./investigation.webp)
+
+---
+
 - investigation
   - 发音
     - 英 /ɪn,vestɪ'geɪʃ(ə)n/

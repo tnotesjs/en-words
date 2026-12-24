@@ -1,3 +1,7 @@
+![](./internally.webp)
+
+---
+
 - internally
   - 发音
     - 英 /in'tə:nəli/

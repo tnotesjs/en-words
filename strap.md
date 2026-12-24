@@ -1,3 +1,7 @@
+![](./strap.webp)
+
+---
+
 - strap
   - 发音
     - 英 /stræp/

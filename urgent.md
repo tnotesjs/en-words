@@ -1,3 +1,7 @@
+![](./urgent.webp)
+
+---
+
 - urgent
   - 发音
     - 英 /'ɜːrdʒənt/

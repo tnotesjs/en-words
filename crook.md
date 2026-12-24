@@ -1,8 +1,13 @@
+![](./crook.webp)
+
+---
+
 - crook
   - 发音
     - 英 /krʊk/
     - 美 /krʊk/
   - 词义
+    - n. 骗子
     - v. 使弯曲
       - if you crook your finger or your arm, you bend it
   - 同根词

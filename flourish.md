@@ -1,3 +1,7 @@
+![](./flourish.webp)
+
+---
+
 - flourish
   - 发音
     - 英 /'flɜːrɪʃ/

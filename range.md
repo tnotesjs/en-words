@@ -1,3 +1,7 @@
+![](./range.webp)
+
+---
+
 - range
   - 发音
     - 英 /reɪndʒ/

@@ -1,3 +1,7 @@
+![](./intellectually.webp)
+
+---
+
 - intellectually
   - 发音
     - 英 /ˌɪntɪˈlektʃʊəli/
@@ -15,4 +19,6 @@
     - adv. 智力上；理智地；知性上
       - mentally
       - sanely
+  - 例句
+    - She answered intellectually. 她理智地地回答。
   - 补充

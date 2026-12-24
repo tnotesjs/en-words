@@ -1,3 +1,7 @@
+![](./magician.webp)
+
+---
+
 - magician
   - 发音
     - 英 /mə'dʒɪʃ(ə)n/

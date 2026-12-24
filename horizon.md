@@ -1,3 +1,7 @@
+![](./horizon.webp)
+
+---
+
 - horizon
   - 发音
     - 英 /hə'raɪzn/

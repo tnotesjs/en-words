@@ -1,3 +1,7 @@
+![](./refresh.webp)
+
+---
+
 - refresh
   - 发音
     - 英 /rɪ'freʃ/

@@ -1,3 +1,7 @@
+![](./feature.webp)
+
+---
+
 - feature
   - 发音
     - 英 /'fiːtʃə/

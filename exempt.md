@@ -1,3 +1,7 @@
+![](./exempt.webp)
+
+---
+
 - exempt
   - 发音
     - 英 /ɪg'zempt/

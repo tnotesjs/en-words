@@ -1,3 +1,7 @@
+![](./intricate.webp)
+
+---
+
 - intricate
   - 发音
     - 英 /'ɪntrɪkət/

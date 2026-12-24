@@ -1,3 +1,7 @@
+![](./lipstick.webp)
+
+---
+
 - lipstick
   - 发音
     - 英 /'lɪpstɪk/

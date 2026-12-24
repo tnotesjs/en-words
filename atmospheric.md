@@ -1,3 +1,7 @@
+![](./atmospheric.webp)
+
+---
+
 - atmospheric
   - 发音
     - 英 /ætməs'ferɪk/

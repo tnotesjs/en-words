@@ -1,3 +1,7 @@
+![](./powder.webp)
+
+---
+
 - powder
   - 发音
     - 英 /'paudər/

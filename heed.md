@@ -1,9 +1,14 @@
+![](./heed.webp)
+
+---
+
 - heed
   - 发音
     - 英 /hiːd/
     - 美 /hid/
   - 词义
-    - n&v. 注意，留心
+    - n. 注意
+    - v. 留心
       - to pay attention to someone’s advice or warning
   - 记忆
     - 上课的时候， 要(need)格外留心(heed)老师讲了些什么

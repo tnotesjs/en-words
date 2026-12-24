@@ -1,3 +1,7 @@
+![](./speed.webp)
+
+---
+
 - speed
   - 发音
     - 英 /spiːd/

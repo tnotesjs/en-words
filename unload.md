@@ -1,3 +1,7 @@
+![](./unload.webp)
+
+---
+
 - unload
   - 发音
     - 英 /ʌn'ləʊd/

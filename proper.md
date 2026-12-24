@@ -1,3 +1,7 @@
+![](./proper.webp)
+
+---
+
 - proper
   - 发音
     - 英 /'prɒpə/

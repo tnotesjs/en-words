@@ -1,8 +1,14 @@
+![](./old.webp)
+
+---
+
 - old
   - 发音
     - 英 /əʊld/
     - 美 /old/
   - 词义
+    - adj. 老的；旧的
+      - having lived or existed for a long time
     - adj. ⋯⋯年龄的，⋯⋯岁的
       - used to talk about how long a person or thing has lived or existed
   - 同根词

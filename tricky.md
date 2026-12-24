@@ -1,3 +1,7 @@
+![](./tricky.webp)
+
+---
+
 - tricky
   - 发音
     - 英 /'trɪkɪ/

@@ -1,3 +1,7 @@
+![](./smell.webp)
+
+---
+
 - smell
   - 发音
     - 英 /smel/

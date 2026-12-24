@@ -1,3 +1,7 @@
+![](./stack.webp)
+
+---
+
 - stack
   - 发音
     - 英 /stæk/

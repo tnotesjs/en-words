@@ -1,3 +1,7 @@
+![](./hopeless.webp)
+
+---
+
 - hopeless
   - 发音
     - 英 /'həʊpləs/

@@ -1,3 +1,7 @@
+![](./deduct.webp)
+
+---
+
 - deduct
   - 发音
     - 英 /dɪ'dʌkt/

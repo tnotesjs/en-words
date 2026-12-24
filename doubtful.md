@@ -1,3 +1,7 @@
+![](./doubtful.webp)
+
+---
+
 - doubtful
   - 发音
     - 英 /'daʊtfʊl; -f(ə)l/

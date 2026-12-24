@@ -1,3 +1,7 @@
+![](./falter.webp)
+
+---
+
 - falter
   - 发音
     - 英 /'fɔːltər/

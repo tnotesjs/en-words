@@ -1,3 +1,7 @@
+![](./violin.webp)
+
+---
+
 - violin
   - 发音
     - 英 /ˌvaɪəˈlɪn/

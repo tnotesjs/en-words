@@ -1,3 +1,7 @@
+![](./watcher.webp)
+
+---
+
 - watcher
   - 发音
     - 英 /'wɒtʃə(r)/
@@ -16,4 +20,6 @@
       - viewer
   - 短语
     - clock watcher n. 盼望下班的人
+  - 例句
+    - A bird watcher stood by the lake. 一位观鸟者站在湖边。
   - 补充

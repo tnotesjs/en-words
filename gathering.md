@@ -1,3 +1,7 @@
+![](./gathering.webp)
+
+---
+
 - gathering
   - 发音
     - 英 /'gæð(ə)rɪŋ/

@@ -1,7 +1,11 @@
+![](./internationally.webp)
+
+---
+
 - internationally
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˌɪntəˈnæʃnəli/
+    - 美 /ˌɪntərˈnæʃnəli/
   - 词义
     - adv. 国际性地,在国际间
       - in many different parts of the world

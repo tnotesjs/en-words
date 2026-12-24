@@ -1,3 +1,7 @@
+![](./sensational.webp)
+
+---
+
 - sensational
   - 发音
     - 英 /sen'seɪʃənl/

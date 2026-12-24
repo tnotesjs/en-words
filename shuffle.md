@@ -1,9 +1,14 @@
+![](./shuffle.webp)
+
+---
+
 - shuffle
   - 发音
     - 英 /'ʃʌfl/
     - 美 /'ʃʌfl/
   - 词义
-    - v&n. 拖着脚走；洗；蒙混；搅乱
+    - v. 拖着脚走；洗；蒙混；搅乱
+    - n. 拖着脚走；洗；蒙混；搅乱
       - to walk very slowly and noisily, without lifting your feet off the ground
   - 记忆
     - “杀否” → 输了， 再杀一盘可否 → 洗(牌)

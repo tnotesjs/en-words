@@ -1,3 +1,7 @@
+![](./define.webp)
+
+---
+
 - define
   - 发音
     - 英 /dɪ'faɪn/

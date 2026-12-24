@@ -1,3 +1,7 @@
+![](./affected.webp)
+
+---
+
 - affected
   - 发音
     - 英 /ə'fektid/

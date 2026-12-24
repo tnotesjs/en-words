@@ -1,3 +1,7 @@
+![](./crusade.webp)
+
+---
+
 - crusade
   - 发音
     - 英 /kruː'seɪd/
@@ -13,4 +17,6 @@
     - n. crusader 改革者；十字军战士
   - 短语
     - crusade against 讨伐
+  - 例句
+    - She began a crusade against smoking. 她发起了一场反对吸烟的运动。
   - 补充

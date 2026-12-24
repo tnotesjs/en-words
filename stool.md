@@ -1,3 +1,7 @@
+![](./stool.webp)
+
+---
+
 - stool
   - 发音
     - 英 /stuːl/

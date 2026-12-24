@@ -1,3 +1,7 @@
+![](./ornament.webp)
+
+---
+
 - ornament
   - 发音
     - 英 /'ɔːnəm(ə)nt/

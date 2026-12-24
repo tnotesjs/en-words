@@ -1,3 +1,7 @@
+![](./device.webp)
+
+---
+
 - device
   - 发音
     - 英 /dɪ'vaɪs/

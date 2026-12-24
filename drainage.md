@@ -1,3 +1,7 @@
+![](./drainage.webp)
+
+---
+
 - drainage
   - 发音
     - 英 /'dreɪnɪdʒ/

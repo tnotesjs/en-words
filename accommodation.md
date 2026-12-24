@@ -1,3 +1,7 @@
+![](./accommodation.webp)
+
+---
+
 - accommodation
   - 发音
     - 英 /əkɒmə'deɪʃ(ə)n/

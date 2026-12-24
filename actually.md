@@ -1,3 +1,7 @@
+![](./actually.webp)
+
+---
+
 - actually
   - 发音
     - 英 /ˈæktʃuəli/

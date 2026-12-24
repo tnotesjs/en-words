@@ -1,3 +1,7 @@
+![](./severity.webp)
+
+---
+
 - severity
   - 发音
     - 英 /sɪ'verɪtɪ/
@@ -14,4 +18,6 @@
       - roughness
   - 短语
     - disease severity 疾病严重度；发病度
+  - 例句
+    - The severity of the storm surprised us. 暴风雨的严重程度让我们吃惊。
   - 补充

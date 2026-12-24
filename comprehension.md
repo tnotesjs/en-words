@@ -1,3 +1,7 @@
+![](./comprehension.webp)
+
+---
+
 - comprehension
   - 发音
     - 英 /kɒmprɪ'henʃ(ə)n/

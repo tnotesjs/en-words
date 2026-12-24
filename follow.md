@@ -1,3 +1,7 @@
+![](./follow.webp)
+
+---
+
 - follow
   - 发音
     - 英 /'fɒləʊ/

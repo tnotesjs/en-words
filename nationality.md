@@ -1,3 +1,7 @@
+![](./nationality.webp)
+
+---
+
 - nationality
   - 发音
     - 英 /ˌnæʃə'næləti/

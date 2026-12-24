@@ -1,3 +1,7 @@
+![](./blanket.webp)
+
+---
+
 - blanket
   - 发音
     - 英 /'blæŋkɪt/

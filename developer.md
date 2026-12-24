@@ -1,3 +1,7 @@
+![](./developer.webp)
+
+---
+
 - developer
   - 发音
     - 英 /dɪ'veləpə(r)/

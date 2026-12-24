@@ -1,3 +1,7 @@
+![](./prescient.webp)
+
+---
+
 - prescient
   - 发音
     - 英 /'presiənt/

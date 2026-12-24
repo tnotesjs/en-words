@@ -1,3 +1,7 @@
+![](./qualify.webp)
+
+---
+
 - qualify
   - 发音
     - 英 /'kwɑːlɪfaɪ/

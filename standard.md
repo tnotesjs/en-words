@@ -1,3 +1,7 @@
+![](./standard.webp)
+
+---
+
 - standard
   - 发音
     - 英 /'stændəd/

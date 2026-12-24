@@ -1,3 +1,7 @@
+![](./rarely.webp)
+
+---
+
 - rarely
   - 发音
     - 英 /'reəlɪ/

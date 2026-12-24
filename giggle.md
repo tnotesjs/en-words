@@ -1,3 +1,7 @@
+![](./giggle.webp)
+
+---
+
 - giggle
   - 发音
     - 英 /'gɪg(ə)l/

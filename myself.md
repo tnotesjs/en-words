@@ -1,3 +1,7 @@
+![](./myself.webp)
+
+---
+
 - myself
   - 发音
     - 英 /maɪ'self/

@@ -1,3 +1,7 @@
+![](./passport.webp)
+
+---
+
 - passport
   - 发音
     - 英 /'pɑːspɔːt/

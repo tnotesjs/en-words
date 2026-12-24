@@ -1,3 +1,7 @@
+![](./dream.webp)
+
+---
+
 - dream
   - 发音
     - 英 /driːm/

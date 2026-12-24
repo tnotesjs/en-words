@@ -1,10 +1,16 @@
+![](./force.webp)
+
+---
+
 - force
   - 发音
     - 英 /fɔːs/
     - 美 /fɔrs/
   - 词义
-    - n. 力
-      - military action used as a way of achieving your aims
+    - v. 强迫；迫使
+      - to make someone do something they do not want to do
+    - n. 力；力量；武力
+      - physical power, or military action used as a way of achieving your aims
   - 同根词
     - adj. forced 被迫的；强迫的
     - adj. forceful 强有力的；有说服力的；坚强的

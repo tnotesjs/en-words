@@ -1,3 +1,7 @@
+![](./distinguished.webp)
+
+---
+
 - distinguished
   - 发音
     - 英 /dɪ'stɪŋgwɪʃt/

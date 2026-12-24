@@ -1,3 +1,7 @@
+![](./appropriation.webp)
+
+---
+
 - appropriation
   - 发音
     - 英 /ə,prəʊprɪ'eɪʃ(ə)n/

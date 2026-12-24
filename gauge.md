@@ -1,3 +1,7 @@
+![](./gauge.webp)
+
+---
+
 - gauge
   - 发音
     - 英 /geɪdʒ/

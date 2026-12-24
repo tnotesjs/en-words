@@ -1,3 +1,7 @@
+![](./cancel.webp)
+
+---
+
 - cancel
   - 发音
     - 英 /'kænsl/

@@ -1,3 +1,7 @@
+![](./versatile.webp)
+
+---
+
 - versatile
   - 发音
     - 英 /'vɜːrsətl/

@@ -1,7 +1,11 @@
+![](./mr.webp)
+
+---
+
 - Mr
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈmɪstə(r)/
+    - 美 /ˈmɪstər/
   - 词义
     - n. 先生
   - 短语

@@ -1,3 +1,7 @@
+![](./endorsement.webp)
+
+---
+
 - endorsement
   - 发音
     - 英 /ɪn'dɔːsm(ə)nt; en-/

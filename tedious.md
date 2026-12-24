@@ -1,3 +1,7 @@
+![](./tedious.webp)
+
+---
+
 - tedious
   - 发音
     - 英 /'tiːdiəs/

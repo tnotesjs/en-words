@@ -1,9 +1,14 @@
+![](./glance.webp)
+
+---
+
 - glance
   - 发音
     - 英 /glɑːns/
     - 美 /ɡlæns/
   - 词义
-    - n. /v一瞥,匆匆一看
+    - n. 一瞥
+    - v. 匆匆一看
       - a quick look
   - 近义词
     - n. 一瞥；一滑；闪光

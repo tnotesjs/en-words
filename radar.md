@@ -1,3 +1,7 @@
+![](./radar.webp)
+
+---
+
 - radar
   - 发音
     - 英 /'reɪdɑːr/

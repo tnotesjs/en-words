@@ -1,3 +1,7 @@
+![](./preoccupation.webp)
+
+---
+
 - preoccupation
   - 发音
     - 英 /priˌɑːkju'peɪʃn/

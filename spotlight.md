@@ -1,3 +1,7 @@
+![](./spotlight.webp)
+
+---
+
 - spotlight
   - 发音
     - 英 /'spɒtlaɪt/

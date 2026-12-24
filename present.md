@@ -1,8 +1,15 @@
+![](./present.webp)
+
+---
+
 - present
   - 发音
     - 英 /prɪˈzent;(for n.)ˈpreznt/
     - 美 /prɪˈzɛnt;(for n.)ˈprɛznt/
   - 词义
+    - adj. 现在的；在场的
+      - happening or existing now
+    - n. 礼物；现在
     - v. 授予；呈递
       - to give something to someone, for example at a formal or official occasion
   - 同根词

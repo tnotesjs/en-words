@@ -1,3 +1,7 @@
+![](./remove.webp)
+
+---
+
 - remove
   - 发音
     - 英 /rɪ'muːv/

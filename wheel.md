@@ -1,3 +1,7 @@
+![](./wheel.webp)
+
+---
+
 - wheel
   - 发音
     - 英 /wiːl/

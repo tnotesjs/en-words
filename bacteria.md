@@ -1,3 +1,7 @@
+![](./bacteria.webp)
+
+---
+
 - bacteria
   - 发音
     - 英 /bæk'tɪriə/

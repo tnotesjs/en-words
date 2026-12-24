@@ -1,6 +1,10 @@
+![](./surprised.webp)
+
+---
+
 - surprised
   - 发音
-    - 英 /undefined/
+    - 英 /sɚ'praɪzd/
     - 美 /sɚ'praɪzd/
   - 词义
     - adj. 惊奇的；惊讶的

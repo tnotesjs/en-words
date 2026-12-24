@@ -1,3 +1,7 @@
+![](./survey.webp)
+
+---
+
 - survey
   - 发音
     - 英 /ˈsəːveɪ; (for v.) səˈveɪ/

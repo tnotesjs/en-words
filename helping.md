@@ -1,3 +1,7 @@
+![](./helping.webp)
+
+---
+
 - helping
   - 发音
     - 英 /'helpɪŋ/

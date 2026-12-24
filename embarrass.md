@@ -1,3 +1,7 @@
+![](./embarrass.webp)
+
+---
+
 - embarrass
   - 发音
     - 英 /ɪm'bærəs/

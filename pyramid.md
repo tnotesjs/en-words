@@ -1,3 +1,7 @@
+![](./pyramid.webp)
+
+---
+
 - pyramid
   - 发音
     - 英 /'pɪrəmɪd/

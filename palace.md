@@ -1,3 +1,7 @@
+![](./palace.webp)
+
+---
+
 - palace
   - 发音
     - 英 /'pælɪs/

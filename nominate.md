@@ -1,3 +1,7 @@
+![](./nominate.webp)
+
+---
+
 - nominate
   - 发音
     - 英 /'nɑːmɪneɪt/

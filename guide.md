@@ -1,10 +1,16 @@
+![](./guide.webp)
+
+---
+
 - guide
   - 发音
     - 英 /gaɪd/
     - 美 /ɡaɪd/
   - 词义
+    - v. 指导；引导
+      - to show someone the way to a place, or to help someone make decisions
     - n. 导游
-      - something that provides information and helps you to form an opinion or make a decision
+      - someone whose job is to show a place such as a city or museum to tourists
   - 同根词
     - adj. guided 有指导的；有向导的
     - n. guidance 指导，引导；领导

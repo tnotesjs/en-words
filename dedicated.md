@@ -1,3 +1,7 @@
+![](./dedicated.webp)
+
+---
+
 - dedicated
   - 发音
     - 英 /'dedɪkeɪtɪd/

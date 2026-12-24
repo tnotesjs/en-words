@@ -1,3 +1,7 @@
+![](./slope.webp)
+
+---
+
 - slope
   - 发音
     - 英 /sloup/

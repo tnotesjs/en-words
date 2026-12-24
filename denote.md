@@ -1,3 +1,7 @@
+![](./denote.webp)
+
+---
+
 - denote
   - 发音
     - 英 /dɪ'nout/

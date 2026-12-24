@@ -1,3 +1,7 @@
+![](./novelist.webp)
+
+---
+
 - novelist
   - 发音
     - 英 /'nɒv(ə)lɪst/

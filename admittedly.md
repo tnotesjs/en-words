@@ -1,3 +1,7 @@
+![](./admittedly.webp)
+
+---
+
 - admittedly
   - 发音
     - 英 /əd'mɪtɪdlɪ/

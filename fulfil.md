@@ -1,3 +1,7 @@
+![](./fulfil.webp)
+
+---
+
 - fulfil
   - 发音
     - 英 /fʊl'fɪl/

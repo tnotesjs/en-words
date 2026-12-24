@@ -1,3 +1,7 @@
+![](./murderer.webp)
+
+---
+
 - murderer
   - 发音
     - 英 /'mɜːd(ə)rə(r)/

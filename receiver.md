@@ -1,3 +1,7 @@
+![](./receiver.webp)
+
+---
+
 - receiver
   - 发音
     - 英 /rɪ'siːvər/

@@ -1,3 +1,7 @@
+![](./holiday.webp)
+
+---
+
 - holiday
   - 发音
     - 英 /'hɒlɪdeɪ; -dɪ/

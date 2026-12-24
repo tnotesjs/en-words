@@ -1,3 +1,7 @@
+![](./tenor.webp)
+
+---
+
 - tenor
   - 发音
     - 英 /'tenə/

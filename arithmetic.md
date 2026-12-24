@@ -1,3 +1,7 @@
+![](./arithmetic.webp)
+
+---
+
 - arithmetic
   - 发音
     - 英 /ə'rɪθmətɪk/

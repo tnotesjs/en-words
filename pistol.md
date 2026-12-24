@@ -1,3 +1,7 @@
+![](./pistol.webp)
+
+---
+
 - pistol
   - 发音
     - 英 /'pɪst(ə)l/
@@ -14,4 +18,6 @@
     - air pistol n. 气手枪
     - pocket pistol [戏谑语、口语](可藏在衣袋里的)小酒瓶 [亦作pocket-pistol]
     - water pistol 玩具水枪
+  - 例句
+    - The police officer carried a pistol. 那名警察带着一把手枪。
   - 补充

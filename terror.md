@@ -1,3 +1,7 @@
+![](./terror.webp)
+
+---
+
 - terror
   - 发音
     - 英 /'terə/

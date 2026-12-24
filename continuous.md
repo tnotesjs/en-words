@@ -1,3 +1,7 @@
+![](./continuous.webp)
+
+---
+
 - continuous
   - 发音
     - 英 /kən'tɪnjʊəs/

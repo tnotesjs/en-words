@@ -1,3 +1,7 @@
+![](./listen.webp)
+
+---
+
 - listen
   - 发音
     - 英 /'lɪs(ə)n/

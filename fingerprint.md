@@ -1,3 +1,7 @@
+![](./fingerprint.webp)
+
+---
+
 - fingerprint
   - 发音
     - 英 /'fɪŋgəprɪnt/

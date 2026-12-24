@@ -1,3 +1,7 @@
+![](./rotten.webp)
+
+---
+
 - rotten
   - 发音
     - 英 /'rɒt(ə)n/

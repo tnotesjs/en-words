@@ -1,3 +1,7 @@
+![](./arrive.webp)
+
+---
+
 - arrive
   - 发音
     - 英 /ə'raɪv/

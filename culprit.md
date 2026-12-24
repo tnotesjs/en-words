@@ -1,3 +1,7 @@
+![](./culprit.webp)
+
+---
+
 - culprit
   - 发音
     - 英 /'kʌlprɪt/

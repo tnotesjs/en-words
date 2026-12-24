@@ -1,3 +1,7 @@
+![](./fortune.webp)
+
+---
+
 - fortune
   - 发音
     - 英 /'fɔːtʃuːn; -tʃ(ə)n/

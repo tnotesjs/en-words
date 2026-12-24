@@ -1,0 +1,39 @@
+![](./continued.webp)
+
+---
+
+- continued
+  - 发音
+    - 英 /kənˈtɪnjuːd/
+    - 美 /kənˈtɪnjuːd/
+  - 词义
+    - adj. 持续的，频繁的
+      - without stop or interruption
+    - v. （使）继续，（使）延续；继续说，接着说；移动，延伸（continue 的过去式和过去分词形式）
+  - 记忆
+    - con（一起）+ tin（保持）+ ue → 使一事物与另一事物保持相连 → 继续，连续
+  - 同根词
+    - adj. continuous 连续的，持续的；继续的；连绵不断的
+    - adj. continual 持续不断的；频繁的
+    - adj. continuing 继续的；持续的；连续的
+    - adj. continuant 连续音的
+    - adj. continuative 继续的
+    - n. continuity 连续性；一连串；分镜头剧本
+    - n. continuation 继续；续集；延长；附加部分；扩建物
+    - n. continuance 持续；停留；续篇；诉讼延期
+    - n. continuant 连续音
+    - vi. continue 继续，延续；仍旧，连续
+    - vt. continue 继续说…；使…继续；使…延长
+  - 近义词
+    - adj. 继续的；持久的
+      - sustained
+      - lasting
+  - 短语
+    - to be continued 待续，未完待续；未完成
+    - continued operation 连续操作
+    - continued fraction 连分数，连分式
+  - 例句
+    - The bird continued to warble. 鸟儿继续啁啾。
+    - His business continued to prosper. 他的生意持续兴隆。
+    - The pressure for change continued to mount. 改革的呼声持续高涨。
+  - 补充

@@ -1,3 +1,7 @@
+![](./spiritual.webp)
+
+---
+
 - spiritual
   - 发音
     - 英 /'spɪrɪtʃʊəl; -tjʊəl/

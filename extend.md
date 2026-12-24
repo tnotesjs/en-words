@@ -1,3 +1,7 @@
+![](./extend.webp)
+
+---
+
 - extend
   - 发音
     - 英 /ɪk'stend/

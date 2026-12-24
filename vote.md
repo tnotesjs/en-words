@@ -1,9 +1,14 @@
+![](./vote.webp)
+
+---
+
 - vote
   - 发音
     - 英 /vəʊt/
     - 美 /vot; voʊt/
   - 词义
-    - n&v. 投票
+    - n. 投票
+    - v. 投票
       - to show which person or party you want, or whether you support a plan, by marking a piece of paper, raising your hand etc
   - 同根词
     - adj. voting 投票的

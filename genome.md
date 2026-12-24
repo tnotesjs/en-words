@@ -1,3 +1,7 @@
+![](./genome.webp)
+
+---
+
 - genome
   - 发音
     - 英 /'dʒiːnəum/

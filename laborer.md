@@ -1,3 +1,7 @@
+![](./laborer.webp)
+
+---
+
 - laborer
   - 发音
     - 英 /'leɪbərə/

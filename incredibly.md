@@ -1,3 +1,7 @@
+![](./incredibly.webp)
+
+---
+
 - incredibly
   - 发音
     - 英 /ɪn'kredɪblɪ/

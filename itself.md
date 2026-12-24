@@ -1,3 +1,7 @@
+![](./itself.webp)
+
+---
+
 - itself
   - 发音
     - 英 /ɪt'self/

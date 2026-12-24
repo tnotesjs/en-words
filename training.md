@@ -1,3 +1,7 @@
+![](./training.webp)
+
+---
+
 - training
   - 发音
     - 英 /'treɪnɪŋ/

@@ -1,3 +1,7 @@
+![](./repair.webp)
+
+---
+
 - repair
   - 发音
     - 英 /rɪ'peə/

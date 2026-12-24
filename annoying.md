@@ -1,3 +1,7 @@
+![](./annoying.webp)
+
+---
+
 - annoying
   - 发音
     - 英 /əˈnɔɪɪŋ/

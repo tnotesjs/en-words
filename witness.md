@@ -1,9 +1,14 @@
+![](./witness.webp)
+
+---
+
 - witness
   - 发音
     - 英 /ˈwɪtnɪs/
     - 美 /ˈwɪtnɪs/
   - 词义
-    - n. 目击者；证据(言)vt目击,作证
+    - n. 目击者；证据(言)
+    - vt. 目击,作证
       - someone who sees a crime or an accident and can describe what happened
   - 近义词
     - n. [法]证人；目击者；证据

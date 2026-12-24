@@ -1,3 +1,7 @@
+![](./apparatus.webp)
+
+---
+
 - apparatus
   - 发音
     - 英 /ˌæpə'rætəs/

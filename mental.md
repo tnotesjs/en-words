@@ -1,3 +1,7 @@
+![](./mental.webp)
+
+---
+
 - mental
   - 发音
     - 英 /'mentl/

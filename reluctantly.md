@@ -1,9 +1,13 @@
+![](./reluctantly.webp)
+
+---
+
 - reluctantly
   - 发音
     - 英 /rɪ'lʌktəntlɪ/
     - 美 /rɪ'lʌktəntli/
   - 词义
-    - adj. 不情愿地；勉强地
+    - adv. 不情愿地；勉强地
   - 同根词
     - adj. reluctant 不情愿的；勉强的；顽抗的
     - n. reluctance [电磁] 磁阻；勉强；不情愿

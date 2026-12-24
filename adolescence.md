@@ -1,3 +1,7 @@
+![](./adolescence.webp)
+
+---
+
 - adolescence
   - 发音
     - 英 /ˌædə'lesns/

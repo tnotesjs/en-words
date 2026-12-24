@@ -1,3 +1,7 @@
+![](./bulky.webp)
+
+---
+
 - bulky
   - 发音
     - 英 /'bʌlkɪ/

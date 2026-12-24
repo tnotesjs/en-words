@@ -1,3 +1,7 @@
+![](./grain.webp)
+
+---
+
 - grain
   - 发音
     - 英 /greɪn/

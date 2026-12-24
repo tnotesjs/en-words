@@ -1,3 +1,7 @@
+![](./composition.webp)
+
+---
+
 - composition
   - 发音
     - 英 /kɒmpə'zɪʃ(ə)n/

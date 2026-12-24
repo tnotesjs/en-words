@@ -1,3 +1,7 @@
+![](./opponent.webp)
+
+---
+
 - opponent
   - 发音
     - 英 /ə'pounənt/

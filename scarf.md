@@ -1,3 +1,7 @@
+![](./scarf.webp)
+
+---
+
 - scarf
   - 发音
     - 英 /skɑːf/

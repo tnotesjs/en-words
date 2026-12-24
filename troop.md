@@ -1,3 +1,7 @@
+![](./troop.webp)
+
+---
+
 - troop
   - 发音
     - 英 /truːp/

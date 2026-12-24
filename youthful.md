@@ -1,3 +1,7 @@
+![](./youthful.webp)
+
+---
+
 - youthful
   - 发音
     - 英 /'juːθfʊl; -f(ə)l/

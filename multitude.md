@@ -1,3 +1,7 @@
+![](./multitude.webp)
+
+---
+
 - multitude
   - 发音
     - 英 /'mʌltɪtjuːd/

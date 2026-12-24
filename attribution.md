@@ -1,3 +1,7 @@
+![](./attribution.webp)
+
+---
+
 - attribution
   - 发音
     - 英 /,ætrɪ'bjuːʃən/

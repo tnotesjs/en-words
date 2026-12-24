@@ -1,3 +1,7 @@
+![](./overwhelming.webp)
+
+---
+
 - overwhelming
   - 发音
     - 英 /ˌəuvə'welmiŋ/

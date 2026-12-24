@@ -1,3 +1,7 @@
+![](./speculation.webp)
+
+---
+
 - speculation
   - 发音
     - 英 /,spekjʊ'leɪʃn/

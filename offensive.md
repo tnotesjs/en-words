@@ -1,3 +1,7 @@
+![](./offensive.webp)
+
+---
+
 - offensive
   - 发音
     - 英 /ə'fensɪv/

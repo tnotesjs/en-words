@@ -1,3 +1,7 @@
+![](./talented.webp)
+
+---
+
 - talented
   - 发音
     - 英 /'tæləntɪd/

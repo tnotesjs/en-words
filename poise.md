@@ -1,3 +1,7 @@
+![](./poise.webp)
+
+---
+
 - poise
   - 发音
     - 英 /pɔiz/

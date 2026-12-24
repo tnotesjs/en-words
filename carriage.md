@@ -1,3 +1,7 @@
+![](./carriage.webp)
+
+---
+
 - carriage
   - 发音
     - 英 /'kærɪdʒ/

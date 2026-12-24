@@ -1,3 +1,7 @@
+![](./inventor.webp)
+
+---
+
 - inventor
   - 发音
     - 英 /ɪn'ventə/

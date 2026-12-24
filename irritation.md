@@ -1,3 +1,7 @@
+![](./irritation.webp)
+
+---
+
 - irritation
   - 发音
     - 英 /ɪrɪ'teɪʃn/

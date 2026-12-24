@@ -1,3 +1,7 @@
+![](./healing.webp)
+
+---
+
 - healing
   - 发音
     - 英 /'hiːlɪŋ/

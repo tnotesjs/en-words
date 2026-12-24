@@ -1,3 +1,7 @@
+![](./horror.webp)
+
+---
+
 - horror
   - 发音
     - 英 /'hɒrə/

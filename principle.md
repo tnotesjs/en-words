@@ -1,3 +1,7 @@
+![](./principle.webp)
+
+---
+
 - principle
   - 发音
     - 英 /'prɪnsəpl/

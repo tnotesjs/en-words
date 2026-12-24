@@ -1,3 +1,7 @@
+![](./nursing.webp)
+
+---
+
 - nursing
   - 发音
     - 英 /'nɜːsɪŋ/

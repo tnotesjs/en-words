@@ -1,3 +1,7 @@
+![](./straighten.webp)
+
+---
+
 - straighten
   - 发音
     - 英 /'streɪt(ə)n/

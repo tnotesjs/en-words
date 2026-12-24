@@ -1,3 +1,7 @@
+![](./tournament.webp)
+
+---
+
 - tournament
   - 发音
     - 英 /'tɜːrnəmənt/

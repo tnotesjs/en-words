@@ -1,3 +1,7 @@
+![](./kidnap.webp)
+
+---
+
 - kidnap
   - 发音
     - 英 /'kɪdnæp/

@@ -1,8 +1,14 @@
+![](./be.webp)
+
+---
+
 - be
   - 发音
     - 英 /biː/
     - 美 /bi/
   - 词义
+    - v. 是；在；存在
+      - used to say something about a person, thing, or state
     - v. 和现在分词构成动词的进行时态
       - used with a present participle to form the  continuous 4  tenses of verbs
   - 近义词

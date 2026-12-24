@@ -1,3 +1,7 @@
+![](./current.webp)
+
+---
+
 - current
   - 发音
     - 英 /'kɜːrənt/

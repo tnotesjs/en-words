@@ -1,3 +1,7 @@
+![](./shipment.webp)
+
+---
+
 - shipment
   - 发音
     - 英 /'ʃɪpm(ə)nt/

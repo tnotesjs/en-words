@@ -1,3 +1,7 @@
+![](./racial.webp)
+
+---
+
 - racial
   - 发音
     - 英 /'reɪʃ(ə)l/

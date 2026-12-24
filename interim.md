@@ -1,3 +1,7 @@
+![](./interim.webp)
+
+---
+
 - interim
   - 发音
     - 英 /'ɪntərɪm/

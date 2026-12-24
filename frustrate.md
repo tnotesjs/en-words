@@ -1,3 +1,7 @@
+![](./frustrate.webp)
+
+---
+
 - frustrate
   - 发音
     - 英 /'frʌstreɪt/

@@ -1,3 +1,7 @@
+![](./tenure.webp)
+
+---
+
 - tenure
   - 发音
     - 英 /'tenjuə/

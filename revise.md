@@ -1,3 +1,7 @@
+![](./revise.webp)
+
+---
+
 - revise
   - 发音
     - 英 /rɪ'vaɪz/

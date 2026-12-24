@@ -1,3 +1,7 @@
+![](./fibre.webp)
+
+---
+
 - fibre
   - 发音
     - 英 /'faɪbə/

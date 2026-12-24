@@ -1,3 +1,7 @@
+![](./pipeline.webp)
+
+---
+
 - pipeline
   - 发音
     - 英 /'paɪplaɪn/

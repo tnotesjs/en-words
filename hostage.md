@@ -1,3 +1,7 @@
+![](./hostage.webp)
+
+---
+
 - hostage
   - 发音
     - 英 /'hɒstɪdʒ/

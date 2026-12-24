@@ -1,3 +1,7 @@
+![](./remains.webp)
+
+---
+
 - remains
   - 发音
     - 英 /rɪ'meɪnz/

@@ -1,3 +1,7 @@
+![](./massive.webp)
+
+---
+
 - massive
   - 发音
     - 英 /'mæsɪv/

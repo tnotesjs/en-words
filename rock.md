@@ -1,8 +1,14 @@
+![](./rock.webp)
+
+---
+
 - rock
   - 发音
     - 英 /rɒk/
     - 美 /rɑk/
   - 词义
+    - v. 摇动；震动
+      - to move gently backwards and forwards or from side to side, or to make something do this
     - n. 岩；岩石
       - the hard substance that forms the main surface of the Earth
   - 记忆

@@ -1,3 +1,7 @@
+![](./plow.webp)
+
+---
+
 - plow
   - 发音
     - 英 /plau/
@@ -17,4 +21,6 @@
     - n. [农机]犁；似犁的工具；北斗七星
       - Dipper
       - Triones
+  - 例句
+    - The farmer used a plow in the field. 农民在田里用犁耕地。
   - 补充

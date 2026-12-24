@@ -1,3 +1,7 @@
+![](./generic.webp)
+
+---
+
 - generic
   - 发音
     - 英 /dʒə'nerɪk/

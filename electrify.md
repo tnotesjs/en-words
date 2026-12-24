@@ -1,3 +1,7 @@
+![](./electrify.webp)
+
+---
+
 - electrify
   - 发音
     - 英 /ɪ'lektrɪfaɪ/

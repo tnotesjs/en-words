@@ -1,3 +1,7 @@
+![](./curtain.webp)
+
+---
+
 - curtain
   - 发音
     - 英 /'kɜːt(ə)n/

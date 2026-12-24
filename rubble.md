@@ -1,3 +1,7 @@
+![](./rubble.webp)
+
+---
+
 - rubble
   - 发音
     - 英 /'rʌb(ə)l/

@@ -1,8 +1,14 @@
+![](./fix.webp)
+
+---
+
 - fix
   - 发音
     - 英 /fɪks/
     - 美 /fɪks/
   - 词义
+    - v. 固定；确定
+      - to fasten something firmly in a particular place or position
     - v. 修补；挽救
       - to repair something that is broken or not working properly
   - 同根词

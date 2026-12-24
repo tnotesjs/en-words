@@ -1,3 +1,7 @@
+![](./proceeds.webp)
+
+---
+
 - proceeds
   - 发音
     - 英 /'prousiːdz/

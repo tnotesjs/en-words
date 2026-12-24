@@ -1,3 +1,7 @@
+![](./guitar.webp)
+
+---
+
 - guitar
   - 发音
     - 英 /gɪ'tɑː/

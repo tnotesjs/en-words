@@ -1,3 +1,7 @@
+![](./below.webp)
+
+---
+
 - below
   - 发音
     - 英 /bɪ'ləʊ/
@@ -13,4 +17,6 @@
     - down below adv. 在底下
     - here below 在尘世间；在这一世
     - go below 走下甲板
+  - 例句
+    - The temperature is below zero. 温度在零度以下。
   - 补充

@@ -1,3 +1,7 @@
+![](./much.webp)
+
+---
+
 - much
   - 发音
     - 英 /mʌtʃ/
@@ -47,4 +51,6 @@
     - thank you so much 非常感谢你
     - pretty much 几乎
     - think much of 认为……很不错；对……重视
+  - 例句
+    - There isn't much time left. 剩下的时间不多了。
   - 补充

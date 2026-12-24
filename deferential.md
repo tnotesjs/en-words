@@ -1,3 +1,7 @@
+![](./deferential.webp)
+
+---
+
 - deferential
   - 发音
     - 英 /defə'renʃ(ə)l/

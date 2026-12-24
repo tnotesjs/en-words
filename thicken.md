@@ -1,3 +1,7 @@
+![](./thicken.webp)
+
+---
+
 - thicken
   - 发音
     - 英 /'θɪk(ə)n/

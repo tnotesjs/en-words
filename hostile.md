@@ -1,3 +1,7 @@
+![](./hostile.webp)
+
+---
+
 - hostile
   - 发音
     - 英 /'hɑːstl/

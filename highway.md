@@ -1,3 +1,7 @@
+![](./highway.webp)
+
+---
+
 - highway
   - 发音
     - 英 /'haɪweɪ/

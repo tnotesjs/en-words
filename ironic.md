@@ -1,3 +1,7 @@
+![](./ironic.webp)
+
+---
+
 - ironic
   - 发音
     - 英 /aɪ'rɑːnɪk/

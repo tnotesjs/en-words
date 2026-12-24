@@ -1,3 +1,7 @@
+![](./acknowledge.webp)
+
+---
+
 - acknowledge
   - 发音
     - 英 /ək'nɑːlɪdʒ/

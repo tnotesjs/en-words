@@ -1,3 +1,7 @@
+![](./prediction.webp)
+
+---
+
 - prediction
   - 发音
     - 英 /prɪ'dɪkʃ(ə)n/

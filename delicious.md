@@ -1,3 +1,7 @@
+![](./delicious.webp)
+
+---
+
 - delicious
   - 发音
     - 英 /dɪ'lɪʃəs/

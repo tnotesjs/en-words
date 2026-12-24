@@ -1,0 +1,34 @@
+![](./con.webp)
+
+---
+
+- con
+  - 发音
+    - 英 /kɒn/
+    - 美 /kɑːn/
+  - 词义
+    - n. 骗局，诈骗钱财；囚犯；反对者；反对的论点；指挥驾船（岗位）；（尤指科幻小说迷参加的）会议
+      - an argument opposed to a proposal
+    - v. 哄骗，欺骗；指挥（船）的驾驶
+      - deprive of by deceit
+    - adv. （对某事）反对地
+      - on the negative side
+    - 【名】 （Con）（英、美、澳、加）措恩（人名）
+  - 近义词
+    - n. 骗局；反对论点
+      - scam
+      - fraud
+    - vt. 哄骗；欺骗
+      - deceive
+      - swindle
+    - adv. 反对地
+      - against
+  - 短语
+    - con artist 骗子
+    - con man 骗子
+    - pros and cons 利与弊；正反两方面
+  - 例句
+    - The so-called bargain was just a big con! 这种所谓的减价商品只不过是个大骗局！
+    - A few years ago she was the victim of a con man. 几年前，她被一个骗子坑了。
+    - Snacks that offer miraculous weight loss are a con. 那些可以神速减肥的快餐食品是个骗局。
+  - 补充

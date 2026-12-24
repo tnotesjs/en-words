@@ -1,3 +1,7 @@
+![](./pronoun.webp)
+
+---
+
 - pronoun
   - 发音
     - 英 /'prəʊnaʊn/

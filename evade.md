@@ -1,3 +1,7 @@
+![](./evade.webp)
+
+---
+
 - evade
   - 发音
     - 英 /ɪ'veɪd/

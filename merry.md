@@ -1,3 +1,7 @@
+![](./merry.webp)
+
+---
+
 - merry
   - 发音
     - 英 /'merɪ/

@@ -1,3 +1,7 @@
+![](./interview.webp)
+
+---
+
 - interview
   - 发音
     - 英 /'ɪntəvjuː/

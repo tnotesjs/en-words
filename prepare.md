@@ -1,3 +1,7 @@
+![](./prepare.webp)
+
+---
+
 - prepare
   - 发音
     - 英 /prɪ'peə/

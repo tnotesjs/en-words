@@ -1,3 +1,7 @@
+![](./lifestyle.webp)
+
+---
+
 - lifestyle
   - 发音
     - 英 /'laɪfstaɪl/

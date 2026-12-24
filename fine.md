@@ -1,8 +1,14 @@
+![](./fine.webp)
+
+---
+
 - fine
   - 发音
     - 英 /faɪn/
     - 美 /faɪn/
   - 词义
+    - n. 罚款
+      - money that you have to pay because you have broken a rule or law
     - adj. 很好的，不错的
       - very good or of a very high standard
   - 记忆

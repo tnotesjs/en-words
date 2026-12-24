@@ -1,3 +1,7 @@
+![](./confidential.webp)
+
+---
+
 - confidential
   - 发音
     - 英 /kɒnfɪ'denʃ(ə)l/

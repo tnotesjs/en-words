@@ -1,3 +1,7 @@
+![](./thrill.webp)
+
+---
+
 - thrill
   - 发音
     - 英 /θrɪl/

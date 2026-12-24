@@ -1,3 +1,7 @@
+![](./quartz.webp)
+
+---
+
 - quartz
   - 发音
     - 英 /kwɔːrts/

@@ -1,9 +1,14 @@
+![](./plug.webp)
+
+---
+
 - plug
   - 发音
     - 英 /plʌg/
     - 美 /plʌɡ/
   - 词义
-    - v. 塞n插头
+    - v. 塞
+    - n. 插头
       - If you plug a hole, you block it with something
   - 同根词
     - adj. plugged 堵塞的；塞紧的

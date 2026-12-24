@@ -1,6 +1,10 @@
+![](./congressman.webp)
+
+---
+
 - congressman
   - 发音
-    - 英 /undefined/
+    - 英 /'kɑŋgrəsmən/
     - 美 /'kɑŋgrəsmən/
   - 词义
     - n. 国会议员；众议院议员
@@ -12,4 +16,6 @@
     - n. 国会议员；众议院议员
       - member of congress
       - member of parliament
+  - 例句
+    - The congressman voted against the bill. 这位国会议员投票反对该法案。
   - 补充

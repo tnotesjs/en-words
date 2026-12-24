@@ -1,3 +1,7 @@
+![](./layoff.webp)
+
+---
+
 - layoff
   - 发音
     - 英 /'leɪɒf/

@@ -1,8 +1,13 @@
+![](./line.webp)
+
+---
+
 - line
   - 发音
     - 英 /laɪn/
     - 美 /laɪn/
   - 词义
+    - n. 线；线路
     - n. 行，排，列
       - the direction or imaginary line along which something travels between two places
   - 记忆

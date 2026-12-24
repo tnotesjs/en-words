@@ -1,3 +1,7 @@
+![](./aspire.webp)
+
+---
+
 - aspire
   - 发音
     - 英 /ə'spaɪər/

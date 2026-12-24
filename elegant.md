@@ -1,3 +1,7 @@
+![](./elegant.webp)
+
+---
+
 - elegant
   - 发音
     - 英 /'elɪgənt/

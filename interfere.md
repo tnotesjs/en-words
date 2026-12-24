@@ -1,3 +1,7 @@
+![](./interfere.webp)
+
+---
+
 - interfere
   - 发音
     - 英 /ˌɪntər'fɪr/

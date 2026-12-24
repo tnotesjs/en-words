@@ -1,3 +1,7 @@
+![](./exhibit.webp)
+
+---
+
 - exhibit
   - 发音
     - 英 /ɪg'zɪbɪt/

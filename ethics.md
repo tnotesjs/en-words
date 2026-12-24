@@ -1,3 +1,7 @@
+![](./ethics.webp)
+
+---
+
 - ethics
   - 发音
     - 英 /'eθiks/

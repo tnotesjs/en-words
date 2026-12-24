@@ -1,3 +1,7 @@
+![](./strategist.webp)
+
+---
+
 - strategist
   - 发音
     - 英 /'strætədʒɪst/

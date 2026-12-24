@@ -1,3 +1,7 @@
+![](./vary.webp)
+
+---
+
 - vary
   - 发音
     - 英 /'veri/

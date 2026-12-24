@@ -1,8 +1,13 @@
+![](./sound.webp)
+
+---
+
 - sound
   - 发音
     - 英 /saʊnd/
     - 美 /saʊnd/
   - 词义
+    - n. 声音
     - v. 听起来；令人觉得
       - if something or someone sounds good, bad, strange etc, that is how they seem to you when you hear about them or read about them
   - 同根词

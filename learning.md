@@ -1,3 +1,7 @@
+![](./learning.webp)
+
+---
+
 - learning
   - 发音
     - 英 /'lɜːnɪŋ/

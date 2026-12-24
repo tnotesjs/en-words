@@ -1,3 +1,7 @@
+![](./crave.webp)
+
+---
+
 - crave
   - 发音
     - 英 /kreɪv/

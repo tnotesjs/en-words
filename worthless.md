@@ -1,3 +1,7 @@
+![](./worthless.webp)
+
+---
+
 - worthless
   - 发音
     - 英 /ˈwəːθlɪs/

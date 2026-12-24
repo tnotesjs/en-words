@@ -1,3 +1,7 @@
+![](./meter.webp)
+
+---
+
 - meter
   - 发音
     - 英 /'mitɚ/

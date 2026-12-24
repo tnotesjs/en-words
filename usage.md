@@ -1,3 +1,7 @@
+![](./usage.webp)
+
+---
+
 - usage
   - 发音
     - 英 /'juːzidʒ/

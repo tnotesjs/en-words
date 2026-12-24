@@ -1,3 +1,7 @@
+![](./disconnect.webp)
+
+---
+
 - disconnect
   - 发音
     - 英 /ˌdɪskə'nekt/

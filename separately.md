@@ -1,3 +1,7 @@
+![](./separately.webp)
+
+---
+
 - separately
   - 发音
     - 英 /'sep(ə)rətlɪ/

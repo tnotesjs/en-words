@@ -1,3 +1,7 @@
+![](./intrusion.webp)
+
+---
+
 - intrusion
   - 发音
     - 英 /ɪn'truːʒn/

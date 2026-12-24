@@ -1,3 +1,7 @@
+![](./bleed.webp)
+
+---
+
 - bleed
   - 发音
     - 英 /bliːd/

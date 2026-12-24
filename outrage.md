@@ -1,3 +1,7 @@
+![](./outrage.webp)
+
+---
+
 - outrage
   - 发音
     - 英 /'autreɪdʒ/

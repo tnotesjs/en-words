@@ -1,3 +1,7 @@
+![](./basin.webp)
+
+---
+
 - basin
   - 发音
     - 英 /'beɪsn/

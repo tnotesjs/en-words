@@ -1,3 +1,7 @@
+![](./solidarity.webp)
+
+---
+
 - solidarity
   - 发音
     - 英 /,sɒlɪ'dærɪtɪ/

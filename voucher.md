@@ -1,3 +1,7 @@
+![](./voucher.webp)
+
+---
+
 - voucher
   - 发音
     - 英 /'vaʊtʃə/

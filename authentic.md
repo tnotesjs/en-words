@@ -1,3 +1,7 @@
+![](./authentic.webp)
+
+---
+
 - authentic
   - 发音
     - 英 /ɔː'θentɪk/

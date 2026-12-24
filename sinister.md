@@ -1,3 +1,7 @@
+![](./sinister.webp)
+
+---
+
 - sinister
   - 发音
     - 英 /'sinistə/

@@ -1,3 +1,7 @@
+![](./dazzle.webp)
+
+---
+
 - dazzle
   - 发音
     - 英 /'dæz(ə)l/

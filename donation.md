@@ -1,3 +1,7 @@
+![](./donation.webp)
+
+---
+
 - donation
   - 发音
     - 英 /də(ʊ)'neɪʃ(ə)n/

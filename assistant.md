@@ -1,3 +1,7 @@
+![](./assistant.webp)
+
+---
+
 - assistant
   - 发音
     - 英 /ə'sɪstənt/

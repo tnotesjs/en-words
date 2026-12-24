@@ -1,3 +1,7 @@
+![](./indicator.webp)
+
+---
+
 - indicator
   - 发音
     - 英 /'ɪndɪkeɪtə/

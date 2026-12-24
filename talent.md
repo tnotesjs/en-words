@@ -1,3 +1,7 @@
+![](./talent.webp)
+
+---
+
 - talent
   - 发音
     - 英 /'tælənt/

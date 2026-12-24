@@ -1,3 +1,7 @@
+![](./cleaner.webp)
+
+---
+
 - cleaner
   - 发音
     - 英 /'kliːnə/

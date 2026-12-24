@@ -1,3 +1,7 @@
+![](./custody.webp)
+
+---
+
 - custody
   - 发音
     - 英 /'kʌstədɪ/

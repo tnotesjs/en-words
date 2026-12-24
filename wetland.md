@@ -1,3 +1,7 @@
+![](./wetland.webp)
+
+---
+
 - wetland
   - 发音
     - 英 /'wetlənd/
@@ -9,4 +13,6 @@
     - n. 湿地；沼泽地
       - moist soil
       - everglade
+  - 例句
+    - Many birds live in the wetland. 许多鸟生活在湿地里。
   - 补充

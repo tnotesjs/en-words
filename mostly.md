@@ -1,3 +1,7 @@
+![](./mostly.webp)
+
+---
+
 - mostly
   - 发音
     - 英 /'məʊs(t)lɪ/

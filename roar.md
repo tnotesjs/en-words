@@ -1,3 +1,7 @@
+![](./roar.webp)
+
+---
+
 - roar
   - 发音
     - 英 /rɔː/
@@ -5,7 +9,7 @@
   - 词义
     - n. 吼叫,怒号
       - a deep, loud noise made by an animal such as a lion, or by someone’s voice
-    - v. 滚动,咆哮
+    - v. 吼叫；咆哮
       - to shout something in a deep powerful voice
   - 同根词
     - adj. roaring 喧闹的；兴胜的；狂风暴雨的

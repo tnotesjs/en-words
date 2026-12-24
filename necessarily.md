@@ -1,3 +1,7 @@
+![](./necessarily.webp)
+
+---
+
 - necessarily
   - 发音
     - 英 /'nesəs(ə)rɪlɪ; ,nesə'serɪlɪ/

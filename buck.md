@@ -1,7 +1,11 @@
+![](./buck.webp)
+
+---
+
 - buck
   - 发音
     - 英 /bʌk/
-    - 美 /undefined/
+    - 美 /bʌk/
   - 词义
     - v. 猛然弓背跃起；猛然震荡；抵制，反抗
       - if a horse bucks, it kicks its back feet into the air, or jumps with all four feet off the ground

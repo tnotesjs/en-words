@@ -1,6 +1,10 @@
+![](./stimulation.webp)
+
+---
+
 - stimulation
   - 发音
-    - 英 /undefined/
+    - 英 /ˌstɪmjʊ'leʃn/
     - 美 /ˌstɪmjʊ'leʃn/
   - 词义
     - n. 激励,刺激

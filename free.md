@@ -1,8 +1,14 @@
+![](./free.webp)
+
+---
+
 - free
   - 发音
     - 英 /friː/
     - 美 /fri/
   - 词义
+    - adj. 自由的；免费的
+      - not controlled or not costing money
     - adj. （时间）空闲的；空余的
       - if you are free, or have some free time, you have no work, and nothing else that you must do
   - 同根词

@@ -1,3 +1,7 @@
+![](./instructor.webp)
+
+---
+
 - instructor
   - 发音
     - 英 /ɪn'strʌktər/

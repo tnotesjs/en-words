@@ -1,3 +1,7 @@
+![](./contradiction.webp)
+
+---
+
 - contradiction
   - 发音
     - 英 /kɒntrə'dɪkʃ(ə)n/

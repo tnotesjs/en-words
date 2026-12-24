@@ -1,3 +1,7 @@
+![](./landlord.webp)
+
+---
+
 - landlord
   - 发音
     - 英 /'læn(d)lɔːd/

@@ -1,3 +1,7 @@
+![](./parental.webp)
+
+---
+
 - parental
   - 发音
     - 英 /pə'rentl/

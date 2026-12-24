@@ -1,3 +1,7 @@
+![](./least.webp)
+
+---
+
 - least
   - 发音
     - 英 /liːst/

@@ -1,7 +1,11 @@
+![](./caribbean.webp)
+
+---
+
 - Caribbean
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˌkærɪˈbiːən/
+    - 美 /ˌkærɪˈbiːən/
   - 词义
     - n. 加勒比海
       - The Caribbean is the sea which is between the West Indies, Central America and the north coast of South America

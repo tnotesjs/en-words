@@ -1,3 +1,7 @@
+![](./dresser.webp)
+
+---
+
 - dresser
   - 发音
     - 英 /'dresə/
@@ -12,4 +16,6 @@
   - 短语
     - wheel dresser 砂轮修整装置；砂轮整形器；磨轮修整器
     - hair dresser 发型师；梳妆台
+  - 例句
+    - The keys are on the dresser. 钥匙在梳妆台上。
   - 补充

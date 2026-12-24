@@ -1,3 +1,7 @@
+![](./equator.webp)
+
+---
+
 - equator
   - 发音
     - 英 /ɪ'kweɪtər/

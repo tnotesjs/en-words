@@ -1,3 +1,7 @@
+![](./henceforth.webp)
+
+---
+
 - henceforth
   - 发音
     - 英 /ˌhens'fɔːrθ/

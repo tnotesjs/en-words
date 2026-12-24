@@ -1,3 +1,7 @@
+![](./sticky.webp)
+
+---
+
 - sticky
   - 发音
     - 英 /'stɪki/

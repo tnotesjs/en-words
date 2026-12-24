@@ -1,3 +1,7 @@
+![](./explore.webp)
+
+---
+
 - explore
   - 发音
     - 英 /ɪk'splɔːr/

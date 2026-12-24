@@ -1,3 +1,7 @@
+![](./theater.webp)
+
+---
+
 - theater
   - 发音
     - 英 /'θɪətə/

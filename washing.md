@@ -1,3 +1,7 @@
+![](./washing.webp)
+
+---
+
 - washing
   - 发音
     - 英 /'wɒʃɪŋ/

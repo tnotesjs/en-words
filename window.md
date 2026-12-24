@@ -1,3 +1,7 @@
+![](./window.webp)
+
+---
+
 - window
   - 发音
     - 英 /'wɪndəʊ/

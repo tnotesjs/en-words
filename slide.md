@@ -1,3 +1,7 @@
+![](./slide.webp)
+
+---
+
 - slide
   - 发音
     - 英 /slaɪd/

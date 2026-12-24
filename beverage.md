@@ -1,3 +1,7 @@
+![](./beverage.webp)
+
+---
+
 - beverage
   - 发音
     - 英 /'bevərɪdʒ/

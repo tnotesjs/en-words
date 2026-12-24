@@ -1,3 +1,7 @@
+![](./generalization.webp)
+
+---
+
 - generalization
   - 发音
     - 英 /ˌdʒenrəlaɪ'zeɪʃn/

@@ -1,3 +1,7 @@
+![](./faithful.webp)
+
+---
+
 - faithful
   - 发音
     - 英 /'feɪθfʊl; -f(ə)l/

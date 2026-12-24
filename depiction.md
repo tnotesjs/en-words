@@ -1,3 +1,7 @@
+![](./depiction.webp)
+
+---
+
 - depiction
   - 发音
     - 英 /dɪ'pɪkʃn/

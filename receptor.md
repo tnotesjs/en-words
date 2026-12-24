@@ -1,3 +1,7 @@
+![](./receptor.webp)
+
+---
+
 - receptor
   - 发音
     - 英 /rɪ'septər/

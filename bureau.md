@@ -1,3 +1,7 @@
+![](./bureau.webp)
+
+---
+
 - bureau
   - 发音
     - 英 /'bjurou/

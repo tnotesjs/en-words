@@ -1,3 +1,7 @@
+![](./alienation.webp)
+
+---
+
 - alienation
   - 发音
     - 英 /ˌeɪliə'neɪʃn/
@@ -24,4 +28,6 @@
       - negotiation
   - 短语
     - sense of alienation 疏离感
+  - 例句
+    - Many young people feel a sense of alienation. 许多年轻人有一种疏离感。
   - 补充

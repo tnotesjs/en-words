@@ -1,8 +1,13 @@
+![](./produce.webp)
+
+---
+
 - produce
   - 发音
     - 英 /prəˈdju:s;(for n.)ˈprɒdju:s/
     - 美 /prəˈdus;(for n.)ˈprɒdus; prɑdus/
   - 词义
+    - v. 生产；制造；产生
     - v. 生育；繁殖
       - to give birth to a baby or young animals
   - 同根词

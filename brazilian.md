@@ -1,3 +1,7 @@
+![](./brazilian.webp)
+
+---
+
 - Brazilian
   - 发音
     - 英 /brəˈzɪliən/

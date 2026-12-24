@@ -1,3 +1,7 @@
+![](./nucleus.webp)
+
+---
+
 - nucleus
   - 发音
     - 英 /'njuːkliəs/

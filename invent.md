@@ -1,3 +1,7 @@
+![](./invent.webp)
+
+---
+
 - invent
   - 发音
     - 英 /ɪn'vent/

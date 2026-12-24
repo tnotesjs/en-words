@@ -1,3 +1,7 @@
+![](./abundance.webp)
+
+---
+
 - abundance
   - 发音
     - 英 /ə'bʌnd(ə)ns/

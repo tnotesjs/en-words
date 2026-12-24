@@ -1,3 +1,7 @@
+![](./prominence.webp)
+
+---
+
 - prominence
   - 发音
     - 英 /'prɒmɪnəns/

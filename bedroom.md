@@ -1,3 +1,7 @@
+![](./bedroom.webp)
+
+---
+
 - bedroom
   - 发音
     - 英 /'bedruːm; -rʊm/

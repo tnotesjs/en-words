@@ -1,3 +1,7 @@
+![](./pasture.webp)
+
+---
+
 - pasture
   - 发音
     - 英 /'pæstʃər/

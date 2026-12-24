@@ -1,3 +1,7 @@
+![](./disturb.webp)
+
+---
+
 - disturb
   - 发音
     - 英 /dɪ'stɜːrb/

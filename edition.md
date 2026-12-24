@@ -1,3 +1,7 @@
+![](./edition.webp)
+
+---
+
 - edition
   - 发音
     - 英 /ɪ'dɪʃ(ə)n/

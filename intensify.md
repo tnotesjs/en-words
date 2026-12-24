@@ -1,3 +1,7 @@
+![](./intensify.webp)
+
+---
+
 - intensify
   - 发音
     - 英 /ɪn'tensɪfaɪ/

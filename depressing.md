@@ -1,3 +1,7 @@
+![](./depressing.webp)
+
+---
+
 - depressing
   - 发音
     - 英 /dɪ'presɪŋ/

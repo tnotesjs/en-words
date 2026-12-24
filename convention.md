@@ -1,3 +1,7 @@
+![](./convention.webp)
+
+---
+
 - convention
   - 发音
     - 英 /kən'venʃn/

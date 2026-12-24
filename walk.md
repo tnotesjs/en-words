@@ -1,8 +1,13 @@
+![](./walk.webp)
+
+---
+
 - walk
   - 发音
     - 英 /wɔːk/
     - 美 /wɔk/
   - 词义
+    - v. 走；步行
     - n. 步行；走
       - a journey that you make by walking, especially for exercise or enjoyment
   - 记忆

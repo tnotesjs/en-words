@@ -1,3 +1,7 @@
+![](./manifestation.webp)
+
+---
+
 - manifestation
   - 发音
     - 英 /ˌmænɪfe'steɪʃn/

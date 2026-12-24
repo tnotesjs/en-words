@@ -1,3 +1,7 @@
+![](./persuade.webp)
+
+---
+
 - persuade
   - 发音
     - 英 /pə'sweɪd/

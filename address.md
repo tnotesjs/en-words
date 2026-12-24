@@ -1,8 +1,13 @@
+![](./address.webp)
+
+---
+
 - address
   - 发音
     - 英 /ə'dres/
     - 美 /əˈdrɛs;(for n)ˈædres; ædrɛs/
   - 词义
+    - v. 处理；向……讲话
     - n. 地址
       - the details of the place where someone lives or works, which you use to send them letters etc
   - 记忆

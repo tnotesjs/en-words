@@ -1,8 +1,14 @@
+![](./stand.webp)
+
+---
+
 - stand
   - 发音
     - 英 /stænd/
     - 美 /stænd/
   - 词义
+    - n. 立场；看台
+      - an attitude or opinion about something, or a raised area where people can sit or stand to watch something
     - v. 站立
       - to support yourself on your feet or be in an upright position
   - 同根词

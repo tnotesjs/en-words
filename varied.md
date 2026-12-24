@@ -1,3 +1,7 @@
+![](./varied.webp)
+
+---
+
 - varied
   - 发音
     - 英 /'veərɪd/

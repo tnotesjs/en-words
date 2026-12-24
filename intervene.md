@@ -1,3 +1,7 @@
+![](./intervene.webp)
+
+---
+
 - intervene
   - 发音
     - 英 /ɪntə'viːn/

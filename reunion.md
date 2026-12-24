@@ -1,7 +1,11 @@
+![](./reunion.webp)
+
+---
+
 - reunion
   - 发音
     - 英 /ˌriː'juːniən/
-    - 美 /undefined/
+    - 美 /ˌriː'juːniən/
   - 词义
     - n. 团圆，重聚
       - a social meeting of people who have not met for a long time, especially people who were at school or college together

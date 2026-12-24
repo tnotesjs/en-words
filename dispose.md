@@ -1,3 +1,7 @@
+![](./dispose.webp)
+
+---
+
 - dispose
   - 发音
     - 英 /dɪ'spouz/

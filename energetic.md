@@ -1,3 +1,7 @@
+![](./energetic.webp)
+
+---
+
 - energetic
   - 发音
     - 英 /ˌenər'dʒetɪk/

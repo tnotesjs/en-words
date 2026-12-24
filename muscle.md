@@ -1,3 +1,7 @@
+![](./muscle.webp)
+
+---
+
 - muscle
   - 发音
     - 英 /'mʌsl/

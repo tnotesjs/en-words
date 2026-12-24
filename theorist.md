@@ -1,3 +1,7 @@
+![](./theorist.webp)
+
+---
+
 - theorist
   - 发音
     - 英 /'θɪərɪst/

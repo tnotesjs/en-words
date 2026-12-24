@@ -1,8 +1,14 @@
+![](./jam.webp)
+
+---
+
 - jam
   - 发音
     - 英 /dʒæm/
     - 美 /dʒæm/
   - 词义
+    - n. 堵塞
+      - a situation in which it is difficult or impossible to move
     - n. 果酱
       - a thick sweet substance made from boiled fruit and sugar, eaten especially on bread
   - 记忆

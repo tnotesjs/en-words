@@ -1,3 +1,7 @@
+![](./investment.webp)
+
+---
+
 - investment
   - 发音
     - 英 /ɪn'ves(t)m(ə)nt/

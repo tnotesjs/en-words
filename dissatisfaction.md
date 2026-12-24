@@ -1,3 +1,7 @@
+![](./dissatisfaction.webp)
+
+---
+
 - dissatisfaction
   - 发音
     - 英 /dɪssætɪs'fækʃn/

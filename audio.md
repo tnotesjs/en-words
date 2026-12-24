@@ -1,3 +1,7 @@
+![](./audio.webp)
+
+---
+
 - audio
   - 发音
     - 英 /'ɔːdiou/

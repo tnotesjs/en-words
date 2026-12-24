@@ -1,3 +1,7 @@
+![](./problematic.webp)
+
+---
+
 - problematic
   - 发音
     - 英 /prɒblə'mætɪk/

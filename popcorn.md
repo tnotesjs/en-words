@@ -1,3 +1,7 @@
+![](./popcorn.webp)
+
+---
+
 - popcorn
   - 发音
     - 英 /'pɒpkɔːn/

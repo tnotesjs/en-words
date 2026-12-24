@@ -1,3 +1,7 @@
+![](./modification.webp)
+
+---
+
 - modification
   - 发音
     - 英 /,mɒdɪfɪ'keɪʃ(ə)n/

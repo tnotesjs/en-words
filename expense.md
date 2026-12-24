@@ -1,3 +1,7 @@
+![](./expense.webp)
+
+---
+
 - expense
   - 发音
     - 英 /ɪk'spens; ek-/

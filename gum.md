@@ -1,8 +1,14 @@
+![](./gum.webp)
+
+---
+
 - gum
   - 发音
     - 英 /gʌm/
     - 美 /ɡʌm/
   - 词义
+    - n. 口香糖
+      - a sweet that you chew for a long time but do not swallow
     - n. 树胶
       - a sticky substance found in the stems of some trees
   - 记忆
@@ -36,4 +42,6 @@
     - sweet gum [植]香枫；香枫的树叶；枫香香脂
     - gum acacia [化]阿拉伯树胶，金合欢胶
     - gum rubber 纯胶胶料；天然橡胶
+  - 例句
+    - He stuck the paper with gum. 他用胶把纸粘住。
   - 补充

@@ -1,3 +1,7 @@
+![](./couple.webp)
+
+---
+
 - couple
   - 发音
     - 英 /'kʌp(ə)l/

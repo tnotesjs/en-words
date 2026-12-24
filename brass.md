@@ -1,3 +1,7 @@
+![](./brass.webp)
+
+---
+
 - brass
   - 发音
     - 英 /bræs/

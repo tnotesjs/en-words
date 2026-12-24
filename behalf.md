@@ -1,9 +1,13 @@
+![](./behalf.webp)
+
+---
+
 - behalf
   - 发音
     - 英 /bɪ'hɑːf/
     - 美 /bɪ'hæf/
   - 词义
-    - n. 利益
+    - n. 利益；代表（常用于 on behalf of）
   - 近义词
     - n. 代表；利益
       - representation
@@ -19,4 +23,6 @@
     - on the behalf of 代表
     - in behalf of 为…之利益；代表…
     - on somebody's behalf 为了某人；代表...一方；为了某人的利益
+  - 例句
+    - I am writing on behalf of my sister. 我代表我姐姐写信。
   - 补充

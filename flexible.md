@@ -1,3 +1,7 @@
+![](./flexible.webp)
+
+---
+
 - flexible
   - 发音
     - 英 /'fleksəbl/

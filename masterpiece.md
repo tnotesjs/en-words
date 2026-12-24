@@ -1,3 +1,7 @@
+![](./masterpiece.webp)
+
+---
+
 - masterpiece
   - 发音
     - 英 /'mɑːstəpiːs/

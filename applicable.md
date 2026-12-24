@@ -1,3 +1,7 @@
+![](./applicable.webp)
+
+---
+
 - applicable
   - 发音
     - 英 /ə'plɪkəbl/

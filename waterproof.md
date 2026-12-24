@@ -1,3 +1,7 @@
+![](./waterproof.webp)
+
+---
+
 - waterproof
   - 发音
     - 英 /'wɔːtəpruːf/

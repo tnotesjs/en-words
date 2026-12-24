@@ -1,3 +1,7 @@
+![](./biography.webp)
+
+---
+
 - biography
   - 发音
     - 英 /baɪ'ɑːgrəfi/

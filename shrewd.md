@@ -1,3 +1,7 @@
+![](./shrewd.webp)
+
+---
+
 - shrewd
   - 发音
     - 英 /ʃruːd/

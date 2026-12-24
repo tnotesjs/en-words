@@ -1,3 +1,7 @@
+![](./brave.webp)
+
+---
+
 - brave
   - 发音
     - 英 /breɪv/

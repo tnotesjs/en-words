@@ -1,8 +1,14 @@
+![](./pound.webp)
+
+---
+
 - pound
   - 发音
     - 英 /paʊnd/
     - 美 /paʊnd/
   - 词义
+    - n. 磅
+      - a unit for measuring weight, equal to 16 ounces or about 0.454 kilograms
     - n. 英镑
       - the standard unit of money in Britain, which is divided into 100 pence
   - 记忆

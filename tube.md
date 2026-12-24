@@ -1,3 +1,7 @@
+![](./tube.webp)
+
+---
+
 - tube
   - 发音
     - 英 /tjuːb/

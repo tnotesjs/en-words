@@ -1,3 +1,7 @@
+![](./preview.webp)
+
+---
+
 - preview
   - 发音
     - 英 /'priːvjuː/

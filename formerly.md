@@ -1,3 +1,7 @@
+![](./formerly.webp)
+
+---
+
 - formerly
   - 发音
     - 英 /'fɔːməlɪ/

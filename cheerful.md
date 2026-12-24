@@ -1,3 +1,7 @@
+![](./cheerful.webp)
+
+---
+
 - cheerful
   - 发音
     - 英 /'tʃɪəfʊl; -f(ə)l/

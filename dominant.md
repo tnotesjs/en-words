@@ -1,3 +1,7 @@
+![](./dominant.webp)
+
+---
+
 - dominant
   - 发音
     - 英 /'dɑːmɪnənt/

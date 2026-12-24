@@ -1,3 +1,7 @@
+![](./swimmer.webp)
+
+---
+
 - swimmer
   - 发音
     - 英 /'swɪmə/

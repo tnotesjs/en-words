@@ -1,3 +1,7 @@
+![](./enforce.webp)
+
+---
+
 - enforce
   - 发音
     - 英 /ɪn'fɔːrs/

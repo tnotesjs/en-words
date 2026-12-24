@@ -1,3 +1,7 @@
+![](./gradual.webp)
+
+---
+
 - gradual
   - 发音
     - 英 /'grædʒuəl/

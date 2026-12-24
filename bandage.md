@@ -1,9 +1,13 @@
+![](./bandage.webp)
+
+---
+
 - bandage
   - 发音
     - 英 /'bændɪdʒ/
     - 美 /'bændɪdʒ/
   - 词义
-    - n. 绷
+    - n. 绷带
       - a narrow piece of cloth that you tie around a wound or around a part of the body that has been injured
   - 记忆
     - band(带子) ＋ age → 绷带； 参考： BAND-AID “邦迪”牌创可贴

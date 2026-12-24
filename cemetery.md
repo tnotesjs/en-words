@@ -1,3 +1,7 @@
+![](./cemetery.webp)
+
+---
+
 - cemetery
   - 发音
     - 英 /'semɪtrɪ/

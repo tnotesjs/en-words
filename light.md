@@ -1,8 +1,14 @@
+![](./light.webp)
+
+---
+
 - light
   - 发音
     - 英 /laɪt/
     - 美 /laɪt/
   - 词义
+    - n. 光；灯
+    - adj. 轻的
     - n. 电灯
       - one of a set of red, green, and yellow lights used for controlling traffic
   - 记忆

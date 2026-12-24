@@ -1,8 +1,14 @@
+![](./indian.webp)
+
+---
+
 - Indian
   - 发音
     - 英 /'ɪndɪən/
     - 美 /'ɪndɪən/
   - 词义
+    - n. 印第安人
+      - a Native American
     - n. 印度人
       - someone from India
     - adj. 印度的；印度文化的

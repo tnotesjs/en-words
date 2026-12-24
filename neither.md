@@ -1,3 +1,7 @@
+![](./neither.webp)
+
+---
+
 - neither
   - 发音
     - 英 /ˈnaɪðə; ˈniːðə/

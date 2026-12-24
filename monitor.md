@@ -1,8 +1,15 @@
+![](./monitor.webp)
+
+---
+
 - monitor
   - 发音
     - 英 /'mɒnɪtə/
     - 美 /'mɔnɪtɚ/
   - 词义
+    - n. 监视器；显示器
+      - a screen that shows information from a computer
+    - v. 监控；监测
     - n. 班长；监督员
       - someone whose job is to watch an activity or a situation to see how it changes or develops, or to make sure that it is fair and legal
   - 记忆

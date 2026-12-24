@@ -1,3 +1,7 @@
+![](./irrational.webp)
+
+---
+
 - irrational
   - 发音
     - 英 /ɪ'ræʃ(ə)n(ə)l/

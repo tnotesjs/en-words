@@ -1,3 +1,7 @@
+![](./dragon.webp)
+
+---
+
 - dragon
   - 发音
     - 英 /'dræg(ə)n/

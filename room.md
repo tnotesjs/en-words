@@ -1,3 +1,7 @@
+![](./room.webp)
+
+---
+
 - room
   - 发音
     - 英 /ruːm; rʊm/

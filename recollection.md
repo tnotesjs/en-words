@@ -1,3 +1,7 @@
+![](./recollection.webp)
+
+---
+
 - recollection
   - 发音
     - 英 /ˌrekə'lekʃn/

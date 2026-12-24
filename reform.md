@@ -1,9 +1,14 @@
+![](./reform.webp)
+
+---
+
 - reform
   - 发音
     - 英 /rɪ'fɔːrm/
     - 美 /rɪ'fɔrm/
   - 词义
-    - n&v. 改革，改造，革新；改正，改过自新
+    - n. 改革
+    - v. 改造，革新；改正，改过自新
       - to improve a system, law, organization etc by making a lot of changes to it, so that it operates in a fairer or more effective way
   - 记忆
     - re(再， 又) + form(形式) → 给予新形式 → 改革， 改造， 革新

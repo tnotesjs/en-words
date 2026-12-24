@@ -1,3 +1,7 @@
+![](./spite.webp)
+
+---
+
 - spite
   - 发音
     - 英 /spaɪt/

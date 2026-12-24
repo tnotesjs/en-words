@@ -1,3 +1,7 @@
+![](./mountain.webp)
+
+---
+
 - mountain
   - 发音
     - 英 /ˈmaʊntən/

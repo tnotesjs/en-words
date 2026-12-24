@@ -1,3 +1,7 @@
+![](./banking.webp)
+
+---
+
 - banking
   - 发音
     - 英 /'bæŋkɪŋ/

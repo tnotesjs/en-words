@@ -1,3 +1,7 @@
+![](./gambling.webp)
+
+---
+
 - gambling
   - 发音
     - 英 /'ɡæmblɪŋ/

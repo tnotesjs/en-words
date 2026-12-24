@@ -1,3 +1,7 @@
+![](./behave.webp)
+
+---
+
 - behave
   - 发音
     - 英 /bɪ'heɪv/

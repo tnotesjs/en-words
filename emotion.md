@@ -1,3 +1,7 @@
+![](./emotion.webp)
+
+---
+
 - emotion
   - 发音
     - 英 /ɪ'mouʃn/

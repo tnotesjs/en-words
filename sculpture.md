@@ -1,3 +1,7 @@
+![](./sculpture.webp)
+
+---
+
 - sculpture
   - 发音
     - 英 /'skʌlptʃər/

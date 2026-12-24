@@ -1,7 +1,11 @@
+![](./earnest.webp)
+
+---
+
 - earnest
   - 发音
     - 英 /'ɜːrnɪst/
-    - 美 /undefined/
+    - 美 /'ɜːrnɪst/
   - 词义
     - adj. 认真的；真诚的
       - very serious and sincere

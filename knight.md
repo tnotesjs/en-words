@@ -1,3 +1,7 @@
+![](./knight.webp)
+
+---
+
 - knight
   - 发音
     - 英 /naɪt/

@@ -1,8 +1,15 @@
+![](./clear.webp)
+
+---
+
 - clear
   - 发音
     - 英 /klɪə/
     - 美 /klɪr/
   - 词义
+    - adj. 清楚的；清澈的
+      - easy to understand or see through
+    - v. 清除
     - v. （烟雾等）开始消失
       - if your skin clears, red marks on it disappear
   - 记忆

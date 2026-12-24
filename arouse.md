@@ -1,3 +1,7 @@
+![](./arouse.webp)
+
+---
+
 - arouse
   - 发音
     - 英 /ə'rauz/

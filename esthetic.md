@@ -1,3 +1,7 @@
+![](./esthetic.webp)
+
+---
+
 - esthetic
   - 发音
     - 英 /iːs'θetɪk/
@@ -15,4 +19,6 @@
       - sensory
     - n. 美学；审美家；唯美主义者
       - aesthetics
+  - 例句
+    - The building has great esthetic value. 这座建筑很有审美价值。
   - 补充

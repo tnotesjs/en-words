@@ -1,3 +1,7 @@
+![](./policeman.webp)
+
+---
+
 - policeman
   - 发音
     - 英 /pə'liːsmən/

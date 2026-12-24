@@ -1,3 +1,7 @@
+![](./focal.webp)
+
+---
+
 - focal
   - 发音
     - 英 /'foukl/

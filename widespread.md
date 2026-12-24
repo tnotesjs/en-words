@@ -1,3 +1,7 @@
+![](./widespread.webp)
+
+---
+
 - widespread
   - 发音
     - 英 /'waɪdspred/

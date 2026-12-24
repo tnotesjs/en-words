@@ -1,3 +1,7 @@
+![](./tighten.webp)
+
+---
+
 - tighten
   - 发音
     - 英 /'taɪt(ə)n/

@@ -1,3 +1,7 @@
+![](./arrangement.webp)
+
+---
+
 - arrangement
   - 发音
     - 英 /ə'reɪn(d)ʒm(ə)nt/

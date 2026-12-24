@@ -1,3 +1,7 @@
+![](./documentation.webp)
+
+---
+
 - documentation
   - 发音
     - 英 /ˌdɑːkjumen'teɪʃn/

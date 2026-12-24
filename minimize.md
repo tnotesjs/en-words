@@ -1,3 +1,7 @@
+![](./minimize.webp)
+
+---
+
 - minimize
   - 发音
     - 英 /'mɪnɪmaɪz/

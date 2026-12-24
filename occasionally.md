@@ -1,3 +1,7 @@
+![](./occasionally.webp)
+
+---
+
 - occasionally
   - 发音
     - 英 /əˈkeɪʒnəli/
@@ -10,4 +14,6 @@
     - adv. 偶而，间或
       - sometimes
       - betweenwhiles
+  - 例句
+    - She answered occasionally. 她有时候地回答。
   - 补充

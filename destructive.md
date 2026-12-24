@@ -1,3 +1,7 @@
+![](./destructive.webp)
+
+---
+
 - destructive
   - 发音
     - 英 /dɪ'strʌktɪv/

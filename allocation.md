@@ -1,3 +1,7 @@
+![](./allocation.webp)
+
+---
+
 - allocation
   - 发音
     - 英 /ælə'keɪʃ(ə)n/

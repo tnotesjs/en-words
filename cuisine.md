@@ -1,3 +1,7 @@
+![](./cuisine.webp)
+
+---
+
 - cuisine
   - 发音
     - 英 /kwɪ'ziːn/

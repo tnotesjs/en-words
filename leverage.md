@@ -1,3 +1,7 @@
+![](./leverage.webp)
+
+---
+
 - leverage
   - 发音
     - 英 /'liːv(ə)rɪdʒ; 'lev(ə)rɪdʒ/

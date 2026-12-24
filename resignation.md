@@ -1,3 +1,7 @@
+![](./resignation.webp)
+
+---
+
 - resignation
   - 发音
     - 英 /ˌrezig'neiʃən/

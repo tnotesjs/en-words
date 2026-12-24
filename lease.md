@@ -1,3 +1,7 @@
+![](./lease.webp)
+
+---
+
 - lease
   - 发音
     - 英 /liːs/

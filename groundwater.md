@@ -1,6 +1,10 @@
+![](./groundwater.webp)
+
+---
+
 - groundwater
   - 发音
-    - 英 /undefined/
+    - 英 /'graʊnd'wɔtɚ/
     - 美 /'graʊnd'wɔtɚ/
   - 词义
     - n. 地下水

@@ -1,9 +1,13 @@
+![](./born.webp)
+
+---
+
 - born
   - 发音
     - 英 /bɔːn/
     - 美 /bɔrn/
   - 词义
-    - adj. （动词bear的过去分词）出生
+    - adj. 出生的；天生的
       - someone who has a strong natural ability to lead, play music etc
   - 同根词
     - n. bear 熊

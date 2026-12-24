@@ -1,3 +1,7 @@
+![](./collegiate.webp)
+
+---
+
 - collegiate
   - 发音
     - 英 /kə'liːdʒ(ɪ)ət/

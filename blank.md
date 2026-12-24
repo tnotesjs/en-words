@@ -1,3 +1,7 @@
+![](./blank.webp)
+
+---
+
 - blank
   - 发音
     - 英 /blæŋk/

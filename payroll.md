@@ -1,3 +1,7 @@
+![](./payroll.webp)
+
+---
+
 - payroll
   - 发音
     - 英 /'peɪrəʊl/

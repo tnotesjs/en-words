@@ -1,3 +1,7 @@
+![](./kidney.webp)
+
+---
+
 - kidney
   - 发音
     - 英 /'kidni/

@@ -1,3 +1,7 @@
+![](./twenty.webp)
+
+---
+
 - twenty
   - 发音
     - 英 /'twentɪ/

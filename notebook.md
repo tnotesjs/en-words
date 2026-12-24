@@ -1,3 +1,7 @@
+![](./notebook.webp)
+
+---
+
 - notebook
   - 发音
     - 英 /'nəʊtbʊk/

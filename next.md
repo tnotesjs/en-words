@@ -1,3 +1,7 @@
+![](./next.webp)
+
+---
+
 - next
   - 发音
     - 英 /nekst/

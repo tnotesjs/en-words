@@ -1,3 +1,7 @@
+![](./submission.webp)
+
+---
+
 - submission
   - 发音
     - 英 /səb'mɪʃn/

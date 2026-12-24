@@ -1,9 +1,14 @@
+![](./sort.webp)
+
+---
+
 - sort
   - 发音
     - 英 /sɔːt/
     - 美 /sɔrt/
   - 词义
-    - n. 种类v分类,拣选
+    - n. 种类
+    - v. 分类，拣选
       - a group or class of people, things etc that have similar qualities or features
   - 同根词
     - adj. sorted 分类的；分选的；挑选的

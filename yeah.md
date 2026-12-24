@@ -1,3 +1,7 @@
+![](./yeah.webp)
+
+---
+
 - yeah
   - 发音
     - 英 /jeə; je/
@@ -10,4 +14,6 @@
       - yes
       - yep
       - yeh
+  - 例句
+    - Yeah, I agree. 对，我同意。
   - 补充

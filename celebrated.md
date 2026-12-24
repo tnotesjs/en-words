@@ -1,3 +1,7 @@
+![](./celebrated.webp)
+
+---
+
 - celebrated
   - 发音
     - 英 /'selibreitid/

@@ -1,3 +1,7 @@
+![](./exceptional.webp)
+
+---
+
 - exceptional
   - 发音
     - 英 /ik'sepʃənəl/

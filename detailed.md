@@ -1,3 +1,7 @@
+![](./detailed.webp)
+
+---
+
 - detailed
   - 发音
     - 英 /'di:teild/

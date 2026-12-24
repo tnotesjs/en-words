@@ -1,3 +1,7 @@
+![](./softly.webp)
+
+---
+
 - softly
   - 发音
     - 英 /'sɔftli/
@@ -21,4 +25,6 @@
       - silently
   - 短语
     - speak softly 温柔地倾诉
+  - 例句
+    - She answered softly. 她温柔地地回答。
   - 补充

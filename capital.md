@@ -1,8 +1,13 @@
+![](./capital.webp)
+
+---
+
 - capital
   - 发音
     - 英 /'kæpɪt(ə)l/
     - 美 /'kæpɪtl/
   - 词义
+    - n. 资本；大写字母
     - n. 首都；省会
       - an important city where the main government of a country, state etc is
   - 同根词

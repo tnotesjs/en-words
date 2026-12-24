@@ -1,3 +1,7 @@
+![](./breathe.webp)
+
+---
+
 - breathe
   - 发音
     - 英 /briːð/

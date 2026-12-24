@@ -1,3 +1,7 @@
+![](./physical.webp)
+
+---
+
 - physical
   - 发音
     - 英 /'fɪzɪk(ə)l/

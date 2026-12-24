@@ -1,3 +1,7 @@
+![](./invisible.webp)
+
+---
+
 - invisible
   - 发音
     - 英 /ɪn'vɪzɪb(ə)l/

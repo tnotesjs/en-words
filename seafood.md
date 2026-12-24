@@ -1,3 +1,7 @@
+![](./seafood.webp)
+
+---
+
 - seafood
   - 发音
     - 英 /'siːfuːd/

@@ -1,3 +1,7 @@
+![](./accustomed.webp)
+
+---
+
 - accustomed
   - 发音
     - 英 /ə'kʌstəmd/

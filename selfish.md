@@ -1,3 +1,7 @@
+![](./selfish.webp)
+
+---
+
 - selfish
   - 发音
     - 英 /'selfɪʃ/

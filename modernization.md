@@ -1,3 +1,7 @@
+![](./modernization.webp)
+
+---
+
 - modernization
   - 发音
     - 英 /,mɒdənaɪ'zeɪʃən/

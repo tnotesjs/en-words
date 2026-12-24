@@ -1,3 +1,7 @@
+![](./conceptual.webp)
+
+---
+
 - conceptual
   - 发音
     - 英 /kən'septjʊəl/

@@ -1,3 +1,7 @@
+![](./eleven.webp)
+
+---
+
 - eleven
   - 发音
     - 英 /ɪ'lev(ə)n/

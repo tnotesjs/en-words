@@ -1,10 +1,16 @@
+![](./run.webp)
+
+---
+
 - run
   - 发音
     - 英 /rʌn/
     - 美 /rʌn/
   - 词义
+    - n. 跑步；运转
+      - an act of running, or a period during which a machine or system operates
     - v. 跑，奔跑
-      - to try to do something difficult before you have learned the basic skills you need
+      - to move quickly on foot
   - 记忆
     - 奔跑(run)起来， 追逐太阳(sun)
   - 同根词

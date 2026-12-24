@@ -1,3 +1,7 @@
+![](./philosopher.webp)
+
+---
+
 - philosopher
   - 发音
     - 英 /fɪ'lɒsəfə/

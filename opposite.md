@@ -1,8 +1,14 @@
+![](./opposite.webp)
+
+---
+
 - opposite
   - 发音
     - 英 /'ɒpəzɪt; -sɪt/
     - 美 /ˈɑpəzɪt; ˈɑpəsɪt/
   - 词义
+    - adj. 对面的；相反的
+      - as different as possible from something else, or facing something
     - prep. 在⋯⋯的对面
       - if one thing or person is opposite another, they are facing each other
   - 记忆

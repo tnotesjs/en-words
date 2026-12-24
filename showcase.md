@@ -1,3 +1,7 @@
+![](./showcase.webp)
+
+---
+
 - showcase
   - 发音
     - 英 /'ʃəʊkeɪs/

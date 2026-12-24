@@ -1,3 +1,7 @@
+![](./stylish.webp)
+
+---
+
 - stylish
   - 发音
     - 英 /'staɪlɪʃ/

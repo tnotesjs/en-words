@@ -1,3 +1,7 @@
+![](./confide.webp)
+
+---
+
 - confide
   - 发音
     - 英 /kən'faɪd/

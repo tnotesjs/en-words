@@ -1,3 +1,7 @@
+![](./stream.webp)
+
+---
+
 - stream
   - 发音
     - 英 /striːm/

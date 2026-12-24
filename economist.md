@@ -1,3 +1,7 @@
+![](./economist.webp)
+
+---
+
 - economist
   - 发音
     - 英 /ɪ'kɒnəmɪst/

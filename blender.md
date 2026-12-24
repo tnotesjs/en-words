@@ -1,3 +1,7 @@
+![](./blender.webp)
+
+---
+
 - blender
   - 发音
     - 英 /'blendə/

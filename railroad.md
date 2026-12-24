@@ -1,3 +1,7 @@
+![](./railroad.webp)
+
+---
+
 - railroad
   - 发音
     - 英 /'reɪlrəʊd/

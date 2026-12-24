@@ -1,0 +1,31 @@
+![](./fucking.webp)
+
+---
+
+- fucking
+  - 发音
+    - 英 /ˈfʌkɪŋ/
+    - 美 /ˈfʌkɪŋ/
+  - 词义
+    - adj. 该死的；用以加强语气（粗俗）
+      - used as an intensifier, especially to express anger or annoyance
+    - adv. 非常，极其（粗俗，用以加强语气）
+      - used as an intensifier
+    - v. 性交；搞糟；欺骗（fuck 的现在分词）
+  - 同根词
+    - int. fuck 他妈的
+    - n. fuck 性交；用以加强语气的粗话
+    - v. fuck 性交；搞糟；欺骗
+  - 近义词
+    - adj. 该死的；用以加强语气
+      - damned
+    - adv. 非常
+      - extremely
+  - 短语
+    - fucking hell 该死；他妈的
+  - 例句
+    - The fucking car won't start. 这该死的车就是发动不起来。
+    - It's fucking cold out there. 外面冷得要命。
+    - Shut the fucking door. 把那扇该死的门关上。
+  - 补充
+    - 粗俗禁忌语，正式场合应避免使用。

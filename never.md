@@ -1,3 +1,7 @@
+![](./never.webp)
+
+---
+
 - never
   - 发音
     - 英 /'nevə/

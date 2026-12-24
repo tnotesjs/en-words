@@ -1,3 +1,7 @@
+![](./preface.webp)
+
+---
+
 - preface
   - 发音
     - 英 /'prefis/

@@ -1,7 +1,11 @@
+![](./tell.webp)
+
+---
+
 - tell
   - 发音
     - 英 /tel/
-    - 美 /undefined/
+    - 美 /tel/
   - 词义
     - v. 讲；告诉
       - if someone tells you something, they communicate information, a story, their feelings etc to you

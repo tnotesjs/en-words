@@ -1,3 +1,7 @@
+![](./discovery.webp)
+
+---
+
 - discovery
   - 发音
     - 英 /dɪ'skʌv(ə)rɪ/

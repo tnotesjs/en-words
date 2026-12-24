@@ -1,3 +1,7 @@
+![](./conscientious.webp)
+
+---
+
 - conscientious
   - 发音
     - 英 /ˌkɑːnʃi'enʃəs/

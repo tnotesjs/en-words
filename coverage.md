@@ -1,3 +1,7 @@
+![](./coverage.webp)
+
+---
+
 - coverage
   - 发音
     - 英 /'kʌvərɪdʒ/

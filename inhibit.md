@@ -1,3 +1,7 @@
+![](./inhibit.webp)
+
+---
+
 - inhibit
   - 发音
     - 英 /ɪn'hɪbɪt/

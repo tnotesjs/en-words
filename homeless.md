@@ -1,3 +1,7 @@
+![](./homeless.webp)
+
+---
+
 - homeless
   - 发音
     - 英 /'həʊmlɪs/

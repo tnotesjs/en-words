@@ -1,3 +1,7 @@
+![](./daylight.webp)
+
+---
+
 - daylight
   - 发音
     - 英 /'deɪlaɪt/

@@ -1,3 +1,7 @@
+![](./paramount.webp)
+
+---
+
 - paramount
   - 发音
     - 英 /'pærəmaunt/

@@ -1,3 +1,7 @@
+![](./threshold.webp)
+
+---
+
 - threshold
   - 发音
     - 英 /'θreʃəʊld; 'θreʃ,həʊld/

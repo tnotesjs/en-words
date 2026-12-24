@@ -1,3 +1,7 @@
+![](./cowboy.webp)
+
+---
+
 - cowboy
   - 发音
     - 英 /'kaʊbɒɪ/

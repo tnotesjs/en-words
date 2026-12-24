@@ -1,3 +1,7 @@
+![](./prevention.webp)
+
+---
+
 - prevention
   - 发音
     - 英 /prɪ'venʃn/

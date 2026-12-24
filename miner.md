@@ -1,3 +1,7 @@
+![](./miner.webp)
+
+---
+
 - miner
   - 发音
     - 英 /'maɪnə/

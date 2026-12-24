@@ -1,8 +1,13 @@
+![](./subject.webp)
+
+---
+
 - subject
   - 发音
     - 英 /ˈsʌbdʒɪkt;(for adj.)ˈsʌbdʒɪkt;(for v.)səbˈdʒekt/
     - 美 /ˈsʌbdʒɪkt;(for adj.)ˈsʌbdʒɪkt;(for v.)səbˈdʒɛkt/
   - 词义
+    - n. 科目；主语
     - n. 主题
       - the thing you are talking about or considering in a conversation, discussion, book, film etc
   - 记忆

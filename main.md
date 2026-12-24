@@ -1,7 +1,11 @@
+![](./main.webp)
+
+---
+
 - main
   - 发音
     - 英 /meɪn/
-    - 美 /undefined/
+    - 美 /meɪn/
   - 词义
     - adj. 主要的；最大的
       - larger or more important than all other things, ideas etc of the same kind

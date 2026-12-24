@@ -1,3 +1,7 @@
+![](./oust.webp)
+
+---
+
 - oust
   - 发音
     - 英 /aʊst/
@@ -10,4 +14,6 @@
     - vt. 驱逐；剥夺；取代
       - shear
       - expel
+  - 例句
+    - The board voted to oust the chairman. 董事会投票罢免了董事长。
   - 补充

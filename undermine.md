@@ -1,3 +1,7 @@
+![](./undermine.webp)
+
+---
+
 - undermine
   - 发音
     - 英 /ʌndə'maɪn/

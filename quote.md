@@ -1,3 +1,7 @@
+![](./quote.webp)
+
+---
+
 - quote
   - 发音
     - 英 /kwout/

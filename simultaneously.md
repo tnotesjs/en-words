@@ -1,3 +1,7 @@
+![](./simultaneously.webp)
+
+---
+
 - simultaneously
   - 发音
     - 英 /,sɪml'teɪnɪəslɪ/

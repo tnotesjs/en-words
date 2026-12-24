@@ -1,3 +1,7 @@
+![](./humiliation.webp)
+
+---
+
 - humiliation
   - 发音
     - 英 /hju:ˌmɪlɪ'eɪʃn/

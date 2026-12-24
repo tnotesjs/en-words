@@ -1,3 +1,7 @@
+![](./vivid.webp)
+
+---
+
 - vivid
   - 发音
     - 英 /'vɪvɪd/

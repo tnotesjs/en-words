@@ -1,3 +1,7 @@
+![](./guidance.webp)
+
+---
+
 - guidance
   - 发音
     - 英 /'gaɪd(ə)ns/

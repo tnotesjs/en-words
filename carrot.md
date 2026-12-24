@@ -1,3 +1,7 @@
+![](./carrot.webp)
+
+---
+
 - carrot
   - 发音
     - 英 /'kærət/

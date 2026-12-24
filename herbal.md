@@ -1,3 +1,7 @@
+![](./herbal.webp)
+
+---
+
 - herbal
   - 发音
     - 英 /'hɜːbəl/

@@ -1,3 +1,7 @@
+![](./sensitive.webp)
+
+---
+
 - sensitive
   - 发音
     - 英 /'sensətɪv/

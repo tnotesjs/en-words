@@ -1,3 +1,7 @@
+![](./captain.webp)
+
+---
+
 - captain
   - 发音
     - 英 /'kæptɪn/

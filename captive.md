@@ -1,3 +1,7 @@
+![](./captive.webp)
+
+---
+
 - captive
   - 发音
     - 英 /'kæptɪv/

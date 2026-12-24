@@ -1,3 +1,7 @@
+![](./devote.webp)
+
+---
+
 - devote
   - 发音
     - 英 /dɪ'vout/

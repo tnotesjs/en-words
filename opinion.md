@@ -1,3 +1,7 @@
+![](./opinion.webp)
+
+---
+
 - opinion
   - 发音
     - 英 /ə'pɪnjən/

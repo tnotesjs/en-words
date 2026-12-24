@@ -1,3 +1,7 @@
+![](./incentive.webp)
+
+---
+
 - incentive
   - 发音
     - 英 /ɪn'sentɪv/

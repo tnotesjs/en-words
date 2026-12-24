@@ -1,3 +1,7 @@
+![](./twelve.webp)
+
+---
+
 - twelve
   - 发音
     - 英 /twelv/

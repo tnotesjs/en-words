@@ -1,3 +1,7 @@
+![](./rectify.webp)
+
+---
+
 - rectify
   - 发音
     - 英 /'rektɪfaɪ/

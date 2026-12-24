@@ -1,3 +1,7 @@
+![](./while.webp)
+
+---
+
 - while
   - 发音
     - 英 /waɪl/

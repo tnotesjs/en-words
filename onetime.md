@@ -1,8 +1,13 @@
+![](./onetime.webp)
+
+---
+
 - onetime
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈwʌn taɪm/
+    - 美 /ˈwʌn taɪm/
   - 词义
+    - adj. 一次性的
     - adj. 从前的,一度的
     - adv. 从前
   - 近义词

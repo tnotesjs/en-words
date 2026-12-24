@@ -1,3 +1,7 @@
+![](./metabolism.webp)
+
+---
+
 - metabolism
   - 发音
     - 英 /mɪ'tæbəlɪz(ə)m/

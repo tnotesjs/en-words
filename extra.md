@@ -1,8 +1,14 @@
+![](./extra.webp)
+
+---
+
 - extra
   - 发音
     - 英 /'ekstrə/
     - 美 /'ɛkstrə/
   - 词义
+    - n. 额外的事物
+      - something additional
     - adj. 额外的
       - more of something, in addition to the usual or standard amount or number
   - 近义词

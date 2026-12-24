@@ -1,3 +1,7 @@
+![](./heavyweight.webp)
+
+---
+
 - heavyweight
   - 发音
     - 英 /'hevɪweɪt/

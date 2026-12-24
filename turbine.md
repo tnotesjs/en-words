@@ -1,3 +1,7 @@
+![](./turbine.webp)
+
+---
+
 - turbine
   - 发音
     - 英 /'tɜːbaɪn; -ɪn/

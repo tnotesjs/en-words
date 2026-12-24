@@ -1,3 +1,7 @@
+![](./careful.webp)
+
+---
+
 - careful
   - 发音
     - 英 /ˈkeəfl/

@@ -1,3 +1,7 @@
+![](./affluent.webp)
+
+---
+
 - affluent
   - 发音
     - 英 /'æfluənt/

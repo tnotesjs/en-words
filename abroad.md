@@ -1,3 +1,7 @@
+![](./abroad.webp)
+
+---
+
 - abroad
   - 发音
     - 英 /ə'brɔːd/

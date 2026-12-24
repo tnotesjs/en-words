@@ -1,3 +1,7 @@
+![](./upward.webp)
+
+---
+
 - upward
   - 发音
     - 英 /'ʌpwəd/
@@ -5,7 +9,7 @@
   - 词义
     - adj. 向上的
       - increasing to a higher level
-    - adv. 以上
+    - adv. 向上
       - If someone moves or looks upward, they move or look up towards a higher place
   - 同根词
     - adj. up 涨的；起床的；向上的

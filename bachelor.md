@@ -1,3 +1,7 @@
+![](./bachelor.webp)
+
+---
+
 - bachelor
   - 发音
     - 英 /'bætʃələ/

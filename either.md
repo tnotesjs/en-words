@@ -1,8 +1,13 @@
+![](./either.webp)
+
+---
+
 - either
   - 发音
     - 英 /'aɪðə; 'iː-/
     - 美 /'iðɚ/
   - 词义
+    - pron. （两者中的）任何一个
     - adv. 也（不）
       - used to show that a negative statement is also true about another thing or person, or to add a different negative statement about something or someone
   - 近义词

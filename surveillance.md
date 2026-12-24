@@ -1,3 +1,7 @@
+![](./surveillance.webp)
+
+---
+
 - surveillance
   - 发音
     - 英 /sə'veɪl(ə)ns; -'veɪəns/

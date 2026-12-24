@@ -1,3 +1,7 @@
+![](./solitude.webp)
+
+---
+
 - solitude
   - 发音
     - 英 /'sɑːlətjuːd/

@@ -1,3 +1,7 @@
+![](./hinder.webp)
+
+---
+
 - hinder
   - 发音
     - 英 /'hɪndər/

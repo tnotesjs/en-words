@@ -1,3 +1,7 @@
+![](./suicide.webp)
+
+---
+
 - suicide
   - 发音
     - 英 /'s(j)uːɪsaɪd/

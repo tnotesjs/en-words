@@ -1,3 +1,7 @@
+![](./cradle.webp)
+
+---
+
 - cradle
   - 发音
     - 英 /'kreɪdl/

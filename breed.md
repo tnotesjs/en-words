@@ -1,3 +1,7 @@
+![](./breed.webp)
+
+---
+
 - breed
   - 发音
     - 英 /briːd/

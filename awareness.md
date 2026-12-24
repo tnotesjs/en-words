@@ -1,3 +1,7 @@
+![](./awareness.webp)
+
+---
+
 - awareness
   - 发音
     - 英 /ə'wernəs/

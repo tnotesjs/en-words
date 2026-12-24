@@ -1,3 +1,7 @@
+![](./suffer.webp)
+
+---
+
 - suffer
   - 发音
     - 英 /'sʌfə/

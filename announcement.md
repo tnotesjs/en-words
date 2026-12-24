@@ -1,3 +1,7 @@
+![](./announcement.webp)
+
+---
+
 - announcement
   - 发音
     - 英 /ə'naʊnsm(ə)nt/

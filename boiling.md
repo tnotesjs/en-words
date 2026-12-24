@@ -1,3 +1,7 @@
+![](./boiling.webp)
+
+---
+
 - boiling
   - 发音
     - 英 /'bɔiliŋ/

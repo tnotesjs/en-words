@@ -1,3 +1,7 @@
+![](./deterioration.webp)
+
+---
+
 - deterioration
   - 发音
     - 英 /dɪ,tɪərɪə'reɪʃn/
@@ -15,4 +19,6 @@
       - degradation
   - 短语
     - environmental deterioration 环境恶化
+  - 例句
+    - Doctors noticed a deterioration in his health. 医生注意到他的健康状况在恶化。
   - 补充

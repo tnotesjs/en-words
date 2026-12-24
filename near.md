@@ -1,3 +1,7 @@
+![](./near.webp)
+
+---
+
 - near
   - 发音
     - 英 /nɪə/
@@ -25,4 +29,6 @@
     - nearest and dearest 最亲近的(人)
     - as near as 几乎，差不多
     - near of kin 近亲的
+  - 例句
+    - Don't stand near the edge. 别站在边缘附近。
   - 补充

@@ -1,3 +1,7 @@
+![](./ascribe.webp)
+
+---
+
 - ascribe
   - 发音
     - 英 /ə'skraɪb/

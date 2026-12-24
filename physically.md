@@ -1,3 +1,7 @@
+![](./physically.webp)
+
+---
+
 - physically
   - 发音
     - 英 /'fɪzɪkəllɪ/

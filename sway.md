@@ -1,9 +1,14 @@
+![](./sway.webp)
+
+---
+
 - sway
   - 发音
     - 英 /sweɪ/
     - 美 /swe/
   - 词义
-    - v&n. 摇摆,支配
+    - v. 摇摆
+    - n. 支配
       - to move slowly from one side to another
   - 同根词
     - adj. swayback 弄伤了背的；背部下凹的（等于swaybacked）

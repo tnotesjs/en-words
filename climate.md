@@ -1,3 +1,7 @@
+![](./climate.webp)
+
+---
+
 - climate
   - 发音
     - 英 /'klaɪmət/

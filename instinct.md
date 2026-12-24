@@ -1,3 +1,7 @@
+![](./instinct.webp)
+
+---
+
 - instinct
   - 发音
     - 英 /'ɪnstɪŋkt/

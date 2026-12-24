@@ -1,3 +1,7 @@
+![](./spinach.webp)
+
+---
+
 - spinach
   - 发音
     - 英 /'spɪnɪdʒ; -ɪtʃ/

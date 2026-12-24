@@ -1,3 +1,7 @@
+![](./constantly.webp)
+
+---
+
 - constantly
   - 发音
     - 英 /'kɒnst(ə)ntlɪ/

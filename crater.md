@@ -1,3 +1,7 @@
+![](./crater.webp)
+
+---
+
 - crater
   - 发音
     - 英 /'kreɪtər/

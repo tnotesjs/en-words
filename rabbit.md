@@ -1,3 +1,7 @@
+![](./rabbit.webp)
+
+---
+
 - rabbit
   - 发音
     - 英 /'ræbɪt/
@@ -19,4 +23,6 @@
     - rabbit food 生吃的蔬菜
     - angora rabbit 安哥拉兔
     - rabbit ears 兔耳（好奇凡事都想知道）；室内天线
+  - 例句
+    - A rabbit ran across the garden. 一只兔子跑过花园。
   - 补充

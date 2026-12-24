@@ -1,3 +1,7 @@
+![](./clarify.webp)
+
+---
+
 - clarify
   - 发音
     - 英 /'klærəfaɪ/

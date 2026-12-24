@@ -1,3 +1,7 @@
+![](./dissent.webp)
+
+---
+
 - dissent
   - 发音
     - 英 /dɪ'sent/

@@ -1,9 +1,14 @@
+![](./mute.webp)
+
+---
+
 - mute
   - 发音
     - 英 /mjuːt/
     - 美 /mjut/
   - 词义
-    - adj. 哑的,不发音的vt消除(声音)
+    - adj. 哑的,不发音的
+    - vt. 消除(声音)
       - someone who is mute is unable to speak
   - 同根词
     - adj. muted 柔和的；无言的；趋缓的

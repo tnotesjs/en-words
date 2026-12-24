@@ -1,3 +1,7 @@
+![](./booklet.webp)
+
+---
+
 - booklet
   - 发音
     - 英 /'bʊklɪt/

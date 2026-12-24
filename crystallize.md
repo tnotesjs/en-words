@@ -1,3 +1,7 @@
+![](./crystallize.webp)
+
+---
+
 - crystallize
   - 发音
     - 英 /'krɪstəlaɪz/

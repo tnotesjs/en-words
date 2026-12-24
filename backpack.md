@@ -1,3 +1,7 @@
+![](./backpack.webp)
+
+---
+
 - backpack
   - 发音
     - 英 /'bækpæk/
@@ -11,4 +15,6 @@
     - n. 双肩背包，背包；远足用的背包
       - pack
       - knapsack
+  - 例句
+    - She put the books in her backpack. 她把书放进背包。
   - 补充

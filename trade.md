@@ -1,8 +1,14 @@
+![](./trade.webp)
+
+---
+
 - trade
   - 发音
     - 英 /treɪd/
     - 美 /tred/
   - 词义
+    - v. 交易；做买卖
+      - to buy and sell goods, services etc
     - n. 买卖；交易
       - the activity of buying, selling, or exchanging goods within a country or between countries
   - 同根词

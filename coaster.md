@@ -1,3 +1,7 @@
+![](./coaster.webp)
+
+---
+
 - coaster
   - 发音
     - 英 /'koustər/
@@ -22,4 +26,6 @@
       - carriole
   - 短语
     - roller coaster 过山车；云霄飞车；情绪急转突变
+  - 例句
+    - Put a coaster under the glass. 在玻璃杯下面放一个杯垫。
   - 补充

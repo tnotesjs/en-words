@@ -1,3 +1,7 @@
+![](./rigorous.webp)
+
+---
+
 - rigorous
   - 发音
     - 英 /'rɪgərəs/

@@ -1,3 +1,7 @@
+![](./statesman.webp)
+
+---
+
 - statesman
   - 发音
     - 英 /'steɪtsmən/

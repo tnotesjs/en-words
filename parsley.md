@@ -1,3 +1,7 @@
+![](./parsley.webp)
+
+---
+
 - parsley
   - 发音
     - 英 /'pɑːslɪ/

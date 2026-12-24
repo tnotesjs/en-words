@@ -1,3 +1,7 @@
+![](./specify.webp)
+
+---
+
 - specify
   - 发音
     - 英 /'spesɪfaɪ/

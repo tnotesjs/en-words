@@ -1,8 +1,14 @@
+![](./off.webp)
+
+---
+
 - off
   - 发音
     - 英 /ɒf/
     - 美 /ɔf/
   - 词义
+    - adv. 离开；脱离；关掉
+      - away from a place, or not operating
     - adv. 不上课；休息；不工作
       - a machine, piece of equipment etc that is off is not working or operating
   - 同根词

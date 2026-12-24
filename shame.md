@@ -1,9 +1,13 @@
+![](./shame.webp)
+
+---
+
 - shame
   - 发音
     - 英 /ʃeɪm/
     - 美 /ʃem/
   - 词义
-    - n. 可惜；遗憾
+    - n. 羞耻；遗憾；可惜
       - used when you wish a situation was different, and you feel sad or disappointed
   - 同根词
     - adj. shameful 可耻的；不体面的；不道德的；猥亵的

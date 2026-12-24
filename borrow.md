@@ -1,3 +1,7 @@
+![](./borrow.webp)
+
+---
+
 - borrow
   - 发音
     - 英 /'bɒrəʊ/

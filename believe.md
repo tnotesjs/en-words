@@ -1,3 +1,7 @@
+![](./believe.webp)
+
+---
+
 - believe
   - 发音
     - 英 /bɪ'liːv/

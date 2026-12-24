@@ -1,3 +1,7 @@
+![](./insert.webp)
+
+---
+
 - insert
   - 发音
     - 英 /ɪn'sɜːrt/

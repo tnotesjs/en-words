@@ -1,3 +1,7 @@
+![](./girlfriend.webp)
+
+---
+
 - girlfriend
   - 发音
     - 英 /'gɜːlfrend/

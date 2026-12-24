@@ -1,3 +1,7 @@
+![](./doorway.webp)
+
+---
+
 - doorway
   - 发音
     - 英 /'dɔːweɪ/

@@ -1,3 +1,7 @@
+![](./bedtime.webp)
+
+---
+
 - bedtime
   - 发音
     - 英 /'bedtaɪm/

@@ -1,8 +1,13 @@
+![](./dynamic.webp)
+
+---
+
 - dynamic
   - 发音
     - 英 /daɪ'næmɪk/
     - 美 /daɪ'næmɪk/
   - 词义
+    - adj. 动态的；有活力的
     - adj. 动力的,动力学的
       - continuously moving or changing
   - 同根词

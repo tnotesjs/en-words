@@ -1,3 +1,7 @@
+![](./jacket.webp)
+
+---
+
 - jacket
   - 发音
     - 英 /'dʒækɪt/

@@ -1,3 +1,7 @@
+![](./failure.webp)
+
+---
+
 - failure
   - 发音
     - 英 /'feɪljə/

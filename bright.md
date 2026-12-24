@@ -1,3 +1,7 @@
+![](./bright.webp)
+
+---
+
 - bright
   - 发音
     - 英 /braɪt/

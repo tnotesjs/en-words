@@ -1,3 +1,7 @@
+![](./catastrophic.webp)
+
+---
+
 - catastrophic
   - 发音
     - 英 /kætə'strɒfɪk/

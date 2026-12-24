@@ -1,3 +1,7 @@
+![](./kindness.webp)
+
+---
+
 - kindness
   - 发音
     - 英 /'kaɪn(d)nɪs/

@@ -1,3 +1,7 @@
+![](./clean.webp)
+
+---
+
 - clean
   - 发音
     - 英 /kliːn/

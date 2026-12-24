@@ -1,3 +1,7 @@
+![](./single.webp)
+
+---
+
 - single
   - 发音
     - 英 /'sɪŋg(ə)l/

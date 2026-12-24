@@ -1,3 +1,7 @@
+![](./admission.webp)
+
+---
+
 - admission
   - 发音
     - 英 / əd'mɪʃn/

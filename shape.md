@@ -1,8 +1,14 @@
+![](./shape.webp)
+
+---
+
 - shape
   - 发音
     - 英 /ʃeɪp/
     - 美 /ʃep/
   - 词义
+    - v. 塑造；形成
+      - to make something have a particular shape, or to influence the way something develops
     - n. 外形；形状
       - the form that something has, for example round, square,  triangular  etc
   - 记忆

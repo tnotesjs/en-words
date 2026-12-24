@@ -1,3 +1,7 @@
+![](./approach.webp)
+
+---
+
 - approach
   - 发音
     - 英 /ə'proutʃ/

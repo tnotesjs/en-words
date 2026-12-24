@@ -1,3 +1,7 @@
+![](./theory.webp)
+
+---
+
 - theory
   - 发音
     - 英 /'θɪəri/

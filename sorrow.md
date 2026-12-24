@@ -1,3 +1,7 @@
+![](./sorrow.webp)
+
+---
+
 - sorrow
   - 发音
     - 英 /'sɒrəʊ/

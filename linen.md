@@ -1,3 +1,7 @@
+![](./linen.webp)
+
+---
+
 - linen
   - 发音
     - 英 /'lɪnɪn/

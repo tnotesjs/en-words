@@ -1,8 +1,14 @@
+![](./coach.webp)
+
+---
+
 - coach
   - 发音
     - 英 /kəʊtʃ/
     - 美 /kotʃ/
   - 词义
+    - n. 长途汽车
+    - v. 训练；指导
     - n. 教练
       - someone who trains a person or team in a sport
   - 记忆

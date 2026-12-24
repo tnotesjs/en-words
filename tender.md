@@ -1,3 +1,7 @@
+![](./tender.webp)
+
+---
+
 - tender
   - 发音
     - 英 /'tendər/

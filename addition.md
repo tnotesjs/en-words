@@ -1,3 +1,7 @@
+![](./addition.webp)
+
+---
+
 - addition
   - 发音
     - 英 /ə'dɪʃn/

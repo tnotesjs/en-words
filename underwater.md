@@ -1,10 +1,14 @@
+![](./underwater.webp)
+
+---
+
 - underwater
   - 发音
     - 英 /ʌndə'wɔːtə/
     - 美 /,ʌndɚ'wɔtɚ/
   - 词义
-    - adj. 在水中生长的
-      - Underwater is also an adjective
+    - adj. 水下的
+      - existing, happening, or used below the surface of water
   - 近义词
     - adj. 在水中的；水面下的
       - submerged

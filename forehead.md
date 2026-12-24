@@ -1,3 +1,7 @@
+![](./forehead.webp)
+
+---
+
 - forehead
   - 发音
     - 英 /'fɔːhed; 'fɒrɪd/

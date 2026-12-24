@@ -1,3 +1,7 @@
+![](./manufacturer.webp)
+
+---
+
 - manufacturer
   - 发音
     - 英 /,mænjʊ'fæktʃ(ə)rə(r)/

@@ -1,9 +1,14 @@
+![](./combat.webp)
+
+---
+
 - combat
   - 发音
     - 英 /'kɑːmbæt/
     - 美 /'kɑmbæt/
   - 词义
-    - v&n. 战斗，格斗
+    - v. 战斗
+    - n. 格斗
       - fighting, especially during a war
   - 记忆
     - com(共同) + bat(打， 击) → 共同打 → 战斗， 格斗

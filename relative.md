@@ -1,8 +1,14 @@
+![](./relative.webp)
+
+---
+
 - relative
   - 发音
     - 英 /'relətɪv/
     - 美 /'rɛlətɪv/
   - 词义
+    - adj. 相对的；比较的
+      - compared to someone or something else
     - n. 亲戚
       - a member of your family
   - 记忆

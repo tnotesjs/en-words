@@ -1,3 +1,7 @@
+![](./retirement.webp)
+
+---
+
 - retirement
   - 发音
     - 英 /rɪ'taɪəm(ə)nt/

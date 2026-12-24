@@ -1,9 +1,13 @@
+![](./disciplinary.webp)
+
+---
+
 - disciplinary
   - 发音
     - 英 /'dɪsɪplɪn(ə)rɪ; ,dɪsɪ'plɪn-/
     - 美 /'dɪsəplənɛri/
   - 词义
-    - adj. 规律的；训练的；训诫的
+    - adj. 纪律的；惩戒的；训练的
       - Disciplinary bodies or actions are concerned with making sure that people obey rules or regulations and that they are punished if they do not
   - 同根词
     - adj. disciplined 遵守纪律的；受过训练的

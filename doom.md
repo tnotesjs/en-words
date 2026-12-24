@@ -1,9 +1,14 @@
+![](./doom.webp)
+
+---
+
 - doom
   - 发音
     - 英 /duːm/
     - 美 /dʊm/
   - 词义
-    - v. 注定，命定n厄运
+    - v. 注定，命定
+    - n. 厄运
       - to make someone or something certain to fail, die, be destroyed etc
   - 同根词
     - n. doomsday 世界末日；最后的审判日

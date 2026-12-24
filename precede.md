@@ -1,3 +1,7 @@
+![](./precede.webp)
+
+---
+
 - precede
   - 发音
     - 英 /prɪ'siːd/

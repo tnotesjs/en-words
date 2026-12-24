@@ -1,6 +1,10 @@
+![](./misguided.webp)
+
+---
+
 - misguided
   - 发音
-    - 英 /undefined/
+    - 英 /,mɪs'ɡaɪdɪd/
     - 美 /,mɪs'ɡaɪdɪd/
   - 词义
     - adj. 被误导的

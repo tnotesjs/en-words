@@ -1,3 +1,7 @@
+![](./blessed.webp)
+
+---
+
 - blessed
   - 发音
     - 英 /'blesɪd; blest/

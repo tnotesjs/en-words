@@ -1,3 +1,7 @@
+![](./danish.webp)
+
+---
+
 - Danish
   - 发音
     - 英 /'deɪnɪʃ/

@@ -1,8 +1,14 @@
+![](./ship.webp)
+
+---
+
 - ship
   - 发音
     - 英 /ʃɪp/
     - 美 /ʃɪp/
   - 词义
+    - v. 运送；装运
+      - to send goods somewhere by ship, plane, truck etc
     - n. 船
       - a large boat used for carrying people or goods across the sea
   - 记忆

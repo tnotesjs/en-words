@@ -1,8 +1,14 @@
+![](./resume.webp)
+
+---
+
 - resume
   - 发音
     - 英 /rɪ'zuːm/
-    - 美 /undefined/
+    - 美 /rɪˈzuːm/
   - 词义
+    - n. 简历
+      - a short written account of your education and previous jobs
     - v. 重新开始，继续
       - to start doing something again after stopping or being interrupted
   - 记忆

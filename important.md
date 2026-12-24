@@ -1,3 +1,7 @@
+![](./important.webp)
+
+---
+
 - important
   - 发音
     - 英 /ɪm'pɔːt(ə)nt/

@@ -1,3 +1,7 @@
+![](./fabricate.webp)
+
+---
+
 - fabricate
   - 发音
     - 英 /'fæbrɪkeɪt/

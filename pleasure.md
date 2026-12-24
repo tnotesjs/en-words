@@ -1,3 +1,7 @@
+![](./pleasure.webp)
+
+---
+
 - pleasure
   - 发音
     - 英 /'pleʒə/

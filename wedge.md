@@ -1,3 +1,7 @@
+![](./wedge.webp)
+
+---
+
 - wedge
   - 发音
     - 英 /wedʒ/
@@ -5,7 +9,7 @@
   - 词义
     - n. 楔子；楔形物
       - a piece of wood, metal etc that has one thick edge and one pointed edge and is used especially for keeping a door open or for splitting wood
-    - vt. ■入，塞入
+    - vt. 楔入；塞入
       - If you wedge something somewhere, you fit it there tightly
   - 记忆
     - 楔子(wedge)的边缘(edge)很尖锐

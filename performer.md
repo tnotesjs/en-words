@@ -1,3 +1,7 @@
+![](./performer.webp)
+
+---
+
 - performer
   - 发音
     - 英 /pə'fɔːmə(r)/

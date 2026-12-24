@@ -1,3 +1,7 @@
+![](./grove.webp)
+
+---
+
 - grove
   - 发音
     - 英 /grəʊv/

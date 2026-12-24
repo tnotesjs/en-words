@@ -1,9 +1,13 @@
+![](./privacy.webp)
+
+---
+
 - privacy
   - 发音
     - 英 /'privəsi/
     - 美 /'praɪvəsi/
   - 词义
-    - n. 隐居；私事，隐私
+    - n. 隐私；私生活
       - the state of being free from public attention
   - 记忆
     - 来自private (a. 私人的)

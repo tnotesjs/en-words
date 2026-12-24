@@ -1,3 +1,7 @@
+![](./wrist.webp)
+
+---
+
 - wrist
   - 发音
     - 英 /rɪst/

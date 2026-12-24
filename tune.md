@@ -1,9 +1,14 @@
+![](./tune.webp)
+
+---
+
 - tune
   - 发音
     - 英 /tjuːn/
     - 美 /tun/
   - 词义
-    - n. 曲调vt调音,调整
+    - n. 曲调
+    - vt. 调音,调整
       - a series of musical notes that are played or sung and are nice to listen to
   - 同根词
     - adj. tuned 经调谐的；谱好曲的；调好台的

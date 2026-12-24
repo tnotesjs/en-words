@@ -1,3 +1,7 @@
+![](./generate.webp)
+
+---
+
 - generate
   - 发音
     - 英 /'dʒenəreɪt/

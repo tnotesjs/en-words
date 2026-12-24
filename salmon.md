@@ -1,3 +1,7 @@
+![](./salmon.webp)
+
+---
+
 - salmon
   - 发音
     - 英 /'sæmən/

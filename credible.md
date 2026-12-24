@@ -1,3 +1,7 @@
+![](./credible.webp)
+
+---
+
 - credible
   - 发音
     - 英 /'kredɪb(ə)l/

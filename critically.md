@@ -1,3 +1,7 @@
+![](./critically.webp)
+
+---
+
 - critically
   - 发音
     - 英 /'krɪtɪklɪ/

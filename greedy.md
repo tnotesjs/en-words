@@ -1,3 +1,7 @@
+![](./greedy.webp)
+
+---
+
 - greedy
   - 发音
     - 英 /'griːdɪ/

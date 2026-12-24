@@ -1,3 +1,7 @@
+![](./providing.webp)
+
+---
+
 - providing
   - 发音
     - 英 /prə'vaɪdɪŋ/

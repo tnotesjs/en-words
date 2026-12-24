@@ -1,3 +1,7 @@
+![](./sixty.webp)
+
+---
+
 - sixty
   - 发音
     - 英 /'sɪkstɪ/

@@ -1,3 +1,7 @@
+![](./corporate.webp)
+
+---
+
 - corporate
   - 发音
     - 英 /'kɔːrpərət/

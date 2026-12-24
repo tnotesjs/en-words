@@ -1,3 +1,7 @@
+![](./cricket.webp)
+
+---
+
 - cricket
   - 发音
     - 英 /'krɪkɪt/
@@ -14,4 +18,6 @@
   - 短语
     - play cricket ◎打板球
     - cricket bat 板球拍
+  - 例句
+    - They played cricket after school. 他们放学后打板球。
   - 补充

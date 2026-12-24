@@ -1,8 +1,14 @@
+![](./tank.webp)
+
+---
+
 - tank
   - 发音
     - 英 /tæŋk/
     - 美 /tæŋk/
   - 词义
+    - n. 坦克
+      - a heavy military vehicle with a large gun, that moves on metal belts
     - n. （盛液体、气体的）大容器；缸；大桶
       - a large container for storing liquid or gas
   - 记忆

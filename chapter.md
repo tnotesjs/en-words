@@ -1,3 +1,7 @@
+![](./chapter.webp)
+
+---
+
 - chapter
   - 发音
     - 英 /'tʃæptə/

@@ -1,3 +1,7 @@
+![](./environmentalist.webp)
+
+---
+
 - environmentalist
   - 发音
     - 英 /ɪn,vaɪrən'ment(ə)lɪst; en-/
@@ -11,4 +15,6 @@
     - n. environment 环境，外界
     - n. environmentalism 环境保护论
     - vt. environ 环绕；包围；（敌意地或保护性的）围住
+  - 例句
+    - The environmentalist spoke about climate change. 这位环保人士谈到了气候变化。
   - 补充

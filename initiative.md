@@ -1,3 +1,7 @@
+![](./initiative.webp)
+
+---
+
 - initiative
   - 发音
     - 英 /ɪ'nɪʃɪətɪv; -ʃə-/

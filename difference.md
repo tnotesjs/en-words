@@ -1,3 +1,7 @@
+![](./difference.webp)
+
+---
+
 - difference
   - 发音
     - 英 /'dɪf(ə)r(ə)ns/

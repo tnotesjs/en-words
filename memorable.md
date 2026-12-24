@@ -1,3 +1,7 @@
+![](./memorable.webp)
+
+---
+
 - memorable
   - 发音
     - 英 /'mem(ə)rəb(ə)l/

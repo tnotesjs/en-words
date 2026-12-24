@@ -1,3 +1,7 @@
+![](./pioneer.webp)
+
+---
+
 - pioneer
   - 发音
     - 英 /paɪə'nɪə/

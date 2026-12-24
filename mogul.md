@@ -1,7 +1,11 @@
+![](./mogul.webp)
+
+---
+
 - mogul
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈməʊɡl/
+    - 美 /ˈmoʊɡl/
   - 词义
     - n. 显要人物；有权势的人
   - 近义词

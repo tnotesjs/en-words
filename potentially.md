@@ -1,6 +1,10 @@
+![](./potentially.webp)
+
+---
+
 - potentially
   - 发音
-    - 英 /undefined/
+    - 英 /pə'tɛnʃəli/
     - 美 /pə'tɛnʃəli/
   - 词义
     - adv. 潜在地

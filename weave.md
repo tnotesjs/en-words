@@ -1,3 +1,7 @@
+![](./weave.webp)
+
+---
+
 - weave
   - 发音
     - 英 /wiːv/

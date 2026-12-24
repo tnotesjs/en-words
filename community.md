@@ -1,3 +1,7 @@
+![](./community.webp)
+
+---
+
 - community
   - 发音
     - 英 /kəˈmju:nətɪ/

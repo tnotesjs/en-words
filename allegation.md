@@ -1,9 +1,13 @@
+![](./allegation.webp)
+
+---
+
 - allegation
   - 发音
     - 英 /ælɪ'geɪʃ(ə)n/
     - 美 /'ælə'geʃən/
   - 词义
-    - n. 主张，断言,辩解
+    - n. 指控；宣称
   - 同根词
     - adj. alleged 所谓的；声称的；被断言的
     - v. alleged 宣称（allege的过去式和过去分词）；断言
@@ -15,4 +19,6 @@
       - assurance
       - affirmation
       - claim
+  - 例句
+    - The allegation has not been proved. 这项指控尚未得到证实。
   - 补充

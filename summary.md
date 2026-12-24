@@ -1,3 +1,7 @@
+![](./summary.webp)
+
+---
+
 - summary
   - 发音
     - 英 /'sʌməri/

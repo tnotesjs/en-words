@@ -1,3 +1,7 @@
+![](./savor.webp)
+
+---
+
 - savor
   - 发音
     - 英 /'seivə/

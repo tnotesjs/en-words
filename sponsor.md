@@ -1,3 +1,7 @@
+![](./sponsor.webp)
+
+---
+
 - sponsor
   - 发音
     - 英 /'spɑːnsər/

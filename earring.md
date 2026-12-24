@@ -1,3 +1,7 @@
+![](./earring.webp)
+
+---
+
 - earring
   - 发音
     - 英 /'ɪərɪŋ/

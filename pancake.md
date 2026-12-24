@@ -1,3 +1,7 @@
+![](./pancake.webp)
+
+---
+
 - pancake
   - 发音
     - 英 /'pænkeɪk/

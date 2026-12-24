@@ -1,3 +1,7 @@
+![](./truly.webp)
+
+---
+
 - truly
   - 发音
     - 英 /'truːlɪ/

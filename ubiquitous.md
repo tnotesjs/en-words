@@ -1,3 +1,7 @@
+![](./ubiquitous.webp)
+
+---
+
 - ubiquitous
   - 发音
     - 英 /juː'bɪkwɪtəs/

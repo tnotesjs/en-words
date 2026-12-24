@@ -1,3 +1,7 @@
+![](./athletic.webp)
+
+---
+
 - athletic
   - 发音
     - 英 /æθ'letɪk/

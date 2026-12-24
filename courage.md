@@ -1,3 +1,7 @@
+![](./courage.webp)
+
+---
+
 - courage
   - 发音
     - 英 /'kʌrɪdʒ/

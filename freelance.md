@@ -1,3 +1,7 @@
+![](./freelance.webp)
+
+---
+
 - freelance
   - 发音
     - 英 /'friːlɑːns/

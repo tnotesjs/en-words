@@ -1,3 +1,7 @@
+![](./technical.webp)
+
+---
+
 - technical
   - 发音
     - 英 /'teknɪkl/
@@ -49,5 +53,5 @@
   - 例句
     - Our staff will be available to give you technical support . 有我们的员工向你提供技术支持。
     - I have no technical knowledge at all. 我一点技术知识都没有。
-    - {"COLLOINEXA":["technical training"]} 技术培训
+    - technical training 技术培训
   - 补充

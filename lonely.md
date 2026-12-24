@@ -1,3 +1,7 @@
+![](./lonely.webp)
+
+---
+
 - lonely
   - 发音
     - 英 /'ləʊnlɪ/

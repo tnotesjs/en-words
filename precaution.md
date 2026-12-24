@@ -1,3 +1,7 @@
+![](./precaution.webp)
+
+---
+
 - precaution
   - 发音
     - 英 /pri'kɔːʃən/

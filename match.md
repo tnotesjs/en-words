@@ -1,8 +1,13 @@
+![](./match.webp)
+
+---
+
 - match
   - 发音
     - 英 /mætʃ/
     - 美 /mætʃ/
   - 词义
+    - n. 比赛；火柴
     - v. 找到与⋯⋯相配之物，使相配；使成对
       - if one thing matches another, or if two things match, they look attractive together because they are a similar colour, pattern etc
   - 同根词

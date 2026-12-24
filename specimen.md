@@ -1,3 +1,7 @@
+![](./specimen.webp)
+
+---
+
 - specimen
   - 发音
     - 英 /'spesɪmən/

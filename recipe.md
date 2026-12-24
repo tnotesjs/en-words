@@ -1,3 +1,7 @@
+![](./recipe.webp)
+
+---
+
 - recipe
   - 发音
     - 英 /'resəpi/

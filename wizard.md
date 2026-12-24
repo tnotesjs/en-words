@@ -1,3 +1,7 @@
+![](./wizard.webp)
+
+---
+
 - wizard
   - 发音
     - 英 /'wɪzəd/

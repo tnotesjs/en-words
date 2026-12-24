@@ -1,3 +1,7 @@
+![](./spacecraft.webp)
+
+---
+
 - spacecraft
   - 发音
     - 英 /'speɪskræft/

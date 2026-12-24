@@ -1,3 +1,7 @@
+![](./groom.webp)
+
+---
+
 - groom
   - 发音
     - 英 /gruːm/

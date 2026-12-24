@@ -1,3 +1,7 @@
+![](./ownership.webp)
+
+---
+
 - ownership
   - 发音
     - 英 /'əʊnəʃɪp/

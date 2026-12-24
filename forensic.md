@@ -1,3 +1,7 @@
+![](./forensic.webp)
+
+---
+
 - forensic
   - 发音
     - 英 /fə'rensɪk/

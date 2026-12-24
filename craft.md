@@ -1,3 +1,7 @@
+![](./craft.webp)
+
+---
+
 - craft
   - 发音
     - 英 /kræft/

@@ -1,3 +1,7 @@
+![](./overt.webp)
+
+---
+
 - overt
   - 发音
     - 英 /ou'vɜːrt/

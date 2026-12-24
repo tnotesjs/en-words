@@ -1,3 +1,7 @@
+![](./betrayal.webp)
+
+---
+
 - betrayal
   - 发音
     - 英 /bɪ'treɪəl/

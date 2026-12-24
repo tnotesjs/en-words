@@ -1,3 +1,7 @@
+![](./interpret.webp)
+
+---
+
 - interpret
   - 发音
     - 英 /ɪn'tɜːrprɪt/

@@ -1,3 +1,7 @@
+![](./seventeen.webp)
+
+---
+
 - seventeen
   - 发音
     - 英 /sev(ə)n'tiːn; 'sev(ə)ntiːn/

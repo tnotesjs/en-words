@@ -1,3 +1,7 @@
+![](./secondly.webp)
+
+---
+
 - secondly
   - 发音
     - 英 /'sek(ə)ndlɪ/

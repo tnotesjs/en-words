@@ -1,9 +1,13 @@
+![](./signature.webp)
+
+---
+
 - signature
   - 发音
     - 英 /'sɪgnətʃə/
     - 美 /'sɪgnətʃɚ/
   - 词义
-    - n. 签名,信号
+    - n. 签名；署名
       - your name written in the way you usually write it, for example at the end of a letter, or on a cheque etc, to show that you have written it
   - 同根词
     - adj. signed 有符号的；已签字的；有正负之分的

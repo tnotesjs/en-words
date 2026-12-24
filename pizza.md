@@ -1,3 +1,7 @@
+![](./pizza.webp)
+
+---
+
 - pizza
   - 发音
     - 英 /'piːtsə; 'pɪtsə/

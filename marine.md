@@ -1,3 +1,7 @@
+![](./marine.webp)
+
+---
+
 - marine
   - 发音
     - 英 /mə'riːn/

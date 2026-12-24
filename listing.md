@@ -1,3 +1,7 @@
+![](./listing.webp)
+
+---
+
 - listing
   - 发音
     - 英 /'listiŋ/
@@ -22,4 +26,6 @@
     - directory listing [计]目录列表
     - listing price 牌价；上市价格
     - secondary listing 第二上市；次上市，次级上市
+  - 例句
+    - Check the listing for the price. 查看列表上的价格。
   - 补充

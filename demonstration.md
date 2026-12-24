@@ -1,3 +1,7 @@
+![](./demonstration.webp)
+
+---
+
 - demonstration
   - 发音
     - 英 /demən'streɪʃ(ə)n/

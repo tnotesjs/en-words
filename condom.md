@@ -1,3 +1,7 @@
+![](./condom.webp)
+
+---
+
 - condom
   - 发音
     - 英 /'kɒndəm/
@@ -9,4 +13,6 @@
     - n. [医]避孕套；阴茎套
       - French letter
       - cundum
+  - 例句
+    - Condoms can help prevent disease. 避孕套有助于预防疾病。
   - 补充

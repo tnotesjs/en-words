@@ -1,3 +1,7 @@
+![](./alcoholism.webp)
+
+---
+
 - alcoholism
   - 发音
     - 英 /'ælkəhɒlɪz(ə)m/

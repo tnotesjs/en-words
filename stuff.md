@@ -1,3 +1,7 @@
+![](./stuff.webp)
+
+---
+
 - stuff
   - 发音
     - 英 /stʌf/

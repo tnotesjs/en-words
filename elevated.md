@@ -1,3 +1,7 @@
+![](./elevated.webp)
+
+---
+
 - elevated
   - 发音
     - 英 /'eliveitid/

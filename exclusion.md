@@ -1,3 +1,7 @@
+![](./exclusion.webp)
+
+---
+
 - exclusion
   - 发音
     - 英 /ɪk'skluːʒ(ə)n; ek-/

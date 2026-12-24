@@ -1,3 +1,7 @@
+![](./uprising.webp)
+
+---
+
 - uprising
   - 发音
     - 英 /'ʌpraɪzɪŋ/

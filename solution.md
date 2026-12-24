@@ -1,3 +1,7 @@
+![](./solution.webp)
+
+---
+
 - solution
   - 发音
     - 英 /sə'luːʃn/

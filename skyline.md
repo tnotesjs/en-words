@@ -1,3 +1,7 @@
+![](./skyline.webp)
+
+---
+
 - skyline
   - 发音
     - 英 /'skaɪlaɪn/

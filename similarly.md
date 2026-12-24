@@ -1,3 +1,7 @@
+![](./similarly.webp)
+
+---
+
 - similarly
   - 发音
     - 英 /'sɪmələlɪ/

@@ -1,3 +1,7 @@
+![](./brake.webp)
+
+---
+
 - brake
   - 发音
     - 英 /breɪk/
@@ -5,7 +9,7 @@
   - 词义
     - n. 闸；刹车；制动器
       - a piece of equipment that makes a vehicle go more slowly or stop
-    - V. 刹（车）；用制动器减速
+    - v. 刹（车）；用制动器减速
       - to make a vehicle or bicycle go more slowly or stop by using its brake
   - 近义词
     - n. 闸，[机][车辆]刹车；阻碍

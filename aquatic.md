@@ -1,3 +1,7 @@
+![](./aquatic.webp)
+
+---
+
 - aquatic
   - 发音
     - 英 /ə'kwætɪk/

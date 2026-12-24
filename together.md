@@ -1,3 +1,7 @@
+![](./together.webp)
+
+---
+
 - together
   - 发音
     - 英 /tə'geðə/

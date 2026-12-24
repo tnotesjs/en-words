@@ -1,3 +1,7 @@
+![](./wreck.webp)
+
+---
+
 - wreck
   - 发音
     - 英 /rek/

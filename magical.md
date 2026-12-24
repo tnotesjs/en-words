@@ -1,3 +1,7 @@
+![](./magical.webp)
+
+---
+
 - magical
   - 发音
     - 英 /'mædʒɪk(ə)l/

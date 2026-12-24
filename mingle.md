@@ -1,3 +1,7 @@
+![](./mingle.webp)
+
+---
+
 - mingle
   - 发音
     - 英 /'mɪŋgl/

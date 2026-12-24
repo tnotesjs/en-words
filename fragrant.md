@@ -1,3 +1,7 @@
+![](./fragrant.webp)
+
+---
+
 - fragrant
   - 发音
     - 英 /'freɪgrənt/

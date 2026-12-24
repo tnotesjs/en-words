@@ -1,3 +1,7 @@
+![](./industrial.webp)
+
+---
+
 - industrial
   - 发音
     - 英 /ɪn'dʌstrɪəl/

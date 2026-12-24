@@ -1,3 +1,7 @@
+![](./heavy.webp)
+
+---
+
 - heavy
   - 发音
     - 英 /'hevɪ/

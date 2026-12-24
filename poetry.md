@@ -1,3 +1,7 @@
+![](./poetry.webp)
+
+---
+
 - poetry
   - 发音
     - 英 /'pouətri/

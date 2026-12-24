@@ -1,3 +1,7 @@
+![](./patrol.webp)
+
+---
+
 - patrol
   - 发音
     - 英 /pə'trəʊl/

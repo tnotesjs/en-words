@@ -1,3 +1,7 @@
+![](./advantage.webp)
+
+---
+
 - advantage
   - 发音
     - 英 /əd'vɑːntɪdʒ/

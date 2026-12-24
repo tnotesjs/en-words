@@ -1,3 +1,7 @@
+![](./faction.webp)
+
+---
+
 - faction
   - 发音
     - 英 /'fækʃn/

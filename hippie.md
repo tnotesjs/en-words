@@ -1,3 +1,7 @@
+![](./hippie.webp)
+
+---
+
 - hippie
   - 发音
     - 英 /'hɪpɪ/

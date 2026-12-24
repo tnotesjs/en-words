@@ -1,3 +1,7 @@
+![](./dissolve.webp)
+
+---
+
 - dissolve
   - 发音
     - 英 /dɪ'zɑːlv/

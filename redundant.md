@@ -1,3 +1,7 @@
+![](./redundant.webp)
+
+---
+
 - redundant
   - 发音
     - 英 /rɪ'dʌndənt/

@@ -1,3 +1,7 @@
+![](./figure.webp)
+
+---
+
 - figure
   - 发音
     - 英 /'fɪgjər/

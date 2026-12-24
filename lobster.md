@@ -1,3 +1,7 @@
+![](./lobster.webp)
+
+---
+
 - lobster
   - 发音
     - 英 /'lɒbstə/

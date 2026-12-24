@@ -1,3 +1,7 @@
+![](./bilingual.webp)
+
+---
+
 - bilingual
   - 发音
     - 英 /baɪ'lɪŋgw(ə)l/

@@ -1,3 +1,7 @@
+![](./significantly.webp)
+
+---
+
 - significantly
   - 发音
     - 英 /sɪg'nɪfɪk(ə)ntlɪ/

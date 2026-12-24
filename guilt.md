@@ -1,3 +1,7 @@
+![](./guilt.webp)
+
+---
+
 - guilt
   - 发音
     - 英 /gɪlt/

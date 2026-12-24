@@ -1,3 +1,7 @@
+![](./shortage.webp)
+
+---
+
 - shortage
   - 发音
     - 英 /'ʃɔːrtɪdʒ/

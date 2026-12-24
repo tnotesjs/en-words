@@ -1,3 +1,7 @@
+![](./recommendation.webp)
+
+---
+
 - recommendation
   - 发音
     - 英 /,rekəmen'deɪʃ(ə)n/

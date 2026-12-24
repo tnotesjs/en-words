@@ -1,3 +1,7 @@
+![](./possibility.webp)
+
+---
+
 - possibility
   - 发音
     - 英 /,pɒsɪ'bɪlɪtɪ/

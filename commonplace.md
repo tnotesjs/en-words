@@ -1,3 +1,7 @@
+![](./commonplace.webp)
+
+---
+
 - commonplace
   - 发音
     - 英 /'kɑːmənpleɪs/

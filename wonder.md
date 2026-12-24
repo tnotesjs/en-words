@@ -1,8 +1,14 @@
+![](./wonder.webp)
+
+---
+
 - wonder
   - 发音
     - 英 /'wʌndə/
     - 美 /'wʌndɚ/
   - 词义
+    - v. 想知道；好奇
+      - to think about something because you want to know more
     - n. 奇观；奇迹
       - used to say that you are not surprised by something
   - 同根词

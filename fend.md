@@ -1,3 +1,7 @@
+![](./fend.webp)
+
+---
+
 - fend
   - 发音
     - 英 /fend/

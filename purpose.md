@@ -1,3 +1,7 @@
+![](./purpose.webp)
+
+---
+
 - purpose
   - 发音
     - 英 /'pɜːpəs/

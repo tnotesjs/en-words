@@ -1,3 +1,7 @@
+![](./remonstrate.webp)
+
+---
+
 - remonstrate
   - 发音
     - 英 /'remɔnˌstreit/

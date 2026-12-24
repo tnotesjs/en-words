@@ -1,3 +1,7 @@
+![](./northeastern.webp)
+
+---
+
 - northeastern
   - 发音
     - 英 /,nɔ:θ'i:stən/

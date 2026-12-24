@@ -1,3 +1,7 @@
+![](./limitation.webp)
+
+---
+
 - limitation
   - 发音
     - 英 /ˌlɪmɪ'teɪʃn/

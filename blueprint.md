@@ -1,3 +1,7 @@
+![](./blueprint.webp)
+
+---
+
 - blueprint
   - 发音
     - 英 /'bluːprɪnt/

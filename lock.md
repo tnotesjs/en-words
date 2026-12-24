@@ -1,10 +1,14 @@
+![](./lock.webp)
+
+---
+
 - lock
   - 发音
     - 英 /lɒk/
     - 美 /lɑk/
   - 词义
     - v. 锁；锁住
-      - to fasten something, usually with a key, so that other people cannot open it, or to be fastened like this （
+      - to fasten something, usually with a key, so that other people cannot open it, or to be fastened like this
   - 记忆
     - 著名保鲜盒品牌： Lock & Lock(乐扣乐扣)
   - 同根词

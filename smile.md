@@ -1,9 +1,14 @@
+![](./smile.webp)
+
+---
+
 - smile
   - 发音
     - 英 /smaɪl/
     - 美 /smaɪl/
   - 词义
-    - v & n. 微笑
+    - v. 微笑
+    - n. 微笑
       - to make your mouth curve upwards, in order to be friendly or because you are happy or amused
   - 记忆
     - 2008年北京奥运会志愿者口号： The volunteer’s smile is the best name card of Beijing. 志愿者的微笑是北京最好的名片。

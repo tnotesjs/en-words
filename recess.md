@@ -1,3 +1,7 @@
+![](./recess.webp)
+
+---
+
 - recess
   - 发音
     - 英 /rɪ'ses/

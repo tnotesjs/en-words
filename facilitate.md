@@ -1,3 +1,7 @@
+![](./facilitate.webp)
+
+---
+
 - facilitate
   - 发音
     - 英 /fə'sɪlɪteɪt/

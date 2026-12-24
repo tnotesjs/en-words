@@ -1,3 +1,7 @@
+![](./proportion.webp)
+
+---
+
 - proportion
   - 发音
     - 英 /prə'pɔːrʃn/

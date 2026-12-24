@@ -1,9 +1,14 @@
+![](./bat.webp)
+
+---
+
 - bat
   - 发音
     - 英 /bæt/
     - 美 /bæt/
   - 词义
-    - n. 蝙蝠,球棒v用球棒击球
+    - n. 蝙蝠,球棒
+    - v. 用球棒击球
       - a small animal like a mouse with wings that flies around at night
   - 同根词
     - adj. battered 破旧的；磨损的；弄垮的；受到虐待的

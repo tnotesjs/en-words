@@ -1,3 +1,7 @@
+![](./conclude.webp)
+
+---
+
 - conclude
   - 发音
     - 英 /kən'kluːd/

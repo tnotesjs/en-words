@@ -1,3 +1,7 @@
+![](./pulse.webp)
+
+---
+
 - pulse
   - 发音
     - 英 /pʌls/

@@ -1,3 +1,7 @@
+![](./rally.webp)
+
+---
+
 - rally
   - 发音
     - 英 /'ræli/

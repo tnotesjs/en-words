@@ -1,3 +1,7 @@
+![](./player.webp)
+
+---
+
 - player
   - 发音
     - 英 /'pleɪə/

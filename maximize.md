@@ -1,3 +1,7 @@
+![](./maximize.webp)
+
+---
+
 - maximize
   - 发音
     - 英 /'mæksimaiz/

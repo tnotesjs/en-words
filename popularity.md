@@ -1,3 +1,7 @@
+![](./popularity.webp)
+
+---
+
 - popularity
   - 发音
     - 英 /pɒpjʊ'lærətɪ/

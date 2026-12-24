@@ -1,3 +1,7 @@
+![](./aware.webp)
+
+---
+
 - aware
   - 发音
     - 英 /ə'wer/

@@ -1,3 +1,7 @@
+![](./milky.webp)
+
+---
+
 - milky
   - 发音
     - 英 /'mɪlkɪ/

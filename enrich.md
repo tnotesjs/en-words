@@ -1,3 +1,7 @@
+![](./enrich.webp)
+
+---
+
 - enrich
   - 发音
     - 英 /ɪn'rɪtʃ/

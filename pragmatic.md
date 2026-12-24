@@ -1,3 +1,7 @@
+![](./pragmatic.webp)
+
+---
+
 - pragmatic
   - 发音
     - 英 /præg'mætɪk/

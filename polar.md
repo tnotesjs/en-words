@@ -1,3 +1,7 @@
+![](./polar.webp)
+
+---
+
 - polar
   - 发音
     - 英 /'poulər/

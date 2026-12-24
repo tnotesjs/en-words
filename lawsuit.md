@@ -1,3 +1,7 @@
+![](./lawsuit.webp)
+
+---
+
 - lawsuit
   - 发音
     - 英 /'lɔːsuːt/

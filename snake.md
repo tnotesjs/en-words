@@ -1,3 +1,7 @@
+![](./snake.webp)
+
+---
+
 - snake
   - 发音
     - 英 /sneɪk/

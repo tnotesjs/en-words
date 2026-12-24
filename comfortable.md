@@ -1,3 +1,7 @@
+![](./comfortable.webp)
+
+---
+
 - comfortable
   - 发音
     - 英 /ˈkʌmftəbl/

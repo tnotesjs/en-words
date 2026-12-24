@@ -1,9 +1,14 @@
+![](./dive.webp)
+
+---
+
 - dive
   - 发音
     - 英 /daɪv/
     - 美 /daɪv/
   - 词义
-    - vi&n. 跳水；潜水
+    - vi. 跳水；潜水
+    - n. 跳水；潜水
       - to jump into deep water with your head and arms going in first
   - 同根词
     - adj. diving 跳水的，潜水的

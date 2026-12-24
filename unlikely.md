@@ -1,3 +1,7 @@
+![](./unlikely.webp)
+
+---
+
 - unlikely
   - 发音
     - 英 /ʌn'laɪklɪ/

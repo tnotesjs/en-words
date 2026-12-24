@@ -1,3 +1,7 @@
+![](./profession.webp)
+
+---
+
 - profession
   - 发音
     - 英 /prə'feʃn/

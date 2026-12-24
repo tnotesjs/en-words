@@ -1,3 +1,7 @@
+![](./fantastic.webp)
+
+---
+
 - fantastic
   - 发音
     - 英 /fæn'tæstɪk/

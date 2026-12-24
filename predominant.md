@@ -1,3 +1,7 @@
+![](./predominant.webp)
+
+---
+
 - predominant
   - 发音
     - 英 /prɪ'dɑːmɪnənt/

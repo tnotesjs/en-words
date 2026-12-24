@@ -1,3 +1,7 @@
+![](./traumatic.webp)
+
+---
+
 - traumatic
   - 发音
     - 英 /trɔː'mætɪk; traʊ-/

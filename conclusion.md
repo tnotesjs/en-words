@@ -1,3 +1,7 @@
+![](./conclusion.webp)
+
+---
+
 - conclusion
   - 发音
     - 英 /kən'kluːʒ(ə)n/

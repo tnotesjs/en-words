@@ -1,3 +1,7 @@
+![](./flawed.webp)
+
+---
+
 - flawed
   - 发音
     - 英 /flɔːd/

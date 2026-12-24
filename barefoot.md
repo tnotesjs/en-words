@@ -1,3 +1,7 @@
+![](./barefoot.webp)
+
+---
+
 - barefoot
   - 发音
     - 英 /ˌbeəˈfʊt/

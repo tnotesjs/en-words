@@ -1,3 +1,7 @@
+![](./raisin.webp)
+
+---
+
 - raisin
   - 发音
     - 英 /'reɪz(ə)n/

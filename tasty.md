@@ -1,3 +1,7 @@
+![](./tasty.webp)
+
+---
+
 - tasty
   - 发音
     - 英 /'teɪstɪ/

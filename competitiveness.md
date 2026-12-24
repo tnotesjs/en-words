@@ -1,3 +1,7 @@
+![](./competitiveness.webp)
+
+---
+
 - competitiveness
   - 发音
     - 英 /kəm'petətɪvnɪs/

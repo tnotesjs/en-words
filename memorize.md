@@ -1,3 +1,7 @@
+![](./memorize.webp)
+
+---
+
 - memorize
   - 发音
     - 英 /'meməraɪz/

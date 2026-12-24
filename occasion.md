@@ -1,3 +1,7 @@
+![](./occasion.webp)
+
+---
+
 - occasion
   - 发音
     - 英 /ə'keɪʒ(ə)n/

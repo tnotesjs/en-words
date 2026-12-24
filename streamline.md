@@ -1,3 +1,7 @@
+![](./streamline.webp)
+
+---
+
 - streamline
   - 发音
     - 英 /'striːmlaɪn/

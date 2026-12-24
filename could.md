@@ -1,3 +1,7 @@
+![](./could.webp)
+
+---
+
 - could
   - 发音
     - 英 /kəd; kʊd/

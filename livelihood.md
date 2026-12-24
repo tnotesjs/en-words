@@ -1,3 +1,7 @@
+![](./livelihood.webp)
+
+---
+
 - livelihood
   - 发音
     - 英 /'laɪvlihud/

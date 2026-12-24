@@ -1,3 +1,7 @@
+![](./welcome.webp)
+
+---
+
 - welcome
   - 发音
     - 英 /ˈwelkəm/

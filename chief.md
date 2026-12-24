@@ -1,3 +1,7 @@
+![](./chief.webp)
+
+---
+
 - chief
   - 发音
     - 英 /tʃiːf/

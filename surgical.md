@@ -1,3 +1,7 @@
+![](./surgical.webp)
+
+---
+
 - surgical
   - 发音
     - 英 /'sɜːdʒɪk(ə)l/

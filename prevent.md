@@ -1,3 +1,7 @@
+![](./prevent.webp)
+
+---
+
 - prevent
   - 发音
     - 英 /prɪ'vent/

@@ -1,3 +1,7 @@
+![](./cumulative.webp)
+
+---
+
 - cumulative
   - 发音
     - 英 /'kjuːmjʊlətɪv/

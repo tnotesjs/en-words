@@ -1,3 +1,7 @@
+![](./browser.webp)
+
+---
+
 - browser
   - 发音
     - 英 /'braʊzə/

@@ -1,3 +1,7 @@
+![](./accessory.webp)
+
+---
+
 - accessory
   - 发音
     - 英 /ək'sesəri/

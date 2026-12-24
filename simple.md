@@ -1,3 +1,7 @@
+![](./simple.webp)
+
+---
+
 - simple
   - 发音
     - 英 /'sɪmp(ə)l/

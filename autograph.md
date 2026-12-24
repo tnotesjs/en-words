@@ -1,3 +1,7 @@
+![](./autograph.webp)
+
+---
+
 - autograph
   - 发音
     - 英 /'ɔːtəgrɑːf/

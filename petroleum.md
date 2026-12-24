@@ -1,3 +1,7 @@
+![](./petroleum.webp)
+
+---
+
 - petroleum
   - 发音
     - 英 /pə'trouliəm/

@@ -1,3 +1,7 @@
+![](./glacier.webp)
+
+---
+
 - glacier
   - 发音
     - 英 /'gleɪʃər/

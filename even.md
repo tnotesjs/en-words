@@ -1,8 +1,14 @@
+![](./even.webp)
+
+---
+
 - even
   - 发音
     - 英 /'iːv(ə)n/
     - 美 /'ivən/
   - 词义
+    - adj. 平坦的；偶数的；均匀的
+      - flat, level, or able to be divided by two
     - adv. 甚至
       - used to emphasize something that is unexpected or surprising in what you are saying
   - 同根词

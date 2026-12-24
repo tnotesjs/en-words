@@ -1,3 +1,7 @@
+![](./geometry.webp)
+
+---
+
 - geometry
   - 发音
     - 英 /dʒi'ɑːmətri/

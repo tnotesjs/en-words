@@ -1,0 +1,41 @@
+![](./trading.webp)
+
+---
+
+- trading
+  - 发音
+    - 英 /ˈtreɪdɪŋ/
+    - 美 /ˈtreɪdɪŋ/
+  - 词义
+    - n. 交易，贸易，买卖；金融市场交易
+      - buying or selling securities or commodities
+    - adj. 交易的，贸易的
+    - v. trade 的现在分词：交易，买卖；以物易物；用……进行交换
+  - 同根词
+    - n. trade 贸易，交易；行业；职业
+    - n. trader 交易者；商人；商船
+    - vi. trade 交易，买卖；以物易物
+    - vt. trade 用…进行交换
+  - 近义词
+    - n. 交易；贸易；购物
+      - commerce
+      - shopping
+      - traffic
+      - truck
+    - v. 交换（trade的ing形式）；做买卖
+      - changing
+      - exchanging
+  - 短语
+    - trading company 贸易公司
+    - trading center 贸易中心，交易中心
+    - trading volume 交易额
+    - trading day 交易日
+    - trading market 贸易市场
+    - trading partner 贸易伙伴；合作伙伴
+    - futures trading 期货交易
+    - securities trading 证券交易
+  - 例句
+    - Economic prosperity depends critically on an open world trading system. 经济繁荣关键取决于一个开放的世界贸易体系。
+    - Mr. Sutherland may have the clout needed to push the two trading giants into a deal. 萨瑟兰先生可能具有影响力来促使两大贸易巨头达成交易。
+    - More extended trading networks also helped develop Europe's economy in this period. 在这一时期，更广泛的贸易网络也促进了欧洲经济的发展。
+  - 补充

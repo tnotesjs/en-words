@@ -1,3 +1,7 @@
+![](./plank.webp)
+
+---
+
 - plank
   - 发音
     - 英 /plæŋk/

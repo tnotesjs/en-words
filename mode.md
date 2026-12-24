@@ -1,3 +1,7 @@
+![](./mode.webp)
+
+---
+
 - mode
   - 发音
     - 英 /moud/

@@ -1,3 +1,7 @@
+![](./functional.webp)
+
+---
+
 - functional
   - 发音
     - 英 /'fʌŋ(k)ʃ(ə)n(ə)l/

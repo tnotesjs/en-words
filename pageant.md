@@ -1,3 +1,7 @@
+![](./pageant.webp)
+
+---
+
 - pageant
   - 发音
     - 英 /'pædʒənt/

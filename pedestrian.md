@@ -1,3 +1,7 @@
+![](./pedestrian.webp)
+
+---
+
 - pedestrian
   - 发音
     - 英 /pə'destriən/

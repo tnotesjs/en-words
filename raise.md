@@ -1,3 +1,7 @@
+![](./raise.webp)
+
+---
+
 - raise
   - 发音
     - 英 /reɪz/

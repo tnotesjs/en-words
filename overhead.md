@@ -1,9 +1,14 @@
+![](./overhead.webp)
+
+---
+
 - overhead
   - 发音
     - 英 /əʊvə'hed/
     - 美 /,ovɚ'hɛd/
   - 词义
-    - ad& a. 在头顶上(的)
+    - adv. 在头顶上；在空中
+    - adj. 头顶上的；高架的
   - 近义词
     - adv. 在头顶上；在空中；在高处
       - aerially

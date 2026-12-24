@@ -1,3 +1,7 @@
+![](./insane.webp)
+
+---
+
 - insane
   - 发音
     - 英 /ɪn'seɪn/

@@ -1,3 +1,7 @@
+![](./teammate.webp)
+
+---
+
 - teammate
   - 发音
     - 英 /'tiːmmeɪt/

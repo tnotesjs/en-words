@@ -1,3 +1,7 @@
+![](./chorus.webp)
+
+---
+
 - chorus
   - 发音
     - 英 /'kɔːrəs/

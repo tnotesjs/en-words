@@ -1,3 +1,7 @@
+![](./welfare.webp)
+
+---
+
 - welfare
   - 发音
     - 英 /'welfer/

@@ -1,3 +1,7 @@
+![](./whatsoever.webp)
+
+---
+
 - whatsoever
   - 发音
     - 英 /ˌwɒtsəu'evə/

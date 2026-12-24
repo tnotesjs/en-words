@@ -1,3 +1,7 @@
+![](./bronze.webp)
+
+---
+
 - bronze
   - 发音
     - 英 /brɑːnz/

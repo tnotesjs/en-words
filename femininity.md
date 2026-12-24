@@ -1,3 +1,7 @@
+![](./femininity.webp)
+
+---
+
 - femininity
   - 发音
     - 英 /,femɪ'nɪnɪtɪ/

@@ -1,3 +1,7 @@
+![](./draft.webp)
+
+---
+
 - draft
   - 发音
     - 英 /dræft/

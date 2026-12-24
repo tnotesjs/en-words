@@ -1,3 +1,7 @@
+![](./vodka.webp)
+
+---
+
 - vodka
   - 发音
     - 英 /'vɒdkə/

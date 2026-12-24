@@ -1,3 +1,7 @@
+![](./extinct.webp)
+
+---
+
 - extinct
   - 发音
     - 英 /ɪk'stɪŋkt/

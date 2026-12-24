@@ -1,3 +1,7 @@
+![](./wooden.webp)
+
+---
+
 - wooden
   - 发音
     - 英 /'wʊd(ə)n/

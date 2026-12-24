@@ -1,3 +1,7 @@
+![](./trial.webp)
+
+---
+
 - trial
   - 发音
     - 英 /'traɪəl/

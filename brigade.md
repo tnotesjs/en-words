@@ -1,3 +1,7 @@
+![](./brigade.webp)
+
+---
+
 - brigade
   - 发音
     - 英 /bri'geid/

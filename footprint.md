@@ -1,3 +1,7 @@
+![](./footprint.webp)
+
+---
+
 - footprint
   - 发音
     - 英 /'fʊtprɪnt/

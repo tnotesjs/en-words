@@ -1,3 +1,7 @@
+![](./nostalgia.webp)
+
+---
+
 - nostalgia
   - 发音
     - 英 /nə'stældʒə/

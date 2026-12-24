@@ -1,3 +1,7 @@
+![](./exhaustion.webp)
+
+---
+
 - exhaustion
   - 发音
     - 英 /ɪg'zɔːstʃ(ə)n; eg-/

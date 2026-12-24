@@ -1,3 +1,7 @@
+![](./salvation.webp)
+
+---
+
 - salvation
   - 发音
     - 英 /sæl'veɪʃ(ə)n/

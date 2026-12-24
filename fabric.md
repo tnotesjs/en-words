@@ -1,3 +1,7 @@
+![](./fabric.webp)
+
+---
+
 - fabric
   - 发音
     - 英 /'fæbrɪk/

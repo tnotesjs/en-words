@@ -1,3 +1,7 @@
+![](./reverend.webp)
+
+---
+
 - reverend
   - 发音
     - 英 /'rev(ə)r(ə)nd/
@@ -21,4 +25,6 @@
   - 短语
     - reverend mother n. （对女修道院院长的称呼）院长嬷嬷
     - most reverend 最尊敬的大主教大人（大主教的尊称）
+  - 例句
+    - The Reverend spoke to the crowd. 牧师向人群讲话。
   - 补充

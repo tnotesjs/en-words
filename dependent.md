@@ -1,3 +1,7 @@
+![](./dependent.webp)
+
+---
+
 - dependent
   - 发音
     - 英 /di'pendənt/

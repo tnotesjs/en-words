@@ -1,3 +1,7 @@
+![](./compound.webp)
+
+---
+
 - compound
   - 发音
     - 英 /'kɒmpaʊnd/

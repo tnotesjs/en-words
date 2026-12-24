@@ -1,3 +1,7 @@
+![](./recover.webp)
+
+---
+
 - recover
   - 发音
     - 英 /rɪ'kʌvər/

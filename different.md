@@ -1,3 +1,7 @@
+![](./different.webp)
+
+---
+
 - different
   - 发音
     - 英 /ˈdɪfrənt/

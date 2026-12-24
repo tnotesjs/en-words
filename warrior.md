@@ -1,3 +1,7 @@
+![](./warrior.webp)
+
+---
+
 - warrior
   - 发音
     - 英 /'wɒrɪə/

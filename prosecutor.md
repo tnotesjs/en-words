@@ -1,8 +1,13 @@
+![](./prosecutor.webp)
+
+---
+
 - prosecutor
   - 发音
     - 英 /'prɔsikjuːtə/
     - 美 /'prɑsɪ'kjʊtɚ/
   - 词义
+    - n. 检察官；公诉人
     - n. 检举人
       - In some countries, a prosecutor is a lawyer or official who brings charges against someone or tries to prove in a trial that they are guilty
   - 记忆

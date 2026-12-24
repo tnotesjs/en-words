@@ -1,3 +1,7 @@
+![](./meaningless.webp)
+
+---
+
 - meaningless
   - 发音
     - 英 /'miːnɪŋlɪs/

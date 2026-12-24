@@ -1,3 +1,7 @@
+![](./aftermath.webp)
+
+---
+
 - aftermath
   - 发音
     - 英 /'æftərmæθ/

@@ -1,3 +1,7 @@
+![](./sweater.webp)
+
+---
+
 - sweater
   - 发音
     - 英 /'swetə/
@@ -17,4 +21,6 @@
     - n. 毛线衣，运动衫；大量出汗的人，发汗剂
       - jersey
       - sports shirt
+  - 例句
+    - She wore a wool sweater. 她穿着一件羊毛衫。
   - 补充

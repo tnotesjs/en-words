@@ -1,9 +1,14 @@
+![](./fleet.webp)
+
+---
+
 - fleet
   - 发音
     - 英 /fliːt/
     - 美 /flit/
   - 词义
-    - n. 舰队v疾驰,掠过
+    - n. 舰队
+    - v. 疾驰,掠过
       - a group of ships, or all the ships in a navy
   - 同根词
     - adj. fleeting 飞逝的；转瞬间的

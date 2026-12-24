@@ -1,3 +1,7 @@
+![](./rainfall.webp)
+
+---
+
 - rainfall
   - 发音
     - 英 /'reɪnfɔːl/

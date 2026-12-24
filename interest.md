@@ -1,8 +1,14 @@
+![](./interest.webp)
+
+---
+
 - interest
   - 发音
     - 英 /'ɪnt(ə)rɪst/
     - 美 /'ɪntrəst/
   - 词义
+    - n. 利息
+      - the extra money that you pay back when you borrow money or that you receive when you invest money
     - n. 兴趣；爱好
       - if you have an interest in something or someone, you want to know or learn more about them
   - 同根词

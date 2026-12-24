@@ -1,3 +1,7 @@
+![](./ancestor.webp)
+
+---
+
 - ancestor
   - 发音
     - 英 /'ænsestər/

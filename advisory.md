@@ -1,3 +1,7 @@
+![](./advisory.webp)
+
+---
+
 - advisory
   - 发音
     - 英 /əd'vaɪzəri/

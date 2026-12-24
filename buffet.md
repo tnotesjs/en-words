@@ -1,3 +1,7 @@
+![](./buffet.webp)
+
+---
+
 - buffet
   - 发音
     - 英 /ˈbʊfeɪ;ˈbʌfɪt/

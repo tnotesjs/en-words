@@ -1,3 +1,7 @@
+![](./unique.webp)
+
+---
+
 - unique
   - 发音
     - 英 /ju'niːk/

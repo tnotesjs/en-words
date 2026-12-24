@@ -1,3 +1,7 @@
+![](./rewarding.webp)
+
+---
+
 - rewarding
   - 发音
     - 英 /rɪ'wɔːrdɪŋ/

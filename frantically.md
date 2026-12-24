@@ -1,3 +1,7 @@
+![](./frantically.webp)
+
+---
+
 - frantically
   - 发音
     - 英 /'fræntikəli/

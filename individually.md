@@ -1,3 +1,7 @@
+![](./individually.webp)
+
+---
+
 - individually
   - 发音
     - 英 /ɪndɪ'vɪdjʊ(ə)lɪ/

@@ -1,3 +1,7 @@
+![](./fragment.webp)
+
+---
+
 - fragment
   - 发音
     - 英 /'frægm(ə)nt/

@@ -1,3 +1,7 @@
+![](./gracious.webp)
+
+---
+
 - gracious
   - 发音
     - 英 /'greɪʃəs/

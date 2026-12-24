@@ -1,3 +1,7 @@
+![](./visionary.webp)
+
+---
+
 - visionary
   - 发音
     - 英 /'vɪʒəneri/

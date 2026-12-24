@@ -1,9 +1,13 @@
+![](./hispanic.webp)
+
+---
+
 - Hispanic
   - 发音
     - 英 /hi'spænik/
     - 美 /hi'spænik/
   - 词义
-    - adj. 西班牙的
+    - adj. 西班牙裔的；讲西班牙语国家的
       - from or relating to countries where Spanish or Portuguese are spoken, especially ones in Latin America
   - 例句
     - Miami’s Hispanic community 迈阿密的西裔美国人社区

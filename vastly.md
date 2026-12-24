@@ -1,3 +1,7 @@
+![](./vastly.webp)
+
+---
+
 - vastly
   - 发音
     - 英 /ˈvɑ:stli/

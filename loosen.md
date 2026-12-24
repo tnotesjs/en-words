@@ -1,3 +1,7 @@
+![](./loosen.webp)
+
+---
+
 - loosen
   - 发音
     - 英 /'luːs(ə)n/

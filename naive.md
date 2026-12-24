@@ -1,3 +1,7 @@
+![](./naive.webp)
+
+---
+
 - naive
   - 发音
     - 英 /naɪ'iːv/

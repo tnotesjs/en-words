@@ -1,3 +1,7 @@
+![](./group.webp)
+
+---
+
 - group
   - 发音
     - 英 /gruːp/

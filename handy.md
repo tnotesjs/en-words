@@ -1,3 +1,7 @@
+![](./handy.webp)
+
+---
+
 - handy
   - 发音
     - 英 /'hændi/

@@ -1,3 +1,7 @@
+![](./excite.webp)
+
+---
+
 - excite
   - 发音
     - 英 /ɪk'saɪt; ek-/

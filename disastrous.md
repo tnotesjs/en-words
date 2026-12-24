@@ -1,3 +1,7 @@
+![](./disastrous.webp)
+
+---
+
 - disastrous
   - 发音
     - 英 /dɪ'zæstrəs/

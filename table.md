@@ -1,3 +1,7 @@
+![](./table.webp)
+
+---
+
 - table
   - 发音
     - 英 /'teɪb(ə)l/

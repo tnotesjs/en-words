@@ -1,3 +1,7 @@
+![](./unnatural.webp)
+
+---
+
 - unnatural
   - 发音
     - 英 /ʌn'nætʃ(ə)r(ə)l/

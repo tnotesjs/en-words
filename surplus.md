@@ -1,3 +1,7 @@
+![](./surplus.webp)
+
+---
+
 - surplus
   - 发音
     - 英 /'sɜːrpləs/

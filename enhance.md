@@ -1,3 +1,7 @@
+![](./enhance.webp)
+
+---
+
 - enhance
   - 发音
     - 英 /ɪn'hæns/

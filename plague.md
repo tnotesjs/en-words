@@ -1,3 +1,7 @@
+![](./plague.webp)
+
+---
+
 - plague
   - 发音
     - 英 /pleɪg/

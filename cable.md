@@ -1,3 +1,7 @@
+![](./cable.webp)
+
+---
+
 - cable
   - 发音
     - 英 /'keɪbl/

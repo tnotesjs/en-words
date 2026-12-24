@@ -1,3 +1,7 @@
+![](./beach.webp)
+
+---
+
 - beach
   - 发音
     - 英 /biːtʃ/

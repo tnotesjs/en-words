@@ -1,3 +1,7 @@
+![](./management.webp)
+
+---
+
 - management
   - 发音
     - 英 /'mænɪdʒm(ə)nt/

@@ -1,3 +1,7 @@
+![](./sixth.webp)
+
+---
+
 - sixth
   - 发音
     - 英 /sɪksθ/

@@ -1,3 +1,7 @@
+![](./resonate.webp)
+
+---
+
 - resonate
   - 发音
     - 英 /'rezəneit/

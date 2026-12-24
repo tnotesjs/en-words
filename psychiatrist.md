@@ -1,3 +1,7 @@
+![](./psychiatrist.webp)
+
+---
+
 - psychiatrist
   - 发音
     - 英 /saɪ'kaɪətrɪst/

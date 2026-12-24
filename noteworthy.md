@@ -1,3 +1,7 @@
+![](./noteworthy.webp)
+
+---
+
 - noteworthy
   - 发音
     - 英 /'noutwɜːrði/

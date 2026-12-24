@@ -1,3 +1,7 @@
+![](./recreation.webp)
+
+---
+
 - recreation
   - 发音
     - 英 /ˌrekri'eɪʃn/

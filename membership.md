@@ -1,3 +1,7 @@
+![](./membership.webp)
+
+---
+
 - membership
   - 发音
     - 英 /'membəʃɪp/

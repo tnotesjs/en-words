@@ -1,3 +1,7 @@
+![](./ignite.webp)
+
+---
+
 - ignite
   - 发音
     - 英 /ɪg'naɪt/

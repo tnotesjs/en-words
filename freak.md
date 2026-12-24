@@ -1,3 +1,7 @@
+![](./freak.webp)
+
+---
+
 - freak
   - 发音
     - 英 /friːk/

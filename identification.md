@@ -1,3 +1,7 @@
+![](./identification.webp)
+
+---
+
 - identification
   - 发音
     - 英 /aɪˌdentɪfɪ'keɪʃn/

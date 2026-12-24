@@ -1,3 +1,7 @@
+![](./college.webp)
+
+---
+
 - college
   - 发音
     - 英 /'kɒlɪdʒ/

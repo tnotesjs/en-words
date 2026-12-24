@@ -1,3 +1,7 @@
+![](./endurance.webp)
+
+---
+
 - endurance
   - 发音
     - 英 /ɪn'djʊər(ə)ns; en-/

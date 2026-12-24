@@ -1,3 +1,7 @@
+![](./struggle.webp)
+
+---
+
 - struggle
   - 发音
     - 英 /'strʌg(ə)l/

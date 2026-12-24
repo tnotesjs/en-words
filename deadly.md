@@ -1,3 +1,7 @@
+![](./deadly.webp)
+
+---
+
 - deadly
   - 发音
     - 英 /'dedlɪ/

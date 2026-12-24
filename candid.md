@@ -1,3 +1,7 @@
+![](./candid.webp)
+
+---
+
 - candid
   - 发音
     - 英 /'kændɪd/

@@ -1,3 +1,7 @@
+![](./inventory.webp)
+
+---
+
 - inventory
   - 发音
     - 英 /'ɪnvəntɔːri/

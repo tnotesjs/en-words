@@ -1,3 +1,7 @@
+![](./energize.webp)
+
+---
+
 - energize
   - 发音
     - 英 /'enədʒaɪz/

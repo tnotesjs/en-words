@@ -1,3 +1,7 @@
+![](./construction.webp)
+
+---
+
 - construction
   - 发音
     - 英 /kən'strʌkʃn/

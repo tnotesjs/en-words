@@ -1,3 +1,7 @@
+![](./respond.webp)
+
+---
+
 - respond
   - 发音
     - 英 /rɪ'spɑːnd/

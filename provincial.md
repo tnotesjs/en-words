@@ -1,3 +1,7 @@
+![](./provincial.webp)
+
+---
+
 - provincial
   - 发音
     - 英 /prə'vinʃəl/

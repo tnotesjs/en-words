@@ -1,3 +1,7 @@
+![](./respondent.webp)
+
+---
+
 - respondent
   - 发音
     - 英 /rɪ'spɑːndənt/

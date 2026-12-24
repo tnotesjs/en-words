@@ -1,3 +1,7 @@
+![](./gravel.webp)
+
+---
+
 - gravel
   - 发音
     - 英 /'grævl/

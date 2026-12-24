@@ -1,3 +1,7 @@
+![](./marked.webp)
+
+---
+
 - marked
   - 发音
     - 英 /mɑːrkt/

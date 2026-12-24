@@ -1,3 +1,7 @@
+![](./hedge.webp)
+
+---
+
 - hedge
   - 发音
     - 英 /hedʒ/

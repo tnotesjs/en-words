@@ -1,3 +1,7 @@
+![](./shell.webp)
+
+---
+
 - shell
   - 发音
     - 英 /ʃel/

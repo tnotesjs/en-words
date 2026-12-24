@@ -1,3 +1,7 @@
+![](./mining.webp)
+
+---
+
 - mining
   - 发音
     - 英 /ˈmaɪnɪŋ/

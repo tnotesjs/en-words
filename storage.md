@@ -1,3 +1,7 @@
+![](./storage.webp)
+
+---
+
 - storage
   - 发音
     - 英 /'stɔːrɪdʒ/

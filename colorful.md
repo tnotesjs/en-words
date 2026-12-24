@@ -1,3 +1,7 @@
+![](./colorful.webp)
+
+---
+
 - colorful
   - 发音
     - 英 /'kʌlərfl/

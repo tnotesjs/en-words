@@ -1,3 +1,7 @@
+![](./increase.webp)
+
+---
+
 - increase
   - 发音
     - 英 /ɪn'kriːs/

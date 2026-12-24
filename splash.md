@@ -1,3 +1,7 @@
+![](./splash.webp)
+
+---
+
 - splash
   - 发音
     - 英 /splæʃ/

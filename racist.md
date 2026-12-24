@@ -1,3 +1,7 @@
+![](./racist.webp)
+
+---
+
 - racist
   - 发音
     - 英 /'reɪsɪst/

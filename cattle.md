@@ -1,3 +1,7 @@
+![](./cattle.webp)
+
+---
+
 - cattle
   - 发音
     - 英 /'kæt(ə)l/

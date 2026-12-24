@@ -1,9 +1,14 @@
+![](./optimum.webp)
+
+---
+
 - optimum
   - 发音
     - 英 /'ɒptɪməm/
     - 美 /'ɑptəməm/
   - 词义
-    - n&a. 最适宜(的)
+    - n. 最适宜条件；最佳状态
+    - adj. 最适宜的；最佳的
   - 同根词
     - adj. optimal 最佳的；最理想的
     - adv. optimally 最佳；最适宜

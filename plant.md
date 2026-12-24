@@ -1,8 +1,14 @@
+![](./plant.webp)
+
+---
+
 - plant
   - 发音
     - 英 /plɑːnt/
     - 美 /plænt/
   - 词义
+    - n. 工厂
+    - v. 种植
     - n. 植物
       - a living thing that has leaves and roots and grows in earth, especially one that is smaller than a tree
   - 记忆

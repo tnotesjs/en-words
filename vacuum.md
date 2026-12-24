@@ -1,9 +1,13 @@
+![](./vacuum.webp)
+
+---
+
 - vacuum
   - 发音
     - 英 /'vækjuəm/
     - 美 /'vækjʊəm/
   - 词义
-    - n. 真空；真空状态，空白，
+    - n. 真空；真空状态；空白
       - a space that is completely empty of all gas, especially one from which all the air has been taken away
   - 记忆
     - vac(空的) + uum → 真空

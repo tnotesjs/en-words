@@ -1,3 +1,7 @@
+![](./intake.webp)
+
+---
+
 - intake
   - 发音
     - 英 /'ɪnteɪk/

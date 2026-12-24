@@ -1,3 +1,7 @@
+![](./civilian.webp)
+
+---
+
 - civilian
   - 发音
     - 英 /sɪ'vɪlj(ə)n/

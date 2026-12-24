@@ -1,3 +1,7 @@
+![](./hasten.webp)
+
+---
+
 - hasten
   - 发音
     - 英 /'heɪs(ə)n/

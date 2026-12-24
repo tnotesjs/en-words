@@ -1,3 +1,7 @@
+![](./achieve.webp)
+
+---
+
 - achieve
   - 发音
     - 英 /ə'tʃiːv/

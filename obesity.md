@@ -1,3 +1,7 @@
+![](./obesity.webp)
+
+---
+
 - obesity
   - 发音
     - 英 /əu'biːsəti/
@@ -13,4 +17,6 @@
       - dilatancy
   - 短语
     - morbid obesity 病态肥胖
+  - 例句
+    - Obesity can lead to health problems. 肥胖可能导致健康问题。
   - 补充

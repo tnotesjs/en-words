@@ -1,3 +1,7 @@
+![](./homework.webp)
+
+---
+
 - homework
   - 发音
     - 英 /'həʊmwɜːk/

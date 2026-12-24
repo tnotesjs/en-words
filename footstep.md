@@ -1,3 +1,7 @@
+![](./footstep.webp)
+
+---
+
 - footstep
   - 发音
     - 英 /'fʊtstep/

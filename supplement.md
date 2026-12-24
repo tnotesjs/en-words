@@ -1,3 +1,7 @@
+![](./supplement.webp)
+
+---
+
 - supplement
   - 发音
     - 英 /'sʌplɪm(ə)nt/

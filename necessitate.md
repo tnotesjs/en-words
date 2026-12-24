@@ -1,3 +1,7 @@
+![](./necessitate.webp)
+
+---
+
 - necessitate
   - 发音
     - 英 /nə'sesɪteɪt/

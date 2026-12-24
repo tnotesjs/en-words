@@ -1,3 +1,7 @@
+![](./investor.webp)
+
+---
+
 - investor
   - 发音
     - 英 /ɪn'vestə/

@@ -1,3 +1,7 @@
+![](./gleam.webp)
+
+---
+
 - gleam
   - 发音
     - 英 /gliːm/

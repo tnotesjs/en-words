@@ -1,3 +1,7 @@
+![](./roast.webp)
+
+---
+
 - roast
   - 发音
     - 英 /rəʊst/

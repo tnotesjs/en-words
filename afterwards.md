@@ -1,3 +1,7 @@
+![](./afterwards.webp)
+
+---
+
 - afterwards
   - 发音
     - 英 /'ɑːftəwədz/

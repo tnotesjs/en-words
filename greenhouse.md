@@ -1,3 +1,7 @@
+![](./greenhouse.webp)
+
+---
+
 - greenhouse
   - 发音
     - 英 /'griːnhaʊs/

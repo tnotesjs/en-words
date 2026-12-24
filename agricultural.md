@@ -1,3 +1,7 @@
+![](./agricultural.webp)
+
+---
+
 - agricultural
   - 发音
     - 英 /æɡrɪ'kʌltʃərəl/

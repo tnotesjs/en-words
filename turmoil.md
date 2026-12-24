@@ -1,3 +1,7 @@
+![](./turmoil.webp)
+
+---
+
 - turmoil
   - 发音
     - 英 /'tɜːrmɔɪl/

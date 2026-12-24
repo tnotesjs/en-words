@@ -1,3 +1,7 @@
+![](./mysterious.webp)
+
+---
+
 - mysterious
   - 发音
     - 英 /mɪ'stɪərɪəs/

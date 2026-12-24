@@ -1,3 +1,7 @@
+![](./unfortunate.webp)
+
+---
+
 - unfortunate
   - 发音
     - 英 /ʌn'fɔːtʃ(ə)nət/

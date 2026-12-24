@@ -1,3 +1,7 @@
+![](./throughout.webp)
+
+---
+
 - throughout
   - 发音
     - 英 /θruː'aʊt/

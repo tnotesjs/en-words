@@ -1,3 +1,7 @@
+![](./gradually.webp)
+
+---
+
 - gradually
   - 发音
     - 英 /'grædʒʊlɪ; 'grædjʊəlɪ/

@@ -1,3 +1,7 @@
+![](./abdomen.webp)
+
+---
+
 - abdomen
   - 发音
     - 英 /'æbdəmən/

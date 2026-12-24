@@ -1,3 +1,7 @@
+![](./bloom.webp)
+
+---
+
 - bloom
   - 发音
     - 英 /bluːm/

@@ -1,3 +1,7 @@
+![](./terminology.webp)
+
+---
+
 - terminology
   - 发音
     - 英 /ˌtɜːrmə'nɑːlədʒi/

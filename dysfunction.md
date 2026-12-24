@@ -1,3 +1,7 @@
+![](./dysfunction.webp)
+
+---
+
 - dysfunction
   - 发音
     - 英 /dɪs'fʌŋkʃn/
@@ -21,4 +25,6 @@
   - 短语
     - erectile dysfunction 勃起功能障碍
     - hepatic dysfunction 肝功能缺陷
+  - 例句
+    - The test showed liver dysfunction. 检查显示肝功能失常。
   - 补充

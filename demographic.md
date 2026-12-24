@@ -1,3 +1,7 @@
+![](./demographic.webp)
+
+---
+
 - demographic
   - 发音
     - 英 /,demə'græfɪk/
@@ -15,4 +19,6 @@
     - demographic data 人口数据，人口资料
     - demographic transition n. 人口转变，人口过渡
     - demographic structure 人口结构
+  - 例句
+    - The report includes demographic data. 这份报告包含人口统计数据。
   - 补充

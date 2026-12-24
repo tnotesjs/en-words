@@ -1,3 +1,7 @@
+![](./disperse.webp)
+
+---
+
 - disperse
   - 发音
     - 英 /dɪ'spɜːrs/

@@ -1,3 +1,7 @@
+![](./championship.webp)
+
+---
+
 - championship
   - 发音
     - 英 /'tʃæmpiənʃɪp/

@@ -1,3 +1,7 @@
+![](./activate.webp)
+
+---
+
 - activate
   - 发音
     - 英 /'æktɪveɪt/

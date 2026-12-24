@@ -1,3 +1,7 @@
+![](./luckily.webp)
+
+---
+
 - luckily
   - 发音
     - 英 /'lʌkɪlɪ/

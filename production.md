@@ -1,3 +1,7 @@
+![](./production.webp)
+
+---
+
 - production
   - 发音
     - 英 /prə'dʌkʃ(ə)n/

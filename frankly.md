@@ -1,3 +1,7 @@
+![](./frankly.webp)
+
+---
+
 - frankly
   - 发音
     - 英 /'fræŋklɪ/

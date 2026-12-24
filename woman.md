@@ -1,3 +1,7 @@
+![](./woman.webp)
+
+---
+
 - woman
   - 发音
     - 英 /'wʊmən/

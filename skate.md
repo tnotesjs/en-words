@@ -1,3 +1,7 @@
+![](./skate.webp)
+
+---
+
 - skate
   - 发音
     - 英 /skeɪt/

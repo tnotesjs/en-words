@@ -1,3 +1,7 @@
+![](./formation.webp)
+
+---
+
 - formation
   - 发音
     - 英 /fɔːr'meɪʃn/

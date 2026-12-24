@@ -1,8 +1,13 @@
+![](./circle.webp)
+
+---
+
 - circle
   - 发音
     - 英 /'sɜːk(ə)l/
     - 美 /'sɝkl/
   - 词义
+    - n. 圆；圆圈
     - n. （熟悉的、相关的人形成的）圈子
       - a group of people or things arranged in the shape of a circle
   - 记忆

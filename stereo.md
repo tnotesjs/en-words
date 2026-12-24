@@ -1,3 +1,7 @@
+![](./stereo.webp)
+
+---
+
 - stereo
   - 发音
     - 英 /'steriou/

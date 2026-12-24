@@ -1,3 +1,7 @@
+![](./accident.webp)
+
+---
+
 - accident
   - 发音
     - 英 /'æksɪdənt/

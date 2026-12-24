@@ -1,3 +1,7 @@
+![](./status.webp)
+
+---
+
 - status
   - 发音
     - 英 /'steɪtəs/

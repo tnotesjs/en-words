@@ -1,3 +1,7 @@
+![](./environmentally.webp)
+
+---
+
 - environmentally
   - 发音
     - 英 /en,vairən'mentli/
@@ -14,4 +18,6 @@
     - environmentally friendly 保护生态环境的；对生态环境无害的
     - environmentally sound 对环境无害的
     - environmentally sensitive 环境易受破坏的；环境警觉的
+  - 例句
+    - She answered environmentally. 她在环境方面地地回答。
   - 补充

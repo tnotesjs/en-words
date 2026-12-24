@@ -1,8 +1,14 @@
+![](./nature.webp)
+
+---
+
 - nature
   - 发音
     - 英 /'neɪtʃə/
     - 美 /'netʃɚ/
   - 词义
+    - n. 本性；性质
+      - the qualities that someone or something has
     - n. 大自然；自然界
       - everything in the physical world that is not controlled by humans, such as wild plants and animals, earth and rocks, and the weather
   - 记忆

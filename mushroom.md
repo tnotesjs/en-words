@@ -1,3 +1,7 @@
+![](./mushroom.webp)
+
+---
+
 - mushroom
   - 发音
     - 英 /'mʌʃrum/

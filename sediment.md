@@ -1,3 +1,7 @@
+![](./sediment.webp)
+
+---
+
 - sediment
   - 发音
     - 英 /'sedɪmənt/

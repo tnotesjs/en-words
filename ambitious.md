@@ -1,3 +1,7 @@
+![](./ambitious.webp)
+
+---
+
 - ambitious
   - 发音
     - 英 /æm'bɪʃəs/

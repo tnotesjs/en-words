@@ -1,3 +1,7 @@
+![](./skeptic.webp)
+
+---
+
 - skeptic
   - 发音
     - 英 /'skeptɪk/

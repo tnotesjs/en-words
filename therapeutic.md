@@ -1,9 +1,14 @@
+![](./therapeutic.webp)
+
+---
+
 - therapeutic
   - 发音
     - 英 /,θerə'pjuːtɪk/
     - 美 /,θɛrə'pjutɪk/
   - 词义
-    - adj. 治疗的,治疗学的n治疗剂,治疗学家
+    - adj. 治疗的,治疗学的
+    - n. 治疗剂,治疗学家
       - relating to the treatment or cure of an illness
   - 同根词
     - adj. therapeutical 治疗的；治疗学的（等于therapeutic）

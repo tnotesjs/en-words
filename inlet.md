@@ -1,3 +1,7 @@
+![](./inlet.webp)
+
+---
+
 - inlet
   - 发音
     - 英 /'ɪnlet/

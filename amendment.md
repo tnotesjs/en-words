@@ -1,3 +1,7 @@
+![](./amendment.webp)
+
+---
+
 - amendment
   - 发音
     - 英 /ə'men(d)m(ə)nt/

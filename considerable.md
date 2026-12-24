@@ -1,3 +1,7 @@
+![](./considerable.webp)
+
+---
+
 - considerable
   - 发音
     - 英 /kən'sɪd(ə)rəb(ə)l/

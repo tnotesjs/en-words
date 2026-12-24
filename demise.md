@@ -1,3 +1,7 @@
+![](./demise.webp)
+
+---
+
 - demise
   - 发音
     - 英 /dɪ'maɪz/

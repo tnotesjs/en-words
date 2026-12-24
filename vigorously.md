@@ -1,3 +1,7 @@
+![](./vigorously.webp)
+
+---
+
 - vigorously
   - 发音
     - 英 /'vɪg(ə)rəslɪ/
@@ -11,4 +15,6 @@
     - adv. 精神旺盛地，活泼地
       - spiritedly
       - vivo
+  - 例句
+    - She answered vigorously. 她精力旺盛地地回答。
   - 补充

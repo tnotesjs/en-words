@@ -1,3 +1,7 @@
+![](./smack.webp)
+
+---
+
 - smack
   - 发音
     - 英 /smæk/

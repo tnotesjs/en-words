@@ -1,3 +1,7 @@
+![](./vanity.webp)
+
+---
+
 - vanity
   - 发音
     - 英 /ˈvænəti/

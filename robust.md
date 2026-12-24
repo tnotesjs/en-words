@@ -1,3 +1,7 @@
+![](./robust.webp)
+
+---
+
 - robust
   - 发音
     - 英 /rou'bʌst/

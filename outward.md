@@ -1,3 +1,7 @@
+![](./outward.webp)
+
+---
+
 - outward
   - 发音
     - 英 /'aʊtwəd/

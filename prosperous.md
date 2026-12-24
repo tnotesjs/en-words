@@ -1,3 +1,7 @@
+![](./prosperous.webp)
+
+---
+
 - prosperous
   - 发音
     - 英 /'prɒsp(ə)rəs/

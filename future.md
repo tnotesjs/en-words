@@ -1,3 +1,7 @@
+![](./future.webp)
+
+---
+
 - future
   - 发音
     - 英 /'fjuːtʃə/

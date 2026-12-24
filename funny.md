@@ -1,8 +1,14 @@
+![](./funny.webp)
+
+---
+
 - funny
   - 发音
     - 英 /'fʌnɪ/
     - 美 /'fʌni/
   - 词义
+    - adj. 奇怪的
+      - unusual, surprising, or difficult to explain
     - adj. 有趣的
       - making you laugh
   - 同根词

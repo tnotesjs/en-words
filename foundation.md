@@ -1,3 +1,7 @@
+![](./foundation.webp)
+
+---
+
 - foundation
   - 发音
     - 英 /faʊn'deɪʃ(ə)n/

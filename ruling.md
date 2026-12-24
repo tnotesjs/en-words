@@ -1,3 +1,7 @@
+![](./ruling.webp)
+
+---
+
 - ruling
   - 发音
     - 英 /'ruːlɪŋ/

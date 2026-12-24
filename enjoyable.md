@@ -1,3 +1,7 @@
+![](./enjoyable.webp)
+
+---
+
 - enjoyable
   - 发音
     - 英 /ɪn'dʒɒɪəb(ə)l; en-/

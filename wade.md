@@ -1,3 +1,7 @@
+![](./wade.webp)
+
+---
+
 - wade
   - 发音
     - 英 /weɪd/
@@ -19,4 +23,6 @@
     - wade through 涉水（泥泞等）；费力地做完；艰难地通过
     - wade into 精神饱满地开始；猛烈攻击
     - wade in vt. 插手，介入；猛烈攻击
+  - 例句
+    - We waded across the stream. 我们涉水过了小溪。
   - 补充

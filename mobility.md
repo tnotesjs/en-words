@@ -1,3 +1,7 @@
+![](./mobility.webp)
+
+---
+
 - mobility
   - 发音
     - 英 /məʊ'bɪlətɪ/

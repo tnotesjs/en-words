@@ -1,3 +1,7 @@
+![](./wary.webp)
+
+---
+
 - wary
   - 发音
     - 英 /'weri/

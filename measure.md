@@ -1,3 +1,7 @@
+![](./measure.webp)
+
+---
+
 - measure
   - 发音
     - 英 /'meʒər/

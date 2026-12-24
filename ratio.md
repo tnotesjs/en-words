@@ -1,3 +1,7 @@
+![](./ratio.webp)
+
+---
+
 - ratio
   - 发音
     - 英 /'reɪʃiou/

@@ -1,3 +1,7 @@
+![](./saturate.webp)
+
+---
+
 - saturate
   - 发音
     - 英 /'sætʃəreɪt/

@@ -1,3 +1,7 @@
+![](./militia.webp)
+
+---
+
 - militia
   - 发音
     - 英 /mɪ'lɪʃə/

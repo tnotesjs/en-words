@@ -1,3 +1,7 @@
+![](./establish.webp)
+
+---
+
 - establish
   - 发音
     - 英 /ɪ'stæblɪʃ/

@@ -1,3 +1,7 @@
+![](./fortunately.webp)
+
+---
+
 - fortunately
   - 发音
     - 英 /ˈfɔːtʃənətli/

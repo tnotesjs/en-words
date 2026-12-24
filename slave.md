@@ -1,3 +1,7 @@
+![](./slave.webp)
+
+---
+
 - slave
   - 发音
     - 英 /sleɪv/

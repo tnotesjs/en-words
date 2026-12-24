@@ -1,3 +1,7 @@
+![](./perceive.webp)
+
+---
+
 - perceive
   - 发音
     - 英 /pər'siːv/
@@ -8,7 +12,7 @@
   - 记忆
     - per(全部) + ceiv(拿住) + e → 全部拿住 → 感知， 察觉
   - 同根词
-    - adj. perceived 感知到的；感观的
+    - adj. perceived 感知到的；感知的
     - adj. perceptive 感知的，知觉的；有知觉力的
     - adj. perceptible 可察觉的；可感知的；看得见的
     - adj. perceivable 可知觉的，可感知的

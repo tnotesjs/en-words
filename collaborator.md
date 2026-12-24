@@ -1,3 +1,7 @@
+![](./collaborator.webp)
+
+---
+
 - collaborator
   - 发音
     - 英 /kə'læbəreɪtər/

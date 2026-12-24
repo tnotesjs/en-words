@@ -1,3 +1,7 @@
+![](./crank.webp)
+
+---
+
 - crank
   - 发音
     - 英 /kræŋk/

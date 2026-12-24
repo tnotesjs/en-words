@@ -1,3 +1,7 @@
+![](./carrier.webp)
+
+---
+
 - carrier
   - 发音
     - 英 /'kærɪə/
@@ -33,4 +37,6 @@
     - minority carrier [电子学]少数载流子
     - energy carrier 能量载体；载能体
     - carrier bag 手提袋；购物袋
+  - 例句
+    - The mail carrier left a package. 邮递员留下了一个包裹。
   - 补充

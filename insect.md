@@ -1,3 +1,7 @@
+![](./insect.webp)
+
+---
+
 - insect
   - 发音
     - 英 /'ɪnsekt/

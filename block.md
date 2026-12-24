@@ -1,3 +1,7 @@
+![](./block.webp)
+
+---
+
 - block
   - 发音
     - 英 /blɑːk/

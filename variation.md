@@ -1,3 +1,7 @@
+![](./variation.webp)
+
+---
+
 - variation
   - 发音
     - 英 /veərɪ'eɪʃ(ə)n/

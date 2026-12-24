@@ -1,3 +1,7 @@
+![](./slate.webp)
+
+---
+
 - slate
   - 发音
     - 英 /sleɪt/

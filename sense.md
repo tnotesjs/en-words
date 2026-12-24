@@ -1,8 +1,14 @@
+![](./sense.webp)
+
+---
+
 - sense
   - 发音
     - 英 /sens/
     - 美 /sɛns/
   - 词义
+    - n. 感觉；感官；意义
+      - one of the five natural powers of sight, hearing, touch, taste, and smell
     - n. 道理；意义；合理性
       - the meaning of a word, sentence, phrase etc
   - 记忆

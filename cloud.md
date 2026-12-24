@@ -1,3 +1,7 @@
+![](./cloud.webp)
+
+---
+
 - cloud
   - 发音
     - 英 /klaʊd/
@@ -38,4 +42,6 @@
     - electron cloud 电子云
     - rain cloud n. 雨云
     - storm cloud 暴风云；动乱的征兆
+  - 例句
+    - There isn't a cloud in the sky. 天空中一朵云都没有。
   - 补充

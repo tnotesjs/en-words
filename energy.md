@@ -1,3 +1,7 @@
+![](./energy.webp)
+
+---
+
 - energy
   - 发音
     - 英 /'enədʒɪ/

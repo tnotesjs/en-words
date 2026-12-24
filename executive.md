@@ -1,3 +1,7 @@
+![](./executive.webp)
+
+---
+
 - executive
   - 发音
     - 英 /ɪg'zekjətɪv/

@@ -1,3 +1,7 @@
+![](./traveler.webp)
+
+---
+
 - traveler
   - 发音
     - 英 /'trævələ/

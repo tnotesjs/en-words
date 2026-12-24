@@ -1,3 +1,7 @@
+![](./alternate.webp)
+
+---
+
 - alternate
   - 发音
     - 英 /ˈɔ:ltəneɪt;(for adj.)ɔ:lˈtɜ:nət/

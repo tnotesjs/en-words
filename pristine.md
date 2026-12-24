@@ -1,9 +1,13 @@
+![](./pristine.webp)
+
+---
+
 - pristine
   - 发音
     - 英 /'prɪstiːn; -staɪn/
     - 美 /'prɪstin/
   - 词义
-    - adj. 质朴的
+    - adj. 原始的；崭新的；未受破坏的
   - 近义词
     - adj. 原始的，古时的；纯朴的
       - original

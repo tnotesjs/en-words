@@ -1,3 +1,7 @@
+![](./definitely.webp)
+
+---
+
 - definitely
   - 发音
     - 英 /'defɪnɪtlɪ/

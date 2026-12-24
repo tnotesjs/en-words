@@ -1,3 +1,7 @@
+![](./correct.webp)
+
+---
+
 - correct
   - 发音
     - 英 /kə'rekt/

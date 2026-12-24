@@ -1,3 +1,7 @@
+![](./geology.webp)
+
+---
+
 - geology
   - 发音
     - 英 /dʒi'ɑːlədʒi/

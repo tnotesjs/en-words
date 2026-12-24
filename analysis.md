@@ -1,3 +1,7 @@
+![](./analysis.webp)
+
+---
+
 - analysis
   - 发音
     - 英 /ə'næləsɪs/
@@ -57,5 +61,3 @@
     - He conducted an analysis of the potential risks involved in the project. 他对项目中涉及的潜在风险进行了分析。
   - 补充
     - Analysis 广泛应用于科学研究、商业决策、经济预测等多个领域，是理解复杂信息和数据的关键方法。它可以帮助人们更好地理解问题的本质，并据此做出明智的决定。
-    - ![图 6](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-10-05-48-47.png)
-      - 考古学家在实验室中，拿着放大镜仔细研究一块古老的文物碎片

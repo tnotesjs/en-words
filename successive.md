@@ -1,3 +1,7 @@
+![](./successive.webp)
+
+---
+
 - successive
   - 发音
     - 英 /sək'sesɪv/

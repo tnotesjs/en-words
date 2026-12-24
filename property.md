@@ -1,3 +1,7 @@
+![](./property.webp)
+
+---
+
 - property
   - 发音
     - 英 /'prɑːpərti/

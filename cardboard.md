@@ -1,3 +1,7 @@
+![](./cardboard.webp)
+
+---
+
 - cardboard
   - 发音
     - 英 /'kɑːdbɔːd/

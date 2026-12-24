@@ -1,3 +1,7 @@
+![](./announcer.webp)
+
+---
+
 - announcer
   - 发音
     - 英 /ə'naʊnsə/

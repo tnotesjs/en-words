@@ -1,3 +1,7 @@
+![](./constitute.webp)
+
+---
+
 - constitute
   - 发音
     - 英 /'kɑːnstətjuːt/

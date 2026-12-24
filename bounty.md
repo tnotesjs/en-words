@@ -1,3 +1,7 @@
+![](./bounty.webp)
+
+---
+
 - bounty
   - 发音
     - 英 /'baʊntɪ/

@@ -1,3 +1,7 @@
+![](./literary.webp)
+
+---
+
 - literary
   - 发音
     - 英 /'lɪtəreri/

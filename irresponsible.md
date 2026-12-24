@@ -1,3 +1,7 @@
+![](./irresponsible.webp)
+
+---
+
 - irresponsible
   - 发音
     - 英 /ˌɪrɪˈspɒnsəbl/

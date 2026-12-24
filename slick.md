@@ -1,3 +1,7 @@
+![](./slick.webp)
+
+---
+
 - slick
   - 发音
     - 英 /slɪk/

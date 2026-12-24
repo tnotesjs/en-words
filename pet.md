@@ -1,3 +1,7 @@
+![](./pet.webp)
+
+---
+
 - pet
   - 发音
     - 英 /pet/
@@ -37,6 +41,6 @@
     - They have two pets – a cat and a dog. 他们有两只宠物，一只猫和一只狗。
     - We weren’t allowed to keep pets at school. 学校里不许我们养宠物。
     - Rabbits make good pets . 兔子是很好的宠物。
-    - {"COLLOINEXA":["pet food"]} 宠物粮食
+    - pet food 宠物粮食
     - a pet shop 宠物商店
   - 补充

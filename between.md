@@ -1,3 +1,7 @@
+![](./between.webp)
+
+---
+
 - between
   - 发音
     - 英 /bɪ'twiːn/
@@ -17,4 +21,6 @@
     - between you and me 只限于咱俩之间；我们之间的秘密
     - between ourselves 只限于咱们之间；秘密的
     - go between 调停；做中间人
+  - 例句
+    - The shop is between the bank and the post office. 商店在银行和邮局之间。
   - 补充

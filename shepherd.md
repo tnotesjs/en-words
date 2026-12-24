@@ -1,3 +1,7 @@
+![](./shepherd.webp)
+
+---
+
 - shepherd
   - 发音
     - 英 /'ʃepəd/

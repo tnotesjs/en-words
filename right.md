@@ -1,8 +1,14 @@
+![](./right.webp)
+
+---
+
 - Right
   - 发音
     - 英 /raɪt/
     - 美 /raɪt/
   - 词义
+    - adj. 右边的；正确的
+      - on the side opposite the left; correct
     - adj. 合适的；恰当的
       - the right thing, person, method etc is the one that is most suitable or effective
   - 同根词

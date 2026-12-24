@@ -1,3 +1,7 @@
+![](./sphere.webp)
+
+---
+
 - sphere
   - 发音
     - 英 /sfɪr/

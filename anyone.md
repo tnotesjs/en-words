@@ -1,3 +1,7 @@
+![](./anyone.webp)
+
+---
+
 - anyone
   - 发音
     - 英 /'enɪwʌn/

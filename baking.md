@@ -1,0 +1,43 @@
+![](./baking.webp)
+
+---
+
+- baking
+  - 发音
+    - 英 /ˈbeɪkɪŋ/
+    - 美 /ˈbeɪkɪŋ/
+  - 词义
+    - v. （在烤炉里）烘烤，烘焙；（将某物）烤硬；（变得）灼热；（在太阳下）晒（bake 的现在分词）
+    - n. 烘焙，烘烤（通常作不可数名词）
+      - making bread or cake or pastry etc.
+    - adj. （形容天气或场所）灼热的，炎热的
+      - as hot as if in an oven
+  - 同根词
+    - adj. baked 烤的；烘焙的
+    - n. bake 烤；烘烤食品
+    - n. baker 面包师；面包工人；（便携式）烘炉
+    - v. baked 烘焙；烧制（bake的过去分词）
+    - vi. bake 烘面包；被烤干；受热
+    - vt. bake 烤，烘焙
+  - 近义词
+    - n. [化工]烘焙，烘烤；一次烘焙的量
+      - torrefaction
+      - bakeout
+    - adj. 烘烤的
+      - roast
+    - v. 烤，[化工]烘焙；烧硬，烘干（bake的ing形式）
+      - broiling
+  - 短语
+    - baking soda [化]小苏打；碳酸氢钠
+    - baking powder n. 发酵粉
+    - baking temperature 烘烤温度；焙烤温度；烘焙温度
+    - baking pan 烘焙的盘子
+    - baking varnish 烘干清漆，烤干清漆
+    - baking sheet 烤盘；烤板
+    - baking tray 烤盘
+    - baking oven n. 烘箱
+  - 例句
+    - I'm baking a birthday cake for Alex. 我在给亚历克斯烤生日蛋糕。
+    - I'm baking Alex a cake. 我在给亚历克斯烤蛋糕。
+    - On a Thursday she used to do all the baking. 她以前每个星期四做所有烘烤的活儿。
+  - 补充

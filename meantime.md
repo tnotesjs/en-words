@@ -1,9 +1,14 @@
+![](./meantime.webp)
+
+---
+
 - meantime
   - 发音
     - 英 /'miːntaɪm/
     - 美 /'min'taɪm/
   - 词义
-    - n&ad. 其时，同时
+    - n. 其时
+    - adv. 同时
   - 近义词
     - adv. 同时；其间
       - together

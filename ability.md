@@ -1,3 +1,7 @@
+![](./ability.webp)
+
+---
+
 - ability
   - 发音
     - 英 /əˈbɪlətɪ/

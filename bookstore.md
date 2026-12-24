@@ -1,3 +1,7 @@
+![](./bookstore.webp)
+
+---
+
 - bookstore
   - 发音
     - 英 /'bukstɔːr/

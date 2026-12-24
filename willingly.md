@@ -1,3 +1,7 @@
+![](./willingly.webp)
+
+---
+
 - willingly
   - 发音
     - 英 /'wɪlɪŋlɪ/
@@ -18,4 +22,6 @@
     - adv. 欣然地；愿意地，乐意地
       - readily
       - lieve
+  - 例句
+    - She answered willingly. 她自动地地回答。
   - 补充

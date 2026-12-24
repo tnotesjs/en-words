@@ -1,3 +1,7 @@
+![](./canopy.webp)
+
+---
+
 - canopy
   - 发音
     - 英 /'kænəpi/

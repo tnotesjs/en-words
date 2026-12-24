@@ -1,3 +1,7 @@
+![](./universally.webp)
+
+---
+
 - universally
   - 发音
     - 英 /juːnɪ'vɜːsəlɪ/

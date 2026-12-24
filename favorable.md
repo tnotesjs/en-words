@@ -1,3 +1,7 @@
+![](./favorable.webp)
+
+---
+
 - favorable
   - 发音
     - 英 /'feɪvərəbl/

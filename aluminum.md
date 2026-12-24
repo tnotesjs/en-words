@@ -1,3 +1,7 @@
+![](./aluminum.webp)
+
+---
+
 - aluminum
   - 发音
     - 英 /ˌæljə'mɪniəm/

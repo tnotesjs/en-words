@@ -1,3 +1,7 @@
+![](./princess.webp)
+
+---
+
 - princess
   - 发音
     - 英 /prɪn'ses/

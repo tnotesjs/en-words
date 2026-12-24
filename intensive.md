@@ -1,3 +1,7 @@
+![](./intensive.webp)
+
+---
+
 - intensive
   - 发音
     - 英 /ɪn'tensɪv/

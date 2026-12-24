@@ -1,3 +1,7 @@
+![](./limited.webp)
+
+---
+
 - limited
   - 发音
     - 英 /'lɪmɪtɪd/

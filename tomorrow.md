@@ -1,3 +1,7 @@
+![](./tomorrow.webp)
+
+---
+
 - tomorrow
   - 发音
     - 英 /tə'mɒrəʊ/

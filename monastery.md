@@ -1,3 +1,7 @@
+![](./monastery.webp)
+
+---
+
 - monastery
   - 发音
     - 英 /'mɑːnəsteri/

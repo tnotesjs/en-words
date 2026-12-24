@@ -1,3 +1,7 @@
+![](./smoker.webp)
+
+---
+
 - smoker
   - 发音
     - 英 /'sməʊkə/

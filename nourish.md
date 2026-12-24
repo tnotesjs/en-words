@@ -1,3 +1,7 @@
+![](./nourish.webp)
+
+---
+
 - nourish
   - 发音
     - 英 /'nɜːrɪʃ/

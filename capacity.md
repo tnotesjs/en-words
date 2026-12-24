@@ -1,3 +1,7 @@
+![](./capacity.webp)
+
+---
+
 - capacity
   - 发音
     - 英 /kə'pæsəti/

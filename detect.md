@@ -1,3 +1,7 @@
+![](./detect.webp)
+
+---
+
 - detect
   - 发音
     - 英 /dɪ'tekt/

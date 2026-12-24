@@ -1,3 +1,7 @@
+![](./phenomenon.webp)
+
+---
+
 - phenomenon
   - 发音
     - 英 /fə'nɑːmɪnən/

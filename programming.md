@@ -1,9 +1,13 @@
+![](./programming.webp)
+
+---
+
 - programming
   - 发音
     - 英 /'prəugræmiŋ/
     - 美 /'proɡræmɪŋ/
   - 词义
-    - n. 计划，节目(单)，程序；
+    - n. 编程；程序设计；节目编排
       - the activity of writing programs for computers, or something written by a programmer
     - vt. 编程
   - 同根词

@@ -1,3 +1,7 @@
+![](./certificate.webp)
+
+---
+
 - certificate
   - 发音
     - 英 /sər'tɪfɪkət/

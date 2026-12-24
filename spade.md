@@ -1,3 +1,7 @@
+![](./spade.webp)
+
+---
+
 - spade
   - 发音
     - 英 /speɪd/

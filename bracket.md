@@ -1,3 +1,7 @@
+![](./bracket.webp)
+
+---
+
 - bracket
   - 发音
     - 英 /'brækɪt/

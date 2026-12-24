@@ -1,3 +1,7 @@
+![](./validate.webp)
+
+---
+
 - validate
   - 发音
     - 英 /'vælɪdeɪt/

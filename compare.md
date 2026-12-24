@@ -1,3 +1,7 @@
+![](./compare.webp)
+
+---
+
 - compare
   - 发音
     - 英 /kəm'peə/

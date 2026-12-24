@@ -1,3 +1,7 @@
+![](./hoist.webp)
+
+---
+
 - hoist
   - 发音
     - 英 /hɒɪst/

@@ -1,3 +1,7 @@
+![](./myriad.webp)
+
+---
+
 - myriad
   - 发音
     - 英 /'mɪriəd/

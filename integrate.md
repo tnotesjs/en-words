@@ -1,10 +1,14 @@
+![](./integrate.webp)
+
+---
+
 - integrate
   - 发音
     - 英 /'ɪntɪgreɪt/
     - 美 /'ɪntɪɡret/
   - 词义
     - v. 合并，成为一体
-      - to become part of a group or society and be accepted by them, or to help someone do this（
+      - to become part of a group or society and be accepted by them, or to help someone do this
   - 记忆
     - in(不) + tegr(触摸) + ate → 未被触摸 → (使)合并， (使)成为一体
   - 同根词

@@ -1,3 +1,7 @@
+![](./anthropologist.webp)
+
+---
+
 - anthropologist
   - 发音
     - 英 /,ænθrə'pɒlədʒɪst/

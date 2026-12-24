@@ -1,3 +1,7 @@
+![](./annoyed.webp)
+
+---
+
 - annoyed
   - 发音
     - 英 /ə'nɔɪd/

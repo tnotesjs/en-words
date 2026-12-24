@@ -1,3 +1,7 @@
+![](./spoon.webp)
+
+---
+
 - spoon
   - 发音
     - 英 /spuːn/
@@ -16,4 +20,6 @@
     - fork and spoon 叉子与勺子
     - tea spoon 茶匙儿，茶勺
     - spoon out 用匙舀
+  - 例句
+    - Stir the soup with a spoon. 用勺子搅汤。
   - 补充

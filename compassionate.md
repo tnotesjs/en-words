@@ -1,3 +1,7 @@
+![](./compassionate.webp)
+
+---
+
 - compassionate
   - 发音
     - 英 /kəm'pæʃənət/

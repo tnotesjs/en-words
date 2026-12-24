@@ -1,3 +1,7 @@
+![](./courtesy.webp)
+
+---
+
 - courtesy
   - 发音
     - 英 /'kɜːtəsi/

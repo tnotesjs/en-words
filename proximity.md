@@ -1,3 +1,7 @@
+![](./proximity.webp)
+
+---
+
 - proximity
   - 发音
     - 英 /prɒk'sɪmɪtɪ/

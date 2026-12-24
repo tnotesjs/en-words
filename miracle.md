@@ -1,3 +1,7 @@
+![](./miracle.webp)
+
+---
+
 - miracle
   - 发音
     - 英 /'mɪrəkl/

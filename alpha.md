@@ -1,3 +1,7 @@
+![](./alpha.webp)
+
+---
+
 - alpha
   - 发音
     - 英 /'ælfə/
@@ -22,4 +26,6 @@
     - alpha and omega 始终；全部
     - alpha male 大男子主义者
     - alpha rays α射线
+  - 例句
+    - Alpha is the first letter of the Greek alphabet. Alpha 是希腊字母表的第一个字母。
   - 补充

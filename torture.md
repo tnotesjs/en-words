@@ -1,3 +1,7 @@
+![](./torture.webp)
+
+---
+
 - torture
   - 发音
     - 英 /'tɔːtʃə/

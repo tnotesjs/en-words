@@ -1,3 +1,7 @@
+![](./thinking.webp)
+
+---
+
 - thinking
   - 发音
     - 英 /θɪŋkɪŋ/

@@ -1,3 +1,7 @@
+![](./culinary.webp)
+
+---
+
 - culinary
   - 发音
     - 英 /'kʌlɪneri/

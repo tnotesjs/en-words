@@ -1,3 +1,7 @@
+![](./delegate.webp)
+
+---
+
 - delegate
   - 发音
     - 英 /ˈdɛlɪˌɡeɪt; -ɡɪt; (for v.,) ˈdɛlɪˌɡeɪt/

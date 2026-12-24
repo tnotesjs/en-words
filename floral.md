@@ -1,3 +1,7 @@
+![](./floral.webp)
+
+---
+
 - floral
   - 发音
     - 英 /'flɔːrəl/

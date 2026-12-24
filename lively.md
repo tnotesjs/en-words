@@ -1,3 +1,7 @@
+![](./lively.webp)
+
+---
+
 - lively
   - 发音
     - 英 /'laɪvlɪ/

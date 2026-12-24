@@ -1,8 +1,14 @@
+![](./own.webp)
+
+---
+
 - own
   - 发音
     - 英 /əʊn/
     - 美 /on/
   - 词义
+    - v. 拥有
+      - to have something that belongs to you, especially because you bought it
     - adj. 自己的
       - used to emphasize that something belongs to or is connected with a particular person or thing and not any other
   - 同根词

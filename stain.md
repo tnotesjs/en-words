@@ -1,3 +1,7 @@
+![](./stain.webp)
+
+---
+
 - stain
   - 发音
     - 英 /steɪn/

@@ -1,9 +1,14 @@
+![](./bother.webp)
+
+---
+
 - bother
   - 发音
     - 英 /'bɒðə/
     - 美 /'bɑðɚ/
   - 词义
-    - v&n. 烦扰,打扰v
+    - v. 烦扰
+    - n. 麻烦；打扰
       - to annoy someone, especially by interrupting them when they are trying to do something
   - 同根词
     - adj. bothersome 麻烦的；令人讨厌的

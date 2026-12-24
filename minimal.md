@@ -1,3 +1,7 @@
+![](./minimal.webp)
+
+---
+
 - minimal
   - 发音
     - 英 /'mɪnɪməl/

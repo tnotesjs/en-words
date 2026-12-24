@@ -1,3 +1,7 @@
+![](./carbon.webp)
+
+---
+
 - carbon
   - 发音
     - 英 /'kɑːrbən/

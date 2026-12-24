@@ -1,3 +1,7 @@
+![](./investigator.webp)
+
+---
+
 - investigator
   - 发音
     - 英 /ɪn'vestɪgeɪtə(r)/

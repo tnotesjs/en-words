@@ -1,9 +1,14 @@
+![](./trim.webp)
+
+---
+
 - trim
   - 发音
     - 英 /trɪm/
     - 美 /trɪm/
   - 词义
-    - vt&n. 修剪
+    - vt. 修剪
+    - n. 修剪
       - to make something look neater by cutting small pieces off it
   - 同根词
     - adv. trimly 整齐地，整洁地

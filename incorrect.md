@@ -1,3 +1,7 @@
+![](./incorrect.webp)
+
+---
+
 - incorrect
   - 发音
     - 英 /ɪnkə'rekt/

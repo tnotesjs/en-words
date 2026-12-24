@@ -1,9 +1,13 @@
+![](./hospitalize.webp)
+
+---
+
 - hospitalize
   - 发音
     - 英 /'hɒspɪt(ə)laɪz/
     - 美 /'hɑspɪtə'laɪz/
   - 词义
-    - v. 就医,使住院
+    - v. 送…住院；使住院
   - 同根词
     - n. hospital 医院
     - n. hospitalization 住院治疗；医院收容；住院保险（等于hospitalization insurance）

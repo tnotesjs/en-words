@@ -1,3 +1,7 @@
+![](./somber.webp)
+
+---
+
 - somber
   - 发音
     - 英 /'sɑːmbər/

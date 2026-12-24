@@ -1,3 +1,7 @@
+![](./recognizable.webp)
+
+---
+
 - recognizable
   - 发音
     - 英 /'rekəɡnaizəbl, ,rekəɡ'nai-/

@@ -1,3 +1,7 @@
+![](./excellence.webp)
+
+---
+
 - excellence
   - 发音
     - 英 /'eks(ə)l(ə)ns/

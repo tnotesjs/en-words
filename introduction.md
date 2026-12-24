@@ -1,8 +1,14 @@
+![](./introduction.webp)
+
+---
+
 - introduction
   - 发音
     - 英 /,ɪntrə'dʌkʃ(ə)n/
     - 美 /,ɪntrə'dʌkʃən/
   - 词义
+    - n. 介绍；引言
+      - the act of telling people each other's names when they first meet, or the first part of a book
     - n. 引进；采用；推行
       - the act of bringing something into use for the first time
   - 记忆

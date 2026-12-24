@@ -1,9 +1,13 @@
+![](./sale.webp)
+
+---
+
 - sale
   - 发音
     - 英 /seɪl/
     - 美 /sel/
   - 词义
-    - n. 降价出售
+    - n. 出售；销售；降价出售
       - when you sell something
   - 记忆
     - 出海航行(sail)的船票已经卖(sale)光了

@@ -1,3 +1,7 @@
+![](./shred.webp)
+
+---
+
 - shred
   - 发音
     - 英 /ʃred/

@@ -1,3 +1,7 @@
+![](./originally.webp)
+
+---
+
 - originally
   - 发音
     - 英 /ə'rɪdʒɪn(ə)lɪ/

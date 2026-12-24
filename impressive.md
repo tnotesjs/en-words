@@ -1,3 +1,7 @@
+![](./impressive.webp)
+
+---
+
 - impressive
   - 发音
     - 英 /ɪm'presɪv/

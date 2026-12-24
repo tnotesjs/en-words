@@ -1,3 +1,7 @@
+![](./centigrade.webp)
+
+---
+
 - centigrade
   - 发音
     - 英 /'sentɪgreɪd/

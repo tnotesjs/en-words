@@ -1,3 +1,7 @@
+![](./boring.webp)
+
+---
+
 - boring
   - 发音
     - 英 /'bɔːrɪŋ/

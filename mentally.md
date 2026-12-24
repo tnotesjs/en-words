@@ -1,3 +1,7 @@
+![](./mentally.webp)
+
+---
+
 - mentally
   - 发音
     - 英 /'ment(ə)lɪ/

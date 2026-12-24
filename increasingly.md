@@ -1,3 +1,7 @@
+![](./increasingly.webp)
+
+---
+
 - increasingly
   - 发音
     - 英 /ɪn'kriːsɪŋlɪ/

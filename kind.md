@@ -1,8 +1,14 @@
+![](./kind.webp)
+
+---
+
 - kind
   - 发音
     - 英 /kaɪnd/
     - 美 /kaɪnd/
   - 词义
+    - adj. 友好的；体贴的
+      - helpful, caring, and thinking about other people's feelings
     - n. 种类
       - one of the different types of a person or thing that belong to the same group
   - 记忆

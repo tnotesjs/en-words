@@ -1,3 +1,7 @@
+![](./slavery.webp)
+
+---
+
 - slavery
   - 发音
     - 英 /'sleɪv(ə)rɪ/

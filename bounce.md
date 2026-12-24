@@ -1,3 +1,7 @@
+![](./bounce.webp)
+
+---
+
 - bounce
   - 发音
     - 英 /bauns/

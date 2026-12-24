@@ -1,3 +1,7 @@
+![](./exposition.webp)
+
+---
+
 - exposition
   - 发音
     - 英 /ˌekspə'zɪʃn/

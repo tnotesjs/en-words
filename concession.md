@@ -1,3 +1,7 @@
+![](./concession.webp)
+
+---
+
 - concession
   - 发音
     - 英 /kən'seʃ(ə)n/

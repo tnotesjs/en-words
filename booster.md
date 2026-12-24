@@ -1,3 +1,7 @@
+![](./booster.webp)
+
+---
+
 - booster
   - 发音
     - 英 /'buːstə/

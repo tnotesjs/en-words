@@ -1,3 +1,7 @@
+![](./substantially.webp)
+
+---
+
 - substantially
   - 发音
     - 英 /səb'stænʃ(ə)lɪ/

@@ -1,3 +1,7 @@
+![](./destruction.webp)
+
+---
+
 - destruction
   - 发音
     - 英 /dɪ'strʌkʃn/
@@ -29,7 +33,7 @@
     - destruction test 破坏试验
     - assured destruction 保证毁灭；确保摧毁
   - 例句
-    - {"COLLOINEXA":["weapons of mass destruction"]} 大规模杀伤性武器
+    - weapons of mass destruction 大规模杀伤性武器
     - the environmental destruction caused by the road building programme 筑路工程造成的环境破坏
     - The floods brought death and destruction to the area. 洪水给该地区带来了死亡和破坏。
   - 补充

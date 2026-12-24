@@ -1,3 +1,7 @@
+![](./pole.webp)
+
+---
+
 - pole
   - 发音
     - 英 /poul/

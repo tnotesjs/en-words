@@ -1,3 +1,7 @@
+![](./oversee.webp)
+
+---
+
 - oversee
   - 发音
     - 英 /əʊvə'siː/

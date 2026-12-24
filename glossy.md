@@ -1,3 +1,7 @@
+![](./glossy.webp)
+
+---
+
 - glossy
   - 发音
     - 英 /'glɑːsi/

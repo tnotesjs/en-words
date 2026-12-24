@@ -1,3 +1,7 @@
+![](./comprise.webp)
+
+---
+
 - comprise
   - 发音
     - 英 /kəm'praɪz/

@@ -1,3 +1,7 @@
+![](./spicy.webp)
+
+---
+
 - spicy
   - 发音
     - 英 /'spaɪsɪ/

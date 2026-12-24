@@ -1,3 +1,7 @@
+![](./exaggerate.webp)
+
+---
+
 - exaggerate
   - 发音
     - 英 /ɪg'zædʒəreɪt/

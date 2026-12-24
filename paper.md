@@ -1,8 +1,13 @@
+![](./paper.webp)
+
+---
+
 - paper
   - 发音
     - 英 /'peɪpə/
     - 美 /'pepɚ/
   - 词义
+    - n. 论文；报纸
     - n. 纸
       - material in the form of thin sheets that is used for writing on, wrapping things etc
   - 同根词

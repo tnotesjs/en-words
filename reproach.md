@@ -1,9 +1,14 @@
+![](./reproach.webp)
+
+---
+
 - reproach
   - 发音
     - 英 /rɪ'proutʃ/
     - 美 /rɪ'protʃ/
   - 词义
-    - v&n. 指责，斥责，批评
+    - v. 指责
+    - n. 斥责，批评
       - criticism, blame, or disapproval
   - 记忆
     - 只要有人靠近(approach)， 她就大声斥责(reproach)

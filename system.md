@@ -1,3 +1,7 @@
+![](./system.webp)
+
+---
+
 - system
   - 发音
     - 英 /'sɪstəm/

@@ -1,3 +1,7 @@
+![](./intrinsic.webp)
+
+---
+
 - intrinsic
   - 发音
     - 英 /ɪn'trɪnsɪk/

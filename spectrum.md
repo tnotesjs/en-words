@@ -1,3 +1,7 @@
+![](./spectrum.webp)
+
+---
+
 - spectrum
   - 发音
     - 英 /'spektrəm/

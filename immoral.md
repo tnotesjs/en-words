@@ -1,3 +1,7 @@
+![](./immoral.webp)
+
+---
+
 - immoral
   - 发音
     - 英 /i'mɔrəl/

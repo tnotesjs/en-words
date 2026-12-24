@@ -1,3 +1,7 @@
+![](./contract.webp)
+
+---
+
 - contract
   - 发音
     - 英 /'kɒntrækt/

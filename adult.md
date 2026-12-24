@@ -1,3 +1,7 @@
+![](./adult.webp)
+
+---
+
 - adult
   - 发音
     - 英 /'ædʌlt; ə'dʌlt/

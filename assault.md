@@ -1,9 +1,14 @@
+![](./assault.webp)
+
+---
+
 - assault
   - 发音
     - 英 /ə'sɔːlt; ə'sɒlt/
     - 美 /ə'sɔlt/
   - 词义
-    - n&v. 攻击,袭击
+    - n. 攻击
+    - v. 袭击
       - a military attack to take control of a place controlled by the enemy
   - 同根词
     - adj. assaultive 喜好攻击的

@@ -1,3 +1,7 @@
+![](./supporter.webp)
+
+---
+
 - supporter
   - 发音
     - 英 /sə'pɔːtə/

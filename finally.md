@@ -1,3 +1,7 @@
+![](./finally.webp)
+
+---
+
 - finally
   - 发音
     - 英 /'faɪnəlɪ/

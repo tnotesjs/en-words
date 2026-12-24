@@ -1,3 +1,7 @@
+![](./syrup.webp)
+
+---
+
 - syrup
   - 发音
     - 英 /'sɪrəp/

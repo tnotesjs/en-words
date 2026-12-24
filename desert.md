@@ -1,3 +1,7 @@
+![](./desert.webp)
+
+---
+
 - desert
   - 发音
     - 英 /(for v.) dɪ'zɜːt; (for n.) 'dezət/

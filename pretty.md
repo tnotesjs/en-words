@@ -1,8 +1,14 @@
+![](./pretty.webp)
+
+---
+
 - pretty
   - 发音
     - 英 /'prɪtɪ/
     - 美 /ˈprɪtɪ/
   - 词义
+    - adv. 相当；颇
+      - fairly or more than a little
     - adj. 秀丽的；标致的
       - a woman or child who is pretty has a nice attractive face
   - 同根词

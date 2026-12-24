@@ -1,3 +1,7 @@
+![](./penetrate.webp)
+
+---
+
 - penetrate
   - 发音
     - 英 /'penətreɪt/

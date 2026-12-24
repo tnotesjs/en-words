@@ -1,3 +1,7 @@
+![](./affiliation.webp)
+
+---
+
 - affiliation
   - 发音
     - 英 /əˌfili'eiʃən/

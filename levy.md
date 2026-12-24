@@ -1,3 +1,7 @@
+![](./levy.webp)
+
+---
+
 - levy
   - 发音
     - 英 /'levi/

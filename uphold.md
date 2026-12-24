@@ -1,3 +1,7 @@
+![](./uphold.webp)
+
+---
+
 - uphold
   - 发音
     - 英 /ʌp'hould/

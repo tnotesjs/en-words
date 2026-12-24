@@ -1,3 +1,7 @@
+![](./secrecy.webp)
+
+---
+
 - secrecy
   - 发音
     - 英 /'siːkrɪsɪ/

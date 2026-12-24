@@ -1,3 +1,7 @@
+![](./predominantly.webp)
+
+---
+
 - predominantly
   - 发音
     - 英 /prɪ'dɒmɪnəntlɪ/

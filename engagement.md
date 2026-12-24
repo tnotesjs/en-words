@@ -1,3 +1,7 @@
+![](./engagement.webp)
+
+---
+
 - engagement
   - 发音
     - 英 /ɪn'geɪdʒm(ə)nt; en-/

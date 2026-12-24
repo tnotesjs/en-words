@@ -1,3 +1,7 @@
+![](./prevailing.webp)
+
+---
+
 - prevailing
   - 发音
     - 英 /prɪ'veɪlɪŋ/

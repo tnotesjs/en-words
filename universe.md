@@ -1,3 +1,7 @@
+![](./universe.webp)
+
+---
+
 - universe
   - 发音
     - 英 /'juːnɪvɜːs/

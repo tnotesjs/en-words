@@ -1,3 +1,7 @@
+![](./hazardous.webp)
+
+---
+
 - hazardous
   - 发音
     - 英 /'hæzədəs/

@@ -1,3 +1,7 @@
+![](./instantaneous.webp)
+
+---
+
 - instantaneous
   - 发音
     - 英 /ˌɪnstən'teɪniəs/

@@ -1,3 +1,7 @@
+![](./secretary.webp)
+
+---
+
 - secretary
   - 发音
     - 英 /ˈsekrətrɪ/

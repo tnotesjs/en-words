@@ -1,8 +1,15 @@
+![](./suit.webp)
+
+---
+
 - suit
   - 发音
     - 英 /sju:t; su:t/
     - 美 /sut/
   - 词义
+    - n. 套装
+      - a set of clothes made of the same material
+    - v. 适合
     - v. 合适,相配
       - to be acceptable, suitable, or  convenient  for a particular person or in a particular situation
   - 同根词

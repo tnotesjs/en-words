@@ -1,3 +1,7 @@
+![](./easily.webp)
+
+---
+
 - easily
   - 发音
     - 英 /'iːzɪlɪ/

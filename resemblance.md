@@ -1,3 +1,7 @@
+![](./resemblance.webp)
+
+---
+
 - resemblance
   - 发音
     - 英 /rɪ'zembl(ə)ns/

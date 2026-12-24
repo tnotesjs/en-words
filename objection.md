@@ -1,3 +1,7 @@
+![](./objection.webp)
+
+---
+
 - objection
   - 发音
     - 英 /əb'dʒekʃ(ə)n/

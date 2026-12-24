@@ -1,3 +1,7 @@
+![](./celebrity.webp)
+
+---
+
 - celebrity
   - 发音
     - 英 /sɪ'lebrɪtɪ/

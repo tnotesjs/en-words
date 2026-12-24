@@ -1,3 +1,7 @@
+![](./component.webp)
+
+---
+
 - component
   - 发音
     - 英 /kəm'pounənt/

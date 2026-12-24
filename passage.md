@@ -1,3 +1,7 @@
+![](./passage.webp)
+
+---
+
 - passage
   - 发音
     - 英 /'pæsɪdʒ/

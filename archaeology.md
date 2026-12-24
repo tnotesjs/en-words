@@ -1,3 +1,7 @@
+![](./archaeology.webp)
+
+---
+
 - archaeology
   - 发音
     - 英 /ˌɑːrki'ɑːlədʒi/

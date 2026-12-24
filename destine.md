@@ -1,3 +1,7 @@
+![](./destine.webp)
+
+---
+
 - destine
   - 发音
     - 英 /'destɪn/

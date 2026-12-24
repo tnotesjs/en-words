@@ -1,3 +1,7 @@
+![](./representation.webp)
+
+---
+
 - representation
   - 发音
     - 英 /,reprɪzen'teɪʃ(ə)n/

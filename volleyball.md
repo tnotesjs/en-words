@@ -1,3 +1,7 @@
+![](./volleyball.webp)
+
+---
+
 - volleyball
   - 发音
     - 英 /'vɒlɪbɔːl/

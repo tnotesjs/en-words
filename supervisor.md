@@ -1,3 +1,7 @@
+![](./supervisor.webp)
+
+---
+
 - supervisor
   - 发音
     - 英 /'suːpəvaɪzə; 'sjuː/

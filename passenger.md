@@ -1,3 +1,7 @@
+![](./passenger.webp)
+
+---
+
 - passenger
   - 发音
     - 英 /'pæsɪndʒə/

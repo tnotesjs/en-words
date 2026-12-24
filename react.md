@@ -1,3 +1,7 @@
+![](./react.webp)
+
+---
+
 - react
   - 发音
     - 英 /rɪ'ækt/

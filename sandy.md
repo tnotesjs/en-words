@@ -1,3 +1,7 @@
+![](./sandy.webp)
+
+---
+
 - sandy
   - 发音
     - 英 /'sændɪ/

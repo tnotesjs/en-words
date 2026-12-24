@@ -1,3 +1,7 @@
+![](./grate.webp)
+
+---
+
 - grate
   - 发音
     - 英 /greɪt/

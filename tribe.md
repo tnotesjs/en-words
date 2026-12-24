@@ -1,3 +1,7 @@
+![](./tribe.webp)
+
+---
+
 - tribe
   - 发音
     - 英 /traɪb/

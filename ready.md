@@ -1,8 +1,14 @@
+![](./ready.webp)
+
+---
+
 - ready
   - 发音
     - 英 /'redɪ/
     - 美 /'rɛdi/
   - 词义
+    - adj. 准备好的
+      - prepared for what you are going to do
     - adj. 乐意的
       - very willing to do something
   - 同根词

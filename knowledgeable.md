@@ -1,3 +1,7 @@
+![](./knowledgeable.webp)
+
+---
+
 - knowledgeable
   - 发音
     - 英 /'nɒlɪdʒəb(ə)l/

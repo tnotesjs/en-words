@@ -1,3 +1,7 @@
+![](./deduction.webp)
+
+---
+
 - deduction
   - 发音
     - 英 /dɪ'dʌkʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./carbohydrate.webp)
+
+---
+
 - carbohydrate
   - 发音
     - 英 /ˌkɑːrbou'haɪdreɪt/

@@ -1,3 +1,7 @@
+![](./entrepreneurial.webp)
+
+---
+
 - entrepreneurial
   - 发音
     - 英 /,ɒntrəprə'nɜːrɪəl; -'njʊərɪəl/

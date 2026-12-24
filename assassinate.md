@@ -1,3 +1,7 @@
+![](./assassinate.webp)
+
+---
+
 - assassinate
   - 发音
     - 英 /ə'sæsəneɪt/

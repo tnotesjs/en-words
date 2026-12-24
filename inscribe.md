@@ -1,3 +1,7 @@
+![](./inscribe.webp)
+
+---
+
 - inscribe
   - 发音
     - 英 /ɪn'skraɪb/

@@ -1,8 +1,14 @@
+![](./last.webp)
+
+---
+
 - last
   - 发音
     - 英 /lɑːst/
     - 美 /læst/
   - 词义
+    - adj. 最后的；最近的
+      - most recent, or coming after all others
     - v. 持续；延续
       - If an event, situation, or problem lasts for a particular length of time, it continues to exist or happen for that length of time
   - 记忆

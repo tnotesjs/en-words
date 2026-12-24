@@ -1,3 +1,7 @@
+![](./laundry.webp)
+
+---
+
 - laundry
   - 发音
     - 英 /'lɔːndri/

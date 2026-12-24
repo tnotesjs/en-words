@@ -1,9 +1,15 @@
+![](./plus.webp)
+
+---
+
 - plus
   - 发音
     - 英 /plʌs/
     - 美 /plʌs/
   - 词义
-    - prep. 加上a正的
+    - n. 加号；好处
+    - prep. 加上
+    - adj. 正的
       - used to show that one number or amount is added to another
   - 近义词
     - n. 正号，加号；好处；附加额

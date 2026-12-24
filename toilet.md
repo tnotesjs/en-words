@@ -1,3 +1,7 @@
+![](./toilet.webp)
+
+---
+
 - toilet
   - 发音
     - 英 /ˈtɔɪlɪt/

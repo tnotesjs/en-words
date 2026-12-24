@@ -1,3 +1,7 @@
+![](./canadian.webp)
+
+---
+
 - Canadian
   - 发音
     - 英 /kə'neɪdɪən/

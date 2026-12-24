@@ -1,3 +1,7 @@
+![](./prohibit.webp)
+
+---
+
 - prohibit
   - 发音
     - 英 /prə'hɪbɪt/

@@ -1,3 +1,7 @@
+![](./configuration.webp)
+
+---
+
 - configuration
   - 发音
     - 英 /kənˌfɪgjə'reɪʃn/

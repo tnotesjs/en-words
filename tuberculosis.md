@@ -1,3 +1,7 @@
+![](./tuberculosis.webp)
+
+---
+
 - tuberculosis
   - 发音
     - 英 /tjʊ,bɜːkjʊ'ləʊsɪs/

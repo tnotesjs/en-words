@@ -1,3 +1,7 @@
+![](./tourist.webp)
+
+---
+
 - tourist
   - 发音
     - 英 /'tʊərɪst/

@@ -1,3 +1,7 @@
+![](./southwestern.webp)
+
+---
+
 - southwestern
   - 发音
     - 英 /,saʊθ'westən/

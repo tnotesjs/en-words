@@ -1,3 +1,7 @@
+![](./puzzled.webp)
+
+---
+
 - puzzled
   - 发音
     - 英 /'pʌzld/

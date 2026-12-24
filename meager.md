@@ -1,3 +1,7 @@
+![](./meager.webp)
+
+---
+
 - meager
   - 发音
     - 英 /'miːgər/

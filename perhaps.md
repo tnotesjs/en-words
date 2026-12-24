@@ -1,3 +1,7 @@
+![](./perhaps.webp)
+
+---
+
 - perhaps
   - 发音
     - 英 /pəˈhæps/

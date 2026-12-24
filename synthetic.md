@@ -1,3 +1,7 @@
+![](./synthetic.webp)
+
+---
+
 - synthetic
   - 发音
     - 英 /sɪn'θetɪk/

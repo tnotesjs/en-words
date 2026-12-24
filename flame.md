@@ -1,3 +1,7 @@
+![](./flame.webp)
+
+---
+
 - flame
   - 发音
     - 英 /fleɪm/

@@ -1,3 +1,7 @@
+![](./needle.webp)
+
+---
+
 - needle
   - 发音
     - 英 /'niːd(ə)l/

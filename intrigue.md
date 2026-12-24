@@ -1,3 +1,7 @@
+![](./intrigue.webp)
+
+---
+
 - intrigue
   - 发音
     - 英 /ɪn'triːg/

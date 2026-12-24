@@ -1,3 +1,7 @@
+![](./refreshment.webp)
+
+---
+
 - refreshment
   - 发音
     - 英 /rɪ'freʃm(ə)nt/

@@ -1,3 +1,7 @@
+![](./theology.webp)
+
+---
+
 - theology
   - 发音
     - 英 /θiː'ɒlədʒɪ/

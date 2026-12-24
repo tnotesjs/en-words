@@ -1,3 +1,7 @@
+![](./symbolize.webp)
+
+---
+
 - symbolize
   - 发音
     - 英 /'simbəlaiz/

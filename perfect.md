@@ -1,3 +1,7 @@
+![](./perfect.webp)
+
+---
+
 - perfect
   - 发音
     - 英 /ˈpɜ:fɪkt; (for v.) pəˈfekt/

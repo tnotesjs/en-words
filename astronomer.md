@@ -1,3 +1,7 @@
+![](./astronomer.webp)
+
+---
+
 - astronomer
   - 发音
     - 英 /ə'strɒnəmə/

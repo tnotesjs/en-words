@@ -1,9 +1,14 @@
+![](./longing.webp)
+
+---
+
 - longing
   - 发音
     - 英 /'lɒŋɪŋ/
     - 美 /'lɔŋɪŋ/
   - 词义
-    - n. 渴望a渴望的
+    - n. 渴望
+    - adj. 渴望的
       - a strong feeling of wanting something or someone
   - 同根词
     - adj. long 长的；过长的；做多头的

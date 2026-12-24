@@ -1,3 +1,7 @@
+![](./shatter.webp)
+
+---
+
 - shatter
   - 发音
     - 英 /'ʃætər/

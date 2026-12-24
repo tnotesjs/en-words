@@ -1,3 +1,7 @@
+![](./socialization.webp)
+
+---
+
 - socialization
   - 发音
     - 英 /,səʊʃəlaɪ'zeɪʃən/

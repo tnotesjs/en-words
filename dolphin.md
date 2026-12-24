@@ -1,3 +1,7 @@
+![](./dolphin.webp)
+
+---
+
 - dolphin
   - 发音
     - 英 /'dɑːlfɪn/

@@ -1,3 +1,7 @@
+![](./steadily.webp)
+
+---
+
 - steadily
   - 发音
     - 英 /'stedɪlɪ/

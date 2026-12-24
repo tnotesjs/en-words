@@ -1,3 +1,7 @@
+![](./mediate.webp)
+
+---
+
 - mediate
   - 发音
     - 英 /'miːdieɪt/

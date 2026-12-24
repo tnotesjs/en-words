@@ -1,9 +1,14 @@
+![](./battle.webp)
+
+---
+
 - battle
   - 发音
     - 英 /'bæt(ə)l/
     - 美 /'bætl/
   - 词义
-    - n. 战役vi作战,战斗
+    - n. 战役
+    - vi. 作战,战斗
       - a fight between opposing armies, groups of ships, groups of people etc, especially one that is part of a larger war
   - 同根词
     - n. battleship （美）战舰

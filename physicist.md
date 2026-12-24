@@ -1,9 +1,13 @@
+![](./physicist.webp)
+
+---
+
 - physicist
   - 发音
     - 英 /'fɪzɪsɪst/
     - 美 /'fɪzɪsɪst/
   - 词义
-    - n. 物理学者,唯物论者
+    - n. 物理学家
       - a scientist who has special knowledge and training in  physics 
   - 同根词
     - adj. physical [物] 物理的；身体的；物质的
@@ -20,7 +24,7 @@
     - n. physiography 地文学，地相学；自然地理学；自然现象志
     - vt. physic 给…服药；治愈
   - 近义词
-    - n. 物理学家；唯物论者
+    - n. 物理学家
       - physical scientist
   - 短语
     - nuclear physicist 核物理学家

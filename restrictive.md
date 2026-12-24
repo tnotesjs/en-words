@@ -1,3 +1,7 @@
+![](./restrictive.webp)
+
+---
+
 - restrictive
   - 发音
     - 英 /rɪ'strɪktɪv/

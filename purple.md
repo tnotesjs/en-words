@@ -1,3 +1,7 @@
+![](./purple.webp)
+
+---
+
 - purple
   - 发音
     - 英 /'pɜːp(ə)l/

@@ -1,3 +1,7 @@
+![](./mutual.webp)
+
+---
+
 - mutual
   - 发音
     - 英 /'mjuːtʃuəl/

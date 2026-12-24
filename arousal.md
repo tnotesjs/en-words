@@ -1,3 +1,7 @@
+![](./arousal.webp)
+
+---
+
 - arousal
   - 发音
     - 英 /ə'raʊzl/

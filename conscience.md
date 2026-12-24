@@ -1,3 +1,7 @@
+![](./conscience.webp)
+
+---
+
 - conscience
   - 发音
     - 英 /'kɒnʃ(ə)ns/

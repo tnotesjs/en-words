@@ -1,3 +1,7 @@
+![](./injustice.webp)
+
+---
+
 - injustice
   - 发音
     - 英 /ɪn'dʒʌstɪs/

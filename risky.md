@@ -1,3 +1,7 @@
+![](./risky.webp)
+
+---
+
 - risky
   - 发音
     - 英 /'rɪskɪ/

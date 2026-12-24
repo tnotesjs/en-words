@@ -1,3 +1,7 @@
+![](./inference.webp)
+
+---
+
 - inference
   - 发音
     - 英 /'ɪnf(ə)r(ə)ns/

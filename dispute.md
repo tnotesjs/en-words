@@ -1,3 +1,7 @@
+![](./dispute.webp)
+
+---
+
 - dispute
   - 发音
     - 英 /dɪ'spjuːt/

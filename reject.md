@@ -1,3 +1,7 @@
+![](./reject.webp)
+
+---
+
 - reject
   - 发音
     - 英 /rɪ'dʒekt/

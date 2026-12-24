@@ -1,3 +1,7 @@
+![](./thunder.webp)
+
+---
+
 - thunder
   - 发音
     - 英 /'θʌndə/

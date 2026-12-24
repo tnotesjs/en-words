@@ -1,3 +1,7 @@
+![](./buddy.webp)
+
+---
+
 - buddy
   - 发音
     - 英 /'bʌdi/

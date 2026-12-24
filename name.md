@@ -1,8 +1,14 @@
+![](./name.webp)
+
+---
+
 - name
   - 发音
     - 英 /neɪm/
     - 美 /nem/
   - 词义
+    - n. 名字；名称
+      - the word that someone or something is called
     - v. 给⋯⋯取名；给⋯⋯命名
       - to give someone or something a particular name
   - 同根词

@@ -1,3 +1,7 @@
+![](./politics.webp)
+
+---
+
 - politics
   - 发音
     - 英 /'pɑːlətɪks/

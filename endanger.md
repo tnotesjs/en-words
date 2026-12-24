@@ -1,3 +1,7 @@
+![](./endanger.webp)
+
+---
+
 - endanger
   - 发音
     - 英 /ɪn'deɪndʒər/

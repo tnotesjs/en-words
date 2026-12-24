@@ -1,3 +1,7 @@
+![](./internship.webp)
+
+---
+
 - internship
   - 发音
     - 英 /'ɪntɜːrnʃɪp/

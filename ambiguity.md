@@ -1,3 +1,7 @@
+![](./ambiguity.webp)
+
+---
+
 - ambiguity
   - 发音
     - 英 /ˌæmbɪ'gjuːəti/

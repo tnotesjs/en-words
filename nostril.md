@@ -1,3 +1,7 @@
+![](./nostril.webp)
+
+---
+
 - nostril
   - 发音
     - 英 /'nɒstr(ə)l/

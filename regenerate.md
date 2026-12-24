@@ -1,3 +1,7 @@
+![](./regenerate.webp)
+
+---
+
 - regenerate
   - 发音
     - 英 /rɪ'dʒenəreɪt/

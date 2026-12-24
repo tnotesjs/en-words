@@ -1,3 +1,7 @@
+![](./pint.webp)
+
+---
+
 - pint
   - 发音
     - 英 /paɪnt/

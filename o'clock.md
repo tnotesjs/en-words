@@ -1,3 +1,7 @@
+![](./o'clock.webp)
+
+---
+
 - o'clock
   - 发音
     - 英 /ə'klɒk/

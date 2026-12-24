@@ -1,3 +1,7 @@
+![](./demonstrate.webp)
+
+---
+
 - demonstrate
   - 发音
     - 英 /'demənstreɪt/

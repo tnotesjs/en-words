@@ -1,3 +1,7 @@
+![](./repel.webp)
+
+---
+
 - repel
   - 发音
     - 英 /rɪ'pel/

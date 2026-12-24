@@ -1,3 +1,7 @@
+![](./dictator.webp)
+
+---
+
 - dictator
   - 发音
     - 英 /dɪk'teɪtə/

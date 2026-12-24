@@ -1,3 +1,7 @@
+![](./colleague.webp)
+
+---
+
 - colleague
   - 发音
     - 英 /'kɑːliːg/

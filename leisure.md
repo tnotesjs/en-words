@@ -1,3 +1,7 @@
+![](./leisure.webp)
+
+---
+
 - leisure
   - 发音
     - 英 /'liːʒər/

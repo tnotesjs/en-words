@@ -1,3 +1,7 @@
+![](./resultant.webp)
+
+---
+
 - resultant
   - 发音
     - 英 /rɪ'zʌltənt/

@@ -1,3 +1,7 @@
+![](./primitive.webp)
+
+---
+
 - primitive
   - 发音
     - 英 /'prɪmətɪv/

@@ -1,3 +1,7 @@
+![](./chronic.webp)
+
+---
+
 - chronic
   - 发音
     - 英 /'krɒnɪk/

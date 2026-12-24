@@ -1,3 +1,7 @@
+![](./cramped.webp)
+
+---
+
 - cramped
   - 发音
     - 英 /kræmpt/

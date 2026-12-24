@@ -1,3 +1,7 @@
+![](./trademark.webp)
+
+---
+
 - trademark
   - 发音
     - 英 /'treɪdmɑːk/

@@ -1,3 +1,7 @@
+![](./disadvantage.webp)
+
+---
+
 - disadvantage
   - 发音
     - 英 /ˌdɪsəd'væntɪdʒ/

@@ -1,9 +1,14 @@
+![](./command.webp)
+
+---
+
 - command
   - 发音
     - 英 /kə'mænd/
     - 美 /kə'mænd/
   - 词义
-    - n&v. 命令；指挥，统率
+    - n. 命令；指挥
+    - v. 统率
       - an order that should be obeyed
   - 记忆
     - com(表加强) + mand(命令) → 命令； 指挥

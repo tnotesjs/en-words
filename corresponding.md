@@ -1,3 +1,7 @@
+![](./corresponding.webp)
+
+---
+
 - corresponding
   - 发音
     - 英 /,kɒrɪ'spɒndɪŋ/

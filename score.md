@@ -1,8 +1,13 @@
+![](./score.webp)
+
+---
+
 - score
   - 发音
     - 英 /skɔː/
     - 美 /skɔ/
   - 词义
+    - n. 分数；得分
     - v. （体育比赛中）得（分）
       - to win a point in a sport, game, competition, or test
   - 记忆

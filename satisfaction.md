@@ -1,3 +1,7 @@
+![](./satisfaction.webp)
+
+---
+
 - satisfaction
   - 发音
     - 英 /sætɪs'fækʃ(ə)n/

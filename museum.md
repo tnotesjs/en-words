@@ -1,3 +1,7 @@
+![](./museum.webp)
+
+---
+
 - museum
   - 发音
     - 英 /mjuː'zɪəm/

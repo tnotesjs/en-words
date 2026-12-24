@@ -1,3 +1,7 @@
+![](./swallow.webp)
+
+---
+
 - swallow
   - 发音
     - 英 /'swɑːlou/

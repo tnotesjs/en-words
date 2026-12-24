@@ -1,3 +1,7 @@
+![](./reappear.webp)
+
+---
+
 - reappear
   - 发音
     - 英 /riːə'pɪə/

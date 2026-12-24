@@ -1,3 +1,7 @@
+![](./build.webp)
+
+---
+
 - build
   - 发音
     - 英 /bɪld/

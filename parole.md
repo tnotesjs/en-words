@@ -1,14 +1,18 @@
+![](./parole.webp)
+
+---
+
 - parole
   - 发音
     - 英 /pə'rəʊl/
     - 美 /pə'rol/
   - 词义
-    - n. 语言；誓言，诺言；释放宣言
+    - n. 假释
       - If a prisoner is given parole, he or she is released before the official end of their prison sentence and has to promise to behave well
     - v. 有条件释放，假释；使假释出狱；宣誓后释放
       - to allow someone to leave prison on the condition that they promise to behave well
   - 近义词
-    - n. 语言；誓言，诺言；释放宣言
+    - n. 假释；誓言
       - language
       - word
       - tongue

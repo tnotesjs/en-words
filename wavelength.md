@@ -1,3 +1,7 @@
+![](./wavelength.webp)
+
+---
+
 - wavelength
   - 发音
     - 英 /'weɪvleŋθ; -leŋkθ/

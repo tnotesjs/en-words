@@ -1,3 +1,7 @@
+![](./justification.webp)
+
+---
+
 - justification
   - 发音
     - 英 /ˌdʒʌstifi'keiʃən/

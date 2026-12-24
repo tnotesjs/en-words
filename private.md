@@ -1,3 +1,7 @@
+![](./private.webp)
+
+---
+
 - private
   - 发音
     - 英 /ˈpraɪvɪt/

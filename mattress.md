@@ -1,3 +1,7 @@
+![](./mattress.webp)
+
+---
+
 - mattress
   - 发音
     - 英 /'mætrɪs/
@@ -12,4 +16,6 @@
     - spring mattress 弹簧床垫；弹簧褥子
     - air mattress 空气垫；橡胶气垫
     - mattress pad 床垫褥，床垫
+  - 例句
+    - The mattress is too soft. 这张床垫太软了。
   - 补充

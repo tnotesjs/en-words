@@ -1,3 +1,7 @@
+![](./contradictory.webp)
+
+---
+
 - contradictory
   - 发音
     - 英 /ˌkɑːntrə'dɪktəri/

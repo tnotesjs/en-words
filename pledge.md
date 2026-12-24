@@ -1,3 +1,7 @@
+![](./pledge.webp)
+
+---
+
 - pledge
   - 发音
     - 英 /pledʒ/

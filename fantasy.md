@@ -1,3 +1,7 @@
+![](./fantasy.webp)
+
+---
+
 - fantasy
   - 发音
     - 英 /'fæntəsi/

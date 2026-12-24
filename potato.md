@@ -1,3 +1,7 @@
+![](./potato.webp)
+
+---
+
 - potato
   - 发音
     - 英 /pə'teɪtəʊ/

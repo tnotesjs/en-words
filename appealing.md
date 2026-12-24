@@ -1,3 +1,7 @@
+![](./appealing.webp)
+
+---
+
 - appealing
   - 发音
     - 英 /ə'piːlɪŋ/

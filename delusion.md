@@ -1,3 +1,7 @@
+![](./delusion.webp)
+
+---
+
 - delusion
   - 发音
     - 英 /di'luːʒən/

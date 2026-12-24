@@ -1,3 +1,7 @@
+![](./challenger.webp)
+
+---
+
 - challenger
   - 发音
     - 英 /'tʃælindʒə/

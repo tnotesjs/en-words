@@ -1,3 +1,7 @@
+![](./pocket.webp)
+
+---
+
 - pocket
   - 发音
     - 英 /'pɒkɪt/

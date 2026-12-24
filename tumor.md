@@ -1,3 +1,7 @@
+![](./tumor.webp)
+
+---
+
 - tumor
   - 发音
     - 英 /'tjuːmə/

@@ -1,3 +1,7 @@
+![](./laser.webp)
+
+---
+
 - laser
   - 发音
     - 英 /'leɪzər/

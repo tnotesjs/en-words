@@ -1,3 +1,7 @@
+![](./jockey.webp)
+
+---
+
 - jockey
   - 发音
     - 英 /'dʒɑːki/

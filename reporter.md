@@ -1,8 +1,13 @@
+![](./reporter.webp)
+
+---
+
 - reporter
   - 发音
     - 英 /rɪ'pɔːtə/
     - 美 /rɪ'pɔrtɚ/
   - 词义
+    - n. 记者，通讯员
       - someone whose job is to write about news events for a newspaper, or to tell people about them on television or on the radio
   - 记忆
     - 来自report(n. 报道)

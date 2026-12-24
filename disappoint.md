@@ -1,3 +1,7 @@
+![](./disappoint.webp)
+
+---
+
 - disappoint
   - 发音
     - 英 /ˌdɪsə'pɔɪnt/

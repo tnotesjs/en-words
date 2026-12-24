@@ -1,3 +1,7 @@
+![](./layman.webp)
+
+---
+
 - layman
   - 发音
     - 英 /'leɪmən/

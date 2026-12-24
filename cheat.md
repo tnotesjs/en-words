@@ -1,3 +1,7 @@
+![](./cheat.webp)
+
+---
+
 - cheat
   - 发音
     - 英 /tʃiːt/

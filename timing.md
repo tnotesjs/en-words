@@ -1,0 +1,42 @@
+![](./timing.webp)
+
+---
+
+- timing
+  - 发音
+    - 英 /ˈtaɪmɪŋ/
+    - 美 /ˈtaɪmɪŋ/
+  - 词义
+    - n. 时机的掌握；（某事发生的）时间，时机；（汽车发动机的）点火时间控制；合节拍的能力，掌握节奏的能力
+      - the time when something happens
+    - v. 为……安排时间，选择……的时机；计时；在某一时刻击球（或踢球）（time的现在分词形式）；在某一时刻击球（或踢球）（time 的现在分词形式）
+  - 同根词
+    - adj. time 定时的；定期的；分期的
+    - adj. timely 及时的；适时的
+    - adj. timeless 永恒的；不受时间影响的；不合时宜的
+    - adj. timed 定时的，同步的；时控的
+    - adj. timesaving 节省时间的
+    - adv. timely 及时地；早
+    - n. time 时间；时代；次数；节拍；倍数
+    - n. timer [电子] 定时器；计时器；计时员，记时员；跑表；延时调节器
+    - n. timetable 时间表；时刻表；课程表
+    - n. timeliness 及时；时间性；好时机
+    - n. timelessness 永恒，不朽；不受时间影响
+    - v. timed 合拍；为…安排时间；记录…的时间（time的过去分词）
+  - 近义词
+    - n. 定时；调速；时间选择
+      - definite time
+  - 短语
+    - timing belt 正时皮带，同步齿带
+    - timing control 定时控制
+    - ignition timing 点火正时；点火时间；点火调节
+    - valve timing 气门正时；阀定时
+    - timing device 定时装置；计时设备；报时设备
+    - good timing [口]好时机；分秒不差
+    - timing circuit 定时电路；计时电路
+    - timing error 定时误差；计时误差
+  - 例句
+    - The timing of the meetings was opportune. 会议的时间安排得恰到好处。
+    - The success of the raid depended on split-second timing. 袭击的成功取决于分秒不差的时间安排。
+    - His photo is a wonderful happy moment caught with perfect timing. 他的照片抓拍到的是开心一刻，时机掌握得很好。
+  - 补充

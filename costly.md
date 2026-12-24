@@ -1,3 +1,7 @@
+![](./costly.webp)
+
+---
+
 - costly
   - 发音
     - 英 /'kɒs(t)lɪ/

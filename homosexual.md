@@ -1,9 +1,13 @@
+![](./homosexual.webp)
+
+---
+
 - homosexual
   - 发音
     - 英 /,hɒmə(ʊ)'sekʃʊəl; ,həʊm-; -sjʊəl/
     - 美 /,homə'sɛkʃuəl/
   - 词义
-    - n. 同性恋
+    - n. 同性恋者
     - adj. 同性恋的
       - if someone, especially a man, is homosexual, they are sexually attracted to people of the same sex
   - 同根词

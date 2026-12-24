@@ -1,3 +1,7 @@
+![](./fight.webp)
+
+---
+
 - fight
   - 发音
     - 英 /faɪt/

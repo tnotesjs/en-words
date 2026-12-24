@@ -1,3 +1,7 @@
+![](./update.webp)
+
+---
+
 - update
   - 发音
     - 英 /ʌp'deɪt/

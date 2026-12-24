@@ -1,3 +1,7 @@
+![](./framework.webp)
+
+---
+
 - framework
   - 发音
     - 英 /'freɪmwɜːrk/

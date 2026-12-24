@@ -1,3 +1,7 @@
+![](./differential.webp)
+
+---
+
 - differential
   - 发音
     - 英 /ˌdɪfə'renʃl/

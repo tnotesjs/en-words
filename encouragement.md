@@ -1,3 +1,7 @@
+![](./encouragement.webp)
+
+---
+
 - encouragement
   - 发音
     - 英 /ɪn'kʌrɪdʒm(ə)nt/
@@ -17,5 +21,5 @@
       - stimulin
   - 例句
     - With encouragement, Sally is starting to play with the other children. 萨莉受到了鼓励，开始和其他孩子玩起来。
-    - {"COLLOINEXA":["words of encouragement"]} 鼓励的话
+    - words of encouragement 鼓励的话
   - 补充

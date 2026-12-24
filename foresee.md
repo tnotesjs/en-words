@@ -1,3 +1,7 @@
+![](./foresee.webp)
+
+---
+
 - foresee
   - 发音
     - 英 /fɔː'siː/

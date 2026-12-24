@@ -1,3 +1,7 @@
+![](./applicant.webp)
+
+---
+
 - applicant
   - 发音
     - 英 /'æplɪkənt/

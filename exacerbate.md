@@ -1,3 +1,7 @@
+![](./exacerbate.webp)
+
+---
+
 - exacerbate
   - 发音
     - 英 /ig'zæsəbeit/

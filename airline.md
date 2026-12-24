@@ -1,3 +1,7 @@
+![](./airline.webp)
+
+---
+
 - airline
   - 发音
     - 英 /'eəlaɪn/

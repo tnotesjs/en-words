@@ -1,3 +1,7 @@
+![](./bitter.webp)
+
+---
+
 - bitter
   - 发音
     - 英 /'bɪtə/

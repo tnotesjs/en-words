@@ -1,3 +1,7 @@
+![](./yellow.webp)
+
+---
+
 - yellow
   - 发音
     - 英 /'jeləʊ/

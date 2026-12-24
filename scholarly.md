@@ -1,3 +1,7 @@
+![](./scholarly.webp)
+
+---
+
 - scholarly
   - 发音
     - 英 /'skɒləlɪ/

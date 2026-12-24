@@ -1,3 +1,7 @@
+![](./mansion.webp)
+
+---
+
 - mansion
   - 发音
     - 英 /'mænʃn/

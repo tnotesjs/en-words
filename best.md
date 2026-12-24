@@ -1,3 +1,7 @@
+![](./best.webp)
+
+---
+
 - best
   - 发音
     - 英 /best/

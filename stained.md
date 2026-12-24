@@ -1,3 +1,7 @@
+![](./stained.webp)
+
+---
+
 - stained
   - 发音
     - 英 /steɪnd/

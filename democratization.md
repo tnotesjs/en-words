@@ -1,3 +1,7 @@
+![](./democratization.webp)
+
+---
+
 - democratization
   - 发音
     - 英 /dɪ,mɒkrətaɪ'zeɪʃən/

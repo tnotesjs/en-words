@@ -1,3 +1,7 @@
+![](./catholicism.webp)
+
+---
+
 - Catholicism
   - 发音
     - 英 /kə'θɔlisizəm/

@@ -1,3 +1,7 @@
+![](./irrelevant.webp)
+
+---
+
 - irrelevant
   - 发音
     - 英 /ɪ'relɪv(ə)nt/

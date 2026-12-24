@@ -1,3 +1,7 @@
+![](./contrive.webp)
+
+---
+
 - contrive
   - 发音
     - 英 /kən'traɪv/

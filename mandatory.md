@@ -1,9 +1,13 @@
+![](./mandatory.webp)
+
+---
+
 - mandatory
   - 发音
     - 英 /'mændətɔːri/
     - 美 /'mændətɔri/
   - 词义
-    - n. 强制的，法定的，义务的；受托人；代理人
+    - adj. 强制的；法定的；必须的
   - 记忆
     - mand(命令) + at + ory → 强制的， 法定的， 义务的
   - 同根词
@@ -25,4 +29,6 @@
     - mandatory provident fund 强制性公积金
     - mandatory measures 指令性措施
     - mandatory requirement 强制性要求；必须遵循的要求
+  - 例句
+    - Seat belts are mandatory. 必须系安全带。
   - 补充

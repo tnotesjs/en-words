@@ -1,3 +1,7 @@
+![](./beneficial.webp)
+
+---
+
 - beneficial
   - 发音
     - 英 /ˌbenɪ'fɪʃl/

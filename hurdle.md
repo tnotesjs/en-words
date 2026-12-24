@@ -1,3 +1,7 @@
+![](./hurdle.webp)
+
+---
+
 - hurdle
   - 发音
     - 英 /'hɜːd(ə)l/

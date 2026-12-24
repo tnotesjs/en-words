@@ -1,3 +1,7 @@
+![](./entertain.webp)
+
+---
+
 - entertain
   - 发音
     - 英 /ˌentər'teɪn/

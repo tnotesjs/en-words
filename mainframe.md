@@ -1,3 +1,7 @@
+![](./mainframe.webp)
+
+---
+
 - mainframe
   - 发音
     - 英 /'meɪnfreɪm/

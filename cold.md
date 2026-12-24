@@ -1,8 +1,14 @@
+![](./cold.webp)
+
+---
+
 - cold
   - 发音
     - 英 /kəʊld/
     - 美 /kold/
   - 词义
+    - adj. 冷的
+      - having a low temperature
     - n. 寒冷；冷空气
       - a low temperature or cold weather
   - 同根词

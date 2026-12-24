@@ -1,3 +1,7 @@
+![](./withdrawal.webp)
+
+---
+
 - withdrawal
   - 发音
     - 英 /wɪð'drɔː(ə)l/

@@ -1,3 +1,7 @@
+![](./plume.webp)
+
+---
+
 - plume
   - 发音
     - 英 /pluːm/

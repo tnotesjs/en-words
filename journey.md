@@ -1,3 +1,7 @@
+![](./journey.webp)
+
+---
+
 - journey
   - 发音
     - 英 /'dʒɜːnɪ/

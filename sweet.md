@@ -1,8 +1,14 @@
+![](./sweet.webp)
+
+---
+
 - sweet
   - 发音
     - 英 /swiːt/
     - 美 /swit/
   - 词义
+    - n. 糖果；甜点
+      - a small piece of sweet food made of sugar, or sweet food eaten at the end of a meal
     - adj. 甜的
       - containing or having a taste like sugar
   - 记忆

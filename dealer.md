@@ -1,3 +1,7 @@
+![](./dealer.webp)
+
+---
+
 - dealer
   - 发音
     - 英 /'diːlə/

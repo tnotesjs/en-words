@@ -1,3 +1,7 @@
+![](./relay.webp)
+
+---
+
 - relay
   - 发音
     - 英 /'riːleɪ/

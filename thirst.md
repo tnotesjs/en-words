@@ -1,3 +1,7 @@
+![](./thirst.webp)
+
+---
+
 - thirst
   - 发音
     - 英 /θɜːst/

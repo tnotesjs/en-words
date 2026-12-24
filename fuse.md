@@ -1,3 +1,7 @@
+![](./fuse.webp)
+
+---
+
 - fuse
   - 发音
     - 英 /fjuːz/

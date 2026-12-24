@@ -1,3 +1,7 @@
+![](./hopeful.webp)
+
+---
+
 - hopeful
   - 发音
     - 英 /'həʊpfʊl; -f(ə)l/

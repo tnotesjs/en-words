@@ -1,3 +1,7 @@
+![](./sleep.webp)
+
+---
+
 - sleep
   - 发音
     - 英 /sliːp/

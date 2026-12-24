@@ -1,3 +1,7 @@
+![](./tyranny.webp)
+
+---
+
 - tyranny
   - 发音
     - 英 /'tirəni/

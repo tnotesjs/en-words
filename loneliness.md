@@ -1,3 +1,7 @@
+![](./loneliness.webp)
+
+---
+
 - loneliness
   - 发音
     - 英 /'ləʊnlɪnɪs/

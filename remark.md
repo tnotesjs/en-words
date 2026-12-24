@@ -1,3 +1,7 @@
+![](./remark.webp)
+
+---
+
 - remark
   - 发音
     - 英 /rɪ'mɑːrk/

@@ -1,3 +1,7 @@
+![](./household.webp)
+
+---
+
 - household
   - 发音
     - 英 /'haushould/

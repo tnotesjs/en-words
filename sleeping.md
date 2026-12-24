@@ -1,9 +1,15 @@
+![](./sleeping.webp)
+
+---
+
 - sleeping
   - 发音
     - 英 /'sliːpɪŋ/
     - 美 /'slipɪŋ/
   - 词义
+    - adj. 睡眠的，供睡眠用的
       - You use sleeping to describe places where people sleep or things concerned with where people sleep
+    - v. 睡觉（sleep 的现在分词）
   - 记忆
     - 懒羊羊(sheep)喜欢在大白天睡觉(sleep)
   - 同根词

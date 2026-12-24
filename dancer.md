@@ -1,3 +1,7 @@
+![](./dancer.webp)
+
+---
+
 - dancer
   - 发音
     - 英 /'dɑːnsə/

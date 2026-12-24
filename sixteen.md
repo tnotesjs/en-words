@@ -1,3 +1,7 @@
+![](./sixteen.webp)
+
+---
+
 - sixteen
   - 发音
     - 英 /sɪks'tiːn; 'sɪkstiːn/

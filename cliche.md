@@ -1,6 +1,10 @@
+![](./cliche.webp)
+
+---
+
 - cliche
   - 发音
-    - 英 /undefined/
+    - 英 /'kli:ʃei/
     - 美 /'kli:ʃei/
   - 词义
     - n. 陈词滥调；[印刷]铅版；陈腐思想

@@ -1,3 +1,7 @@
+![](./teaspoon.webp)
+
+---
+
 - teaspoon
   - 发音
     - 英 /'tiːspuːn/
@@ -6,5 +10,5 @@
     - n. 茶匙；一茶匙的量
       - a small spoon that you use for mixing sugar into tea and coffee
   - 例句
-    - Drop the dough onto a baking sheet with a teaspoon. 用茶匙把面团舀到一张烘培纸上。
+    - Drop the dough onto a baking sheet with a teaspoon. 用茶匙把面团舀到一张烘焙纸上。
   - 补充

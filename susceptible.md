@@ -1,3 +1,7 @@
+![](./susceptible.webp)
+
+---
+
 - susceptible
   - 发音
     - 英 /sə'septəbl/

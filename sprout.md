@@ -1,3 +1,7 @@
+![](./sprout.webp)
+
+---
+
 - sprout
   - 发音
     - 英 /spraut/

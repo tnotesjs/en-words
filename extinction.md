@@ -1,3 +1,7 @@
+![](./extinction.webp)
+
+---
+
 - extinction
   - 发音
     - 英 /ik'stiŋkʃən/

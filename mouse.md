@@ -1,3 +1,7 @@
+![](./mouse.webp)
+
+---
+
 - mouse
   - 发音
     - 英 /maʊs/

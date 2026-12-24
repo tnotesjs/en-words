@@ -1,3 +1,7 @@
+![](./startling.webp)
+
+---
+
 - startling
   - 发音
     - 英 /'stɑːrtlɪŋ/

@@ -1,9 +1,13 @@
+![](./forward.webp)
+
+---
+
 - forward
   - 发音
     - 英 /'fɔːwəd/
     - 美 /'fɔrwɚd/
   - 词义
-    - adv. 面向未来的；向前
+    - adv. 向前
       - towards a place or position that is in front of you
   - 记忆
     - for(=fore 前面) + ward(向…的) → 向前的 → 莽撞的

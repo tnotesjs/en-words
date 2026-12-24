@@ -1,3 +1,7 @@
+![](./deepen.webp)
+
+---
+
 - deepen
   - 发音
     - 英 /'diːp(ə)n/

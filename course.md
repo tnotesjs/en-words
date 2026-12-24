@@ -1,8 +1,14 @@
+![](./course.webp)
+
+---
+
 - course
   - 发音
     - 英 /kɔːs/
     - 美 /kɔrs/
   - 词义
+    - n. 课程；过程；一道菜
+      - a series of lessons, or the way something develops
     - adv. 当然
   - 记忆
     - “考试”→上课玩， 考试难→课程
@@ -42,4 +48,6 @@
     - river course 河道
     - elective course 选修课
     - base course 基层；路面下层；承重层
+  - 例句
+    - Of course you can come with us. 你当然可以跟我们一起去。
   - 补充

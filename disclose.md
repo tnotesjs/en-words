@@ -1,3 +1,7 @@
+![](./disclose.webp)
+
+---
+
 - disclose
   - 发音
     - 英 /dɪs'klouz/

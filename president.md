@@ -1,3 +1,7 @@
+![](./president.webp)
+
+---
+
 - president
   - 发音
     - 英 /'prezɪd(ə)nt/

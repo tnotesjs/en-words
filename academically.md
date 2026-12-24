@@ -1,3 +1,7 @@
+![](./academically.webp)
+
+---
+
 - academically
   - 发音
     - 英 /,ækə'demɪkəlɪ/

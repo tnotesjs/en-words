@@ -1,3 +1,7 @@
+![](./materialize.webp)
+
+---
+
 - materialize
   - 发音
     - 英 /mə'tɪriəlaɪz/

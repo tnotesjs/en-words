@@ -1,3 +1,7 @@
+![](./subscribe.webp)
+
+---
+
 - subscribe
   - 发音
     - 英 /səb'skraɪb/

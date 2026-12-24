@@ -1,3 +1,7 @@
+![](./waver.webp)
+
+---
+
 - waver
   - 发音
     - 英 /'weivə/

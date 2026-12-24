@@ -1,3 +1,7 @@
+![](./chuckle.webp)
+
+---
+
 - chuckle
   - 发音
     - 英 /'tʃʌk(ə)l/

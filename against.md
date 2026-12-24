@@ -1,3 +1,7 @@
+![](./against.webp)
+
+---
+
 - against
   - 发音
     - 英 /ə'genst; ə'geɪnst/

@@ -1,3 +1,7 @@
+![](./basic.webp)
+
+---
+
 - basic
   - 发音
     - 英 /'beɪsɪk/
@@ -45,6 +49,6 @@
   - 例句
     - the basic principles of chemistry 化学的基本原理
     - The basic idea is simple. 基本思想很简单。
-    - {"COLLOINEXA":["basic research"]} 基础研究
-    - {"COLLOINEXA":["basic information"]} 基本信息
+    - basic research 基础研究
+    - basic information 基本信息
   - 补充

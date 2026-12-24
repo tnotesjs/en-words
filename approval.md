@@ -1,3 +1,7 @@
+![](./approval.webp)
+
+---
+
 - approval
   - 发音
     - 英 /ə'pruːv(ə)l/

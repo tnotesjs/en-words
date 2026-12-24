@@ -1,7 +1,11 @@
+![](./bath.webp)
+
+---
+
 - bath
   - 发音
     - 英 /bɑːθ/
-    - 美 /undefined/
+    - 美 /bɑːθ/
   - 词义
     - n. 沐浴,浴室
       - if you take a bath, you wash your body in a bath

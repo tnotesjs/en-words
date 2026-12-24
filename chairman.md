@@ -1,3 +1,7 @@
+![](./chairman.webp)
+
+---
+
 - chairman
   - 发音
     - 英 /'tʃeəmən/

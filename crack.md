@@ -1,3 +1,7 @@
+![](./crack.webp)
+
+---
+
 - crack
   - 发音
     - 英 /kræk/

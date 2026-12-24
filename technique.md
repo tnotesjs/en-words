@@ -1,3 +1,7 @@
+![](./technique.webp)
+
+---
+
 - technique
   - 发音
     - 英 /tek'niːk/

@@ -1,3 +1,7 @@
+![](./debut.webp)
+
+---
+
 - debut
   - 发音
     - 英 /deɪ'bjuː/

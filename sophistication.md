@@ -1,3 +1,7 @@
+![](./sophistication.webp)
+
+---
+
 - sophistication
   - 发音
     - 英 /sə,fɪstɪ'keɪʃn/

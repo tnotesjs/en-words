@@ -1,3 +1,7 @@
+![](./contempt.webp)
+
+---
+
 - contempt
   - 发音
     - 英 /kən'tempt/

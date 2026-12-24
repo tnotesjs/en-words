@@ -1,3 +1,7 @@
+![](./underscore.webp)
+
+---
+
 - underscore
   - 发音
     - 英 /ʌndə'skɔː/

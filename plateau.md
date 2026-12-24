@@ -1,3 +1,7 @@
+![](./plateau.webp)
+
+---
+
 - plateau
   - 发音
     - 英 /plæ'tou/

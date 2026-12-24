@@ -1,3 +1,7 @@
+![](./champion.webp)
+
+---
+
 - champion
   - 发音
     - 英 /'tʃæmpiən/

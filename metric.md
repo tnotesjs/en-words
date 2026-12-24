@@ -1,3 +1,7 @@
+![](./metric.webp)
+
+---
+
 - metric
   - 发音
     - 英 /'metrɪk/

@@ -1,3 +1,7 @@
+![](./puzzle.webp)
+
+---
+
 - puzzle
   - 发音
     - 英 /'pʌzl/

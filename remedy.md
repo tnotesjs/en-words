@@ -1,3 +1,7 @@
+![](./remedy.webp)
+
+---
+
 - remedy
   - 发音
     - 英 /'remɪdɪ/

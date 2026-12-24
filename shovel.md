@@ -1,3 +1,7 @@
+![](./shovel.webp)
+
+---
+
 - shovel
   - 发音
     - 英 /'ʃʌvl/

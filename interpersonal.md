@@ -1,3 +1,7 @@
+![](./interpersonal.webp)
+
+---
+
 - interpersonal
   - 发音
     - 英 /ɪntə'pɜːs(ə)n(ə)l/

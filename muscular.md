@@ -1,3 +1,7 @@
+![](./muscular.webp)
+
+---
+
 - muscular
   - 发音
     - 英 /'mʌskjələr/

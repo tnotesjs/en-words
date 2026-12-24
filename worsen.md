@@ -1,3 +1,7 @@
+![](./worsen.webp)
+
+---
+
 - worsen
   - 发音
     - 英 /'wɜːs(ə)n/

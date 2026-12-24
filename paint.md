@@ -1,8 +1,14 @@
+![](./paint.webp)
+
+---
+
 - paint
   - 发音
     - 英 /peɪnt/
     - 美 /pent/
   - 词义
+    - n. 油漆；涂料
+      - a liquid that you put on a surface to give it a colour
     - v. 绘画
       - to make a picture, design etc using paint
   - 同根词

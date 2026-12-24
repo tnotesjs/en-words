@@ -1,3 +1,7 @@
+![](./unusual.webp)
+
+---
+
 - unusual
   - 发音
     - 英 /ʌn'juːʒʊəl/

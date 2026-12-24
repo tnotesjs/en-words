@@ -1,9 +1,14 @@
+![](./scramble.webp)
+
+---
+
 - scramble
   - 发音
     - 英 /'skræmb(ə)l/
     - 美 /'skræmbl/
   - 词义
-    - n&v. 混乱,攀爬
+    - n. 混乱
+    - v. 攀爬
       - to climb up, down, or over something quickly and with difficulty, especially using your hands to help you
   - 同根词
     - n. scrambled 密码形式；扰频

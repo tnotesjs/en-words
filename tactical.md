@@ -1,3 +1,7 @@
+![](./tactical.webp)
+
+---
+
 - tactical
   - 发音
     - 英 /'tæktɪk(ə)l/

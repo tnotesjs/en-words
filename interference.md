@@ -1,3 +1,7 @@
+![](./interference.webp)
+
+---
+
 - interference
   - 发音
     - 英 /ɪntə'fɪər(ə)ns/

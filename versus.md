@@ -1,3 +1,7 @@
+![](./versus.webp)
+
+---
+
 - versus
   - 发音
     - 英 /'vɜːrsəs/

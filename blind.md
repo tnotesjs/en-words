@@ -1,3 +1,7 @@
+![](./blind.webp)
+
+---
+
 - blind
   - 发音
     - 英 /blaɪnd/

@@ -1,8 +1,14 @@
+![](./platform.webp)
+
+---
+
 - platform
   - 发音
     - 英 /'plætfɔːm/
     - 美 /'plæt'fɔrm/
   - 词义
+    - n. 平台
+      - a raised flat surface, or a system that can be used to do something
     - n. （供上下火车用的）月台；站台
       - the raised place beside a railway track where you get on and off a train in a station
   - 记忆

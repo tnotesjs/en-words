@@ -1,3 +1,7 @@
+![](./deduce.webp)
+
+---
+
 - deduce
   - 发音
     - 英 /di'djuːs/

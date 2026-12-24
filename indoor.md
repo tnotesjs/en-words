@@ -1,3 +1,7 @@
+![](./indoor.webp)
+
+---
+
 - indoor
   - 发音
     - 英 /'ɪndɔː/

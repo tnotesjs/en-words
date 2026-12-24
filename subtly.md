@@ -1,3 +1,7 @@
+![](./subtly.webp)
+
+---
+
 - subtly
   - 发音
     - 英 /'sʌtli/
@@ -13,4 +17,6 @@
     - adv. 精细地；巧妙地；敏锐地
       - tenuously
       - skillfully
+  - 例句
+    - She answered subtly. 她精细地地回答。
   - 补充

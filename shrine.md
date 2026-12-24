@@ -1,3 +1,7 @@
+![](./shrine.webp)
+
+---
+
 - shrine
   - 发音
     - 英 /ʃraɪn/

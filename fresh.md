@@ -1,3 +1,7 @@
+![](./fresh.webp)
+
+---
+
 - fresh
   - 发音
     - 英 /freʃ/

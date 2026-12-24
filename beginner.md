@@ -1,3 +1,7 @@
+![](./beginner.webp)
+
+---
+
 - beginner
   - 发音
     - 英 /bɪ'gɪnə/

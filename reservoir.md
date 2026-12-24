@@ -1,3 +1,7 @@
+![](./reservoir.webp)
+
+---
+
 - reservoir
   - 发音
     - 英 /'rezərvwɑːr/

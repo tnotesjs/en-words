@@ -1,3 +1,7 @@
+![](./ascend.webp)
+
+---
+
 - ascend
   - 发音
     - 英 /ə'send/

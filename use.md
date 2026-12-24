@@ -1,8 +1,14 @@
+![](./use.webp)
+
+---
+
 - use
   - 发音
     - 英 /juːz/
     - 美 /juz/
   - 词义
+    - n. 使用；用途
+      - the act of using something, or the purpose for which something can be used
     - v. 使用
       - if you use a particular tool, method, service, ability etc, you do something with that tool, by means of that method etc, for a particular purpose
   - 同根词

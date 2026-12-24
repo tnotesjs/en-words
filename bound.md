@@ -1,3 +1,7 @@
+![](./bound.webp)
+
+---
+
 - bound
   - 发音
     - 英 /baund/

@@ -1,3 +1,7 @@
+![](./misunderstand.webp)
+
+---
+
 - misunderstand
   - 发音
     - 英 /,mɪsʌndə'stænd/

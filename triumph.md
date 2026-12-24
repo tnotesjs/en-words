@@ -1,3 +1,7 @@
+![](./triumph.webp)
+
+---
+
 - triumph
   - 发音
     - 英 /'traɪʌmf/

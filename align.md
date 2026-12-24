@@ -1,3 +1,7 @@
+![](./align.webp)
+
+---
+
 - align
   - 发音
     - 英 /ə'laɪn/

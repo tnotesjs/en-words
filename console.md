@@ -1,3 +1,7 @@
+![](./console.webp)
+
+---
+
 - console
   - 发音
     - 英 /kən'soul/

@@ -1,3 +1,7 @@
+![](./extraordinarily.webp)
+
+---
+
 - extraordinarily
   - 发音
     - 英 /ɪk'strɔːd(ə)n(ə)rəlɪ/
@@ -14,4 +18,6 @@
       - greatly
       - too
       - most
+  - 例句
+    - She answered extraordinarily. 她非常地回答。
   - 补充

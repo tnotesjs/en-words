@@ -1,8 +1,14 @@
+![](./general.webp)
+
+---
+
 - general
   - 发音
     - 英 /'dʒen(ə)r(ə)l/
     - 美 /'dʒɛnrəl/
   - 词义
+    - n. 将军
+      - an officer of very high rank in the army or air force
     - adj. 整体的；普遍的
       - describing or relating to only the main features or parts of something, not the details
   - 记忆

@@ -1,3 +1,7 @@
+![](./estimate.webp)
+
+---
+
 - estimate
   - 发音
     - 英 /'estɪmeɪt/

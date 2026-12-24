@@ -1,3 +1,7 @@
+![](./equality.webp)
+
+---
+
 - equality
   - 发音
     - 英 /ɪ'kwɒlɪtɪ; iː-/

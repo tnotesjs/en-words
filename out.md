@@ -1,8 +1,14 @@
+![](./out.webp)
+
+---
+
 - out
   - 发音
     - 英 /aʊt/
     - 美 /aʊt/
   - 词义
+    - adv. 在外面；向外
+      - away from the inside of a place
     - adv. 在远方
       - in or to a place that is far away or difficult to get to
   - 同根词

@@ -1,3 +1,7 @@
+![](./stellar.webp)
+
+---
+
 - stellar
   - 发音
     - 英 /'stelər/

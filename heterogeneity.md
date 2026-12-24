@@ -1,7 +1,11 @@
+![](./heterogeneity.webp)
+
+---
+
 - heterogeneity
   - 发音
     - 英 /ˌhetərəudʒi'niːɪti/
-    - 美 /undefined/
+    - 美 /ˌhetərəudʒi'niːɪti/
   - 词义
     - n. 异质性
   - 记忆

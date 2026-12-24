@@ -1,3 +1,7 @@
+![](./traditional.webp)
+
+---
+
 - traditional
   - 发音
     - 英 /trə'dɪʃ(ə)n(ə)l/

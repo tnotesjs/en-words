@@ -1,3 +1,7 @@
+![](./stance.webp)
+
+---
+
 - stance
   - 发音
     - 英 /stɑːns; stæns/

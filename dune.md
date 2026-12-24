@@ -1,3 +1,7 @@
+![](./dune.webp)
+
+---
+
 - dune
   - 发音
     - 英 /djuːn/

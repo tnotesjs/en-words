@@ -1,7 +1,11 @@
+![](./playoff.webp)
+
+---
+
 - playoff
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈpleɪɒf/
+    - 美 /ˈpleɪɔːf/
   - 词义
     - n. 双方得分相等时的最后决赛；复赛；季后赛
       - A playoff is an extra game that is played to decide the winner of a sports competition when two or more people have the same score

@@ -1,3 +1,7 @@
+![](./origin.webp)
+
+---
+
 - origin
   - 发音
     - 英 /'ɔːrɪdʒɪn/

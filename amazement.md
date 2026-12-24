@@ -1,3 +1,7 @@
+![](./amazement.webp)
+
+---
+
 - amazement
   - 发音
     - 英 /ə'meɪzm(ə)nt/

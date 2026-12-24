@@ -1,3 +1,7 @@
+![](./contemporary.webp)
+
+---
+
 - contemporary
   - 发音
     - 英 /kən'tempəreri/

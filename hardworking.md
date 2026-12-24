@@ -1,3 +1,7 @@
+![](./hardworking.webp)
+
+---
+
 - hardworking
   - 发音
     - 英 /'hɑːd,wɜːkɪŋ/

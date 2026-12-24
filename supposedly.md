@@ -1,3 +1,7 @@
+![](./supposedly.webp)
+
+---
+
 - supposedly
   - 发音
     - 英 /sə'pəʊzɪdlɪ/
@@ -19,4 +23,6 @@
       - perhaps
       - maybe
       - like
+  - 例句
+    - She answered supposedly. 她推测地地回答。
   - 补充

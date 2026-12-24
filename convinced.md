@@ -1,0 +1,32 @@
+![](./convinced.webp)
+
+---
+
+- convinced
+  - 发音
+    - 英 /kənˈvɪnst/
+    - 美 /kənˈvɪnst/
+  - 词义
+    - adj. 确信的，信服的；坚信不疑的，有坚定信仰的
+      - having a strong belief or conviction
+    - v. 使确信，使信服；说服，劝服（convince 的过去式和过去分词形式）
+  - 同根词
+    - adj. convincing 令人信服的；有说服力的
+    - adj. convincible 可使信服的；可说服的
+    - adv. convincingly 令人信服地；有说服力地
+    - v. convincing 使相信；使明白（convince的现在分词）
+    - vt. convince 说服；使确信，使信服
+  - 近义词
+    - adj. 确信的；深信的
+      - confident
+      - sure
+    - v. 使确信（convince的过去分词）；说服
+      - induced
+      - persuaded
+  - 短语
+    - be convinced of 确信；认识到
+  - 例句
+    - I am convinced of her innocence. 我坚信她是清白无辜的。
+    - I'm convinced that she's innocent. 我坚信她是清白无辜的。
+    - I am convinced that she is innocent. 我坚信她是清白无辜的。
+  - 补充

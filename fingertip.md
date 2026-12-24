@@ -1,3 +1,7 @@
+![](./fingertip.webp)
+
+---
+
 - fingertip
   - 发音
     - 英 /'fɪŋgətɪp/

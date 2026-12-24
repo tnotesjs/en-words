@@ -1,3 +1,7 @@
+![](./equal.webp)
+
+---
+
 - equal
   - 发音
     - 英 /'iːkwəl/

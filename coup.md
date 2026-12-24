@@ -1,9 +1,13 @@
+![](./coup.webp)
+
+---
+
 - coup
   - 发音
     - 英 /kuː/
     - 美 /kʊ/
   - 词义
-    - n. 出乎意料的行动
+    - n. 政变；出乎意料的成功之举
   - 记忆
     - 以摔杯 (cup) 为号发动政变， 这真是出乎意料的行动 (coup)
   - 近义词
@@ -19,4 +23,6 @@
   - 短语
     - military coup 军事政变
     - coup de grace （法）致命一击
+  - 例句
+    - The army staged a coup. 军队发动了政变。
   - 补充

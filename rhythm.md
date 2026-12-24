@@ -1,3 +1,7 @@
+![](./rhythm.webp)
+
+---
+
 - rhythm
   - 发音
     - 英 /'rɪðəm/

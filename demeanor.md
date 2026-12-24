@@ -1,3 +1,7 @@
+![](./demeanor.webp)
+
+---
+
 - demeanor
   - 发音
     - 英 /di'miːnə(r)/

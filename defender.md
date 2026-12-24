@@ -1,3 +1,7 @@
+![](./defender.webp)
+
+---
+
 - defender
   - 发音
     - 英 /dɪ'fendə(r)/

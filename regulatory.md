@@ -1,7 +1,11 @@
+![](./regulatory.webp)
+
+---
+
 - regulatory
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈreɡjələtəri/
+    - 美 /ˈreɡjələtɔːri/
   - 词义
     - adj. 管理的,控制的
       - a regulatory authority has the official power to control an activity and to make sure that it is done in a satisfactory way

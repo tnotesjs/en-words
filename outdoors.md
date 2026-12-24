@@ -1,3 +1,7 @@
+![](./outdoors.webp)
+
+---
+
 - outdoors
   - 发音
     - 英 /aʊt'dɔːz/

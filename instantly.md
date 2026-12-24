@@ -1,3 +1,7 @@
+![](./instantly.webp)
+
+---
+
 - instantly
   - 发音
     - 英 /'ɪnst(ə)ntlɪ/

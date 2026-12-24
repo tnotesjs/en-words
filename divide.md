@@ -1,3 +1,7 @@
+![](./divide.webp)
+
+---
+
 - divide
   - 发音
     - 英 /dɪ'vaɪd/

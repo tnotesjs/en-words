@@ -1,3 +1,7 @@
+![](./visualize.webp)
+
+---
+
 - visualize
   - 发音
     - 英 /'vɪʒuəlaɪz/

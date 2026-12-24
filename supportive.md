@@ -1,3 +1,7 @@
+![](./supportive.webp)
+
+---
+
 - supportive
   - 发音
     - 英 /sə'pɔːtɪv/

@@ -1,3 +1,7 @@
+![](./premiere.webp)
+
+---
+
 - premiere
   - 发音
     - 英 /'premɪeə/

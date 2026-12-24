@@ -1,3 +1,7 @@
+![](./immense.webp)
+
+---
+
 - immense
   - 发音
     - 英 /ɪ'mens/

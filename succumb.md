@@ -1,3 +1,7 @@
+![](./succumb.webp)
+
+---
+
 - succumb
   - 发音
     - 英 /sə'kʌm/

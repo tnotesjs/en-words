@@ -1,9 +1,14 @@
+![](./composite.webp)
+
+---
+
 - composite
   - 发音
     - 英 /'kɒmpəzɪt/
     - 美 /kɑm'pɑzɪt/
   - 词义
-    - adj. 合成的,复合的n合成物
+    - adj. 合成的,复合的
+    - n. 合成物
       - made up of different parts or materials
   - 同根词
     - adj. composed 镇静的；沉着的

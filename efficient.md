@@ -1,3 +1,7 @@
+![](./efficient.webp)
+
+---
+
 - efficient
   - 发音
     - 英 /ɪ'fɪʃnt/

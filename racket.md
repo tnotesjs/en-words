@@ -1,3 +1,7 @@
+![](./racket.webp)
+
+---
+
 - racket
   - 发音
     - 英 /'rækɪt/

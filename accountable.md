@@ -1,3 +1,7 @@
+![](./accountable.webp)
+
+---
+
 - accountable
   - 发音
     - 英 /ə'kaʊntəb(ə)l/

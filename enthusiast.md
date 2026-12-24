@@ -1,3 +1,7 @@
+![](./enthusiast.webp)
+
+---
+
 - enthusiast
   - 发音
     - 英 /ɪn'θjuːzɪæst; en-/
@@ -12,4 +16,6 @@
     - n. 狂热者，热心家
       - Wild Ginger
       - zealot
+  - 例句
+    - He is a football enthusiast. 他是一名足球爱好者。
   - 补充

@@ -1,3 +1,7 @@
+![](./definite.webp)
+
+---
+
 - definite
   - 发音
     - 英 /'defɪnət/

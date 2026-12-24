@@ -1,3 +1,7 @@
+![](./consolidate.webp)
+
+---
+
 - consolidate
   - 发音
     - 英 /kən'sɑːlɪdeɪt/

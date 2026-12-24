@@ -1,3 +1,7 @@
+![](./weapon.webp)
+
+---
+
 - weapon
   - 发音
     - 英 /'wep(ə)n/

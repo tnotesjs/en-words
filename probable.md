@@ -1,3 +1,7 @@
+![](./probable.webp)
+
+---
+
 - probable
   - 发音
     - 英 /'prɒbəb(ə)l/

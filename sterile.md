@@ -1,3 +1,7 @@
+![](./sterile.webp)
+
+---
+
 - sterile
   - 发音
     - 英 /'sterəl/

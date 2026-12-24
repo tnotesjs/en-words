@@ -1,3 +1,7 @@
+![](./bewilder.webp)
+
+---
+
 - bewilder
   - 发音
     - 英 /bɪ'wɪldər/

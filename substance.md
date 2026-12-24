@@ -1,3 +1,7 @@
+![](./substance.webp)
+
+---
+
 - substance
   - 发音
     - 英 /'sʌbstəns/

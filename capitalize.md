@@ -1,3 +1,7 @@
+![](./capitalize.webp)
+
+---
+
 - capitalize
   - 发音
     - 英 /'kæpɪtəlaɪz/

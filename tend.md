@@ -1,3 +1,7 @@
+![](./tend.webp)
+
+---
+
 - tend
   - 发音
     - 英 /tend/

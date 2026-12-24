@@ -1,3 +1,7 @@
+![](./materialism.webp)
+
+---
+
 - materialism
   - 发音
     - 英 /mə'tɪərɪəlɪz(ə)m/

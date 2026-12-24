@@ -1,3 +1,7 @@
+![](./physiological.webp)
+
+---
+
 - physiological
   - 发音
     - 英 /,fɪzɪə'lɒdʒɪkəl/

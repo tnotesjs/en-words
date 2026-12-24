@@ -1,3 +1,7 @@
+![](./cabbage.webp)
+
+---
+
 - cabbage
   - 发音
     - 英 /ˈkæbɪdʒ/

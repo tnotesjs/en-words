@@ -1,3 +1,7 @@
+![](./prior.webp)
+
+---
+
 - prior
   - 发音
     - 英 /'praɪər/

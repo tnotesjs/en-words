@@ -1,3 +1,7 @@
+![](./boxing.webp)
+
+---
+
 - boxing
   - 发音
     - 英 /'bɒksɪŋ/

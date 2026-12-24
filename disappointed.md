@@ -1,3 +1,7 @@
+![](./disappointed.webp)
+
+---
+
 - disappointed
   - 发音
     - 英 /dɪsə'pɒɪntɪd/

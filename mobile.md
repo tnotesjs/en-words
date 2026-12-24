@@ -1,3 +1,7 @@
+![](./mobile.webp)
+
+---
+
 - mobile
   - 发音
     - 英 /'moubl/

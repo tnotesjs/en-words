@@ -1,3 +1,7 @@
+![](./shelf.webp)
+
+---
+
 - shelf
   - 发音
     - 英 /ʃelf/

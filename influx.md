@@ -1,3 +1,7 @@
+![](./influx.webp)
+
+---
+
 - influx
   - 发音
     - 英 /'ɪnflʌks/

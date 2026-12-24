@@ -1,3 +1,7 @@
+![](./foolish.webp)
+
+---
+
 - foolish
   - 发音
     - 英 /'fuːlɪʃ/

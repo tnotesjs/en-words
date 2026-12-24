@@ -1,3 +1,7 @@
+![](./usually.webp)
+
+---
+
 - usually
   - 发音
     - 英 /ˈjuːʒʊəlɪ/

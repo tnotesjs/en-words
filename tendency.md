@@ -1,3 +1,7 @@
+![](./tendency.webp)
+
+---
+
 - tendency
   - 发音
     - 英 /'tend(ə)nsɪ/

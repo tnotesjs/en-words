@@ -1,3 +1,7 @@
+![](./sincere.webp)
+
+---
+
 - sincere
   - 发音
     - 英 /sɪn'sɪə/

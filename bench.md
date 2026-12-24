@@ -1,9 +1,14 @@
+![](./bench.webp)
+
+---
+
 - bench
   - 发音
     - 英 /ben(t)ʃ/
     - 美 /bɛntʃ/
   - 词义
-    - n. 长椅子,替补队员vt给…以席位
+    - n. 长椅子,替补队员
+    - vt. 给…以席位
       - a long seat for two or more people, especially outdoors
   - 短语
     - on the bench 坐板凳；当法官

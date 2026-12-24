@@ -1,8 +1,14 @@
+![](./hand.webp)
+
+---
+
 - hand
   - 发音
     - 英 /hænd/
     - 美 /hænd/
   - 词义
+    - v. 递；交给
+      - to give something to someone with your hand
     - n. 手
       - the part of your body at the end of your arm, including your fingers and thumb, that you use to hold things
   - 同根词

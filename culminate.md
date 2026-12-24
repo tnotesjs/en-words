@@ -1,3 +1,7 @@
+![](./culminate.webp)
+
+---
+
 - culminate
   - 发音
     - 英 /'kʌlmɪneɪt/

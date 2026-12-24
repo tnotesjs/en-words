@@ -1,3 +1,7 @@
+![](./tiger.webp)
+
+---
+
 - tiger
   - 发音
     - 英 /'taɪgə/

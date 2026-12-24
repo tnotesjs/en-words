@@ -1,3 +1,7 @@
+![](./glamorous.webp)
+
+---
+
 - glamorous
   - 发音
     - 英 /'glæmərəs/

@@ -1,3 +1,7 @@
+![](./charismatic.webp)
+
+---
+
 - charismatic
   - 发音
     - 英 /ˌkærɪz'mætɪk/

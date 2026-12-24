@@ -1,3 +1,7 @@
+![](./latent.webp)
+
+---
+
 - latent
   - 发音
     - 英 /'leɪtnt/

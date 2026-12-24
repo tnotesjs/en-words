@@ -1,8 +1,13 @@
+![](./shop.webp)
+
+---
+
 - Shop
   - 发音
     - 英 /ʃɒp/
     - 美 /ʃɑp/
   - 词义
+    - n. 商店
     - v. 逛商店；购物
       - to go to one or more shops to buy things
   - 同根词

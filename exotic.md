@@ -1,3 +1,7 @@
+![](./exotic.webp)
+
+---
+
 - exotic
   - 发音
     - 英 /ɪg'zɑːtɪk/

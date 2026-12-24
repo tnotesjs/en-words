@@ -1,3 +1,7 @@
+![](./split.webp)
+
+---
+
 - split
   - 发音
     - 英 /splɪt/

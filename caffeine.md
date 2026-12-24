@@ -1,3 +1,7 @@
+![](./caffeine.webp)
+
+---
+
 - caffeine
   - 发音
     - 英 /kæ'fiːn/

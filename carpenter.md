@@ -1,3 +1,7 @@
+![](./carpenter.webp)
+
+---
+
 - carpenter
   - 发音
     - 英 /ˈkɑːpəntə(r)/

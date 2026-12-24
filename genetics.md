@@ -1,3 +1,7 @@
+![](./genetics.webp)
+
+---
+
 - genetics
   - 发音
     - 英 /dʒə'netɪks/

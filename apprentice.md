@@ -1,3 +1,7 @@
+![](./apprentice.webp)
+
+---
+
 - apprentice
   - 发音
     - 英 /ə'prentɪs/

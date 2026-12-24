@@ -1,3 +1,7 @@
+![](./reserved.webp)
+
+---
+
 - reserved
   - 发音
     - 英 /ri'zəːvd/

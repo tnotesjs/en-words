@@ -1,3 +1,7 @@
+![](./dictate.webp)
+
+---
+
 - dictate
   - 发音
     - 英 /'dɪkteɪt/

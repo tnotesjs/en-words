@@ -1,8 +1,14 @@
+![](./well.webp)
+
+---
+
 - well
   - 发音
     - 英 /wel/
     - 美 /wɛl/
   - 词义
+    - adv. 好地；令人满意地
+      - in a good, right, or satisfactory way
     - adj. 健康的
       - healthy
   - 同根词

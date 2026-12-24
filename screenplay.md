@@ -1,3 +1,7 @@
+![](./screenplay.webp)
+
+---
+
 - screenplay
   - 发音
     - 英 /'skriːnpleɪ/

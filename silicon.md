@@ -1,3 +1,7 @@
+![](./silicon.webp)
+
+---
+
 - silicon
   - 发音
     - 英 /'sɪlɪkən/

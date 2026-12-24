@@ -1,0 +1,32 @@
+![](./lesser.webp)
+
+---
+
+- lesser
+  - 发音
+    - 英 /ˈlesə(r)/
+    - 美 /ˈlesər/
+  - 词义
+    - adj. 较少的；次要的；更小的
+      - of less size or importance
+    - adv. 较少地；更小地；不及
+    - n. （Lesser）人名；（英、德）莱塞
+  - 同根词
+    - adj. less 较少的；较小的
+    - adv. less 较少地；较小地；更小地
+    - n. less 较少；较小
+    - prep. less 减去
+  - 近义词
+    - adj. 较少的；次要的；更小的
+      - fewer
+      - smaller
+      - secondary
+      - supporting
+      - minor
+  - 短语
+    - to a lesser extent 在较小程度上
+  - 例句
+    - For a lesser-known spot that locals love, Coco Rouge Restaurant is low-key but high in quality. 作为一个当地人喜爱而少有人知的地方，可可胭脂餐厅略显低调，但品质卓越。
+    - For a lesser known spot that locals love, Coco Rouge Restaurant is low-key but high in quality. 可可胭脂餐厅是一个低调但优质的餐厅，少有人知道，但受当地人喜爱。
+    - Our galaxy is so huge that dozens of lesser galaxies scamper about it, like moons orbiting a giant planet. 我们的银河系实在庞大，吸引着数十个较小的星系环绕着它奔跑，恰似环绕巨大行星旋转的卫星。
+  - 补充

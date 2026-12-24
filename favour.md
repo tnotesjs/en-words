@@ -1,3 +1,7 @@
+![](./favour.webp)
+
+---
+
 - favour
   - 发音
     - 英 /'feɪvə/

@@ -1,3 +1,7 @@
+![](./perish.webp)
+
+---
+
 - perish
   - 发音
     - 英 /'perɪʃ/

@@ -1,3 +1,7 @@
+![](./repeat.webp)
+
+---
+
 - repeat
   - 发音
     - 英 /rɪ'piːt/

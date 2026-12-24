@@ -1,8 +1,13 @@
+![](./copy.webp)
+
+---
+
 - copy
   - 发音
     - 英 /'kɒpɪ/
     - 美 /'kɑpi/
   - 词义
+    - v. 复制；复印
     - n. （一）本；（一）份
       - something that is made to be exactly like another thing
   - 同根词

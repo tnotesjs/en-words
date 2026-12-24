@@ -1,3 +1,7 @@
+![](./occupation.webp)
+
+---
+
 - occupation
   - 发音
     - 英 /ɒkjʊ'peɪʃ(ə)n/

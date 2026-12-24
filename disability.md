@@ -1,3 +1,7 @@
+![](./disability.webp)
+
+---
+
 - disability
   - 发音
     - 英 /dɪsə'bɪlɪtɪ/

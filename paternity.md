@@ -1,3 +1,7 @@
+![](./paternity.webp)
+
+---
+
 - paternity
   - 发音
     - 英 /pə'tɜːnɪtɪ/

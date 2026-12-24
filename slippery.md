@@ -1,3 +1,7 @@
+![](./slippery.webp)
+
+---
+
 - slippery
   - 发音
     - 英 /'slɪp(ə)rɪ/

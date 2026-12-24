@@ -1,9 +1,13 @@
+![](./accidentally.webp)
+
+---
+
 - accidentally
   - 发音
     - 英 /æksɪ'dent(ə)lɪ/
     - 美 /,æksə'dɛntli/
   - 词义
-    - adj. 意外的,偶然(发生)的
+    - adv. 意外地；偶然地
   - 同根词
     - adj. accidental 意外的；偶然的；附属的；临时记号的
     - n. accident 事故；意外；[法] 意外事件；机遇

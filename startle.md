@@ -1,3 +1,7 @@
+![](./startle.webp)
+
+---
+
 - startle
   - 发音
     - 英 /'stɑːt(ə)l/

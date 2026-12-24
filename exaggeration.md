@@ -1,3 +1,7 @@
+![](./exaggeration.webp)
+
+---
+
 - exaggeration
   - 发音
     - 英 /ɪg,zædʒə'reɪʃ(ə)n/

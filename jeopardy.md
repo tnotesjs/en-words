@@ -1,3 +1,7 @@
+![](./jeopardy.webp)
+
+---
+
 - jeopardy
   - 发音
     - 英 /'dʒepərdi/

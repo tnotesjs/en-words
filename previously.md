@@ -1,9 +1,13 @@
+![](./previously.webp)
+
+---
+
 - previously
   - 发音
     - 英 /'pri:vɪəslɪ/
     - 美 /'priviəsli/
   - 词义
-    - adv. 事先
+    - adv. 先前；以前
       - Previously means at some time before the period that you are talking about
   - 同根词
     - adj. previous 以前的；早先的；过早的

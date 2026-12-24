@@ -1,3 +1,7 @@
+![](./midnight.webp)
+
+---
+
 - midnight
   - 发音
     - 英 /'mɪdnaɪt/

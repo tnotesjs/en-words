@@ -1,3 +1,7 @@
+![](./dioxide.webp)
+
+---
+
 - dioxide
   - 发音
     - 英 /daɪ'ɑːksaɪd/

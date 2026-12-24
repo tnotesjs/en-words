@@ -1,3 +1,7 @@
+![](./opening.webp)
+
+---
+
 - opening
   - 发音
     - 英 /'əʊp(ə)nɪŋ/

@@ -1,3 +1,7 @@
+![](./dollar.webp)
+
+---
+
 - dollar
   - 发音
     - 英 /'dɒlə/

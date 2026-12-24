@@ -1,3 +1,7 @@
+![](./encourage.webp)
+
+---
+
 - encourage
   - 发音
     - 英 /ɪn'kʌrɪdʒ; en-/

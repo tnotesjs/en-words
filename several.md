@@ -1,3 +1,7 @@
+![](./several.webp)
+
+---
+
 - several
   - 发音
     - 英 /ˈsevrəl/

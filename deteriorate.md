@@ -1,3 +1,7 @@
+![](./deteriorate.webp)
+
+---
+
 - deteriorate
   - 发音
     - 英 /dɪ'tɪriəreɪt/

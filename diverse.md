@@ -1,3 +1,7 @@
+![](./diverse.webp)
+
+---
+
 - diverse
   - 发音
     - 英 /daɪ'vɜːrs/

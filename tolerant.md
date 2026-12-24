@@ -1,3 +1,7 @@
+![](./tolerant.webp)
+
+---
+
 - tolerant
   - 发音
     - 英 /'tɑːlərənt/

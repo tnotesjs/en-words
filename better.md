@@ -1,3 +1,7 @@
+![](./better.webp)
+
+---
+
 - better
   - 发音
     - 英 /'betə/

@@ -1,3 +1,7 @@
+![](./vertical.webp)
+
+---
+
 - vertical
   - 发音
     - 英 /'vɜːrtɪkl/

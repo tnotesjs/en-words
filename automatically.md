@@ -1,7 +1,11 @@
+![](./automatically.webp)
+
+---
+
 - automatically
   - 发音
     - 英 /ɔːtə'mætɪklɪ/
-    - 美 /undefined/
+    - 美 /ɔːtə'mætɪklɪ/
   - 词义
     - adv. 自动地,机械地
       - as the result of a situation or action, and without you having to do anything more

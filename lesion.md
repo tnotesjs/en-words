@@ -1,3 +1,7 @@
+![](./lesion.webp)
+
+---
+
 - lesion
   - 发音
     - 英 /'liːʒn/

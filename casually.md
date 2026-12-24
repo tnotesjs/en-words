@@ -1,3 +1,7 @@
+![](./casually.webp)
+
+---
+
 - casually
   - 发音
     - 英 /'kæʒuəli/
@@ -12,4 +16,6 @@
     - adv. 随便地；偶然地；临时地
       - randomly
       - temporarily
+  - 例句
+    - She answered casually. 她偶然地地回答。
   - 补充

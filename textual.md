@@ -1,9 +1,13 @@
+![](./textual.webp)
+
+---
+
 - textual
   - 发音
     - 英 /'tekstjʊəl/
     - 美 /'tɛkstʃuəl/
   - 词义
-    - adj. 本文的；按原文的
+    - adj. 文本的；原文的
       - relating to the way that a book, magazine etc is written
   - 短语
     - textual research 考证；考据

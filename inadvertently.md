@@ -1,3 +1,7 @@
+![](./inadvertently.webp)
+
+---
+
 - inadvertently
   - 发音
     - 英 /,ɪnəd'vɜːt(ə)ntlɪ/

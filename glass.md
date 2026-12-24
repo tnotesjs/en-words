@@ -1,8 +1,14 @@
+![](./glass.webp)
+
+---
+
 - glass
   - 发音
     - 英 /glɑːs/
     - 美 /ɡlæs/
   - 词义
+    - n. 玻璃杯
+      - a container made of glass, used for drinking
     - n. 玻璃
       - a transparent solid substance used for making windows, bottles etc
   - 同根词

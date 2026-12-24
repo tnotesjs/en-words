@@ -1,3 +1,7 @@
+![](./brand.webp)
+
+---
+
 - brand
   - 发音
     - 英 /brænd/

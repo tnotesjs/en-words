@@ -1,3 +1,7 @@
+![](./pollution.webp)
+
+---
+
 - pollution
   - 发音
     - 英 /pə'luːʃ(ə)n/

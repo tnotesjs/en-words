@@ -1,9 +1,14 @@
+![](./cure.webp)
+
+---
+
 - cure
   - 发音
     - 英 /kjʊə; kjɔː/
     - 美 /kjʊr/
   - 词义
-    - n&v. 治愈,治疗
+    - n. 治愈
+    - v. 治疗
       - the act of making someone well again after an illness
   - 同根词
     - [化学]. curing [化学] 固化；（肉、鱼等的）[食品] 腌制，调制；医治；食物加工法

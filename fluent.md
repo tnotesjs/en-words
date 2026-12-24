@@ -1,3 +1,7 @@
+![](./fluent.webp)
+
+---
+
 - fluent
   - 发音
     - 英 /'fluːənt/

@@ -1,3 +1,7 @@
+![](./saying.webp)
+
+---
+
 - saying
   - 发音
     - 英 /'seɪɪŋ/

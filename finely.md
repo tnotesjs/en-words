@@ -1,3 +1,7 @@
+![](./finely.webp)
+
+---
+
 - finely
   - 发音
     - 英 /'faɪnlɪ/

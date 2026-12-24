@@ -1,3 +1,7 @@
+![](./tractor.webp)
+
+---
+
 - tractor
   - 发音
     - 英 /'træktə/

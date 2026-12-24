@@ -1,3 +1,7 @@
+![](./chess.webp)
+
+---
+
 - chess
   - 发音
     - 英 /tʃes/

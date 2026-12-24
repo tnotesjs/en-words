@@ -1,3 +1,7 @@
+![](./uncertain.webp)
+
+---
+
 - uncertain
   - 发音
     - 英 /ʌn'sɜːt(ə)n; -tɪn/

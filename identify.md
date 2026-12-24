@@ -1,3 +1,7 @@
+![](./identify.webp)
+
+---
+
 - identify
   - 发音
     - 英 /aɪ'dentɪfaɪ/

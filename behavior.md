@@ -1,3 +1,7 @@
+![](./behavior.webp)
+
+---
+
 - behavior
   - 发音
     - 英 /bɪˈheɪvjə/
@@ -40,4 +44,6 @@
     - abnormal behavior 异常行为；变态行为
     - behavior science 行为科学
     - aggressive behavior 攻击行为；侵犯行为
+  - 例句
+    - His behavior in class was excellent. 他在课堂上的表现非常好。
   - 补充

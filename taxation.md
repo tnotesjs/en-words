@@ -1,3 +1,7 @@
+![](./taxation.webp)
+
+---
+
 - taxation
   - 发音
     - 英 /tæk'seɪʃ(ə)n/

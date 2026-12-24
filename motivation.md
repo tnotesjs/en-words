@@ -1,3 +1,7 @@
+![](./motivation.webp)
+
+---
+
 - motivation
   - 发音
     - 英 /məʊtɪ'veɪʃ(ə)n/

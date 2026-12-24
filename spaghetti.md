@@ -1,3 +1,7 @@
+![](./spaghetti.webp)
+
+---
+
 - spaghetti
   - 发音
     - 英 /spə'geti/

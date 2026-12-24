@@ -1,3 +1,7 @@
+![](./thickness.webp)
+
+---
+
 - thickness
   - 发音
     - 英 /'θɪknɪs/

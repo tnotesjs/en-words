@@ -1,3 +1,7 @@
+![](./inscription.webp)
+
+---
+
 - inscription
   - 发音
     - 英 /ɪn'skrɪpʃ(ə)n/

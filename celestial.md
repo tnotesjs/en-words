@@ -1,3 +1,7 @@
+![](./celestial.webp)
+
+---
+
 - celestial
   - 发音
     - 英 /sə'lestʃl/

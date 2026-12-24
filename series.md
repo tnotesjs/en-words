@@ -1,3 +1,7 @@
+![](./series.webp)
+
+---
+
 - series
   - 发音
     - 英 /'sɪriːz/

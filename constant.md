@@ -1,3 +1,7 @@
+![](./constant.webp)
+
+---
+
 - constant
   - 发音
     - 英 /'kɑːnstənt/

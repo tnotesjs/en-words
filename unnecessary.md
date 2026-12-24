@@ -1,3 +1,7 @@
+![](./unnecessary.webp)
+
+---
+
 - unnecessary
   - 发音
     - 英 /ʌn'nesəs(ə)rɪ/

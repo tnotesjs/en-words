@@ -1,3 +1,7 @@
+![](./legitimate.webp)
+
+---
+
 - legitimate
   - 发音
     - 英 /lɪ'dʒɪtɪmət/

@@ -1,3 +1,7 @@
+![](./corridor.webp)
+
+---
+
 - corridor
   - 发音
     - 英 /'kɒrɪdɔː/

@@ -1,3 +1,7 @@
+![](./compute.webp)
+
+---
+
 - compute
   - 发音
     - 英 /kəm'pjuːt/

@@ -1,3 +1,7 @@
+![](./argue.webp)
+
+---
+
 - argue
   - 发音
     - 英 /'ɑːrgjuː/

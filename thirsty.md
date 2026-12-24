@@ -1,3 +1,7 @@
+![](./thirsty.webp)
+
+---
+
 - thirsty
   - 发音
     - 英 /'θɜːstɪ/

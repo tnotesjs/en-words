@@ -1,3 +1,7 @@
+![](./decision.webp)
+
+---
+
 - decision
   - 发音
     - 英 /dɪ'sɪʒ(ə)n/

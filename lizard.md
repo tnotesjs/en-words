@@ -1,3 +1,7 @@
+![](./lizard.webp)
+
+---
+
 - lizard
   - 发音
     - 英 /'lɪzərd/

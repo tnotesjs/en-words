@@ -1,3 +1,7 @@
+![](./tattoo.webp)
+
+---
+
 - tattoo
   - 发音
     - 英 /tæ'tuː/

@@ -1,3 +1,7 @@
+![](./perfectly.webp)
+
+---
+
 - perfectly
   - 发音
     - 英 /'pɜːfɪk(t)lɪ/

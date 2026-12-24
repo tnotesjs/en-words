@@ -1,3 +1,7 @@
+![](./terrible.webp)
+
+---
+
 - terrible
   - 发音
     - 英 /ˈterəbl/

@@ -1,9 +1,14 @@
+![](./panic.webp)
+
+---
+
 - panic
   - 发音
     - 英 /'pænɪk/
     - 美 /'pænɪk/
   - 词义
-    - n&v. 惊慌
+    - n. 惊慌
+    - v. 惊慌
       - a sudden strong feeling of fear or nervousness that makes you unable to think clearly or behave sensibly
   - 记忆
     - 来自Pan(潘)， 希腊神话中的山林、 畜牧之神。它的怪叫声使人产生极大的恐惧感， panic指Pan出现时给人们带来的恐惧感

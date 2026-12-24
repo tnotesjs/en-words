@@ -1,3 +1,7 @@
+![](./culturally.webp)
+
+---
+
 - culturally
   - 发音
     - 英 /'kʌltʃərəli/

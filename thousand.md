@@ -1,3 +1,7 @@
+![](./thousand.webp)
+
+---
+
 - thousand
   - 发音
     - 英 /'θaʊz(ə)nd/

@@ -1,3 +1,7 @@
+![](./embed.webp)
+
+---
+
 - embed
   - 发音
     - 英 /ɪm'bed/

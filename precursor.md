@@ -1,3 +1,7 @@
+![](./precursor.webp)
+
+---
+
 - precursor
   - 发音
     - 英 /priː'kɜːrsər/

@@ -1,3 +1,7 @@
+![](./ordinance.webp)
+
+---
+
 - ordinance
   - 发音
     - 英 /'ɔːdɪnəns/

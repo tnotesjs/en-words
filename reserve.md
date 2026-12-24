@@ -1,3 +1,7 @@
+![](./reserve.webp)
+
+---
+
 - reserve
   - 发音
     - 英 /rɪ'zɜːrv/

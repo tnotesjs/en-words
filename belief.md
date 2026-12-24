@@ -1,3 +1,7 @@
+![](./belief.webp)
+
+---
+
 - belief
   - 发音
     - 英 /bɪ'liːf/

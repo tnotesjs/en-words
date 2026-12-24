@@ -1,3 +1,7 @@
+![](./theft.webp)
+
+---
+
 - theft
   - 发音
     - 英 /θeft/

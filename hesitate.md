@@ -1,3 +1,7 @@
+![](./hesitate.webp)
+
+---
+
 - hesitate
   - 发音
     - 英 /'hezɪteɪt/

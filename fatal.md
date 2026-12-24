@@ -1,3 +1,7 @@
+![](./fatal.webp)
+
+---
+
 - fatal
   - 发音
     - 英 /'feɪtl/

@@ -1,9 +1,14 @@
+![](./debate.webp)
+
+---
+
 - debate
   - 发音
     - 英 /dɪ'beɪt/
     - 美 /dɪ'bet/
   - 词义
-    - v&n. 辩论；讨论，争论
+    - v. 辩论；讨论
+    - n. 争论
       - discussion of a particular subject that often continues for a long time and in which people express different opinions
   - 记忆
     - de(表加强) + bat(打， 击) + e → 加强打击 → 辩论

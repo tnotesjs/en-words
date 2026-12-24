@@ -1,3 +1,7 @@
+![](./dangerous.webp)
+
+---
+
 - dangerous
   - 发音
     - 英 /ˈdeɪndʒərəs/

@@ -1,9 +1,14 @@
+![](./defeat.webp)
+
+---
+
 - defeat
   - 发音
     - 英 /dɪ'fiːt/
     - 美 /dɪ'fit/
   - 词义
-    - vt&n. 击败,战败
+    - vt. 击败
+    - n. 战败
       - failure to win or succeed
   - 同根词
     - adj. defeatist 失败主义（者）的

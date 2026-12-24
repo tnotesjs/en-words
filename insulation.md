@@ -1,3 +1,7 @@
+![](./insulation.webp)
+
+---
+
 - insulation
   - 发音
     - 英 /ɪnsjʊ'leɪʃ(ə)n/

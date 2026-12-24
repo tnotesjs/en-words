@@ -1,9 +1,14 @@
+![](./arctic.webp)
+
+---
+
 - arctic
   - 发音
     - 英 /'ɑːktɪk/
     - 美 /'ɑrktɪk/
   - 词义
-    - adj. 北极的n北极(圈)
+    - adj. 北极的
+    - n. 北极(圈)
       - If you describe a place or the weather as arctic, you are emphasizing that it is extremely cold
   - 近义词
     - adj. 北极的；极寒的

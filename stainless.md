@@ -1,3 +1,7 @@
+![](./stainless.webp)
+
+---
+
 - stainless
   - 发音
     - 英 /'steɪnlɪs/

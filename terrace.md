@@ -1,3 +1,7 @@
+![](./terrace.webp)
+
+---
+
 - terrace
   - 发音
     - 英 /'terəs/
@@ -5,7 +9,7 @@
   - 词义
     - n. 平台,阳台
       - a flat outdoor area next to a building or on a roof, where you can sit outside to eat, relax etc
-    - v. 使成梯形地
+    - v. 使成梯形；使成梯田
   - 近义词
     - n. 平台；[农]梯田；[建]阳台
       - platform

@@ -1,3 +1,7 @@
+![](./towering.webp)
+
+---
+
 - towering
   - 发音
     - 英 /'tauərɪŋ/

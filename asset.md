@@ -1,3 +1,7 @@
+![](./asset.webp)
+
+---
+
 - asset
   - 发音
     - 英 /'æset/

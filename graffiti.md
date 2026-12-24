@@ -1,3 +1,7 @@
+![](./graffiti.webp)
+
+---
+
 - graffiti
   - 发音
     - 英 /grə'fiːtɪ/

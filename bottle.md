@@ -1,3 +1,7 @@
+![](./bottle.webp)
+
+---
+
 - bottle
   - 发音
     - 英 /'bɒt(ə)l/

@@ -1,9 +1,13 @@
+![](./attach.webp)
+
+---
+
 - attach
   - 发音
     - 英 /ə'tætʃ/
     - 美 /ə'tætʃ/
   - 词义
-    - vt. 连接；依附于；系，贴，连接；使依恋，使喜爱；认为有
+    - vt. 连接；依附于；系，贴；使依恋；认为有（责任等）
       - to fasten or connect one object to another
   - 记忆
     - as + tach(接触) → 接触上 → 连接； 依附于

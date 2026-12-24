@@ -1,3 +1,7 @@
+![](./incomplete.webp)
+
+---
+
 - incomplete
   - 发音
     - 英 /ɪnkəm'pliːt/

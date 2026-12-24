@@ -1,3 +1,7 @@
+![](./equity.webp)
+
+---
+
 - equity
   - 发音
     - 英 /'ekwɪtɪ/

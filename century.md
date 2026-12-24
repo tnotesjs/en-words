@@ -1,3 +1,7 @@
+![](./century.webp)
+
+---
+
 - century
   - 发音
     - 英 /ˈsentʃərɪ/

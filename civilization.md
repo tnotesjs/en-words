@@ -1,3 +1,7 @@
+![](./civilization.webp)
+
+---
+
 - civilization
   - 发音
     - 英 /ˌsɪvɪlaɪˈzeɪʃən/

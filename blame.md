@@ -1,3 +1,7 @@
+![](./blame.webp)
+
+---
+
 - blame
   - 发音
     - 英 /bleɪm/

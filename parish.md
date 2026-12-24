@@ -1,3 +1,7 @@
+![](./parish.webp)
+
+---
+
 - parish
   - 发音
     - 英 /'pærɪʃ/

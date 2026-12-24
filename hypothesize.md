@@ -1,3 +1,7 @@
+![](./hypothesize.webp)
+
+---
+
 - hypothesize
   - 发音
     - 英 /haɪ'pɑːθəsaɪz/

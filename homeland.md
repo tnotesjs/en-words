@@ -1,3 +1,7 @@
+![](./homeland.webp)
+
+---
+
 - homeland
   - 发音
     - 英 /'həʊmlænd/

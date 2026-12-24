@@ -1,3 +1,7 @@
+![](./voluntary.webp)
+
+---
+
 - voluntary
   - 发音
     - 英 /'vɒlənt(ə)rɪ/

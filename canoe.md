@@ -1,3 +1,7 @@
+![](./canoe.webp)
+
+---
+
 - canoe
   - 发音
     - 英 /kə'nuː/

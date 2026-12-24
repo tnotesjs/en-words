@@ -1,3 +1,7 @@
+![](./finding.webp)
+
+---
+
 - finding
   - 发音
     - 英 /'faɪndɪŋ/

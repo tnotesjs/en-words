@@ -1,3 +1,7 @@
+![](./foreground.webp)
+
+---
+
 - foreground
   - 发音
     - 英 /'fɔːgraʊnd/

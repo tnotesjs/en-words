@@ -1,3 +1,7 @@
+![](./hamper.webp)
+
+---
+
 - hamper
   - 发音
     - 英 /'hæmpər/

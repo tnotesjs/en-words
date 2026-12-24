@@ -1,3 +1,7 @@
+![](./staple.webp)
+
+---
+
 - staple
   - 发音
     - 英 /'steɪpl/

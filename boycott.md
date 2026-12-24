@@ -1,3 +1,7 @@
+![](./boycott.webp)
+
+---
+
 - boycott
   - 发音
     - 英 /'bɔɪkɑːt/

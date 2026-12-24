@@ -1,3 +1,7 @@
+![](./tear.webp)
+
+---
+
 - tear
   - 发音
     - 英 /(for v.) ˈtɛː; (for n.) ˈtɪə/
@@ -37,4 +41,6 @@
     - full tear 轻率地；拼命地，不顾一切地
     - tear tape 撕条
     - tear away 疾驰
+  - 例句
+    - A tear ran down her cheek. 一滴眼泪从她脸上滑落。
   - 补充

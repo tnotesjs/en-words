@@ -1,3 +1,7 @@
+![](./intact.webp)
+
+---
+
 - intact
   - 发音
     - 英 /ɪn'tækt/

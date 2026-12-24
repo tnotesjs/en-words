@@ -1,3 +1,7 @@
+![](./chlorine.webp)
+
+---
+
 - chlorine
   - 发音
     - 英 /'klɔːriːn/

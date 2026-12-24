@@ -1,3 +1,7 @@
+![](./front.webp)
+
+---
+
 - front
   - 发音
     - 英 /frʌnt/

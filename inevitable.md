@@ -1,3 +1,7 @@
+![](./inevitable.webp)
+
+---
+
 - inevitable
   - 发音
     - 英 /ɪn'evɪtəb(ə)l/

@@ -1,3 +1,7 @@
+![](./pierce.webp)
+
+---
+
 - pierce
   - 发音
     - 英 /pɪrs/

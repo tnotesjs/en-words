@@ -1,3 +1,7 @@
+![](./twist.webp)
+
+---
+
 - twist
   - 发音
     - 英 /twɪst/

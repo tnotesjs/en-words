@@ -1,3 +1,7 @@
+![](./transistor.webp)
+
+---
+
 - transistor
   - 发音
     - 英 /træn'zistə/

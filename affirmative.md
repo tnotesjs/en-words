@@ -1,3 +1,7 @@
+![](./affirmative.webp)
+
+---
+
 - affirmative
   - 发音
     - 英 /ə'fɜːmətɪv/

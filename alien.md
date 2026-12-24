@@ -1,3 +1,7 @@
+![](./alien.webp)
+
+---
+
 - alien
   - 发音
     - 英 /'eɪliən/

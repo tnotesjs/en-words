@@ -1,3 +1,7 @@
+![](./style.webp)
+
+---
+
 - style
   - 发音
     - 英 /staɪl/

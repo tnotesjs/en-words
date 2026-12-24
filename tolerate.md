@@ -1,3 +1,7 @@
+![](./tolerate.webp)
+
+---
+
 - tolerate
   - 发音
     - 英 /'tɑːləreɪt/

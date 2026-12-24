@@ -1,3 +1,7 @@
+![](./security.webp)
+
+---
+
 - security
   - 发音
     - 英 /sɪ'kjʊərətɪ/

@@ -1,3 +1,7 @@
+![](./speak.webp)
+
+---
+
 - speak
   - 发音
     - 英 /spiːk/

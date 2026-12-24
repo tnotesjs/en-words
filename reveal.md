@@ -1,3 +1,7 @@
+![](./reveal.webp)
+
+---
+
 - reveal
   - 发音
     - 英 /rɪ'viːl/

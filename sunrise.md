@@ -1,3 +1,7 @@
+![](./sunrise.webp)
+
+---
+
 - sunrise
   - 发音
     - 英 /'sʌnraɪz/

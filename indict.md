@@ -1,3 +1,7 @@
+![](./indict.webp)
+
+---
+
 - indict
   - 发音
     - 英 /ɪn'daɪt/

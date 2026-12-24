@@ -1,3 +1,7 @@
+![](./inhabit.webp)
+
+---
+
 - inhabit
   - 发音
     - 英 /ɪn'hæbɪt/

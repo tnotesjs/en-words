@@ -1,7 +1,11 @@
+![](./archaeological.webp)
+
+---
+
 - archaeological
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˌɑːkiəˈlɒdʒɪkl/
+    - 美 /ˌɑːrkiəˈlɑːdʒɪkl/
   - 词义
     - adj. 考古学的
   - 同根词

@@ -1,3 +1,7 @@
+![](./create.webp)
+
+---
+
 - create
   - 发音
     - 英 /kriː'eɪt/

@@ -1,3 +1,7 @@
+![](./illness.webp)
+
+---
+
 - illness
   - 发音
     - 英 /ˈɪlnəs/

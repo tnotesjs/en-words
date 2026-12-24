@@ -1,3 +1,7 @@
+![](./sociologist.webp)
+
+---
+
 - sociologist
   - 发音
     - 英 /,səʊsɪ'ɒlədʒɪst/

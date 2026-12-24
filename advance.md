@@ -1,3 +1,7 @@
+![](./advance.webp)
+
+---
+
 - advance
   - 发音
     - 英 /əd'væns/

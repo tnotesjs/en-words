@@ -1,9 +1,14 @@
+![](./scream.webp)
+
+---
+
 - scream
   - 发音
     - 英 /skriːm/
     - 美 /skrim/
   - 词义
-    - v. /n尖声叫,尖叫声
+    - v. 尖声叫
+    - n. 尖叫声
       - to make a loud high noise with your voice because you are hurt, frightened, excited etc
   - 同根词
     - adj. screaming 尖叫的；使人惊叹的；使人捧腹大笑的

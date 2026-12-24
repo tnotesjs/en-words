@@ -1,3 +1,7 @@
+![](./unanimous.webp)
+
+---
+
 - unanimous
   - 发音
     - 英 /ju'nænɪməs/

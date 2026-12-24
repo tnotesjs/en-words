@@ -1,3 +1,7 @@
+![](./strain.webp)
+
+---
+
 - strain
   - 发音
     - 英 /streɪn/

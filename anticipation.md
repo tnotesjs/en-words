@@ -1,3 +1,7 @@
+![](./anticipation.webp)
+
+---
+
 - anticipation
   - 发音
     - 英 /æntɪsɪ'peɪʃ(ə)n/

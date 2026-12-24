@@ -1,3 +1,7 @@
+![](./awaken.webp)
+
+---
+
 - awaken
   - 发音
     - 英 /ə'weɪk(ə)n/

@@ -1,9 +1,13 @@
+![](./unsettle.webp)
+
+---
+
 - unsettle
   - 发音
     - 英 /ʌn'set(ə)l/
     - 美 /,ʌn'sɛtl/
   - 词义
-    - v. 不安
+    - v. 使不安；扰乱
       - to make someone feel slightly nervous, worried, or upset
   - 同根词
     - adj. unsettled 未决定的；怀疑的；未处理的；不整齐的

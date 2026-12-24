@@ -1,9 +1,13 @@
+![](./unlimited.webp)
+
+---
+
 - unlimited
   - 发音
     - 英 /ʌn'lɪmɪtɪd/
     - 美 /ʌn'lɪmɪtɪd/
   - 词义
-    - adj. 无限的；过渡的
+    - adj. 无限的；无限制的
       - without any limit
   - 近义词
     - adj. [数]无限制的；无限量的；无条件的

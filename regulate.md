@@ -1,3 +1,7 @@
+![](./regulate.webp)
+
+---
+
 - regulate
   - 发音
     - 英 /'regjuleɪt/

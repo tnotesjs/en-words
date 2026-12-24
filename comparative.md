@@ -1,3 +1,7 @@
+![](./comparative.webp)
+
+---
+
 - comparative
   - 发音
     - 英 /kəm'pærətɪv/

@@ -1,3 +1,7 @@
+![](./outweigh.webp)
+
+---
+
 - outweigh
   - 发音
     - 英 /ˌaut'weɪ/

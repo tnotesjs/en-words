@@ -1,3 +1,7 @@
+![](./revolution.webp)
+
+---
+
 - revolution
   - 发音
     - 英 /ˌrevə'luːʃn/

@@ -1,3 +1,7 @@
+![](./lead.webp)
+
+---
+
 - lead
   - 发音
     - 英 /li:d;led/

@@ -1,3 +1,7 @@
+![](./before.webp)
+
+---
+
 - before
   - 发音
     - 英 /bɪ'fɔː/

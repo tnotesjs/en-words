@@ -1,8 +1,13 @@
+![](./cooking.webp)
+
+---
+
 - cooking
   - 发音
     - 英 /'kʊkɪŋ/
     - 美 /'kʊkɪŋ/
   - 词义
+    - n. 烹饪，烹调
       - Cooking is the activity of preparing food
   - 记忆
     - 读烹饪书(book)百遍， 厨(cook)艺自现

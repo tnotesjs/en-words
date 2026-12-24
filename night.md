@@ -1,3 +1,7 @@
+![](./night.webp)
+
+---
+
 - night
   - 发音
     - 英 /naɪt/

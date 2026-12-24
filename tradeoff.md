@@ -1,3 +1,7 @@
+![](./tradeoff.webp)
+
+---
+
 - tradeoff
   - 发音
     - 英 /ˈtreɪdˌɒf/

@@ -1,3 +1,7 @@
+![](./preclude.webp)
+
+---
+
 - preclude
   - 发音
     - 英 /pri'kluːd/

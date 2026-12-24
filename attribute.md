@@ -1,3 +1,7 @@
+![](./attribute.webp)
+
+---
+
 - attribute
   - 发音
     - 英 /ə'trɪbjuːt/

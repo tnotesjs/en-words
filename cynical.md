@@ -1,3 +1,7 @@
+![](./cynical.webp)
+
+---
+
 - cynical
   - 发音
     - 英 /'sɪnɪkl/

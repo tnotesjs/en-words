@@ -1,3 +1,7 @@
+![](./clearance.webp)
+
+---
+
 - clearance
   - 发音
     - 英 /'klɪər(ə)ns/

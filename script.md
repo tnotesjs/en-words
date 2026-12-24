@@ -1,3 +1,7 @@
+![](./script.webp)
+
+---
+
 - script
   - 发音
     - 英 /skrɪpt/

@@ -1,3 +1,7 @@
+![](./luxurious.webp)
+
+---
+
 - luxurious
   - 发音
     - 英 /lʌg'ʒuriəs/

@@ -1,3 +1,7 @@
+![](./magazine.webp)
+
+---
+
 - magazine
   - 发音
     - 英 /mægə'ziːn/

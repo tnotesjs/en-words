@@ -1,3 +1,7 @@
+![](./according.webp)
+
+---
+
 - according
   - 发音
     - 英 /ə'kɔːdɪŋ/

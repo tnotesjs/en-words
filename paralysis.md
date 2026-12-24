@@ -1,3 +1,7 @@
+![](./paralysis.webp)
+
+---
+
 - paralysis
   - 发音
     - 英 /pə'rælisis/

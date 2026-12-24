@@ -1,3 +1,7 @@
+![](./synagogue.webp)
+
+---
+
 - synagogue
   - 发音
     - 英 /'sɪnəgɒg/

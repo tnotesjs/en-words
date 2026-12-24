@@ -1,9 +1,14 @@
+![](./clockwise.webp)
+
+---
+
 - clockwise
   - 发音
     - 英 /'klɒkwaɪz/
     - 美 /'klɑk'waɪz/
   - 词义
-    - adv. ／a顺时针方向地(的)
+    - adv. 顺时针方向地
+    - adj. 顺时针方向的
       - in the same direction as the  hands  of a clock move
   - 同根词
     - adj. clocking 孵蛋的

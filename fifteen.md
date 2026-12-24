@@ -1,3 +1,7 @@
+![](./fifteen.webp)
+
+---
+
 - fifteen
   - 发音
     - 英 /fɪf'tiːn; 'fɪftiːn/

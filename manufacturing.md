@@ -1,10 +1,14 @@
+![](./manufacturing.webp)
+
+---
+
 - manufacturing
   - 发音
     - 英 /ˌmænju'fæktʃərɪŋ/
     - 美 /,mænju'fæktʃərɪŋ/
   - 词义
-    - adj. 制造业的(oforrelatedtomachinery)
-    - n. 制造，制造业fromrawmaterials)；
+    - adj. 制造业的
+    - n. 制造，制造业
       - the process or business of producing goods in factories
   - 记忆
     - 来自manufacture(v. 生产)

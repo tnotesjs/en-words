@@ -1,3 +1,7 @@
+![](./loudly.webp)
+
+---
+
 - loudly
   - 发音
     - 英 /'laʊdlɪ/

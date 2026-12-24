@@ -1,9 +1,14 @@
+![](./flow.webp)
+
+---
+
 - flow
   - 发音
     - 英 /fləʊ/
     - 美 /flo/
   - 词义
-    - n&v. 流动,淹没
+    - n. 流动
+    - v. 流动
       - a smooth steady movement of liquid, gas, or electricity
   - 同根词
     - adj. flowing 流动的；平滑的；上涨的

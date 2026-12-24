@@ -1,3 +1,7 @@
+![](./mainland.webp)
+
+---
+
 - mainland
   - 发音
     - 英 /'meɪnlənd; -lænd/

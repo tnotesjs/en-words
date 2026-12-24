@@ -1,9 +1,13 @@
+![](./simply.webp)
+
+---
+
 - simply
   - 发音
     - 英 /'sɪmplɪ/
     - 美 /'sɪmpli/
   - 词义
-    - adv. 实在；的确
+    - adv. 简单地；仅仅；实在
       - used to emphasize what you are saying
   - 同根词
     - adj. simple 简单的；单纯的；天真的

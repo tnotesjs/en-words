@@ -1,3 +1,7 @@
+![](./likely.webp)
+
+---
+
 - likely
   - 发音
     - 英 /'laɪklɪ/

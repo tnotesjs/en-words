@@ -1,3 +1,7 @@
+![](./landscape.webp)
+
+---
+
 - landscape
   - 发音
     - 英 /'lændskeɪp/

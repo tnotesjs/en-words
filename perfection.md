@@ -1,3 +1,7 @@
+![](./perfection.webp)
+
+---
+
 - perfection
   - 发音
     - 英 /pə'fekʃ(ə)n/

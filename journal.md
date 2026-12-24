@@ -1,3 +1,7 @@
+![](./journal.webp)
+
+---
+
 - journal
   - 发音
     - 英 /'dʒɜːrnl/

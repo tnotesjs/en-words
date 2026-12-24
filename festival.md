@@ -1,3 +1,7 @@
+![](./festival.webp)
+
+---
+
 - festival
   - 发音
     - 英 /ˈfestəvl/

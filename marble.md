@@ -1,3 +1,7 @@
+![](./marble.webp)
+
+---
+
 - marble
   - 发音
     - 英 /'mɑːrbl/

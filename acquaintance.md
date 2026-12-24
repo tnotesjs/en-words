@@ -1,3 +1,7 @@
+![](./acquaintance.webp)
+
+---
+
 - acquaintance
   - 发音
     - 英 /ə'kweɪnt(ə)ns/

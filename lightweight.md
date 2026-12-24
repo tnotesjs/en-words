@@ -1,3 +1,7 @@
+![](./lightweight.webp)
+
+---
+
 - lightweight
   - 发音
     - 英 /'laɪtweɪt/

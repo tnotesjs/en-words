@@ -1,3 +1,7 @@
+![](./genocide.webp)
+
+---
+
 - genocide
   - 发音
     - 英 /'dʒenəsaɪd/

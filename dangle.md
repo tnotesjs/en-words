@@ -1,3 +1,7 @@
+![](./dangle.webp)
+
+---
+
 - dangle
   - 发音
     - 英 /'dæŋg(ə)l/

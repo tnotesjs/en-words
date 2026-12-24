@@ -1,3 +1,7 @@
+![](./transparency.webp)
+
+---
+
 - transparency
   - 发音
     - 英 /træn'spær(ə)nsɪ; trɑːn-; -'speə-/

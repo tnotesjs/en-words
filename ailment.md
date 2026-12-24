@@ -1,3 +1,7 @@
+![](./ailment.webp)
+
+---
+
 - ailment
   - 发音
     - 英 /'eɪlmənt/

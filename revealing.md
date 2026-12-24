@@ -1,3 +1,7 @@
+![](./revealing.webp)
+
+---
+
 - revealing
   - 发音
     - 英 /rɪ'viːlɪŋ/

@@ -1,3 +1,7 @@
+![](./descendant.webp)
+
+---
+
 - descendant
   - 发音
     - 英 /dɪ'send(ə)nt/

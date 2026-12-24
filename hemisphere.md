@@ -1,3 +1,7 @@
+![](./hemisphere.webp)
+
+---
+
 - hemisphere
   - 发音
     - 英 /'hemɪsfɪr/

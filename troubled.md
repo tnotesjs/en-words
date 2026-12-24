@@ -1,0 +1,37 @@
+![](./troubled.webp)
+
+---
+
+- troubled
+  - 发音
+    - 英 /ˈtrʌbld/
+    - 美 /ˈtrʌbld/
+  - 词义
+    - adj. 不安的，忧虑的，烦恼的；动乱的，混乱的，问题重重的；困惑的
+      - characterized by or indicative of distress or affliction or danger or need
+    - v. trouble 的过去式和过去分词（使烦恼，使不安，打扰）
+  - 同根词
+    - adj. troublous 动荡不安的；纷乱的；骚乱的
+    - n. trouble 麻烦；烦恼；故障；动乱
+    - n. troubler 闹事者；捣乱者
+    - vi. trouble 费心，烦恼
+    - vt. trouble 麻烦；使烦恼；折磨
+  - 近义词
+    - adj. 动乱的，不安的；混乱的；困惑的
+      - chaotic
+      - confused
+      - uncomfortable
+  - 短语
+    - in trouble 在监禁中；处于不幸中；处困难中
+    - get into trouble 使自己或他人陷入困扰之境
+    - have trouble v. 在...有困难
+    - hidden trouble 隐患
+    - make trouble 捣乱；制造麻烦
+    - trouble shooting 问题解答
+    - have trouble with v. 与...有纠纷；有...的病痛
+    - a sea of troubles 困难重重；无穷无尽的麻烦
+  - 例句
+    - A troubled hound was baying the moon. 一条受惊不安的猎狗正在对月狂吠。
+    - I wouldn't have troubled him so much if I had known he was so busy. 如果我知道他这么忙，我就不会这么麻烦他了。
+    - Already the expression of her face seemed happier and less troubled. 她脸上的表情似乎更快乐了，烦恼也少了。
+  - 补充

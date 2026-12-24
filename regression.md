@@ -1,3 +1,7 @@
+![](./regression.webp)
+
+---
+
 - regression
   - 发音
     - 英 /rɪ'greʃ(ə)n/
@@ -38,4 +42,6 @@
     - regression curve 回归曲线
     - analysis of regression 回归分析
     - regression estimate 回归估计
+  - 例句
+    - The patient showed signs of regression. 病人出现了倒退的迹象。
   - 补充

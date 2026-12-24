@@ -1,3 +1,7 @@
+![](./purify.webp)
+
+---
+
 - purify
   - 发音
     - 英 /'pjʊərɪfaɪ/

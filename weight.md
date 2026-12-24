@@ -1,3 +1,7 @@
+![](./weight.webp)
+
+---
+
 - weight
   - 发音
     - 英 /weɪt/

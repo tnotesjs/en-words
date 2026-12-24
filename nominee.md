@@ -1,3 +1,7 @@
+![](./nominee.webp)
+
+---
+
 - nominee
   - 发音
     - 英 /ˌnɑːmɪ'niː/

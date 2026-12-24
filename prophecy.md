@@ -1,3 +1,7 @@
+![](./prophecy.webp)
+
+---
+
 - prophecy
   - 发音
     - 英 /'prɒfɪsɪ/

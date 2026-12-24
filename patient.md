@@ -1,8 +1,14 @@
+![](./patient.webp)
+
+---
+
 - patient
   - 发音
     - 英 /'peɪʃ(ə)nt/
     - 美 /ˈpeʃənt/
   - 词义
+    - n. 病人
+      - someone who is receiving medical treatment
     - adj. 有耐心的；能忍耐的
       - able to wait calmly for a long time or to accept difficulties, people’s annoying behaviour etc without becoming angry
   - 记忆

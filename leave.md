@@ -1,8 +1,14 @@
+![](./leave.webp)
+
+---
+
 - leave
   - 发音
     - 英 /liːv/
     - 美 /liv/
   - 词义
+    - v. 离开；留下
+      - to go away from a place or person
     - v. (left)丢下；遗忘
       - to not do something or to do it later than you intended
   - 同根词

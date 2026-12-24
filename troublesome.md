@@ -1,3 +1,7 @@
+![](./troublesome.webp)
+
+---
+
 - troublesome
   - 发音
     - 英 /'trʌb(ə)ls(ə)m/

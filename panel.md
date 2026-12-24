@@ -1,3 +1,7 @@
+![](./panel.webp)
+
+---
+
 - panel
   - 发音
     - 英 /'pænl/

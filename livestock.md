@@ -1,3 +1,7 @@
+![](./livestock.webp)
+
+---
+
 - livestock
   - 发音
     - 英 /'laɪvstɑːk/

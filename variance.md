@@ -1,3 +1,7 @@
+![](./variance.webp)
+
+---
+
 - variance
   - 发音
     - 英 /'veərɪəns/

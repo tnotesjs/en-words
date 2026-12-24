@@ -1,3 +1,7 @@
+![](./painter.webp)
+
+---
+
 - painter
   - 发音
     - 英 /'peɪntə/

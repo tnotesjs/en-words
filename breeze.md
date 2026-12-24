@@ -1,3 +1,7 @@
+![](./breeze.webp)
+
+---
+
 - breeze
   - 发音
     - 英 /briːz/

@@ -1,3 +1,7 @@
+![](./sibling.webp)
+
+---
+
 - sibling
   - 发音
     - 英 /'sɪblɪŋ/

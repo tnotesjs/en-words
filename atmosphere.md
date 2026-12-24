@@ -1,3 +1,7 @@
+![](./atmosphere.webp)
+
+---
+
 - atmosphere
   - 发音
     - 英 /'ætməsfɪr/

@@ -1,3 +1,7 @@
+![](./pneumonia.webp)
+
+---
+
 - pneumonia
   - 发音
     - 英 /njuː'məʊnɪə/

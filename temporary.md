@@ -1,3 +1,7 @@
+![](./temporary.webp)
+
+---
+
 - temporary
   - 发音
     - 英 /'tempəreri/

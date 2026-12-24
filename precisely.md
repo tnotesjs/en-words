@@ -1,3 +1,7 @@
+![](./precisely.webp)
+
+---
+
 - precisely
   - 发音
     - 英 /prɪ'saɪslɪ/

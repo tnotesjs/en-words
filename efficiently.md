@@ -1,3 +1,7 @@
+![](./efficiently.webp)
+
+---
+
 - efficiently
   - 发音
     - 英 /i'fiʃəntli/

@@ -1,3 +1,7 @@
+![](./wretched.webp)
+
+---
+
 - wretched
   - 发音
     - 英 /'retʃɪd/

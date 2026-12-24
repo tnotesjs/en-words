@@ -1,3 +1,7 @@
+![](./invitation.webp)
+
+---
+
 - invitation
   - 发音
     - 英 /ɪnvɪ'teɪʃ(ə)n/

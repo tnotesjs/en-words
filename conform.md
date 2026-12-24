@@ -1,3 +1,7 @@
+![](./conform.webp)
+
+---
+
 - conform
   - 发音
     - 英 /kən'fɔːrm/

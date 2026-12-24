@@ -1,3 +1,7 @@
+![](./differently.webp)
+
+---
+
 - differently
   - 发音
     - 英 /'dɪfərəntlɪ/
@@ -14,4 +18,6 @@
     - adv. 不同地；差异；各种
       - variously
       - dissimilarly
+  - 例句
+    - She answered differently. 她不同地地回答。
   - 补充

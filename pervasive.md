@@ -1,3 +1,7 @@
+![](./pervasive.webp)
+
+---
+
 - pervasive
   - 发音
     - 英 /pər'veɪsɪv/

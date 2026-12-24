@@ -1,3 +1,7 @@
+![](./respiratory.webp)
+
+---
+
 - respiratory
   - 发音
     - 英 /'respərətɔːri/

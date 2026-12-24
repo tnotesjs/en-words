@@ -1,3 +1,7 @@
+![](./aggression.webp)
+
+---
+
 - aggression
   - 发音
     - 英 /ə'greʃn/

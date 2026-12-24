@@ -1,0 +1,48 @@
+![](./extended.webp)
+
+---
+
+- extended
+  - 发音
+    - 英 /ɪkˈstendɪd/
+    - 美 /ɪkˈstendɪd/
+  - 词义
+    - adj. 延长了的，扩展了的；详尽的
+      - relatively long in duration; tediously protracted
+    - v. 扩大，延长；延伸；持续（extend 的过去分词形式）
+  - 记忆
+    - ex（向外）+ tend（延伸）→ 向外延伸 → 扩大
+  - 同根词
+    - adj. extensive 广泛的；大量的；广阔的
+    - adj. extensible 可延长的；可扩张的
+    - adj. extendable 可延长的；可展开的；可扩张的
+    - adj. extensional 外延的；具体的；事实的
+    - adj. extendible 可伸长的
+    - adv. extensively 广阔地；广大地
+    - n. extension 延长；延期；扩大；伸展；电话分机
+    - n. extensiveness 延伸；大范围
+    - vi. extend 延伸；扩大；伸展；使疏开
+    - vt. extend 延伸；扩大；推广；伸出；给予；使竭尽全力；对…估价
+  - 近义词
+    - adj. 延伸的；扩大的；长期的；广大的
+      - chronic
+      - long time
+      - expanding
+      - standing
+      - broader
+    - v. 延长；扩充（extend的过去分词）
+      - lengthened
+  - 短语
+    - extended family 大家庭
+    - extended period 延长期；持续期
+    - extended range 扩充域；扩展范围
+    - extended warranty 保修保险，延长保修；延长的保证期
+    - extended source [天]扩展源
+    - extended chain 伸展链
+    - extended memory 扩展内存
+    - extended partition n. 扩展分区
+  - 例句
+    - By popular demand , the tour has been extended by two weeks. 应大家要求，这次旅游延长了两周。
+    - When you summarize, you condense an extended idea or argument into a sentence or more in your own words. 总结的时候，用自己的话把拓展了的观念或论据简缩成一句或几句话。
+    - But it's not always easy to get back into the workforce after an extended absence. 但是在一段长时间的休假后，重新回到工作岗位却并不总是那么容易。
+  - 补充

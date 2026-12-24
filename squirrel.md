@@ -1,3 +1,7 @@
+![](./squirrel.webp)
+
+---
+
 - squirrel
   - 发音
     - 英 /'skwɜːrəl/

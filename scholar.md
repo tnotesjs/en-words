@@ -1,3 +1,7 @@
+![](./scholar.webp)
+
+---
+
 - scholar
   - 发音
     - 英 /'skɑːlər/

@@ -1,3 +1,7 @@
+![](./ribbon.webp)
+
+---
+
 - ribbon
   - 发音
     - 英 /'rɪbən/

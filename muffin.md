@@ -1,3 +1,7 @@
+![](./muffin.webp)
+
+---
+
 - muffin
   - 发音
     - 英 /'mʌfɪn/

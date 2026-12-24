@@ -1,3 +1,7 @@
+![](./citation.webp)
+
+---
+
 - citation
   - 发音
     - 英 /saɪ'teɪʃ(ə)n/

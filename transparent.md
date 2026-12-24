@@ -1,3 +1,7 @@
+![](./transparent.webp)
+
+---
+
 - transparent
   - 发音
     - 英 /træns'pærənt/

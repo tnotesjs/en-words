@@ -1,3 +1,7 @@
+![](./lengthy.webp)
+
+---
+
 - lengthy
   - 发音
     - 英 /'leŋθɪ; 'leŋkθɪ/

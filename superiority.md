@@ -1,3 +1,7 @@
+![](./superiority.webp)
+
+---
+
 - superiority
   - 发音
     - 英 /suː,pɪərɪ'ɒrɪtɪ; sjuː-/

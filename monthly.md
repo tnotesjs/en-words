@@ -1,3 +1,7 @@
+![](./monthly.webp)
+
+---
+
 - monthly
   - 发音
     - 英 /'mʌnθlɪ/

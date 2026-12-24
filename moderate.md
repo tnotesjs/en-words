@@ -1,3 +1,7 @@
+![](./moderate.webp)
+
+---
+
 - moderate
   - 发音
     - 英 /'mɒd(ə)rət/

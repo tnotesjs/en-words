@@ -1,3 +1,7 @@
+![](./couch.webp)
+
+---
+
 - couch
   - 发音
     - 英 /kaʊtʃ/

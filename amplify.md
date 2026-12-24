@@ -1,3 +1,7 @@
+![](./amplify.webp)
+
+---
+
 - amplify
   - 发音
     - 英 /'æmplɪfaɪ/

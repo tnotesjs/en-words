@@ -1,3 +1,7 @@
+![](./furnish.webp)
+
+---
+
 - furnish
   - 发音
     - 英 /'fɜːrnɪʃ/

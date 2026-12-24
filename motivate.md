@@ -1,3 +1,7 @@
+![](./motivate.webp)
+
+---
+
 - motivate
   - 发音
     - 英 /'moutɪveɪt/

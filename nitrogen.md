@@ -1,3 +1,7 @@
+![](./nitrogen.webp)
+
+---
+
 - nitrogen
   - 发音
     - 英 /'naɪtrədʒən/

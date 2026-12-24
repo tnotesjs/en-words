@@ -1,3 +1,7 @@
+![](./likelihood.webp)
+
+---
+
 - likelihood
   - 发音
     - 英 /'laɪklɪhʊd/

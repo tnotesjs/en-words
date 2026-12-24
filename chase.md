@@ -1,7 +1,11 @@
+![](./chase.webp)
+
+---
+
 - chase
   - 发音
     - 英 /tʃeɪs/
-    - 美 /undefined/
+    - 美 /tʃeɪs/
   - 词义
     - v. 追赶,追逐
       - to quickly follow someone or something in order to catch them

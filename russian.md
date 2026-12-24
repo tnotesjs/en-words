@@ -1,3 +1,7 @@
+![](./russian.webp)
+
+---
+
 - Russian
   - 发音
     - 英 /'rʌʃ(ə)n/

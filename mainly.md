@@ -1,3 +1,7 @@
+![](./mainly.webp)
+
+---
+
 - mainly
   - 发音
     - 英 /'meɪnlɪ/

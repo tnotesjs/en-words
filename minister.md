@@ -1,3 +1,7 @@
+![](./minister.webp)
+
+---
+
 - minister
   - 发音
     - 英 /'mɪnɪstə/

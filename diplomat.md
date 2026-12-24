@@ -1,3 +1,7 @@
+![](./diplomat.webp)
+
+---
+
 - diplomat
   - 发音
     - 英 /'dɪpləmæt/

@@ -1,3 +1,7 @@
+![](./senator.webp)
+
+---
+
 - senator
   - 发音
     - 英 /'senətər/

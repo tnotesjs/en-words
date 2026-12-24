@@ -1,3 +1,7 @@
+![](./ministry.webp)
+
+---
+
 - ministry
   - 发音
     - 英 /'mɪnɪstrɪ/

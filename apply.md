@@ -1,3 +1,7 @@
+![](./apply.webp)
+
+---
+
 - apply
   - 发音
     - 英 /ə'plaɪ/

@@ -1,3 +1,7 @@
+![](./outrageous.webp)
+
+---
+
 - outrageous
   - 发音
     - 英 /aut'reɪdʒəs/

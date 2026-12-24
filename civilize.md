@@ -1,3 +1,7 @@
+![](./civilize.webp)
+
+---
+
 - civilize
   - 发音
     - 英 /'sɪvəlaɪz/

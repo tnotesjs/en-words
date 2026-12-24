@@ -1,3 +1,7 @@
+![](./indulge.webp)
+
+---
+
 - indulge
   - 发音
     - 英 /ɪn'dʌldʒ/

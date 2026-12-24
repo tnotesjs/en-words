@@ -1,3 +1,7 @@
+![](./shorts.webp)
+
+---
+
 - shorts
   - 发音
     - 英 /ʃɔːts/

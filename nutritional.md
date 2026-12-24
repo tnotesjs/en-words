@@ -1,3 +1,7 @@
+![](./nutritional.webp)
+
+---
+
 - nutritional
   - 发音
     - 英 /njuː'trɪʃənəl/

@@ -1,6 +1,10 @@
+![](./governmental.webp)
+
+---
+
 - governmental
   - 发音
-    - 英 /undefined/
+    - 英 /,ɡʌvɚn'mɛntl/
     - 美 /,ɡʌvɚn'mɛntl/
   - 词义
     - adj. 政府的

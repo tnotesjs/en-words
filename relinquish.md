@@ -1,3 +1,7 @@
+![](./relinquish.webp)
+
+---
+
 - relinquish
   - 发音
     - 英 /ri'liŋkwiʃ/

@@ -1,3 +1,7 @@
+![](./electricity.webp)
+
+---
+
 - electricity
   - 发音
     - 英 /,ɪlek'trɪsɪtɪ; ,el-; ,iːl-/

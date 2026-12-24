@@ -1,3 +1,7 @@
+![](./merely.webp)
+
+---
+
 - merely
   - 发音
     - 英 /'mɪəlɪ/

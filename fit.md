@@ -1,8 +1,14 @@
+![](./fit.webp)
+
+---
+
 - fit
   - 发音
     - 英 /fɪt/
     - 美 /fɪt/
   - 词义
+    - v. 适合；合身
+      - to be the right size or shape
     - adj. 健康的；强健的
       - someone who is fit is strong and healthy, especially because they exercise regularly
   - 同根词

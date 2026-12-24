@@ -1,3 +1,7 @@
+![](./clamp.webp)
+
+---
+
 - clamp
   - 发音
     - 英 /klæmp/

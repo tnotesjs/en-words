@@ -1,3 +1,7 @@
+![](./punish.webp)
+
+---
+
 - punish
   - 发音
     - 英 /'pʌnɪʃ/

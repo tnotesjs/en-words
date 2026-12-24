@@ -1,3 +1,7 @@
+![](./benefit.webp)
+
+---
+
 - benefit
   - 发音
     - 英 /'benɪfɪt/

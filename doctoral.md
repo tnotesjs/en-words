@@ -1,3 +1,7 @@
+![](./doctoral.webp)
+
+---
+
 - doctoral
   - 发音
     - 英 /'dɒktərəl/

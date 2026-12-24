@@ -1,8 +1,14 @@
+![](./nurse.webp)
+
+---
+
 - nurse
   - 发音
     - 英 /nɜːs/
     - 美 /nɝs/
   - 词义
+    - v. 护理；照料
+      - to look after someone who is ill or injured
     - n. 护士
       - someone whose job is to look after people who are ill or injured, usually in a hospital
   - 同根词

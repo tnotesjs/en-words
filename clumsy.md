@@ -1,3 +1,7 @@
+![](./clumsy.webp)
+
+---
+
 - clumsy
   - 发音
     - 英 /'klʌmzi/

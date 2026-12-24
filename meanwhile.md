@@ -1,3 +1,7 @@
+![](./meanwhile.webp)
+
+---
+
 - meanwhile
   - 发音
     - 英 /'miːnwaɪl/

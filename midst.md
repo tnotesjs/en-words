@@ -1,3 +1,7 @@
+![](./midst.webp)
+
+---
+
 - midst
   - 发音
     - 英 /mɪdst/

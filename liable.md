@@ -1,3 +1,7 @@
+![](./liable.webp)
+
+---
+
 - liable
   - 发音
     - 英 /'laɪəbl/

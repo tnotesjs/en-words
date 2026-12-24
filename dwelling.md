@@ -1,3 +1,7 @@
+![](./dwelling.webp)
+
+---
+
 - dwelling
   - 发音
     - 英 /'dwelɪŋ/

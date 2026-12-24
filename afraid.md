@@ -1,3 +1,7 @@
+![](./afraid.webp)
+
+---
+
 - afraid
   - 发音
     - 英 /ə'freɪd/

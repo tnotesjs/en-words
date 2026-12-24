@@ -1,3 +1,7 @@
+![](./rebuild.webp)
+
+---
+
 - rebuild
   - 发音
     - 英 /riː'bɪld/

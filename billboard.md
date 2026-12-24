@@ -1,3 +1,7 @@
+![](./billboard.webp)
+
+---
+
 - billboard
   - 发音
     - 英 /'bɪlbɔːd/

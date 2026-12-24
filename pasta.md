@@ -1,3 +1,7 @@
+![](./pasta.webp)
+
+---
+
 - pasta
   - 发音
     - 英 /'pæstə/

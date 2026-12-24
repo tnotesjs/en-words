@@ -1,3 +1,7 @@
+![](./entirely.webp)
+
+---
+
 - entirely
   - 发音
     - 英 /ɪn'taɪəlɪ; en-/

@@ -1,8 +1,14 @@
+![](./move.webp)
+
+---
+
 - move
   - 发音
     - 英 /muːv/
     - 美 /muv/
   - 词义
+    - v. 移动；搬动
+      - to change position or make something change position
     - v. 搬家；改变……的位置
       - to change from one place or position to another, or to make something do this
   - 同根词

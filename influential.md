@@ -1,3 +1,7 @@
+![](./influential.webp)
+
+---
+
 - influential
   - 发音
     - 英 /ˌɪnflu'enʃl/

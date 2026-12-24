@@ -1,3 +1,7 @@
+![](./condemn.webp)
+
+---
+
 - condemn
   - 发音
     - 英 /kən'dem/

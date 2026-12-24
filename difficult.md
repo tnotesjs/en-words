@@ -1,8 +1,13 @@
+![](./difficult.webp)
+
+---
+
 - difficult
   - 发音
     - 英 /ˈdɪfɪkəlt/
     - 美 /ˈdɪfɪkəlt/
   - 词义
+    - adj. 困难的
     - adj. 难对付的
       - hard to do, understand, or deal with
   - 同根词

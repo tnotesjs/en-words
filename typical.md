@@ -1,3 +1,7 @@
+![](./typical.webp)
+
+---
+
 - typical
   - 发音
     - 英 /'tɪpɪkl/

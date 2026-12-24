@@ -1,3 +1,7 @@
+![](./fluctuation.webp)
+
+---
+
 - fluctuation
   - 发音
     - 英 /ˌflʌktʃu'eɪʃn/

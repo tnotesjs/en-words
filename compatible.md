@@ -1,3 +1,7 @@
+![](./compatible.webp)
+
+---
+
 - compatible
   - 发音
     - 英 /kəm'pætəbl/

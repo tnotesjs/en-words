@@ -1,8 +1,14 @@
+![](./fixed.webp)
+
+---
+
 - fixed
   - 发音
     - 英 /fɪkst/
     - 美 /fɪkst/
   - 词义
+    - adj. 固定的；确定的；不变的
+    - v. 修理；固定；安排（fix 的过去式和过去分词）
   - 同根词
     - adj. fixative 固定的；定色的；防挥发的
     - adv. fixedly 固定地；不动，不变
@@ -47,4 +53,6 @@
     - fixed deposit 定期存款
     - fixed target 固定目标；固定靶
     - fixed star n. [天]恒星
+  - 例句
+    - The price is fixed. 价格是固定的。
   - 补充

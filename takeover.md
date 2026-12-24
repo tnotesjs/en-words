@@ -1,3 +1,7 @@
+![](./takeover.webp)
+
+---
+
 - takeover
   - 发音
     - 英 /'teɪkəʊvə/

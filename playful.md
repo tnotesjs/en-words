@@ -1,3 +1,7 @@
+![](./playful.webp)
+
+---
+
 - playful
   - 发音
     - 英 /'pleɪfʊl; -f(ə)l/

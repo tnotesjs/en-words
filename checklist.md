@@ -1,3 +1,7 @@
+![](./checklist.webp)
+
+---
+
 - checklist
   - 发音
     - 英 /'tʃeklɪst/

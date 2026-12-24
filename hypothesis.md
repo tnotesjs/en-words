@@ -1,3 +1,7 @@
+![](./hypothesis.webp)
+
+---
+
 - hypothesis
   - 发音
     - 英 /haɪ'pɑːθəsɪs/

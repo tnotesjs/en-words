@@ -1,3 +1,7 @@
+![](./disabled.webp)
+
+---
+
 - disabled
   - 发音
     - 英 /dɪs'eɪbld/

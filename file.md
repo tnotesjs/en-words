@@ -1,9 +1,14 @@
+![](./file.webp)
+
+---
+
 - file
   - 发音
     - 英 /faɪl/
     - 美 /faɪl/
   - 词义
-    - n. 文档vt登记备案,提出
+    - n. 文档
+    - vt. 登记备案,提出
       - a set of papers, records etc that contain information about a particular person or subject
   - 同根词
     - n. filing 文件归档；锉；锉屑

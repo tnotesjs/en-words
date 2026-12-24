@@ -1,3 +1,7 @@
+![](./ranch.webp)
+
+---
+
 - ranch
   - 发音
     - 英 /ræntʃ/

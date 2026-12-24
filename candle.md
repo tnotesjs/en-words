@@ -1,3 +1,7 @@
+![](./candle.webp)
+
+---
+
 - candle
   - 发音
     - 英 /'kænd(ə)l/

@@ -1,3 +1,7 @@
+![](./description.webp)
+
+---
+
 - description
   - 发音
     - 英 /dɪ'skrɪpʃ(ə)n/

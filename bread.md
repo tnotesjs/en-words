@@ -1,3 +1,7 @@
+![](./bread.webp)
+
+---
+
 - bread
   - 发音
     - 英 /bred/

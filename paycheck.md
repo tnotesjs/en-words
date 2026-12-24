@@ -1,3 +1,7 @@
+![](./paycheck.webp)
+
+---
+
 - paycheck
   - 发音
     - 英 /'peɪtʃek/
@@ -12,4 +16,6 @@
     - n. 付薪水的支票，薪水
       - salary
       - emolument
+  - 例句
+    - She deposited her paycheck. 她把工资支票存进了银行。
   - 补充

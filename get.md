@@ -1,8 +1,14 @@
+![](./get.webp)
+
+---
+
 - get
   - 发音
     - 英 /get/
     - 美 /ɡɛt/
   - 词义
+    - v. 得到；获得；到达
+      - to receive, obtain, or arrive
     - v. 成为；变成
       - to change to a new feeling, situation, or state
   - 同根词

@@ -1,3 +1,7 @@
+![](./dental.webp)
+
+---
+
 - dental
   - 发音
     - 英 /'dent(ə)l/

@@ -1,3 +1,7 @@
+![](./procession.webp)
+
+---
+
 - procession
   - 发音
     - 英 /prə'seʃ(ə)n/

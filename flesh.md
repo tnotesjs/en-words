@@ -1,3 +1,7 @@
+![](./flesh.webp)
+
+---
+
 - flesh
   - 发音
     - 英 /fleʃ/

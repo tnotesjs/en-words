@@ -1,8 +1,14 @@
+![](./verge.webp)
+
+---
+
 - verge
   - 发音
     - 英 /vɜːrdʒ/
     - 美 /vɝdʒ/
   - 词义
+    - n. 边缘
+      - the edge or border of something
     - vi. 接近，濒临
       - to be near (to) 
     - n. 草地

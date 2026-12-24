@@ -1,3 +1,7 @@
+![](./frightening.webp)
+
+---
+
 - frightening
   - 发音
     - 英 /'fraɪt(ə)nɪŋ; 'fraɪtnɪŋ/

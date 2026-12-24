@@ -1,3 +1,7 @@
+![](./deposit.webp)
+
+---
+
 - deposit
   - 发音
     - 英 /dɪ'pɑːzɪt/

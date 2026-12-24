@@ -1,3 +1,7 @@
+![](./underwear.webp)
+
+---
+
 - underwear
   - 发音
     - 英 /'ʌndəweə/

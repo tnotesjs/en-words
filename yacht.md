@@ -1,3 +1,7 @@
+![](./yacht.webp)
+
+---
+
 - yacht
   - 发音
     - 英 /jɒt/

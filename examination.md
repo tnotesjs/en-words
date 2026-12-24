@@ -1,3 +1,7 @@
+![](./examination.webp)
+
+---
+
 - examination
   - 发音
     - 英 /ɪg,zæmɪ'neɪʃ(ə)n; eg-/

@@ -1,3 +1,7 @@
+![](./imaginary.webp)
+
+---
+
 - imaginary
   - 发音
     - 英 /ɪ'mædʒɪneri/

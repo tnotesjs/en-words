@@ -1,3 +1,7 @@
+![](./strike.webp)
+
+---
+
 - strike
   - 发音
     - 英 /straɪk/

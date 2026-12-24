@@ -1,3 +1,7 @@
+![](./carving.webp)
+
+---
+
 - carving
   - 发音
     - 英 /'kɑːvɪŋ/

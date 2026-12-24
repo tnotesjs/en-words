@@ -1,3 +1,7 @@
+![](./pigment.webp)
+
+---
+
 - pigment
   - 发音
     - 英 /'pɪgmənt/

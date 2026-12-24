@@ -1,3 +1,7 @@
+![](./erase.webp)
+
+---
+
 - erase
   - 发音
     - 英 /ɪ'reɪz/

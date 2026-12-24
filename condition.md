@@ -1,3 +1,7 @@
+![](./condition.webp)
+
+---
+
 - condition
   - 发音
     - 英 /kən'dɪʃ(ə)n/

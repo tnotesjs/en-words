@@ -1,3 +1,7 @@
+![](./paperwork.webp)
+
+---
+
 - paperwork
   - 发音
     - 英 /'peɪpəwɜːk/

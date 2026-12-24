@@ -1,9 +1,13 @@
+![](./tense.webp)
+
+---
+
 - tense
   - 发音
     - 英 /tens/
     - 美 /tɛns/
   - 词义
-    - adj. 拉紧的，
+    - adj. 紧张的；拉紧的
       - a tense situation is one in which you feel very anxious and worried because of something bad that might happen
     - n. 时态
       - any of the forms of a verb that show the time, continuance, or completion of an action or state that is expressed by the verb. ‘I am’ is in the present tense, ‘I was’ is past tense, and ‘I will be’ is future tense.

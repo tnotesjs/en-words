@@ -1,3 +1,7 @@
+![](./outbreak.webp)
+
+---
+
 - outbreak
   - 发音
     - 英 /'autbreɪk/

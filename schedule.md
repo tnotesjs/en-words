@@ -1,3 +1,7 @@
+![](./schedule.webp)
+
+---
+
 - schedule
   - 发音
     - 英 /'skedʒuːl/

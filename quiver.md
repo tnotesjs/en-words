@@ -1,3 +1,7 @@
+![](./quiver.webp)
+
+---
+
 - quiver
   - 发音
     - 英 /'kwɪvər/

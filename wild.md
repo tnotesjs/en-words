@@ -1,3 +1,7 @@
+![](./wild.webp)
+
+---
+
 - wild
   - 发音
     - 英 /waɪld/
@@ -50,7 +54,7 @@
     - wild cherry 野黑樱桃
     - wild type n. 野生型，原株
   - 例句
-    - {"COLLOINEXA":["wild animals"]} 野生动物
+    - wild animals 野生动物
     - a field full of wild flowers 遍地野花的田野
     - animals both wild and domesticated 野生动物和家养动物
   - 补充

@@ -1,7 +1,11 @@
+![](./fighter.webp)
+
+---
+
 - fighter
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈfaɪtə(r)/
+    - 美 /ˈfaɪtər/
   - 词义
     - n. 战斗机；斗争者
       - a small fast military plane that can destroy other planes

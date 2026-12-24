@@ -1,3 +1,7 @@
+![](./expanse.webp)
+
+---
+
 - expanse
   - 发音
     - 英 /ɪk'spæns; ek-/

@@ -1,3 +1,7 @@
+![](./antique.webp)
+
+---
+
 - antique
   - 发音
     - 英 /æn'tiːk/

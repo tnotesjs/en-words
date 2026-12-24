@@ -1,0 +1,42 @@
+![](./related.webp)
+
+---
+
+- related
+  - 发音
+    - 英 /rɪˈleɪtɪd/
+    - 美 /rɪˈleɪtɪd/
+  - 词义
+    - adj. 相关的，有联系的；有亲戚关系的；（动植物、语言等）同类的，同族的；讲述的，叙述的
+      - being connected either logically or causally or by shared characteristics
+    - v. 联系，有关联；叙述，讲述；认同，理解（relate 的过去式和过去分词形式）
+  - 同根词
+    - adj. relative 相对的；有关系的；成比例的
+    - adj. relational 相关的；亲属的
+    - n. relative 亲戚；相关物；[语] 关系词；亲缘植物
+    - n. relationship 关系；关联
+    - n. relation 关系；叙述；故事；亲属关系
+    - n. relativity 相对论；相关性；相对性
+    - n. relatedness 关联性；关系；亲缘
+    - vi. relate 涉及；认同；符合；与…有某种联系
+    - vt. relate 叙述；使…有联系
+  - 近义词
+    - adj. 有关系的，有关联的；讲述的，叙述的
+      - participant
+      - narrative
+    - v. 叙述（relate过去式）
+      - give an account of
+  - 短语
+    - related products 相关产品；关联产品
+    - related information 相关资讯
+    - related data 相关数据；相关资料
+    - to be related 有关系；有联系
+    - positively related 正相关的
+    - related party 关联方
+    - be related with 与…有关系
+    - related words 相关词汇
+  - 例句
+    - Employee engagement is closely related to job satisfaction. 员工的敬业度与工作满意度密切相关。
+    - I have long thought about working on a program related to the human spirit. 我一直想从事一个与人类精神有关的项目。
+    - The richness of campus life is directly related to our on-campus experience and all-round development. 校园生活的丰富程度与学生的在校体验和全面发展直接相关。
+  - 补充

@@ -1,3 +1,7 @@
+![](./exceptionally.webp)
+
+---
+
 - exceptionally
   - 发音
     - 英 /ɪk'sepʃ(ə)nəlɪ/
@@ -16,4 +20,6 @@
     - adv. 异常地；特殊地；例外地
       - singularly
       - unconventionally
+  - 例句
+    - She answered exceptionally. 她格外地地回答。
   - 补充

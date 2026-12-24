@@ -1,3 +1,7 @@
+![](./accumulate.webp)
+
+---
+
 - accumulate
   - 发音
     - 英 /ə'kjuːmjəleɪt/

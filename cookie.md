@@ -1,3 +1,7 @@
+![](./cookie.webp)
+
+---
+
 - cookie
   - 发音
     - 英 /'kʊkɪ/

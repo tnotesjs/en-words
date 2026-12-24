@@ -1,8 +1,14 @@
+![](./hold.webp)
+
+---
+
 - hold
   - 发音
     - 英 /həʊld/
     - 美 /hold/
   - 词义
+    - v. 举行；容纳
+      - to organize an event, or to have space for a particular amount of something
     - v. (held)握着；使不动
       - If you hold someone in a particular position, you use force to keep them in that position and stop them from moving
   - 同根词

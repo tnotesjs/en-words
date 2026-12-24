@@ -1,3 +1,7 @@
+![](./adolescent.webp)
+
+---
+
 - adolescent
   - 发音
     - 英 /ædə'les(ə)nt/

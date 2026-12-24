@@ -1,3 +1,7 @@
+![](./asthma.webp)
+
+---
+
 - asthma
   - 发音
     - 英 /'æzmə/

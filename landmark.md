@@ -1,3 +1,7 @@
+![](./landmark.webp)
+
+---
+
 - landmark
   - 发音
     - 英 /'lændmɑːrk/

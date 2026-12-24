@@ -1,3 +1,7 @@
+![](./exhaust.webp)
+
+---
+
 - exhaust
   - 发音
     - 英 /ɪg'zɔːst/

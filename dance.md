@@ -1,3 +1,7 @@
+![](./dance.webp)
+
+---
+
 - dance
   - 发音
     - 英 /dɑːns/

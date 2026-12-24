@@ -1,3 +1,7 @@
+![](./frightened.webp)
+
+---
+
 - frightened
   - 发音
     - 英 /'fraɪtnd/

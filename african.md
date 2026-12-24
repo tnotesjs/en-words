@@ -1,3 +1,7 @@
+![](./african.webp)
+
+---
+
 - African
   - 发音
     - 英 /'æfrɪk(ə)n/

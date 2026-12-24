@@ -1,3 +1,7 @@
+![](./revenge.webp)
+
+---
+
 - revenge
   - 发音
     - 英 /rɪ'ven(d)ʒ/

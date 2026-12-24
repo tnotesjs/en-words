@@ -1,3 +1,7 @@
+![](./contractor.webp)
+
+---
+
 - contractor
   - 发音
     - 英 /kən'træktə/

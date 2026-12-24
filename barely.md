@@ -1,3 +1,7 @@
+![](./barely.webp)
+
+---
+
 - barely
   - 发音
     - 英 /'beəlɪ/

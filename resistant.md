@@ -1,3 +1,7 @@
+![](./resistant.webp)
+
+---
+
 - resistant
   - 发音
     - 英 /rɪ'zɪstənt/

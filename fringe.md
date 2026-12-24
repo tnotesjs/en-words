@@ -1,3 +1,7 @@
+![](./fringe.webp)
+
+---
+
 - fringe
   - 发音
     - 英 /frɪn(d)ʒ/

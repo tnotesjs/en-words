@@ -1,3 +1,7 @@
+![](./shoreline.webp)
+
+---
+
 - shoreline
   - 发音
     - 英 /'ʃɔːlaɪn/

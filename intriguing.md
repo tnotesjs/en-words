@@ -1,3 +1,7 @@
+![](./intriguing.webp)
+
+---
+
 - intriguing
   - 发音
     - 英 /ɪn'triːgɪŋ/

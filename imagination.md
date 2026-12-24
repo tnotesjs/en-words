@@ -1,3 +1,7 @@
+![](./imagination.webp)
+
+---
+
 - imagination
   - 发音
     - 英 /ɪ,mædʒɪ'neɪʃ(ə)n/

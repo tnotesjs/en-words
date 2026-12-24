@@ -1,6 +1,10 @@
+![](./mediterranean.webp)
+
+---
+
 - Mediterranean
   - 发音
-    - 英 /undefined/
+    - 英 /,mɛdətə'renɪən/
     - 美 /,mɛdətə'renɪən/
   - 词义
     - n. 地中海

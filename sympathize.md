@@ -1,3 +1,7 @@
+![](./sympathize.webp)
+
+---
+
 - sympathize
   - 发音
     - 英 /'simpəθaiz/

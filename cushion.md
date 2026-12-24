@@ -1,3 +1,7 @@
+![](./cushion.webp)
+
+---
+
 - cushion
   - 发音
     - 英 /'kuʃn/

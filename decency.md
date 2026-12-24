@@ -1,3 +1,7 @@
+![](./decency.webp)
+
+---
+
 - decency
   - 发音
     - 英 /'diːs(ə)nsɪ/

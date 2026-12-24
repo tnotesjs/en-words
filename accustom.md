@@ -1,3 +1,7 @@
+![](./accustom.webp)
+
+---
+
 - accustom
   - 发音
     - 英 /ə'kʌstəm/

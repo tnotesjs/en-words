@@ -1,3 +1,7 @@
+![](./judgement.webp)
+
+---
+
 - judgement
   - 发音
     - 英 /'dʒʌdʒm(ə)nt/

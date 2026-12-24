@@ -1,3 +1,7 @@
+![](./colonel.webp)
+
+---
+
 - colonel
   - 发音
     - 英 /'kɜːn(ə)l/
@@ -7,4 +11,6 @@
       - a high rank in the army, Marines, or the US air force, or someone who has this rank
   - 短语
     - lieutenant colonel [英]陆军中校；[美]陆军或空军、海军陆战队中校
+  - 例句
+    - The colonel gave the order. 上校下达了命令。
   - 补充

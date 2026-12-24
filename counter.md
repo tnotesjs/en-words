@@ -1,3 +1,7 @@
+![](./counter.webp)
+
+---
+
 - counter
   - 发音
     - 英 /'kauntər/

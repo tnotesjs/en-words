@@ -1,3 +1,7 @@
+![](./rising.webp)
+
+---
+
 - rising
   - 发音
     - 英 /ˈraɪzɪŋ/

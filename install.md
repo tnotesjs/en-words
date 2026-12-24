@@ -1,3 +1,7 @@
+![](./install.webp)
+
+---
+
 - install
   - 发音
     - 英 /ɪn'stɔːl/

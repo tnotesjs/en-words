@@ -1,3 +1,7 @@
+![](./choir.webp)
+
+---
+
 - choir
   - 发音
     - 英 /'kwaɪər/

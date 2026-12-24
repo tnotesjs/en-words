@@ -1,3 +1,7 @@
+![](./emphasis.webp)
+
+---
+
 - emphasis
   - 发音
     - 英 /'emfəsɪs/

@@ -1,3 +1,7 @@
+![](./reservation.webp)
+
+---
+
 - reservation
   - 发音
     - 英 /ˌrezər'veɪʃn/

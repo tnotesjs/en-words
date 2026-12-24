@@ -1,3 +1,7 @@
+![](./supplementary.webp)
+
+---
+
 - supplementary
   - 发音
     - 英 /,sʌplɪ'ment(ə)rɪ/

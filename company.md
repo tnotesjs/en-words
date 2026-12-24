@@ -1,3 +1,7 @@
+![](./company.webp)
+
+---
+
 - company
   - 发音
     - 英 /'kʌmp(ə)nɪ/

@@ -1,3 +1,7 @@
+![](./telephone.webp)
+
+---
+
 - telephone
   - 发音
     - 英 /'telɪfəʊn/

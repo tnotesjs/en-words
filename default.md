@@ -1,3 +1,7 @@
+![](./default.webp)
+
+---
+
 - default
   - 发音
     - 英 /dɪ'fɔːlt/

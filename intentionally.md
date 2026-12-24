@@ -1,7 +1,11 @@
+![](./intentionally.webp)
+
+---
+
 - intentionally
   - 发音
     - 英 /ɪn'tenʃənli/
-    - 美 /undefined/
+    - 美 /ɪn'tenʃənli/
   - 词义
     - adv. 有意地，故意地
   - 同根词

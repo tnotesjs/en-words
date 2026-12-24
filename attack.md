@@ -1,9 +1,14 @@
+![](./attack.webp)
+
+---
+
 - attack
   - 发音
     - 英 /ə'tæk/
     - 美 /ə'tæk/
   - 词义
-    - v&n. 攻击,进攻
+    - v. 攻击
+    - n. 进攻
   - 同根词
     - n. attacker 攻击者；进攻者
   - 近义词
@@ -38,6 +43,6 @@
     - cyber attack 网络攻击
     - sneak attack n. 偷袭
   - 例句
-    - The king hight them to attack the castle. 国王命令他们向城堡发起进攻。
+    - The king ordered them to attack the castle. 国王命令他们进攻城堡。
     - We reopened an attack against our enemy last week. 上周我们向敌人重新发动了一次进攻。
   - 补充

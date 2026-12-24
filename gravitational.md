@@ -1,3 +1,7 @@
+![](./gravitational.webp)
+
+---
+
 - gravitational
   - 发音
     - 英 /ˌgrævɪ'teɪʃənl/

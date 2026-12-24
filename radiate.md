@@ -1,3 +1,7 @@
+![](./radiate.webp)
+
+---
+
 - radiate
   - 发音
     - 英 /'reɪdieɪt/

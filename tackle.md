@@ -1,3 +1,7 @@
+![](./tackle.webp)
+
+---
+
 - tackle
   - 发音
     - 英 /'tækl/

@@ -1,3 +1,7 @@
+![](./splendid.webp)
+
+---
+
 - splendid
   - 发音
     - 英 /'splendɪd/

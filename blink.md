@@ -1,3 +1,7 @@
+![](./blink.webp)
+
+---
+
 - blink
   - 发音
     - 英 /blɪŋk/

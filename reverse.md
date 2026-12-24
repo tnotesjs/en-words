@@ -1,3 +1,7 @@
+![](./reverse.webp)
+
+---
+
 - reverse
   - 发音
     - 英 /rɪ'vɜːrs/

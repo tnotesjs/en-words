@@ -1,3 +1,7 @@
+![](./provoke.webp)
+
+---
+
 - provoke
   - 发音
     - 英 /prə'vouk/

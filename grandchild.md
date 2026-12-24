@@ -1,3 +1,7 @@
+![](./grandchild.webp)
+
+---
+
 - grandchild
   - 发音
     - 英 /'græn(d)tʃaɪld/

@@ -1,3 +1,7 @@
+![](./revolutionary.webp)
+
+---
+
 - revolutionary
   - 发音
     - 英 /revə'luːʃ(ə)n(ə)rɪ/

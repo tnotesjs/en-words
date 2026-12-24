@@ -1,3 +1,7 @@
+![](./commentary.webp)
+
+---
+
 - commentary
   - 发音
     - 英 /'kɑːmənteri/

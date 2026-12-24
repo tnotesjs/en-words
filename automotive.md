@@ -1,3 +1,7 @@
+![](./automotive.webp)
+
+---
+
 - automotive
   - 发音
     - 英 /ˌɔːtə'moutɪv/

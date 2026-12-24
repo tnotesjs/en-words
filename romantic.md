@@ -1,3 +1,7 @@
+![](./romantic.webp)
+
+---
+
 - romantic
   - 发音
     - 英 /rou'mæntɪk/

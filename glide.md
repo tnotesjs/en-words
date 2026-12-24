@@ -1,9 +1,14 @@
+![](./glide.webp)
+
+---
+
 - glide
   - 发音
     - 英 /glaɪd/
     - 美 /ɡlaɪd/
   - 词义
-    - v&n. 滑行
+    - v. 滑行
+    - n. 滑行
       - to move smoothly and quietly, as if without effort
   - 同根词
     - adj. gliding 滑行的；流畅的；滑顺的

@@ -1,3 +1,7 @@
+![](./experience.webp)
+
+---
+
 - experience
   - 发音
     - 英 /ɪkˈspɪərɪəns/

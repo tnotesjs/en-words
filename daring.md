@@ -1,3 +1,7 @@
+![](./daring.webp)
+
+---
+
 - daring
   - 发音
     - 英 /'deərɪŋ/

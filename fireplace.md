@@ -1,3 +1,7 @@
+![](./fireplace.webp)
+
+---
+
 - fireplace
   - 发音
     - 英 /'faɪəpleɪs/

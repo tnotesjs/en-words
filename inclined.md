@@ -1,3 +1,7 @@
+![](./inclined.webp)
+
+---
+
 - inclined
   - 发音
     - 英 /ɪnˈklaɪnd/

@@ -1,3 +1,7 @@
+![](./sturdy.webp)
+
+---
+
 - sturdy
   - 发音
     - 英 /'stɜːrdi/

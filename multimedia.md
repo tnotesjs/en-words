@@ -1,3 +1,7 @@
+![](./multimedia.webp)
+
+---
+
 - multimedia
   - 发音
     - 英 /'mʌltɪmiːdɪə/

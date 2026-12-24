@@ -1,0 +1,37 @@
+![](./monitoring.webp)
+
+---
+
+- monitoring
+  - 发音
+    - 英 /ˈmɒnɪtərɪŋ/
+    - 美 /ˈmɑːnɪtərɪŋ/
+  - 词义
+    - n. 监视、监测、监控（对过程、活动、数据、环境或设备状态等的持续观察与记录）
+      - the act of observing something (and sometimes keeping a record of it)
+    - v. monitor 的现在分词：监视、监测、监控；监听（外国广播或电话）；监控（无线电或电视传输信号）
+  - 记忆
+    - mon（提醒，警告）+ it + or（表示名词，……人）→ 班级里提醒大家交作业的人 → 班长
+  - 近义词
+    - n. 监视，[自]监控；检验，检查
+      - observation
+      - inspection
+      - examination
+      - checking
+      - surveillance
+    - v. 监视，[通信][军]监听，监督（monitor的ing形式）
+      - supervising
+  - 短语
+    - monitoring system 监控系统，监督系统
+    - monitoring data 监测数据
+    - environmental monitoring 环境监测；环境监控
+    - quality monitoring n. 质量监控；质量监测；质量监督
+    - remote monitoring 远距离遥控
+    - monitoring method 预察法
+    - health monitoring 健康监控；保健监测，保健检测
+    - water quality monitoring 水质监视
+  - 例句
+    - All large and medium-sized Chinese cities will have greater air quality monitoring by 2010, says a government official. 一位政府官员表示，到2010年，中国所有大中型城市的空气质量监测都将得到加强。
+    - Recently, researchers have used data collected by monitoring surface water temperatures to improve the ability of a reef to recover from bleaching. 最近，研究人员通过监测表面水温获得数据，并用此数据来提升珊瑚礁从漂白状态中恢复的能力。
+    - Active learners are constantly monitoring their understanding, they know when their comprehension breaks down, and they ask for help before they become lost. 主动学习者不断地监测自己的理解，他们知道自己的理解什么时候出现了问题，在迷失方向之前就会寻求帮助。
+  - 补充

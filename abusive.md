@@ -1,3 +1,7 @@
+![](./abusive.webp)
+
+---
+
 - abusive
   - 发音
     - 英 /ə'bjuːsiv/

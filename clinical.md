@@ -1,3 +1,7 @@
+![](./clinical.webp)
+
+---
+
 - clinical
   - 发音
     - 英 /'klɪnɪk(ə)l/

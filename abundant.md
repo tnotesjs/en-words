@@ -1,3 +1,7 @@
+![](./abundant.webp)
+
+---
+
 - abundant
   - 发音
     - 英 /ə'bʌndənt/

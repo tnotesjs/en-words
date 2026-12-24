@@ -1,3 +1,7 @@
+![](./stink.webp)
+
+---
+
 - stink
   - 发音
     - 英 /stɪŋk/

@@ -1,3 +1,7 @@
+![](./fasten.webp)
+
+---
+
 - fasten
   - 发音
     - 英 /'fæsn/

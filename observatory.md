@@ -1,3 +1,7 @@
+![](./observatory.webp)
+
+---
+
 - observatory
   - 发音
     - 英 /əb'zɜːrvətɔːri/

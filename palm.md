@@ -1,8 +1,14 @@
+![](./palm.webp)
+
+---
+
 - palm
   - 发音
     - 英 /pɑːm/
     - 美 /pɑm/
   - 词义
+    - n. 棕榈树
+      - a tropical tree with long pointed leaves at the top and no branches
     - n. 手掌,掌状物
       - the inside surface of your hand, in which you hold things
   - 同根词

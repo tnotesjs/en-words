@@ -1,3 +1,7 @@
+![](./wounded.webp)
+
+---
+
 - wounded
   - 发音
     - 英 /'wuːndɪd/

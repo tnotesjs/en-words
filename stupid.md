@@ -1,3 +1,7 @@
+![](./stupid.webp)
+
+---
+
 - stupid
   - 发音
     - 英 /'stjuːpɪd/

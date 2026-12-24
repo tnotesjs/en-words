@@ -1,3 +1,7 @@
+![](./laughter.webp)
+
+---
+
 - laughter
   - 发音
     - 英 /'lɑːftə/

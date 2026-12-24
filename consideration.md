@@ -1,3 +1,7 @@
+![](./consideration.webp)
+
+---
+
 - consideration
   - 发音
     - 英 /kənˌsɪdə'reɪʃn/

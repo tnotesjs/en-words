@@ -1,3 +1,7 @@
+![](./impression.webp)
+
+---
+
 - impression
   - 发音
     - 英 /ɪm'preʃ(ə)n/

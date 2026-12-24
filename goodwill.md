@@ -1,3 +1,7 @@
+![](./goodwill.webp)
+
+---
+
 - goodwill
   - 发音
     - 英 /gʊd'wɪl/

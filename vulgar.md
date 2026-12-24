@@ -1,3 +1,7 @@
+![](./vulgar.webp)
+
+---
+
 - vulgar
   - 发音
     - 英 /'vʌlgər/

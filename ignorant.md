@@ -1,3 +1,7 @@
+![](./ignorant.webp)
+
+---
+
 - ignorant
   - 发音
     - 英 /'ɪgnərənt/

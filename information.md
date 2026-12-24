@@ -1,3 +1,7 @@
+![](./information.webp)
+
+---
+
 - information
   - 发音
     - 英 /ɪnfə'meɪʃ(ə)n/

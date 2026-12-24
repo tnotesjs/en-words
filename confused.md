@@ -1,0 +1,34 @@
+![](./confused.webp)
+
+---
+
+- confused
+  - 发音
+    - 英 /kənˈfjuːzd/
+    - 美 /kənˈfjuːzd/
+  - 词义
+    - adj. 困惑的，糊涂的；混乱的，难懂的
+      - perplexed by many conflicting situations or statements; filled with bewilderment
+    - v. 使糊涂，使迷惑；混淆，弄错；使复杂化（confuse 的过去式和过去分词形式）
+  - 记忆
+    - confuse（混乱）+ ed（表示形容词）→ 混淆了许多东西，看不明白了 → 困惑的，混乱的
+  - 同根词
+    - adj. confusing 混乱的；混淆的；令人困惑的
+    - adj. confusable 可能被混淆的；可能被弄糊涂的
+    - adv. confusedly 混乱地；受困惑地；慌乱地
+    - n. confusion 混淆，混乱；困惑
+    - n. confusedness 混乱，慌乱
+    - v. confusing 使迷惑；使混乱不清；使困窘（confuse的ing形式）
+    - vt. confuse 使混乱；使困惑
+  - 近义词
+    - adj. 困惑的；[昆]混乱的；糊涂的
+      - troubled
+      - chaotic
+      - puzzled
+  - 短语
+    - be confused with 与…混淆
+  - 例句
+    - I'm confused—say all that again. 我被搞糊涂了，把那件事从头到尾再说一遍吧。
+    - She was becoming confused. 她开始糊涂了。
+    - My words surprised and confused him. 我的话使他既惊讶又困惑。
+  - 补充

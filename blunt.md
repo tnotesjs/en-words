@@ -1,3 +1,7 @@
+![](./blunt.webp)
+
+---
+
 - blunt
   - 发音
     - 英 /blʌnt/

@@ -1,3 +1,7 @@
+![](./waken.webp)
+
+---
+
 - waken
   - 发音
     - 英 /'weɪk(ə)n/

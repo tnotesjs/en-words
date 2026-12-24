@@ -1,3 +1,7 @@
+![](./medicine.webp)
+
+---
+
 - medicine
   - 发音
     - 英 /ˈmedsn/

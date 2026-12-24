@@ -1,3 +1,7 @@
+![](./nuisance.webp)
+
+---
+
 - nuisance
   - 发音
     - 英 /'njuːsəns/

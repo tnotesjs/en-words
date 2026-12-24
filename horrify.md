@@ -1,3 +1,7 @@
+![](./horrify.webp)
+
+---
+
 - horrify
   - 发音
     - 英 /'hɒrɪfaɪ/

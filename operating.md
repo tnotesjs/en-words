@@ -1,0 +1,45 @@
+![](./operating.webp)
+
+---
+
+- operating
+  - 发音
+    - 英 /ˈɒpəreɪtɪŋ/
+    - 美 /ˈɑːpəreɪtɪŋ/
+  - 词义
+    - adj. （机器、车辆、装置等）操作的，运作的；（企业、部门等）经营的，管理的
+      - involved in a kind of operation
+    - v. 操纵，操作（机器或设备）；（机器等）运转，运行；开刀，动手术（operate 的现在分词形式）
+  - 记忆
+    - oper（运作）+ ate（表示动词）→ 运转
+  - 同根词
+    - adj. operational 操作的；运作的
+    - adj. operative 有效的；运转着的；从事生产劳动的
+    - adj. operant 操作的；有效的
+    - adj. operable 可操作的；可动手术的
+    - n. operation 操作；经营；[外科] 手术；[数][计] 运算
+    - n. operator 经营者；操作员；话务员；行家
+    - n. operative 侦探；技工
+    - n. operand [计] 操作数；[计] 运算对象
+    - n. operant 自发反应；操作性制约；发生作用之人或物
+    - n. operationalism 操作主义（等于operationism）
+    - vi. operate 运转；动手术；起作用
+    - vt. operate 操作；经营；引起；对…开刀
+  - 近义词
+    - adj. 操作的；[外科]外科手术的
+      - handling
+      - working
+  - 短语
+    - operating system [计]操作系统
+    - operating principle 工作原理；操作原理
+    - operating mechanism 操作机构；工作机构
+    - operating mode 操作模式；工作模式
+    - operating condition 运行状态，运行条件；操作规范
+    - operating cost 使用费；使用费用；生产费用；营业费；运转成本
+    - operating room n. [医]手术室
+    - operating efficiency 营业效率，经营效率；工作效率
+  - 例句
+    - Since 1976 he has been operating the shop with the assistance of volunteers. 自1976年以来他一直在志愿者的帮助下经营着这家商店。
+    - In the West, we are mostly operating from our heads, the rational mind, but it's beginning to be better understood, because using our imagination is actually one of the most powerful things we could ever do. 在西方，我们大多数时候都是用我们的头脑、理性思维来工作的，但现在人们开始更好地理解这一点，因为发挥想象力实际上是我们所能做的最有力量的事情之一。
+    - The task of the global strategist of a business is to build a platform of capabilities derived from the resources, experiences and innovations of units operating in multiple locations, to transplant those capabilities wherever appropriate, and then to systematically upgrade and renew them—ahead of the competition. 企业全球战略家的任务是构建一个能力平台，这些能力来源于在多个地区运营的部门的资源、经验和创新，在适当的地方移植这些能力，然后系统地升级和更新它们——走在竞争对手前面。
+  - 补充

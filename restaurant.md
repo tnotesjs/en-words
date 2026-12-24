@@ -1,3 +1,7 @@
+![](./restaurant.webp)
+
+---
+
 - restaurant
   - 发音
     - 英 /ˈrestrɒnt/

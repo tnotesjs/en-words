@@ -1,3 +1,7 @@
+![](./intellectual.webp)
+
+---
+
 - intellectual
   - 发音
     - 英 /,ɪntə'lektʃʊəl; -tjʊəl/

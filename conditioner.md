@@ -1,3 +1,7 @@
+![](./conditioner.webp)
+
+---
+
 - conditioner
   - 发音
     - 英 /kən'dɪʃ(ə)nə/
@@ -19,4 +23,6 @@
     - soil conditioner 土壤调理剂；土壤改良剂
     - signal conditioner 信号调整器
     - room air conditioner 房间空气调节器
+  - 例句
+    - She uses conditioner after shampoo. 她洗完洗发水后使用护发素。
   - 补充

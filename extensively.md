@@ -1,3 +1,7 @@
+![](./extensively.webp)
+
+---
+
 - extensively
   - 发音
     - 英 /ik'stensivli/
@@ -16,4 +20,6 @@
     - adv. 广阔地；广大地
       - wide
       - vastly
+  - 例句
+    - She answered extensively. 她广泛地地回答。
   - 补充

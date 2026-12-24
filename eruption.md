@@ -1,15 +1,19 @@
+![](./eruption.webp)
+
+---
+
 - eruption
   - 发音
     - 英 /ɪ'rʌpʃ(ə)n/
     - 美 /ɪ'rʌpʃən/
   - 词义
-    - n. 爆发,火山灰
+    - n. 喷发；爆发
   - 同根词
     - adj. eruptive 暴发的；喷出的；疹的
     - vi. erupt 爆发；喷出；发疹；长牙
     - vt. erupt 爆发；喷出
   - 近义词
-    - n. [天]爆发，[地质]喷发；火山灰；出疹
+    - n. [天]爆发，[地质]喷发；出疹
       - explosion
       - burst
       - outbreak

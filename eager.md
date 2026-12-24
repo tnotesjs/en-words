@@ -1,3 +1,7 @@
+![](./eager.webp)
+
+---
+
 - eager
   - 发音
     - 英 /'iːgər/

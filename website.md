@@ -1,7 +1,11 @@
+![](./website.webp)
+
+---
+
 - website
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈwebsaɪt/
+    - 美 /ˈwebsaɪt/
   - 词义
     - n. 网站
       - a place on the Internet where you can find information about something, especially a particular organization

@@ -1,8 +1,13 @@
+![](./memory.webp)
+
+---
+
 - Memory
   - 发音
     - 英 /'mem(ə)rɪ/
     - 美 /'mɛməri/
   - 词义
+    - n. 记忆；记忆力
     - n. 存储器；存储量
       - the part of a computer where information can be stored
   - 记忆

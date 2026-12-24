@@ -1,3 +1,7 @@
+![](./greatly.webp)
+
+---
+
 - greatly
   - 发音
     - 英 /'greɪtlɪ/

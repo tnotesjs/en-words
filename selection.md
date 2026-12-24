@@ -1,3 +1,7 @@
+![](./selection.webp)
+
+---
+
 - selection
   - 发音
     - 英 /sɪ'lekʃn/

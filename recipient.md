@@ -1,3 +1,7 @@
+![](./recipient.webp)
+
+---
+
 - recipient
   - 发音
     - 英 /rɪ'sɪpiənt/

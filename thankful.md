@@ -1,3 +1,7 @@
+![](./thankful.webp)
+
+---
+
 - thankful
   - 发音
     - 英 /'θæŋkfʊl; -f(ə)l/

@@ -1,3 +1,7 @@
+![](./devastate.webp)
+
+---
+
 - devastate
   - 发音
     - 英 /'devəsteɪt/

@@ -1,3 +1,7 @@
+![](./vulnerable.webp)
+
+---
+
 - vulnerable
   - 发音
     - 英 /'vʌlnərəbl/

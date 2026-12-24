@@ -1,3 +1,7 @@
+![](./intercept.webp)
+
+---
+
 - intercept
   - 发音
     - 英 /ˌintə'sept/

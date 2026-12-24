@@ -1,8 +1,15 @@
+![](./round.webp)
+
+---
+
 - Round
   - 发音
     - 英 /raʊnd/
     - 美 /raʊnd/
   - 词义
+    - adj. 圆的
+      - shaped like a circle or ball
+    - prep. 围绕
     - adv. 围绕地
       - surrounding or on all sides of something or someone
   - 同根词

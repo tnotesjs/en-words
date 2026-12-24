@@ -1,3 +1,7 @@
+![](./walnut.webp)
+
+---
+
 - walnut
   - 发音
     - 英 /'wɔːlnʌt/

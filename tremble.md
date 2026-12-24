@@ -1,3 +1,7 @@
+![](./tremble.webp)
+
+---
+
 - tremble
   - 发音
     - 英 /'tremb(ə)l/

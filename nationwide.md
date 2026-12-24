@@ -1,3 +1,7 @@
+![](./nationwide.webp)
+
+---
+
 - nationwide
   - 发音
     - 英 /'neɪʃ(ə)nwaɪd; -'waɪd/

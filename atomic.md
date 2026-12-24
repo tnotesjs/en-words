@@ -1,3 +1,7 @@
+![](./atomic.webp)
+
+---
+
 - atomic
   - 发音
     - 英 /ə'tɑːmɪk/

@@ -1,3 +1,7 @@
+![](./cautious.webp)
+
+---
+
 - cautious
   - 发音
     - 英 /'kɔːʃəs/

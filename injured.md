@@ -1,0 +1,32 @@
+![](./injured.webp)
+
+---
+
+- injured
+  - 发音
+    - 英 /ˈɪndʒəd/
+    - 美 /ˈɪndʒərd/
+  - 词义
+    - adj. 受伤的，有伤的；委屈的，受到伤害的
+      - usually used of physical or mental injury to persons
+    - n. 伤者，伤员（the injured）
+    - v. 伤害，损害（injure 的过去式和过去分词）
+  - 记忆
+    - in（否定，不）+ jur（法律，公正）+ e → 不法侵害 → 伤害，损害
+  - 同根词
+    - adj. injurious 有害的；诽谤的
+    - adv. injuriously 有害地；伤害地
+    - n. injury 伤害，损害；受伤处
+    - vt. injure 伤害，损害
+  - 近义词
+    - adj. 受伤的；受损害的
+      - hurt
+      - wounded
+  - 短语
+    - get injured 受伤
+    - injured party 遭受损失的一方
+  - 例句
+    - Thankfully, she was not injured. 万幸的是她没受伤。
+    - Luckily, she isn't injured. 幸运的是，她没受伤。
+    - The injured man was vomiting blood. 那受伤的人在吐血。
+  - 补充

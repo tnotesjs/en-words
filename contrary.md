@@ -1,3 +1,7 @@
+![](./contrary.webp)
+
+---
+
 - contrary
   - 发音
     - 英 /'kɑːntreri/

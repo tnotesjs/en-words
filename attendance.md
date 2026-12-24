@@ -1,3 +1,7 @@
+![](./attendance.webp)
+
+---
+
 - attendance
   - 发音
     - 英 /ə'tend(ə)ns/

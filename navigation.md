@@ -1,3 +1,7 @@
+![](./navigation.webp)
+
+---
+
 - navigation
   - 发音
     - 英 /nævɪ'geɪʃ(ə)n/

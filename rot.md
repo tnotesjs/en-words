@@ -1,9 +1,14 @@
+![](./rot.webp)
+
+---
+
 - rot
   - 发音
     - 英 /rɒt/
     - 美 /rɑt/
   - 词义
-    - v. (使)腐烂,(使)腐败n腐烂,腐败
+    - v. (使)腐烂,(使)腐败
+    - n. 腐烂,腐败
       - to decay by a gradual natural process, or to make something do this
   - 同根词
     - n. rotting 沤麻

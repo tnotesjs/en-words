@@ -1,3 +1,7 @@
+![](./crucial.webp)
+
+---
+
 - crucial
   - 发音
     - 英 /'kruːʃl/

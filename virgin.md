@@ -1,3 +1,7 @@
+![](./virgin.webp)
+
+---
+
 - virgin
   - 发音
     - 英 /'vɜːdʒɪn/

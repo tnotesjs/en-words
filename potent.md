@@ -1,3 +1,7 @@
+![](./potent.webp)
+
+---
+
 - potent
   - 发音
     - 英 /'pəʊt(ə)nt/

@@ -1,3 +1,7 @@
+![](./outset.webp)
+
+---
+
 - outset
   - 发音
     - 英 /'aʊtset/

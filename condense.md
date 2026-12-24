@@ -1,3 +1,7 @@
+![](./condense.webp)
+
+---
+
 - condense
   - 发音
     - 英 /kən'dens/

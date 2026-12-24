@@ -1,3 +1,7 @@
+![](./portrayal.webp)
+
+---
+
 - portrayal
   - 发音
     - 英 /pɔː'treɪəl/

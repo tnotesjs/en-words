@@ -1,3 +1,7 @@
+![](./contest.webp)
+
+---
+
 - contest
   - 发音
     - 英 /'kɒntest/

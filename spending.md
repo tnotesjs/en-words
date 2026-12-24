@@ -1,0 +1,40 @@
+![](./spending.webp)
+
+---
+
+- spending
+  - 发音
+    - 英 /ˈspendɪŋ/
+    - 美 /ˈspendɪŋ/
+  - 词义
+    - n. （尤指政府或组织的）支出，开销，花费
+      - the act of spending or disbursing money
+    - v. 用，花（钱）；花（时间），度过；花费，消耗，用尽（精力等）（spend的现在分词形式）；花费，消耗，用尽（精力等）（spend 的现在分词形式）
+  - 同根词
+    - adj. spent 耗尽了的；精疲力尽的
+    - adj. spendable 可使用的；可花费的
+    - n. spend 预算
+    - v. spent 花费（spend的过去分词）；浪费；耗费
+    - vi. spend 花钱；用尽，耗尽
+    - vt. spend 度过，消磨（时光）；花费；浪费；用尽
+  - 近义词
+    - n. 花费；开销
+      - expenditure
+      - payout
+    - v. 花费；度过（spend的现在分词形式）
+      - living
+      - costing
+  - 短语
+    - consumer spending 消费性开支；消费者开销
+    - public spending 政府开支；公用事业支出
+    - spending power 消费力
+    - capital spending 资本开支，资本支出；资本投资
+    - investment spending 投资支出
+    - discretionary spending 可自由支配的个人开支
+    - deficit spending （尤指政府的）赤字开支；寅吃卯粮
+    - spending pattern 消费模式；开支模式；支出形态
+  - 例句
+    - Entertaining in style needn't mean spending lavishly. 时尚娱乐并不意味着要无度地花钱。
+    - They really do get pleasure from spending money on other people. 他们确实因把钱花在别人身上而从中得到快乐。
+    - Borrowers are striving to ease their financial position by spending less and saving more. 借款者都在努力通过少花多存来缓解经济紧张状况。
+  - 补充

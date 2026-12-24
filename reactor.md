@@ -1,3 +1,7 @@
+![](./reactor.webp)
+
+---
+
 - reactor
   - 发音
     - 英 /ri'æktər/

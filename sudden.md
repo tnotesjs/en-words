@@ -1,3 +1,7 @@
+![](./sudden.webp)
+
+---
+
 - sudden
   - 发音
     - 英 /'sʌd(ə)n/

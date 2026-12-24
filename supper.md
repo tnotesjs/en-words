@@ -1,3 +1,7 @@
+![](./supper.webp)
+
+---
+
 - supper
   - 发音
     - 英 /'sʌpə/

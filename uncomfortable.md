@@ -1,3 +1,7 @@
+![](./uncomfortable.webp)
+
+---
+
 - uncomfortable
   - 发音
     - 英 /ʌn'kʌmf(ə)təb(ə)l/

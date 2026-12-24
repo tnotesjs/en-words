@@ -1,3 +1,7 @@
+![](./moderately.webp)
+
+---
+
 - moderately
   - 发音
     - 英 /'mɒd(ə)rətlɪ/

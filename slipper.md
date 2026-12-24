@@ -1,3 +1,7 @@
+![](./slipper.webp)
+
+---
+
 - slipper
   - 发音
     - 英 /'slɪpə/

@@ -1,3 +1,7 @@
+![](./newsletter.webp)
+
+---
+
 - newsletter
   - 发音
     - 英 /'njuːzletər/

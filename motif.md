@@ -1,3 +1,7 @@
+![](./motif.webp)
+
+---
+
 - motif
   - 发音
     - 英 /mou'tiːf/

@@ -1,3 +1,7 @@
+![](./supervise.webp)
+
+---
+
 - supervise
   - 发音
     - 英 /'suːpərvaɪz/

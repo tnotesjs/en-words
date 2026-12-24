@@ -1,3 +1,7 @@
+![](./paste.webp)
+
+---
+
 - paste
   - 发音
     - 英 /peɪst/

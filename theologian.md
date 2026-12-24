@@ -1,3 +1,7 @@
+![](./theologian.webp)
+
+---
+
 - theologian
   - 发音
     - 英 /θɪə'ləʊdʒɪən; -dʒ(ə)n/
@@ -11,4 +15,6 @@
     - n. theologist 神学家
     - vi. theologize 用神学来思辨
     - vt. theologize 使神学化
+  - 例句
+    - The theologian wrote about faith. 这位神学家写了关于信仰的文章。
   - 补充

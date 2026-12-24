@@ -1,8 +1,14 @@
+![](./expert.webp)
+
+---
+
 - expert
   - 发音
     - 英 /'ekspɜːt/
     - 美 /'ɛkspɝt; (for adj., also) ɛksˈpɝt ; ɪkˈspɝt/
   - 词义
+    - adj. 熟练的；内行的
+      - having a special skill or special knowledge of a subject
     - n. 专家,行家
       - someone who has a special skill or special knowledge of a subject, gained as a result of training or experience
   - 同根词

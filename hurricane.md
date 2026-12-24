@@ -1,3 +1,7 @@
+![](./hurricane.webp)
+
+---
+
 - hurricane
   - 发音
     - 英 /'hɜːrəkən/

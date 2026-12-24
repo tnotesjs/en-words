@@ -1,3 +1,7 @@
+![](./refuge.webp)
+
+---
+
 - refuge
   - 发音
     - 英 /'refjuːdʒ/

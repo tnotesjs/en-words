@@ -1,8 +1,13 @@
+![](./article.webp)
+
+---
+
 - article
   - 发音
     - 英 /'ɑːtɪk(ə)l/
     - 美 /'ɑrtɪkl/
   - 词义
+    - n. 物品；冠词
     - n. 文章；报道
       - a piece of writing about a particular subject in a newspaper or magazine
   - 同根词

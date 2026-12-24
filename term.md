@@ -1,8 +1,14 @@
+![](./term.webp)
+
+---
+
 - term
   - 发音
     - 英 /tɜːm/
     - 美 /tɝm/
   - 词义
+    - n. 术语；期限；学期
+      - a word with a particular meaning, or a fixed period
     - n. 学期
       - a fixed period of time during which someone does something or something happens
   - 同根词

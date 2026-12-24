@@ -1,8 +1,13 @@
+![](./doctor.webp)
+
+---
+
 - doctor
   - 发音
     - 英 /'dɒktə/
     - 美 /'dɑktɚ/
   - 词义
+    - n. 医生，大夫
     - n. 博士
       - someone who holds the highest level of degree given by a university
   - 同根词

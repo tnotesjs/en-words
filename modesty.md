@@ -1,3 +1,7 @@
+![](./modesty.webp)
+
+---
+
 - modesty
   - 发音
     - 英 /'mɒdɪstɪ/

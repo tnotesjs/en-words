@@ -1,3 +1,7 @@
+![](./utilize.webp)
+
+---
+
 - utilize
   - 发音
     - 英 /'juːtəlaɪz/

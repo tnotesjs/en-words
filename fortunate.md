@@ -1,3 +1,7 @@
+![](./fortunate.webp)
+
+---
+
 - fortunate
   - 发音
     - 英 /'fɔːtʃ(ə)nət/

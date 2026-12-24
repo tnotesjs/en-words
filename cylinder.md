@@ -1,3 +1,7 @@
+![](./cylinder.webp)
+
+---
+
 - cylinder
   - 发音
     - 英 /'sɪlɪndər/

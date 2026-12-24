@@ -1,9 +1,14 @@
+![](./pause.webp)
+
+---
+
 - pause
   - 发音
     - 英 /pɔːz/
     - 美 /pɔz/
   - 词义
-    - n&v. 中止，暂停
+    - n. 中止
+    - v. 暂停
       - to stop speaking or doing something for a short time before starting again
   - 近义词
     - n. 暂停；间歇

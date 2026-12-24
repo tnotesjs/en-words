@@ -1,6 +1,10 @@
+![](./marxist.webp)
+
+---
+
 - Marxist
   - 发音
-    - 英 /undefined/
+    - 英 /'mɑrksɪst/
     - 美 /'mɑrksɪst/
   - 词义
     - n. 马克思主义者

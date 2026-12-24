@@ -1,3 +1,7 @@
+![](./disappear.webp)
+
+---
+
 - disappear
   - 发音
     - 英 /dɪsə'pɪə/

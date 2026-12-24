@@ -1,3 +1,7 @@
+![](./authority.webp)
+
+---
+
 - authority
   - 发音
     - 英 /ə'θɔːrəti/

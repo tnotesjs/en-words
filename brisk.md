@@ -1,3 +1,7 @@
+![](./brisk.webp)
+
+---
+
 - brisk
   - 发音
     - 英 /brɪsk/

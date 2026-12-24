@@ -1,3 +1,7 @@
+![](./freeway.webp)
+
+---
+
 - freeway
   - 发音
     - 英 /'friːweɪ/

@@ -1,3 +1,7 @@
+![](./fascinate.webp)
+
+---
+
 - fascinate
   - 发音
     - 英 /'fæsɪneɪt/

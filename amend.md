@@ -1,3 +1,7 @@
+![](./amend.webp)
+
+---
+
 - amend
   - 发音
     - 英 /ə'mend/

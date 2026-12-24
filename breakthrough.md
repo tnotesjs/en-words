@@ -1,3 +1,7 @@
+![](./breakthrough.webp)
+
+---
+
 - breakthrough
   - 发音
     - 英 /'breɪkθruː/

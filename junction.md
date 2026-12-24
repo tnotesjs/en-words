@@ -1,3 +1,7 @@
+![](./junction.webp)
+
+---
+
 - junction
   - 发音
     - 英 /'dʒʌŋkʃn/

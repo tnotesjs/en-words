@@ -1,3 +1,7 @@
+![](./eyebrow.webp)
+
+---
+
 - eyebrow
   - 发音
     - 英 /'aɪbraʊ/

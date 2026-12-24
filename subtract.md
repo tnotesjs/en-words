@@ -1,3 +1,7 @@
+![](./subtract.webp)
+
+---
+
 - subtract
   - 发音
     - 英 /səb'trækt/

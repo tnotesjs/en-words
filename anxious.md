@@ -1,3 +1,7 @@
+![](./anxious.webp)
+
+---
+
 - anxious
   - 发音
     - 英 /'æŋkʃəs/

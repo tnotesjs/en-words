@@ -1,3 +1,7 @@
+![](./consumer.webp)
+
+---
+
 - consumer
   - 发音
     - 英 /kən'sjuːmə/

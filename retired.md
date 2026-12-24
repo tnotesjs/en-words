@@ -1,0 +1,36 @@
+![](./retired.webp)
+
+---
+
+- retired
+  - 发音
+    - 英 /rɪˈtaɪəd/
+    - 美 /rɪˈtaɪərd/
+  - 词义
+    - adj. 退休的，退役的；（生活方式）隐居的，退隐的；（人）沉默寡言的，不好交际的；（地方）僻静的，隐蔽的
+      - no longer active in your work or profession
+    - v. 退休，退役；（因伤）退赛；撤退（retire 的过去式和过去分词形式）
+  - 记忆
+    - re（向后）+ tir（拉）+ e → 向后拉，退让 → 退休
+  - 同根词
+    - adj. retiring 退休的；不善社交的；过隐居生活的
+    - n. retire 退休；退隐；退兵信号
+    - n. retirement 退休，退役
+    - n. retiree （美）退休人员；歇业者
+    - v. retiring 退休（retire的ing形式）
+    - vi. retire 退休；撤退；退却
+    - vt. retire 退休；离开；收回
+  - 近义词
+    - adj. [劳经]退休的；[军]退役的；幽闭的
+      - emeritus
+      - ex-service
+    - v. [劳经]退休（retire的过去分词）
+      - superannuated
+  - 短语
+    - retire from 从……退休
+    - retire into oneself 退隐，沉默；(沉湎于自己的思想而)离群索居
+  - 例句
+    - Since she retired she's kept herself very busy. 自从退休后，她一直没闲着。
+    - How do you fill your day now that you've retired? 现在你已退休了，怎样打发你的日子？
+    - He's a retired lieutenant colonel and a bit of a martinet. 他是位退役中校，有点一板一眼。
+  - 补充

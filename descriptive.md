@@ -1,3 +1,7 @@
+![](./descriptive.webp)
+
+---
+
 - descriptive
   - 发音
     - 英 /dɪ'skrɪptɪv/

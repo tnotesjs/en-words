@@ -1,3 +1,7 @@
+![](./cinema.webp)
+
+---
+
 - cinema
   - 发音
     - 英 /ˈsɪnəmə；ˈsɪnɪmə/

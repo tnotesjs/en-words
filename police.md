@@ -1,3 +1,7 @@
+![](./police.webp)
+
+---
+
 - police
   - 发音
     - 英 /pə'liːs/

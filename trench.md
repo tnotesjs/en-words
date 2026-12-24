@@ -1,3 +1,7 @@
+![](./trench.webp)
+
+---
+
 - trench
   - 发音
     - 英 /trentʃ/

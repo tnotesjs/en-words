@@ -1,3 +1,7 @@
+![](./architectural.webp)
+
+---
+
 - architectural
   - 发音
     - 英 /ˌɑːrkɪ'tektʃərəl/

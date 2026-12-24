@@ -1,3 +1,7 @@
+![](./actual.webp)
+
+---
+
 - actual
   - 发音
     - 英 /'æktʃʊəl; -tjʊəl/

@@ -1,3 +1,7 @@
+![](./insulate.webp)
+
+---
+
 - insulate
   - 发音
     - 英 /'ɪnsəleɪt/

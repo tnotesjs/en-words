@@ -1,3 +1,7 @@
+![](./cooperative.webp)
+
+---
+
 - cooperative
   - 发音
     - 英 /kou'ɑːpərətɪv/

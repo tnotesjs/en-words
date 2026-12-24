@@ -1,9 +1,14 @@
+![](./cease.webp)
+
+---
+
 - cease
   - 发音
     - 英 /siːs/
     - 美 /sis/
   - 词义
-    - v&n. 结束，终止，停止
+    - v. 结束
+    - n. 终止，停止
       - to stop doing something or stop happening
   - 记忆
     - c + ease(安逸) → 生于忧患， 死于安乐 → 停止

@@ -1,3 +1,7 @@
+![](./agree.webp)
+
+---
+
 - agree
   - 发音
     - 英 /ə'griː/

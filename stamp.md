@@ -1,3 +1,7 @@
+![](./stamp.webp)
+
+---
+
 - stamp
   - 发音
     - 英 /stæmp/

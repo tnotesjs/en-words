@@ -1,3 +1,7 @@
+![](./prevalent.webp)
+
+---
+
 - prevalent
   - 发音
     - 英 /'prevələnt/

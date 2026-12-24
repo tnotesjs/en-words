@@ -1,3 +1,7 @@
+![](./apparel.webp)
+
+---
+
 - apparel
   - 发音
     - 英 /ə'pær(ə)l/

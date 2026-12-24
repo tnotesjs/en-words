@@ -1,3 +1,7 @@
+![](./naked.webp)
+
+---
+
 - naked
   - 发音
     - 英 /'neɪkɪd/

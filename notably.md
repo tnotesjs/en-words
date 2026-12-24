@@ -1,3 +1,7 @@
+![](./notably.webp)
+
+---
+
 - notably
   - 发音
     - 英 /'nəʊtəblɪ/

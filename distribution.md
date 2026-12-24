@@ -1,3 +1,7 @@
+![](./distribution.webp)
+
+---
+
 - distribution
   - 发音
     - 英 /dɪstrɪ'bjuːʃ(ə)n/

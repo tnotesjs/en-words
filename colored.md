@@ -1,0 +1,39 @@
+![](./colored.webp)
+
+---
+
+- colored
+  - 发音
+    - 英 /ˈkʌləd/
+    - 美 /ˈkʌlərd/
+  - 词义
+    - v. color 的过去式和过去分词（英式拼作 coloured）：给……着色；变色；给……填色；（使）生动；（因难为情、羞愧而）脸红；（人的皮肤）布满（某种颜色）；（使）（某人的嗓音）充满某种感情；（尤指负面地）影响；扭曲。
+    - adj. 有颜色的，彩色的，着色的；（观点、叙述等）带偏见的，不客观的，充满主观感情色彩的；（旧时，常含冒犯意味）有色人种的，尤指黑人的；（南非，常作 Coloured）混血人的，与混血族群有关的。
+      - having color or a certain color; sometimes used in combination
+    - n. （旧时，常含冒犯意味）有色人种，尤指黑人；（南非，常作 Coloured）混血人。
+      - a United States term for Blacks that is now considered offensive
+  - 记忆
+    - col（遮盖）+ or（表示名词，物）→ 油画画错了用另一种颜色遮盖 → 颜色
+  - 同根词
+    - adj. colorful 华美的；有趣的；富有色彩的
+    - adj. colorless 无色的；苍白的；无趣味的
+    - n. color 颜色；肤色；颜料；脸色
+    - n. coloration 着色；染色
+    - n. coloring 着色；着色剂；配色；天然色；外貌
+    - n. colorist 善用色彩者；五彩画家
+    - v. coloring 着色（color的ing形式）；出现颜色
+    - vi. color 变色；获得颜色
+    - vt. color 粉饰；给...涂颜色；歪曲
+    - vt. colorize 给…着色；使…变成彩色
+  - 近义词
+    - adj. 有色的；着色的；有色人种的
+      - painted
+      - tinted
+  - 短语
+    - colored glaze 色釉，彩釉；色彩釉
+    - colored paper 颜色纸
+  - 例句
+    - The sky was full of brightly colored fireworks. 满天一片色彩绚丽的烟火。
+    - The girl colored a tree on her piece of paper. 女孩给纸上的一棵树涂上颜色。
+    - The church's east window has beautifully colored glass. 教堂朝东的窗子是用精美的彩色玻璃镶嵌成的。
+  - 补充

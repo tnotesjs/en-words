@@ -1,3 +1,7 @@
+![](./brief.webp)
+
+---
+
 - brief
   - 发音
     - 英 /briːf/

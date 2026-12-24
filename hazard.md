@@ -1,3 +1,7 @@
+![](./hazard.webp)
+
+---
+
 - hazard
   - 发音
     - 英 /'hæzərd/

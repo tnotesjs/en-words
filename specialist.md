@@ -1,3 +1,7 @@
+![](./specialist.webp)
+
+---
+
 - specialist
   - 发音
     - 英 /'speʃ(ə)lɪst/

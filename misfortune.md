@@ -1,3 +1,7 @@
+![](./misfortune.webp)
+
+---
+
 - misfortune
   - 发音
     - 英 /mɪs'fɔːtʃuːn; -tʃ(ə)n/

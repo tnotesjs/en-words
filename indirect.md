@@ -1,3 +1,7 @@
+![](./indirect.webp)
+
+---
+
 - indirect
   - 发音
     - 英 /ɪndɪ'rekt; ɪndaɪ-/

@@ -1,9 +1,14 @@
+![](./register.webp)
+
+---
+
 - register
   - 发音
     - 英 /'redʒɪstər/
     - 美 /'rɛdʒɪstɚ/
   - 词义
-    - v&n. 登记，注册
+    - v. 登记
+    - n. 注册
       - an official list of names of people, companies etc, or a book that has this list
   - 记忆
     - re(回) + gist(=gest带来) + er → 带回来 → 登记

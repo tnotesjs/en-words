@@ -1,3 +1,7 @@
+![](./consequently.webp)
+
+---
+
 - consequently
   - 发音
     - 英 /'kɒnsɪkw(ə)ntlɪ/

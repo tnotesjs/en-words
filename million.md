@@ -1,3 +1,7 @@
+![](./million.webp)
+
+---
+
 - million
   - 发音
     - 英 /'mɪljən/

@@ -1,3 +1,7 @@
+![](./rearrange.webp)
+
+---
+
 - rearrange
   - 发音
     - 英 /riːə'reɪn(d)ʒ/

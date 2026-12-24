@@ -1,3 +1,7 @@
+![](./inflammation.webp)
+
+---
+
 - inflammation
   - 发音
     - 英 /ˌɪnflə'meɪʃn/

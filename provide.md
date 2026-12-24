@@ -1,3 +1,7 @@
+![](./provide.webp)
+
+---
+
 - provide
   - 发音
     - 英 /prə'vaɪd/

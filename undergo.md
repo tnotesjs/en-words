@@ -1,3 +1,7 @@
+![](./undergo.webp)
+
+---
+
 - undergo
   - 发音
     - 英 /ˌʌndər'gou/

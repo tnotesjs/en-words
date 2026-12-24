@@ -1,3 +1,7 @@
+![](./banker.webp)
+
+---
+
 - banker
   - 发音
     - 英 /'bæŋkə/

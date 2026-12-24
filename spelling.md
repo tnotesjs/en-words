@@ -1,3 +1,7 @@
+![](./spelling.webp)
+
+---
+
 - spelling
   - 发音
     - 英 /'spelɪŋ/

@@ -1,3 +1,7 @@
+![](./cafeteria.webp)
+
+---
+
 - cafeteria
   - 发音
     - 英 /ˌkæfə'tɪriə/

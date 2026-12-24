@@ -1,3 +1,7 @@
+![](./parasite.webp)
+
+---
+
 - parasite
   - 发音
     - 英 /'pærəsaɪt/

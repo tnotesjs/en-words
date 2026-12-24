@@ -1,3 +1,7 @@
+![](./excited.webp)
+
+---
+
 - excited
   - 发音
     - 英 /ɪk'saɪtɪd/

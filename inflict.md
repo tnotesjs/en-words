@@ -1,3 +1,7 @@
+![](./inflict.webp)
+
+---
+
 - inflict
   - 发音
     - 英 /ɪn'flɪkt/

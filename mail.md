@@ -1,8 +1,14 @@
+![](./mail.webp)
+
+---
+
 - mail
   - 发音
     - 英 /meɪl/
     - 美 /mel/
   - 词义
+    - v. 邮寄
+      - to send a letter or package by mail
     - n. 邮件；信件
       - the letters and packages that are delivered to you
   - 记忆

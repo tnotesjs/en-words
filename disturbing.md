@@ -1,3 +1,7 @@
+![](./disturbing.webp)
+
+---
+
 - disturbing
   - 发音
     - 英 /dɪ'stɜːbɪŋ/

@@ -1,3 +1,7 @@
+![](./contender.webp)
+
+---
+
 - contender
   - 发音
     - 英 /kən'tendər/

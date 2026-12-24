@@ -1,3 +1,7 @@
+![](./typewriter.webp)
+
+---
+
 - typewriter
   - 发音
     - 英 /'taɪpraɪtə/

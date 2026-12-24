@@ -1,9 +1,14 @@
+![](./scant.webp)
+
+---
+
 - scant
   - 发音
     - 英 /skænt/
     - 美 /skænt/
   - 词义
-    - adj. 缺乏的,不足的v节省,减少
+    - adj. 缺乏的,不足的
+    - v. 节省,减少
       - not enough
   - 同根词
     - adj. scanty 缺乏的；吝啬的；仅有的；稀疏的

@@ -1,3 +1,7 @@
+![](./retrospect.webp)
+
+---
+
 - retrospect
   - 发音
     - 英 /'retrəspekt/

@@ -1,8 +1,14 @@
+![](./host.webp)
+
+---
+
 - host
   - 发音
     - 英 /həʊst/
     - 美 /host/
   - 词义
+    - v. 主持；主办
+      - to provide the place and everything needed for an organized event
     - n. 主人
       - someone at a party, meal etc who has invited the guests and who provides the food, drink etc
   - 同根词

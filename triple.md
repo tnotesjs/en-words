@@ -1,3 +1,7 @@
+![](./triple.webp)
+
+---
+
 - triple
   - 发音
     - 英 /'trɪpl/

@@ -1,3 +1,7 @@
+![](./clever.webp)
+
+---
+
 - clever
   - 发音
     - 英 /'klevə/

@@ -1,3 +1,7 @@
+![](./compensate.webp)
+
+---
+
 - compensate
   - 发音
     - 英 /'kɑːmpenseɪt/

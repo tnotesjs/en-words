@@ -1,3 +1,7 @@
+![](./immigration.webp)
+
+---
+
 - immigration
   - 发音
     - 英 /ɪmɪ'ɡreɪʃn/

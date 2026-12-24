@@ -1,7 +1,11 @@
+![](./mentor.webp)
+
+---
+
 - mentor
   - 发音
     - 英 /'mentɔː(r)/
-    - 美 /undefined/
+    - 美 /'mentɔː(r)/
   - 词义
     - n. 导师；顾问，指导者
       - an experienced person who advises and helps a less experienced person

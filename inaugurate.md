@@ -1,3 +1,7 @@
+![](./inaugurate.webp)
+
+---
+
 - inaugurate
   - 发音
     - 英 /ɪ'nɔːgjəreɪt/

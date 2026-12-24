@@ -1,9 +1,14 @@
+![](./capture.webp)
+
+---
+
 - capture
   - 发音
     - 英 /'kæptʃə/
     - 美 /'kæptʃɚ/
   - 词义
-    - n&v. 捕获,俘获,夺取
+    - n. 捕获
+    - v. 俘获,夺取
       - to catch a person and keep them as a prisoner
   - 同根词
     - adj. captive 被俘虏的；被迷住的

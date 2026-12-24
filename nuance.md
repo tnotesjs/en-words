@@ -1,3 +1,7 @@
+![](./nuance.webp)
+
+---
+
 - nuance
   - 发音
     - 英 /'njuːɑːns/

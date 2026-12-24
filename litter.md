@@ -1,3 +1,7 @@
+![](./litter.webp)
+
+---
+
 - litter
   - 发音
     - 英 /'lɪtə/

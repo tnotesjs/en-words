@@ -1,8 +1,14 @@
+![](./stop.webp)
+
+---
+
 - stop
   - 发音
     - 英 /stɒp/
     - 美 /stɑp/
   - 词义
+    - v. 停止
+      - to no longer continue doing something
     - n. 车站
       - a place where a bus or train regularly stops for people to get on and off
   - 同根词

@@ -1,3 +1,7 @@
+![](./pastor.webp)
+
+---
+
 - pastor
   - 发音
     - 英 /'pɑːstə/

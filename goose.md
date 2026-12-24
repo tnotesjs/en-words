@@ -1,3 +1,7 @@
+![](./goose.webp)
+
+---
+
 - goose
   - 发音
     - 英 /guːs/

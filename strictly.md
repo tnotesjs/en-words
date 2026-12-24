@@ -1,3 +1,7 @@
+![](./strictly.webp)
+
+---
+
 - strictly
   - 发音
     - 英 /'strɪk(t)lɪ/

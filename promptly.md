@@ -1,3 +1,7 @@
+![](./promptly.webp)
+
+---
+
 - promptly
   - 发音
     - 英 /'prɒm(p)tlɪ/

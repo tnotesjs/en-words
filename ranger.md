@@ -1,3 +1,7 @@
+![](./ranger.webp)
+
+---
+
 - ranger
   - 发音
     - 英 /'reɪn(d)ʒə/

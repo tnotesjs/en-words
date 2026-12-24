@@ -1,3 +1,7 @@
+![](./grandfather.webp)
+
+---
+
 - grandfather
   - 发音
     - 英 /'græn(d)fɑːðə/

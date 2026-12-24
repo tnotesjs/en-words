@@ -1,3 +1,7 @@
+![](./furnishings.webp)
+
+---
+
 - furnishings
   - 发音
     - 英 /'fə:niʃiŋz/

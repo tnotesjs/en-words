@@ -1,3 +1,7 @@
+![](./boutique.webp)
+
+---
+
 - boutique
   - 发音
     - 英 /buː'tiːk/

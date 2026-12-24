@@ -1,3 +1,7 @@
+![](./preference.webp)
+
+---
+
 - preference
   - 发音
     - 英 /'prefrəns/

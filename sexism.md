@@ -1,3 +1,7 @@
+![](./sexism.webp)
+
+---
+
 - sexism
   - 发音
     - 英 /'seksɪzəm/

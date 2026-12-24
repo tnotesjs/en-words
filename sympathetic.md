@@ -1,3 +1,7 @@
+![](./sympathetic.webp)
+
+---
+
 - sympathetic
   - 发音
     - 英 /ˌsɪmpə'θetɪk/

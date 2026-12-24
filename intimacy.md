@@ -1,3 +1,7 @@
+![](./intimacy.webp)
+
+---
+
 - intimacy
   - 发音
     - 英 /'ɪntɪməsɪ/

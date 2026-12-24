@@ -1,3 +1,7 @@
+![](./reinforcement.webp)
+
+---
+
 - reinforcement
   - 发音
     - 英 /riːɪn'fɔːsm(ə)nt/

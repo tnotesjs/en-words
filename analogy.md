@@ -1,3 +1,7 @@
+![](./analogy.webp)
+
+---
+
 - analogy
   - 发音
     - 英 /ə'nælədʒi/

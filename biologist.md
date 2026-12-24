@@ -1,3 +1,7 @@
+![](./biologist.webp)
+
+---
+
 - biologist
   - 发音
     - 英 /baɪ'ɑːlədʒɪst/

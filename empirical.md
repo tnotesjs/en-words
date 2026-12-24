@@ -1,3 +1,7 @@
+![](./empirical.webp)
+
+---
+
 - empirical
   - 发音
     - 英 /em'pɪrɪk(ə)l; ɪm-/
@@ -28,5 +32,5 @@
     - empirical value 经验值；实验数值
     - empirical design 经验设计
   - 例句
-    - {"COLLOINEXA":["empirical evidence"]} 实验证据
+    - empirical evidence 实验证据
   - 补充

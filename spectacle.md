@@ -1,3 +1,7 @@
+![](./spectacle.webp)
+
+---
+
 - spectacle
   - 发音
     - 英 /'spektəkl/

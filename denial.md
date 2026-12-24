@@ -1,3 +1,7 @@
+![](./denial.webp)
+
+---
+
 - denial
   - 发音
     - 英 /dɪ'naɪ(ə)l/

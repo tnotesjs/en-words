@@ -1,3 +1,7 @@
+![](./sermon.webp)
+
+---
+
 - sermon
   - 发音
     - 英 /'sɜːmən/

@@ -1,3 +1,7 @@
+![](./suburb.webp)
+
+---
+
 - suburb
   - 发音
     - 英 /'sʌbɜːrb/

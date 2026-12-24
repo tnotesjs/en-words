@@ -1,3 +1,7 @@
+![](./hallway.webp)
+
+---
+
 - hallway
   - 发音
     - 英 /'hɔːlweɪ/

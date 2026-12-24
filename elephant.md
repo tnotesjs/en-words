@@ -1,3 +1,7 @@
+![](./elephant.webp)
+
+---
+
 - elephant
   - 发音
     - 英 /'elɪf(ə)nt/

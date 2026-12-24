@@ -1,3 +1,7 @@
+![](./waiter.webp)
+
+---
+
 - waiter
   - 发音
     - 英 /'weɪtə/
@@ -15,4 +19,6 @@
   - 短语
     - head waiter 饭店领班
     - dumb waiter n. 小型送货升降机；送菜升降机，餐用升降机
+  - 例句
+    - The waiter brought the menu. 服务员拿来了菜单。
   - 补充

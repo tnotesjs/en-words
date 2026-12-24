@@ -1,3 +1,7 @@
+![](./priest.webp)
+
+---
+
 - priest
   - 发音
     - 英 /priːst/

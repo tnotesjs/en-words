@@ -1,3 +1,7 @@
+![](./plasma.webp)
+
+---
+
 - plasma
   - 发音
     - 英 /'plæzmə/

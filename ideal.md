@@ -1,3 +1,7 @@
+![](./ideal.webp)
+
+---
+
 - ideal
   - 发音
     - 英 /aɪ'dɪəl; aɪ'diːəl/

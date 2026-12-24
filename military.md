@@ -1,3 +1,7 @@
+![](./military.webp)
+
+---
+
 - military
   - 发音
     - 英 /'mɪləteri/

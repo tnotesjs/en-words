@@ -1,0 +1,39 @@
+![](./developed.webp)
+
+---
+
+- developed
+  - 发音
+    - 英 /dɪˈveləpt/
+    - 美 /dɪˈveləpt/
+  - 词义
+    - adj. 发达的，高度发展的；先进的，成熟的；（身体）发育良好的
+      - being changed over time so as to be e.g. stronger or more complete or more useful
+    - v. 发展，壮大；养成，形成；开发，研制（develop 的过去式和过去分词形式）
+  - 记忆
+    - de（表示否定）+ velop（围住）→ 从包围自己的茧中挣脱，获得成长 → 发展
+  - 同根词
+    - adj. developing 发展中的
+    - adj. developmental 发展的；启发的
+    - n. development 发展；开发；发育；住宅小区（专指由同一开发商开发的）；[摄] 显影
+    - n. developing [摄] 显影
+    - n. developer 开发者；[摄] 显影剂
+    - v. developing 发展（develop的ing形式）
+    - vi. develop 发育；生长；进化；显露
+    - vt. develop 开发；进步；使成长；使显影
+  - 近义词
+    - adj. 发达的（国家或地区）；成熟的
+      - mature
+      - adult
+  - 短语
+    - developed country n. 发达国家
+    - developed area [机]展开面积
+    - less developed 欠发达地区；不发达的
+    - developed nations 发达国家；已开发的国家（developed nation的复数）
+    - developed market economy 发达的市场经济
+    - developed field 已开发的油田；开拓了的矿床
+  - 例句
+    - He developed his own program in partnership with an American expert. 他与一位美国专家合作开发出自己的程序。
+    - The scientist developed one model to simulate a full year of the globe's climate. 这位科学家研制出一个模型，能模拟全年地球的气候。
+    - The place has rapidly developed from a small fishing community into a thriving tourist resort. 这地方由原来的小渔村迅速发展成一个繁荣的旅游胜地。
+  - 补充

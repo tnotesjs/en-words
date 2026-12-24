@@ -1,3 +1,7 @@
+![](./characteristic.webp)
+
+---
+
 - characteristic
   - 发音
     - 英 /ˌkærəktə'rɪstɪk/

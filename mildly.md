@@ -1,3 +1,7 @@
+![](./mildly.webp)
+
+---
+
 - mildly
   - 发音
     - 英 /'maɪldlɪ/

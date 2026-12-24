@@ -1,3 +1,7 @@
+![](./grant.webp)
+
+---
+
 - grant
   - 发音
     - 英 /grænt/

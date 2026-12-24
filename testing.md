@@ -1,0 +1,39 @@
+![](./testing.webp)
+
+---
+
+- testing
+  - 发音
+    - 英 /ˈtestɪŋ/
+    - 美 /ˈtestɪŋ/
+  - 词义
+    - n. 测试，试验，检测
+      - the act of subjecting to experimental test in order to determine how well something works
+    - adj. 试验的，测试用的；考验人的，棘手的，难对付的
+    - v. 测验，考查；受考验（test 的现在分词/动名词）
+  - 同根词
+    - adj. tested 经受过考验的；经验定的
+    - n. test 试验；检验
+    - n. tester 天盖；检验器；试验员
+    - n. testee 应考人，测验对象
+    - v. tested 考验（test的过去分词）；测验
+    - vi. test 试验；测试
+    - vt. test 试验；测试
+  - 近义词
+    - adj. [试验]试验的；棘手的
+      - trial
+      - awkward
+  - 短语
+    - testing equipment 测试设备；试验设备
+    - testing system 测试系统；试验系统；制度试验
+    - testing method 检测方法；试验法
+    - testing machine 试验机
+    - testing technology 测试技术
+    - nondestructive testing 无损检测；非破坏性试验；原位测试无损检测
+    - product testing 产品检测；产品试验
+    - performance testing 性能测试
+  - 例句
+    - Practice is the sole criterion for testing truth. 实践是检验真理的唯一标准。
+    - The shuttle and space-station crews will perform several experiments, including testing technology to refuel satellites robotically. 航天飞机以及空间站上的人员将执行多个实验，包括测试用机器人给卫星补充燃料的技术。
+    - Researchers in Australia have been devising and testing a method of trickery to make lions think they are being watched by the painted eyes on cow butts. 澳大利亚的研究人员一直在设计并测试一种能骗过狮子的方法，即在牛屁股上画眼睛，让狮子以为自己正被猎物注视着。
+  - 补充

@@ -1,3 +1,7 @@
+![](./attitude.webp)
+
+---
+
 - attitude
   - 发音
     - 英 /'ætɪtjuːd/

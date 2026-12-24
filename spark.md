@@ -1,3 +1,7 @@
+![](./spark.webp)
+
+---
+
 - spark
   - 发音
     - 英 /spɑːrk/

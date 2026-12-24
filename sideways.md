@@ -1,9 +1,14 @@
+![](./sideways.webp)
+
+---
+
 - sideways
   - 发音
     - 英 /'saɪdweɪz/
     - 美 /'saɪdwez/
   - 词义
-    - a&ad. 旁的,横向的
+    - adj. 向侧面的；斜向一边的
+    - adv. 向侧面；横向地
   - 同根词
     - adj. sideway 旁边的；向侧面的（等于sideways）
     - adj. sidewards 横向移动的；向一侧的
@@ -16,4 +21,6 @@
   - 近义词
     - adv. 向侧面地；向一旁
       - laterad
+  - 例句
+    - The crab moved sideways. 螃蟹横着走。
   - 补充

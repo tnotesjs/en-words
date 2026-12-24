@@ -1,3 +1,7 @@
+![](./apiece.webp)
+
+---
+
 - apiece
   - 发音
     - 英 /ə'piːs/

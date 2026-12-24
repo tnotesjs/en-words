@@ -1,3 +1,7 @@
+![](./satellite.webp)
+
+---
+
 - satellite
   - 发音
     - 英 /'sætəlaɪt/

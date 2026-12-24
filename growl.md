@@ -1,3 +1,7 @@
+![](./growl.webp)
+
+---
+
 - growl
   - 发音
     - 英 /graʊl/

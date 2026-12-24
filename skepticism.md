@@ -1,3 +1,7 @@
+![](./skepticism.webp)
+
+---
+
 - skepticism
   - 发音
     - 英 /'skeptisizəm/

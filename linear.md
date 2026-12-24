@@ -1,3 +1,7 @@
+![](./linear.webp)
+
+---
+
 - linear
   - 发音
     - 英 /'lɪniər/

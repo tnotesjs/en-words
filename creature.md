@@ -1,9 +1,13 @@
+![](./creature.webp)
+
+---
+
 - creature
   - 发音
     - 英 /'kriːtʃə/
     - 美 /'kritʃɚ/
   - 词义
-    - n. 创造物
+    - n. 生物；动物
       - something, especially something bad, that was made or invented by a particular person or organization
   - 同根词
     - adj. creative 创造性的
@@ -23,4 +27,6 @@
     - living creature 生物；生命单位
     - fellow creature 同类动物；人类
     - creature comfort n. 物质享受（尤指食物）
+  - 例句
+    - The forest is home to many creatures. 这片森林是许多生物的家园。
   - 补充

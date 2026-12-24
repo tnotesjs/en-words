@@ -1,3 +1,7 @@
+![](./fallout.webp)
+
+---
+
 - fallout
   - 发音
     - 英 /'fɔːlaʊt/

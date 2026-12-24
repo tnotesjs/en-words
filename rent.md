@@ -1,3 +1,7 @@
+![](./rent.webp)
+
+---
+
 - rent
   - 发音
     - 英 /rent/

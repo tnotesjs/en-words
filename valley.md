@@ -1,3 +1,7 @@
+![](./valley.webp)
+
+---
+
 - valley
   - 发音
     - 英 /'vælɪ/

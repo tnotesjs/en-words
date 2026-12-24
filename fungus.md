@@ -1,3 +1,7 @@
+![](./fungus.webp)
+
+---
+
 - fungus
   - 发音
     - 英 /'fʌŋgəs/

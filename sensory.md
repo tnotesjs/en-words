@@ -1,3 +1,7 @@
+![](./sensory.webp)
+
+---
+
 - sensory
   - 发音
     - 英 /'sensəri/
@@ -10,7 +14,7 @@
   - 同根词
     - adj. sensational 轰动的；耸人听闻的；非常好的；使人感动的
     - adj. sensual 感觉的；肉欲的；世俗的；感觉论的
-    - adj. sensuous 感觉上的，依感观的；诉诸美感的
+    - adj. sensuous 感觉上的，依感官的；诉诸美感的
     - adj. senseless 愚蠢的；无知觉的；无意识的
     - adj. sensing 敏感的
     - adj. sensorial 知觉的；感觉的

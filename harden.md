@@ -1,3 +1,7 @@
+![](./harden.webp)
+
+---
+
 - harden
   - 发音
     - 英 /'hɑːd(ə)n/

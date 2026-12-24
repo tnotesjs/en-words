@@ -1,3 +1,7 @@
+![](./weekday.webp)
+
+---
+
 - weekday
   - 发音
     - 英 /'wiːkdeɪ/

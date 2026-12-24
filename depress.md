@@ -1,3 +1,7 @@
+![](./depress.webp)
+
+---
+
 - depress
   - 发音
     - 英 /dɪ'pres/

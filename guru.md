@@ -1,3 +1,7 @@
+![](./guru.webp)
+
+---
+
 - guru
   - 发音
     - 英 /'gʊruː/
@@ -8,4 +12,6 @@
     - n. 古鲁（指印度教等宗教的宗师或领袖）；领袖；专家
       - expert
       - specialist
+  - 例句
+    - She is a management guru. 她是一位管理大师。
   - 补充

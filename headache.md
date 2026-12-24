@@ -1,3 +1,7 @@
+![](./headache.webp)
+
+---
+
 - headache
   - 发音
     - 英 /'hedeɪk/

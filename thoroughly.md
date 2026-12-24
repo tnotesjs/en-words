@@ -1,3 +1,7 @@
+![](./thoroughly.webp)
+
+---
+
 - thoroughly
   - 发音
     - 英 /ˈθʌrəli/

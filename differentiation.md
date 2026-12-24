@@ -1,3 +1,7 @@
+![](./differentiation.webp)
+
+---
+
 - differentiation
   - 发音
     - 英 /ˌdifəˌrenʃi'eiʃən/

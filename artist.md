@@ -1,9 +1,13 @@
+![](./artist.webp)
+
+---
+
 - artist
   - 发音
     - 英 /'ɑːtɪst/
     - 美 /'ɑrtɪst/
   - 词义
-    - n. 艺术节；画家
+    - n. 艺术家；画家
       - someone who produces art, especially paintings or drawings
   - 同根词
     - adj. art 艺术的；艺术品的
@@ -15,13 +19,13 @@
     - v. art 是（be的变体）
   - 近义词
     - n. 艺术家；美术家（尤指画家）；大师
-      - pope
+      - painter
       - maestro
   - 短语
     - graphic artist 艺术家
     - martial artist 武术家
     - make-up artist 化妆师；舞台监督
-    - con artist 骗子；[俚]以花言巧语骗人的人；[俚]过上了舒适懒散生活的人
+    - con artist 骗子
     - visual artist 视觉艺术家
     - conceptual artist 概念派艺术家；歌唱家
     - escape artist 善于越狱的罪犯；有脱身术的人

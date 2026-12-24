@@ -1,3 +1,7 @@
+![](./exemplify.webp)
+
+---
+
 - exemplify
   - 发音
     - 英 /ɪg'zemplɪfaɪ/

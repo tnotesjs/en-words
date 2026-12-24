@@ -1,3 +1,7 @@
+![](./radically.webp)
+
+---
+
 - radically
   - 发音
     - 英 /'rædɪkəlɪ/
@@ -17,4 +21,6 @@
       - primarily
       - completely
       - fully
+  - 例句
+    - She answered radically. 她根本地地回答。
   - 补充

@@ -1,8 +1,14 @@
+![](./good.webp)
+
+---
+
 - good
   - 发音
     - 英 /gʊd/
     - 美 /ɡʊd/
   - 词义
+    - adj. 好的
+      - of a high quality or standard
     - adj. 乖的；守规矩的
       - behaving well and not causing any trouble – used especially about a child
   - 同根词

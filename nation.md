@@ -1,3 +1,7 @@
+![](./nation.webp)
+
+---
+
 - nation
   - 发音
     - 英 /'neɪʃ(ə)n/

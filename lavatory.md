@@ -1,3 +1,7 @@
+![](./lavatory.webp)
+
+---
+
 - lavatory
   - 发音
     - 英 /'lævət(ə)rɪ/

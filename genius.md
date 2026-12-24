@@ -1,3 +1,7 @@
+![](./genius.webp)
+
+---
+
 - genius
   - 发音
     - 英 /'dʒiːniəs/

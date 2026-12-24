@@ -1,8 +1,14 @@
+![](./talk.webp)
+
+---
+
 - talk
   - 发音
     - 英 /tɔːk/
     - 美 /tɔk/
   - 词义
+    - n. 谈话；演讲
+      - a conversation, or a speech about a particular subject
     - v. 谈论，说话
       - to say things to someone as part of a conversation
   - 同根词

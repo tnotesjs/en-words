@@ -1,3 +1,7 @@
+![](./sometimes.webp)
+
+---
+
 - sometimes
   - 发音
     - 英 /'sʌmtaɪmz/

@@ -1,3 +1,7 @@
+![](./seasoned.webp)
+
+---
+
 - seasoned
   - 发音
     - 英 /'siːznd/

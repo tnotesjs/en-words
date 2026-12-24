@@ -1,3 +1,7 @@
+![](./rapidly.webp)
+
+---
+
 - rapidly
   - 发音
     - 英 /'ræpɪdlɪ/

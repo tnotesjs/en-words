@@ -1,3 +1,7 @@
+![](./ginger.webp)
+
+---
+
 - ginger
   - 发音
     - 英 /'dʒɪndʒə/

@@ -1,3 +1,7 @@
+![](./indispensable.webp)
+
+---
+
 - indispensable
   - 发音
     - 英 /ˌɪndɪ'spensəbl/

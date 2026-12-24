@@ -1,3 +1,7 @@
+![](./fragrance.webp)
+
+---
+
 - fragrance
   - 发音
     - 英 /'freɪgr(ə)ns/

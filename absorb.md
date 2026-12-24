@@ -1,3 +1,7 @@
+![](./absorb.webp)
+
+---
+
 - absorb
   - 发音
     - 英 /əb'sɔːrb/

@@ -1,0 +1,38 @@
+![](./neighboring.webp)
+
+---
+
+- neighboring
+  - 发音
+    - 英 /ˈneɪbərɪŋ/
+    - 美 /ˈneɪbərɪŋ/
+  - 词义
+    - adj. 邻近的，附近的（等于 neighbouring）
+      - situated near one another
+    - v. 与……为邻，位于附近（neighbor 的 ing 形式）
+  - 记忆
+    - neigh（附近的）+ bor（居住者）→ 居住在附近的人 → 邻居
+  - 同根词
+    - adj. neighbor 邻近的
+    - adj. neighbour 邻居的；邻近的
+    - adj. neighbouring 邻近的；附近的；接壤的
+    - adj. neighborly 睦邻的；友好的；邻居似的
+    - n. neighborhood 附近；街坊；接近
+    - n. neighbor 邻居
+    - n. neighbour 邻居；仁慈的人
+    - n. neighbourhood 邻近；周围；邻居关系；附近一带
+    - n. neighborliness 睦邻友好；和睦
+    - vi. neighbor 友好；毗邻而居
+    - vi. neighbour 住在邻近；毗邻；友善
+    - vt. neighbor 邻接
+  - 近义词
+    - adj. 邻近的；附近的（等于neighbouring）
+      - adjacent
+      - surrounding
+  - 短语
+    - good neighbor 好邻居；睦邻
+  - 例句
+    - They were more spacious than neighboring buildings. 它们比附近的建筑物宽敞。
+    - The negotiations with neighboring communities are ongoing and difficult. 与邻近社区的谈判仍在进行，而且困难重重。
+    - They will likely then travel close enough to neighboring planets to disturb their orbits also. 然后，它们很可能会飞得离邻近的行星足够近，从而扰乱它们的轨道。
+  - 补充

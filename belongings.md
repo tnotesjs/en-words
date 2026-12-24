@@ -1,6 +1,10 @@
+![](./belongings.webp)
+
+---
+
 - belongings
   - 发音
-    - 英 /undefined/
+    - 英 /bə'lɔŋɪŋz/
     - 美 /bə'lɔŋɪŋz/
   - 词义
     - n. [经]财产，所有物；亲戚

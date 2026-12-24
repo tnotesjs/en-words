@@ -1,3 +1,7 @@
+![](./fourteen.webp)
+
+---
+
 - fourteen
   - 发音
     - 英 /fɔː'tiːn; 'fɔːtiːn/

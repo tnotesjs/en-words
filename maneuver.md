@@ -1,3 +1,7 @@
+![](./maneuver.webp)
+
+---
+
 - maneuver
   - 发音
     - 英 /mə'nuːvər/
@@ -19,4 +23,6 @@
     - vt. [军]机动；演习；用计；调遣
       - boss
       - dry run
+  - 例句
+    - The driver had to maneuver around the hole. 司机不得不绕过那个坑。
   - 补充

@@ -1,3 +1,7 @@
+![](./gasoline.webp)
+
+---
+
 - gasoline
   - 发音
     - 英 /'gæsəliːn/

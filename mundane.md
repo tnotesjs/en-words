@@ -1,3 +1,7 @@
+![](./mundane.webp)
+
+---
+
 - mundane
   - 发音
     - 英 /mʌn'deɪn/

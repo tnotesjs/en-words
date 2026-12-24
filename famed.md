@@ -1,3 +1,7 @@
+![](./famed.webp)
+
+---
+
 - famed
   - 发音
     - 英 /feɪmd/

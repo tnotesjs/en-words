@@ -1,3 +1,7 @@
+![](./effective.webp)
+
+---
+
 - effective
   - 发音
     - 英 /ɪ'fektɪv/

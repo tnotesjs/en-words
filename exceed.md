@@ -1,3 +1,7 @@
+![](./exceed.webp)
+
+---
+
 - exceed
   - 发音
     - 英 /ɪk'siːd/

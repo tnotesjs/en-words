@@ -1,3 +1,7 @@
+![](./explicit.webp)
+
+---
+
 - explicit
   - 发音
     - 英 /ɪk'splɪsɪt/

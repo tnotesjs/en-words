@@ -1,3 +1,7 @@
+![](./authoritarian.webp)
+
+---
+
 - authoritarian
   - 发音
     - 英 /ɔː,θɒrɪ'teərɪən/

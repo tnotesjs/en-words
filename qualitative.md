@@ -1,3 +1,7 @@
+![](./qualitative.webp)
+
+---
+
 - qualitative
   - 发音
     - 英 /'kwɒlɪtətɪv/

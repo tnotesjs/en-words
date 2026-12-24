@@ -1,3 +1,7 @@
+![](./batter.webp)
+
+---
+
 - batter
   - 发音
     - 英 /'bætər/

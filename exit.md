@@ -1,3 +1,7 @@
+![](./exit.webp)
+
+---
+
 - exit
   - 发音
     - 英 /'eksɪt; 'egzɪt/

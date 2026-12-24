@@ -1,3 +1,7 @@
+![](./despise.webp)
+
+---
+
 - despise
   - 发音
     - 英 /dɪ'spaɪz/

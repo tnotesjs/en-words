@@ -1,9 +1,14 @@
+![](./weld.webp)
+
+---
+
 - weld
   - 发音
     - 英 /weld/
     - 美 /wɛld/
   - 词义
-    - v& n. 焊接，焊缝
+    - v. 焊接
+    - n. 焊缝
       - to join metals by melting their edges and pressing them together when they are hot
   - 同根词
     - adj. welding 焊接的
@@ -41,5 +46,3 @@
     - weld wire 包铜钢丝；铜包钢丝；包钢铜丝
   - 例句
     - The new handle will have to be welded on. 新的把手得焊上去。
-  - 补充
-    - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-25-21-59-07.png)

@@ -1,3 +1,7 @@
+![](./battlefield.webp)
+
+---
+
 - battlefield
   - 发音
     - 英 /'bæt(ə)lfiːld/

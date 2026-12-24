@@ -1,3 +1,7 @@
+![](./voyage.webp)
+
+---
+
 - voyage
   - 发音
     - 英 /'vɔɪɪdʒ/

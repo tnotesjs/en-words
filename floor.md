@@ -1,8 +1,14 @@
+![](./floor.webp)
+
+---
+
 - floor
   - 发音
     - 英 /flɔː/
     - 美 /flɔr/
   - 词义
+    - n. 楼层
+      - a level of a building
     - n. 地板
       - the flat surface that you stand on inside a building
   - 同根词

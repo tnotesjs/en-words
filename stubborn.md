@@ -1,3 +1,7 @@
+![](./stubborn.webp)
+
+---
+
 - stubborn
   - 发音
     - 英 /'stʌbərn/

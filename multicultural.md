@@ -1,3 +1,7 @@
+![](./multicultural.webp)
+
+---
+
 - multicultural
   - 发音
     - 英 /mʌltɪ'kʌltʃ(ə)r(ə)l/

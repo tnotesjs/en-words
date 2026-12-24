@@ -1,3 +1,7 @@
+![](./adaptation.webp)
+
+---
+
 - adaptation
   - 发音
     - 英 /ædəp'teɪʃ(ə)n/

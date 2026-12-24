@@ -1,3 +1,7 @@
+![](./celebrate.webp)
+
+---
+
 - celebrate
   - 发音
     - 英 /'selɪbreɪt/

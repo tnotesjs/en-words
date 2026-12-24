@@ -1,3 +1,7 @@
+![](./turning.webp)
+
+---
+
 - turning
   - 发音
     - 英 /'tɜːnɪŋ/

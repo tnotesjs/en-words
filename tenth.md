@@ -1,3 +1,7 @@
+![](./tenth.webp)
+
+---
+
 - tenth
   - 发音
     - 英 /tenθ/

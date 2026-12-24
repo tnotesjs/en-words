@@ -1,3 +1,7 @@
+![](./channel.webp)
+
+---
+
 - channel
   - 发音
     - 英 /'tʃænl/

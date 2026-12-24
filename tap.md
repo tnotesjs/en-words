@@ -1,9 +1,14 @@
+![](./tap.webp)
+
+---
+
 - tap
   - 发音
     - 英 /tæp/
     - 美 /tæp/
   - 词义
-    - n&v. 塞子，龙头；轻叩(拍)
+    - n. 水龙头；塞子；轻叩
+    - v. 轻叩；轻拍；开发
       - a piece of equipment for controlling the flow of water, gas etc from a pipe or container
   - 同根词
     - adj. tapped 抽头的；分接的；发接触音的

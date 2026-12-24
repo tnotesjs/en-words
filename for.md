@@ -1,8 +1,14 @@
+![](./for.webp)
+
+---
+
 - for
   - 发音
     - 英 /fə(r); strong form fɔ:(r)/
     - 美 /fɚ; strong form fɔr/
   - 词义
+    - prep. 为了；给；因为
+      - intended to be given to or used by someone
     - prep. 用于；（表示持续的时间）达，计
       - used to say how long an action or situation continues for
   - 近义词

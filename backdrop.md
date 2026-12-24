@@ -1,3 +1,7 @@
+![](./backdrop.webp)
+
+---
+
 - backdrop
   - 发音
     - 英 /'bækdrɒp/

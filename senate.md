@@ -1,3 +1,7 @@
+![](./senate.webp)
+
+---
+
 - senate
   - 发音
     - 英 /'senət/

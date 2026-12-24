@@ -1,3 +1,7 @@
+![](./typist.webp)
+
+---
+
 - typist
   - 发音
     - 英 /'taɪpɪst/

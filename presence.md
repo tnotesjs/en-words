@@ -1,3 +1,7 @@
+![](./presence.webp)
+
+---
+
 - presence
   - 发音
     - 英 /'prez(ə)ns/

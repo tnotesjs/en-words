@@ -1,3 +1,7 @@
+![](./trumpet.webp)
+
+---
+
 - trumpet
   - 发音
     - 英 /'trʌmpɪt/

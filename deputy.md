@@ -1,3 +1,7 @@
+![](./deputy.webp)
+
+---
+
 - deputy
   - 发音
     - 英 /'depjʊtɪ/

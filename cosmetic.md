@@ -1,3 +1,7 @@
+![](./cosmetic.webp)
+
+---
+
 - cosmetic
   - 发音
     - 英 /kɒz'metɪk/

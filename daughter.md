@@ -1,3 +1,7 @@
+![](./daughter.webp)
+
+---
+
 - daughter
   - 发音
     - 英 /'dɔːtə/

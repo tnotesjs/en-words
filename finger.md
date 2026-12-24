@@ -1,3 +1,7 @@
+![](./finger.webp)
+
+---
+
 - finger
   - 发音
     - 英 /'fɪŋgə/

@@ -1,15 +1,21 @@
+![](./by.webp)
+
+---
+
 - by
   - 发音
     - 英 /baɪ/
     - 美 /baɪ/
   - 词义
+    - prep. 被；由；通过；在……旁边
+      - used to show who does something or the method used
     - prep. 在⋯⋯旁边；靠近
       - beside or near something
   - 近义词
     - prep. 通过；被；依据；经由；在附近；在……之前
       - via
       - THRU through
-    - adv. 通过；经过；附近；白俄罗斯
+    - adv. 通过；经过；附近；经过
       - past
   - 短语
     - by oneself 独自地，单独

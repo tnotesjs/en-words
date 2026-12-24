@@ -1,3 +1,7 @@
+![](./punctual.webp)
+
+---
+
 - punctual
   - 发音
     - 英 /'pʌŋktʃuəl/

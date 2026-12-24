@@ -1,3 +1,7 @@
+![](./tribute.webp)
+
+---
+
 - tribute
   - 发音
     - 英 /'trɪbjuːt/

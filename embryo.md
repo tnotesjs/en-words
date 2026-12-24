@@ -1,3 +1,7 @@
+![](./embryo.webp)
+
+---
+
 - embryo
   - 发音
     - 英 /'embriou/

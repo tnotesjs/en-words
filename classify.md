@@ -1,3 +1,7 @@
+![](./classify.webp)
+
+---
+
 - classify
   - 发音
     - 英 /'klæsɪfaɪ/

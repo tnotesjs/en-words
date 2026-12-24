@@ -1,3 +1,7 @@
+![](./relic.webp)
+
+---
+
 - relic
   - 发音
     - 英 /'relɪk/

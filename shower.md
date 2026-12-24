@@ -1,8 +1,14 @@
+![](./shower.webp)
+
+---
+
 - shower
   - 发音
     - 英 /'ʃaʊə/
     - 美 /'ʃaʊɚ/
   - 词义
+    - n. 淋浴
+      - a piece of equipment that produces a flow of water that you stand under to wash yourself
     - n. 阵雨
       - a short period of rain or snow
   - 记忆

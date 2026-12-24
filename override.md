@@ -1,3 +1,7 @@
+![](./override.webp)
+
+---
+
 - override
   - 发音
     - 英 /əʊvə'raɪd/

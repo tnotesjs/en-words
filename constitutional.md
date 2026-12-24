@@ -1,9 +1,13 @@
+![](./constitutional.webp)
+
+---
+
 - constitutional
   - 发音
     - 英 /kɒnstɪ'tjuːʃ(ə)n(ə)l/
     - 美 /,kɑnstə'tuʃənl/
   - 词义
-    - adj. 法治的；体质的
+    - adj. 宪法的；体质的
       - officially allowed or limited by the system of rules of a country or organization
   - 同根词
     - adj. constitutive 基本的；本质的；制定的；构成分子的

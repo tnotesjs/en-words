@@ -1,3 +1,7 @@
+![](./peace.webp)
+
+---
+
 - peace
   - 发音
     - 英 /piːs/

@@ -1,3 +1,7 @@
+![](./turkey.webp)
+
+---
+
 - turkey
   - 发音
     - 英 /'tɜːrki/

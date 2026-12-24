@@ -1,3 +1,7 @@
+![](./mailbox.webp)
+
+---
+
 - mailbox
   - 发音
     - 英 /'meɪlbɒks/

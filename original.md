@@ -1,8 +1,14 @@
+![](./original.webp)
+
+---
+
 - original
   - 发音
     - 英 /ə'rɪdʒɪn(ə)l; ɒ-/
     - 美 /ə'rɪdʒənl/
   - 词义
+    - adj. 原创的；独创的
+      - new and completely different from anything that anyone has thought of before
     - adj. 原始的,最初的
       - existing or happening first, before other people or things
   - 同根词

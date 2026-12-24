@@ -1,3 +1,7 @@
+![](./grandparent.webp)
+
+---
+
 - grandparent
   - 发音
     - 英 /'græn(d)peər(ə)nt/

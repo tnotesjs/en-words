@@ -1,3 +1,7 @@
+![](./lottery.webp)
+
+---
+
 - lottery
   - 发音
     - 英 /'lɒt(ə)rɪ/

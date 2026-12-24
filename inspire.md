@@ -1,3 +1,7 @@
+![](./inspire.webp)
+
+---
+
 - inspire
   - 发音
     - 英 /ɪn'spaɪər/

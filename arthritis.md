@@ -1,3 +1,7 @@
+![](./arthritis.webp)
+
+---
+
 - arthritis
   - 发音
     - 英 /ɑːr'θraɪtɪs/

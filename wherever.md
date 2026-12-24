@@ -1,3 +1,7 @@
+![](./wherever.webp)
+
+---
+
 - wherever
   - 发音
     - 英 /weər'evə/

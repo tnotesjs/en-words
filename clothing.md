@@ -1,3 +1,7 @@
+![](./clothing.webp)
+
+---
+
 - clothing
   - 发音
     - 英 /'kləʊðɪŋ/

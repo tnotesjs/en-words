@@ -1,3 +1,7 @@
+![](./later.webp)
+
+---
+
 - later
   - 发音
     - 英 /'leɪtə/

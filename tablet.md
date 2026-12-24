@@ -1,8 +1,14 @@
+![](./tablet.webp)
+
+---
+
 - tablet
   - 发音
     - 英 /'tæblɪt/
     - 美 /'tæblət/
   - 词义
+    - n. 平板电脑
+      - a small flat computer that you operate by touching the screen
     - n. 药片
       - a small round hard piece of medicine which you swallow
   - 近义词

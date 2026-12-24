@@ -1,3 +1,7 @@
+![](./liberal.webp)
+
+---
+
 - liberal
   - 发音
     - 英 /'lɪbərəl/

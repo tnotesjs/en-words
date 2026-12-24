@@ -1,3 +1,7 @@
+![](./similar.webp)
+
+---
+
 - similar
   - 发音
     - 英 /'sɪmɪlə/

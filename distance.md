@@ -1,3 +1,7 @@
+![](./distance.webp)
+
+---
+
 - distance
   - 发音
     - 英 /'dɪst(ə)ns/

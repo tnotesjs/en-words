@@ -1,3 +1,7 @@
+![](./platoon.webp)
+
+---
+
 - platoon
   - 发音
     - 英 /plə'tuːn/

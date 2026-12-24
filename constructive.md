@@ -1,3 +1,7 @@
+![](./constructive.webp)
+
+---
+
 - constructive
   - 发音
     - 英 /kən'strʌktɪv/

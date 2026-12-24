@@ -1,3 +1,7 @@
+![](./murmur.webp)
+
+---
+
 - murmur
   - 发音
     - 英 /'mɜːmə/

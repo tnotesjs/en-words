@@ -1,3 +1,7 @@
+![](./violent.webp)
+
+---
+
 - violent
   - 发音
     - 英 /'vaɪələnt/

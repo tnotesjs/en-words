@@ -1,3 +1,7 @@
+![](./informal.webp)
+
+---
+
 - informal
   - 发音
     - 英 /ɪn'fɔːm(ə)l/

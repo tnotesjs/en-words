@@ -1,3 +1,7 @@
+![](./protein.webp)
+
+---
+
 - protein
   - 发音
     - 英 /'proutiːn/

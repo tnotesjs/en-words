@@ -1,3 +1,7 @@
+![](./conquer.webp)
+
+---
+
 - conquer
   - 发音
     - 英 /'kɑːŋkər/

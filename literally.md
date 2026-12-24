@@ -1,3 +1,7 @@
+![](./literally.webp)
+
+---
+
 - literally
   - 发音
     - 英 /'lɪt(ə)rəlɪ/

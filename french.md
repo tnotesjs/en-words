@@ -1,7 +1,11 @@
+![](./french.webp)
+
+---
+
 - French
   - 发音
     - 英 /frentʃ/
-    - 美 /undefined/
+    - 美 /frentʃ/
   - 词义
     - adj. 法国的；法语的
       - relating to France, its people, or its language

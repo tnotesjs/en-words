@@ -1,8 +1,14 @@
+![](./half.webp)
+
+---
+
 - half
   - 发音
     - 英 /hɑːf/
     - 美 /hæf/
   - 词义
+    - adj. 一半的
+      - equal to 50% of an amount
     - n. 一半
       - exactly or about 50% (1/2) of an amount, time, distance, number etc
   - 同根词

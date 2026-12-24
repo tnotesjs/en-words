@@ -1,3 +1,7 @@
+![](./morale.webp)
+
+---
+
 - morale
   - 发音
     - 英 /mə'ræl/

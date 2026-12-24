@@ -1,3 +1,7 @@
+![](./brick.webp)
+
+---
+
 - brick
   - 发音
     - 英 /brɪk/

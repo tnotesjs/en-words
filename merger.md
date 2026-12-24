@@ -1,3 +1,7 @@
+![](./merger.webp)
+
+---
+
 - merger
   - 发音
     - 英 /'mɜːrdʒər/

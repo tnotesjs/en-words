@@ -1,8 +1,14 @@
+![](./from.webp)
+
+---
+
 - from
   - 发音
     - 英 /frɒm; frəm/
     - 美 /frʌm/
   - 词义
+    - prep. 从；来自
+      - starting at a particular place, time, or person
     - prep. 从⋯⋯出发
       - used to say what condition or situation something is in before it changes
   - 近义词

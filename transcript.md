@@ -1,3 +1,7 @@
+![](./transcript.webp)
+
+---
+
 - transcript
   - 发音
     - 英 /'trænskript/

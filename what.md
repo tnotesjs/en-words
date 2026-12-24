@@ -1,8 +1,13 @@
+![](./what.webp)
+
+---
+
 - what
   - 发音
     - 英 /wɒt/
     - 美 /hwɒt; hwɑt/
   - 词义
+    - pron. 什么
     - int. 什么（表示惊奇）
   - 短语
     - but what 而不…；但是…

@@ -1,3 +1,7 @@
+![](./eccentric.webp)
+
+---
+
 - eccentric
   - 发音
     - 英 /ɪk'sentrɪk/

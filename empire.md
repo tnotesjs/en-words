@@ -1,3 +1,7 @@
+![](./empire.webp)
+
+---
+
 - empire
   - 发音
     - 英 /'empaɪə/

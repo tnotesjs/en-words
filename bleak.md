@@ -1,3 +1,7 @@
+![](./bleak.webp)
+
+---
+
 - bleak
   - 发音
     - 英 /bliːk/

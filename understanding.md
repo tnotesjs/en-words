@@ -1,8 +1,14 @@
+![](./understanding.webp)
+
+---
+
 - understanding
   - 发音
     - 英 /ʌndə'stændɪŋ/
     - 美 /,ʌndɚ'stændɪŋ/
   - 词义
+    - n. 理解；领会
+      - knowledge about a subject, situation, or how something works
     - adj. 善解人意的，体谅人的
       - the ability to understand people’s behaviour and to forgive them when they do something wrong
   - 同根词

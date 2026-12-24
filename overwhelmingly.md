@@ -1,3 +1,7 @@
+![](./overwhelmingly.webp)
+
+---
+
 - overwhelmingly
   - 发音
     - 英 /,ovə'hwelmiŋli/
@@ -8,4 +12,6 @@
     - adj. overwhelming 压倒性的；势不可挡的
     - v. overwhelming 压倒；淹没（overwhelm的ing形式）；制服
     - vt. overwhelm 压倒；淹没；受打击
+  - 例句
+    - She answered overwhelmingly. 她压倒性地地回答。
   - 补充

@@ -1,3 +1,7 @@
+![](./inaccurate.webp)
+
+---
+
 - inaccurate
   - 发音
     - 英 /ɪn'ækjʊrət/

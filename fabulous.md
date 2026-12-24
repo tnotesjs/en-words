@@ -1,3 +1,7 @@
+![](./fabulous.webp)
+
+---
+
 - fabulous
   - 发音
     - 英 /'fæbjələs/

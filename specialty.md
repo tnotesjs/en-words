@@ -1,3 +1,7 @@
+![](./specialty.webp)
+
+---
+
 - specialty
   - 发音
     - 英 /'speʃəlti/

@@ -1,3 +1,7 @@
+![](./skeleton.webp)
+
+---
+
 - skeleton
   - 发音
     - 英 /'skelɪtn/

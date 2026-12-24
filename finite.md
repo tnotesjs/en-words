@@ -1,3 +1,7 @@
+![](./finite.webp)
+
+---
+
 - finite
   - 发音
     - 英 /'faɪnaɪt/

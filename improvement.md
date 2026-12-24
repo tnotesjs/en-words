@@ -1,3 +1,7 @@
+![](./improvement.webp)
+
+---
+
 - improvement
   - 发音
     - 英 /ɪm'pruːvm(ə)nt/

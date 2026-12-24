@@ -1,9 +1,14 @@
+![](./change.webp)
+
+---
+
 - change
   - 发音
     - 英 /tʃeɪn(d)ʒ/
     - 美 /tʃendʒ/
   - 词义
-    - v & n. 改变；变化
+    - v. 改变；变化
+    - n. 改变；变化
       - to become different, or to make something become different
   - 记忆
     - 索要(charge)零钱(change)

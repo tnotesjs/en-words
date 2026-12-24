@@ -1,3 +1,7 @@
+![](./tobacco.webp)
+
+---
+
 - tobacco
   - 发音
     - 英 /tə'bækəʊ/

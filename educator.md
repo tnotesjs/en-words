@@ -1,3 +1,7 @@
+![](./educator.webp)
+
+---
+
 - educator
   - 发音
     - 英 /'edʒʊkeɪtə/

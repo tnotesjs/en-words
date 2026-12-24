@@ -1,3 +1,7 @@
+![](./discrimination.webp)
+
+---
+
 - discrimination
   - 发音
     - 英 /dɪ,skrɪmɪ'neɪʃ(ə)n/

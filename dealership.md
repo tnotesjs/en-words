@@ -1,3 +1,7 @@
+![](./dealership.webp)
+
+---
+
 - dealership
   - 发音
     - 英 /'diːlərʃɪp/

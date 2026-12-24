@@ -1,3 +1,7 @@
+![](./portion.webp)
+
+---
+
 - portion
   - 发音
     - 英 /'pɔːrʃn/

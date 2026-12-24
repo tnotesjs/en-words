@@ -1,3 +1,7 @@
+![](./repeated.webp)
+
+---
+
 - repeated
   - 发音
     - 英 /rɪ'piːtɪd/

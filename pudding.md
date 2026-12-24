@@ -1,3 +1,7 @@
+![](./pudding.webp)
+
+---
+
 - pudding
   - 发音
     - 英 /'pʊdɪŋ/

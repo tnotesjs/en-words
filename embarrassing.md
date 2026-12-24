@@ -1,6 +1,10 @@
+![](./embarrassing.webp)
+
+---
+
 - embarrassing
   - 发音
-    - 英 /undefined/
+    - 英 /ɪm'bærəsɪŋ/
     - 美 /ɪm'bærəsɪŋ/
   - 词义
     - adj. 使人害羞的（难堪的或惭愧的）

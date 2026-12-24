@@ -1,3 +1,7 @@
+![](./tanker.webp)
+
+---
+
 - tanker
   - 发音
     - 英 /'tæŋkə/

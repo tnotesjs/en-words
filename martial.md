@@ -1,3 +1,7 @@
+![](./martial.webp)
+
+---
+
 - martial
   - 发音
     - 英 /'mɑːʃ(ə)l/

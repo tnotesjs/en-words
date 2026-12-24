@@ -1,7 +1,11 @@
+![](./guy.webp)
+
+---
+
 - guy
   - 发音
     - 英 /gaɪ/
-    - 美 /undefined/
+    - 美 /gaɪ/
   - 词义
     - n. 男人，家伙
       - a man

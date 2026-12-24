@@ -1,3 +1,7 @@
+![](./foremost.webp)
+
+---
+
 - foremost
   - 发音
     - 英 /'fɔːrmoust/

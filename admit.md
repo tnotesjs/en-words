@@ -1,3 +1,7 @@
+![](./admit.webp)
+
+---
+
 - admit
   - 发音
     - 英 /əd'mɪt/

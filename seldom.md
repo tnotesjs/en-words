@@ -1,3 +1,7 @@
+![](./seldom.webp)
+
+---
+
 - seldom
   - 发音
     - 英 /'seldəm/

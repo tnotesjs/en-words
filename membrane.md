@@ -1,3 +1,7 @@
+![](./membrane.webp)
+
+---
+
 - membrane
   - 发音
     - 英 /'membreɪn/

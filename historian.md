@@ -1,3 +1,7 @@
+![](./historian.webp)
+
+---
+
 - historian
   - 发音
     - 英 /hɪ'stɔːrɪən/

@@ -1,3 +1,7 @@
+![](./flute.webp)
+
+---
+
 - flute
   - 发音
     - 英 /fluːt/

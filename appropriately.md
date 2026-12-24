@@ -1,3 +1,7 @@
+![](./appropriately.webp)
+
+---
+
 - appropriately
   - 发音
     - 英 /əˈprəʊpriətli/

@@ -1,3 +1,7 @@
+![](./bakery.webp)
+
+---
+
 - bakery
   - 发音
     - 英 /'beɪk(ə)rɪ/

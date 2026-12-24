@@ -1,3 +1,7 @@
+![](./bible.webp)
+
+---
+
 - Bible
   - 发音
     - 英 /'baɪb(ə)l/

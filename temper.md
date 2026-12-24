@@ -1,3 +1,7 @@
+![](./temper.webp)
+
+---
+
 - temper
   - 发音
     - 英 /'tempər/

@@ -1,3 +1,7 @@
+![](./presentation.webp)
+
+---
+
 - presentation
   - 发音
     - 英 /ˌpriːzen'teɪʃn/

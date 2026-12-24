@@ -1,3 +1,7 @@
+![](./nipple.webp)
+
+---
+
 - nipple
   - 发音
     - 英 /'nɪp(ə)l/

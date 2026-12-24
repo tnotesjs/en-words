@@ -1,3 +1,7 @@
+![](./outfit.webp)
+
+---
+
 - outfit
   - 发音
     - 英 /'autfɪt/

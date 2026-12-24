@@ -1,3 +1,7 @@
+![](./department.webp)
+
+---
+
 - department
   - 发音
     - 英 /dɪ'pɑːtm(ə)nt/

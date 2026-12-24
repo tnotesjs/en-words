@@ -1,9 +1,14 @@
+![](./neglect.webp)
+
+---
+
 - neglect
   - 发音
     - 英 /nɪ'glekt/
     - 美 /nɪ'glɛkt/
   - 词义
-    - vt&n. 忽略，忽视；疏忽
+    - vt. 忽略
+    - n. 忽视；疏忽
       - to pay too little attention to something
   - 记忆
     - neg(不) + lect(选择) → 不选它 → 忽视

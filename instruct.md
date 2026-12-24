@@ -1,3 +1,7 @@
+![](./instruct.webp)
+
+---
+
 - instruct
   - 发音
     - 英 /ɪn'strʌkt/

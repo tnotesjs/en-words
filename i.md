@@ -1,7 +1,11 @@
+![](./i.webp)
+
+---
+
 - I
   - 发音
     - 英 /aɪ/
-    - 美 /undefined/
+    - 美 /aɪ/
   - 词义
     - pron. 我
       - used by the person speaking or writing to refer to himself or herself

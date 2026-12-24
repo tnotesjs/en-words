@@ -1,3 +1,7 @@
+![](./spiral.webp)
+
+---
+
 - spiral
   - 发音
     - 英 /'spaɪrəl/

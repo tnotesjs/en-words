@@ -1,9 +1,14 @@
+![](./dispatch.webp)
+
+---
+
 - dispatch
   - 发音
     - 英 /dɪ'spætʃ/
     - 美 /dɪ'spætʃ/
   - 词义
-    - vt&n. 分派，派遣；发送
+    - vt. 分派
+    - n. 派遣；发送
       - to send someone or something somewhere for a particular purpose
   - 记忆
     - dis(分开) + patch(=ped脚) → 使脚分开走 → 分派， 派遣

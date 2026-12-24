@@ -1,3 +1,7 @@
+![](./occurrence.webp)
+
+---
+
 - occurrence
   - 发音
     - 英 /ə'kʌr(ə)ns/

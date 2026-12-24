@@ -1,9 +1,14 @@
+![](./ski.webp)
+
+---
+
 - ski
   - 发音
     - 英 /skiː/
     - 美 /ski/
   - 词义
-    - n. 滑雪板vi滑雪
+    - n. 滑雪板
+    - vi. 滑雪
       - one of a pair of long thin narrow pieces of wood or plastic that you fasten to your boots and use for moving on snow or on water
   - 同根词
     - n. skiing 滑雪运动；滑雪术

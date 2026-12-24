@@ -1,3 +1,7 @@
+![](./citizen.webp)
+
+---
+
 - citizen
   - 发音
     - 英 /'sɪtɪz(ə)n/

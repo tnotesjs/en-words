@@ -1,3 +1,7 @@
+![](./wrestling.webp)
+
+---
+
 - wrestling
   - 发音
     - 英 /'reslɪŋ/

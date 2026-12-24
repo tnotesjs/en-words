@@ -1,3 +1,7 @@
+![](./behind.webp)
+
+---
+
 - behind
   - 发音
     - 英 /bɪ'haɪnd/

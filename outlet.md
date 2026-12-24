@@ -1,3 +1,7 @@
+![](./outlet.webp)
+
+---
+
 - outlet
   - 发音
     - 英 /'aʊtlet/

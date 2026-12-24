@@ -1,3 +1,7 @@
+![](./successful.webp)
+
+---
+
 - successful
   - 发音
     - 英 /sək'sesfʊl; -f(ə)l/

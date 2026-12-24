@@ -1,3 +1,7 @@
+![](./global.webp)
+
+---
+
 - global
   - 发音
     - 英 /'gləʊb(ə)l/

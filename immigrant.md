@@ -1,3 +1,7 @@
+![](./immigrant.webp)
+
+---
+
 - immigrant
   - 发音
     - 英 /'ɪmɪgrənt/

@@ -1,3 +1,7 @@
+![](./predicament.webp)
+
+---
+
 - predicament
   - 发音
     - 英 /prɪ'dɪkəm(ə)nt/

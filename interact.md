@@ -1,3 +1,7 @@
+![](./interact.webp)
+
+---
+
 - interact
   - 发音
     - 英 /ˌɪntər'ækt/

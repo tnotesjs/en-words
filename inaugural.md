@@ -1,3 +1,7 @@
+![](./inaugural.webp)
+
+---
+
 - inaugural
   - 发音
     - 英 /ɪ'nɔːgjʊr(ə)l/

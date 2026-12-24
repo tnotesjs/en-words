@@ -1,3 +1,7 @@
+![](./acquisition.webp)
+
+---
+
 - acquisition
   - 发音
     - 英 /ˌækwɪ'zɪʃn/

@@ -1,3 +1,7 @@
+![](./outline.webp)
+
+---
+
 - outline
   - 发音
     - 英 /'autlaɪn/

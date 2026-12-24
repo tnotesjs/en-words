@@ -1,3 +1,7 @@
+![](./liquor.webp)
+
+---
+
 - liquor
   - 发音
     - 英 /'likə/

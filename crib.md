@@ -1,3 +1,7 @@
+![](./crib.webp)
+
+---
+
 - crib
   - 发音
     - 英 /krɪb/
@@ -16,4 +20,6 @@
     - vt. 拘禁，关入栅栏；抄袭
       - lift
       - copy
+  - 例句
+    - The baby is asleep in the crib. 婴儿在婴儿床上睡着了。
   - 补充

@@ -1,3 +1,7 @@
+![](./defendant.webp)
+
+---
+
 - defendant
   - 发音
     - 英 /di'fendənt/

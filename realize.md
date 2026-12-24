@@ -1,3 +1,7 @@
+![](./realize.webp)
+
+---
+
 - realize
   - 发音
     - 英 /'riːəlaɪz/

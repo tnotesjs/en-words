@@ -1,3 +1,7 @@
+![](./director.webp)
+
+---
+
 - director
   - 发音
     - 英 /dɪ'rektə; daɪ-/

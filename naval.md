@@ -1,3 +1,7 @@
+![](./naval.webp)
+
+---
+
 - naval
   - 发音
     - 英 /'neɪvl/

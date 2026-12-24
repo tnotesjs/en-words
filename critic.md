@@ -1,3 +1,7 @@
+![](./critic.webp)
+
+---
+
 - critic
   - 发音
     - 英 /'krɪtɪk/

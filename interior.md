@@ -1,3 +1,7 @@
+![](./interior.webp)
+
+---
+
 - interior
   - 发音
     - 英 /ɪn'tɪriər/

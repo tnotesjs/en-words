@@ -1,3 +1,7 @@
+![](./speech.webp)
+
+---
+
 - speech
   - 发音
     - 英 /spiːtʃ/

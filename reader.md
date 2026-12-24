@@ -1,3 +1,7 @@
+![](./reader.webp)
+
+---
+
 - reader
   - 发音
     - 英 /'riːdə/

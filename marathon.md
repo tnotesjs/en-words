@@ -1,3 +1,7 @@
+![](./marathon.webp)
+
+---
+
 - marathon
   - 发音
     - 英 /'mærəθ(ə)n/

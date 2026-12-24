@@ -1,7 +1,11 @@
+![](./islam.webp)
+
+---
+
 - Islam
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈɪzlɑːm/
+    - 美 /ˈɪzlɑːm/
   - 词义
     - n. 伊斯兰教
       - the Muslim religion, which was started by Muhammad and whose holy book is the Quran (Koran)

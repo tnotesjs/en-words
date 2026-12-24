@@ -1,3 +1,7 @@
+![](./commence.webp)
+
+---
+
 - commence
   - 发音
     - 英 /kə'mens/

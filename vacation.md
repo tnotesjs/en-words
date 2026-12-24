@@ -1,3 +1,7 @@
+![](./vacation.webp)
+
+---
+
 - vacation
   - 发音
     - 英 /vəˈkeɪʃn/

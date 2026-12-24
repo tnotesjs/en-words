@@ -1,3 +1,7 @@
+![](./knock.webp)
+
+---
+
 - knock
   - 发音
     - 英 /nɒk/

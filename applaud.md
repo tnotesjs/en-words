@@ -1,3 +1,7 @@
+![](./applaud.webp)
+
+---
+
 - applaud
   - 发音
     - 英 /ə'plɔːd/

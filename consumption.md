@@ -1,3 +1,7 @@
+![](./consumption.webp)
+
+---
+
 - consumption
   - 发音
     - 英 /kən'sʌmpʃn/

@@ -1,6 +1,10 @@
+![](./wonderfully.webp)
+
+---
+
 - wonderfully
   - 发音
-    - 英 /undefined/
+    - 英 /'wʌndɚfəli/
     - 美 /'wʌndɚfəli/
   - 词义
     - adv. 令人惊讶地；奇妙地
@@ -19,4 +23,6 @@
     - adv. 精彩地；惊人地；极好地
       - prime
       - surprisingly
+  - 例句
+    - She answered wonderfully. 她令人惊讶地地回答。
   - 补充

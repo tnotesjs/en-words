@@ -1,8 +1,13 @@
+![](./record.webp)
+
+---
+
 - record
   - 发音
     - 英 /(for v.)rɪˈkɔːd; (for n.) ˈrekɔːd/
     - 美 /(for v.) rɪˈkɔrd; (for n.) ˈrekərd;ˈrɛkɚd/
   - 词义
+    - n. 唱片；记录
     - v. 记录
       - to write information down or store it in a computer or on film so that it can be looked at in the future
     - n. 最佳记录

@@ -1,9 +1,15 @@
+![](./weekly.webp)
+
+---
+
 - weekly
   - 发音
     - 英 /'wiːklɪ/
     - 美 /'wikli/
   - 词义
-    - adj. 每周的ad一周一次地n周报
+    - adj. 每周的
+    - adv. 每周一次地
+    - n. 周报；周刊
       - happening or done every week
   - 同根词
     - adj. weeklong 持续一星期的；为时一周的

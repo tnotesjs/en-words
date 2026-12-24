@@ -1,3 +1,7 @@
+![](./emperor.webp)
+
+---
+
 - emperor
   - 发音
     - 英 /'emp(ə)rə/

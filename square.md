@@ -1,8 +1,14 @@
+![](./square.webp)
+
+---
+
 - square
   - 发音
     - 英 /skweə/
     - 美 /skwɛr/
   - 词义
+    - n. 正方形；广场
+      - a shape with four equal sides, or an open area in a town
     - adj. （表示面积单位）平方的
       - having four straight equal sides and 90˚ angles at the corners
   - 同根词

@@ -1,3 +1,7 @@
+![](./numerous.webp)
+
+---
+
 - numerous
   - 发音
     - 英 /'nuːmərəs/

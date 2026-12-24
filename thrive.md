@@ -1,3 +1,7 @@
+![](./thrive.webp)
+
+---
+
 - thrive
   - 发音
     - 英 /θraɪv/

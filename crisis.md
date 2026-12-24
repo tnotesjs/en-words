@@ -1,3 +1,7 @@
+![](./crisis.webp)
+
+---
+
 - crisis
   - 发音
     - 英 /'kraɪsɪs/

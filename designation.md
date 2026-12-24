@@ -1,3 +1,7 @@
+![](./designation.webp)
+
+---
+
 - designation
   - 发音
     - 英 /dezɪg'neɪʃ(ə)n/

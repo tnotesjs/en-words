@@ -1,3 +1,7 @@
+![](./redefine.webp)
+
+---
+
 - redefine
   - 发音
     - 英 /riːdɪ'faɪn/

@@ -1,8 +1,13 @@
+![](./fire.webp)
+
+---
+
 - fire
   - 发音
     - 英 /'faɪə/
     - 美 /'faɪr/
   - 词义
+    - v. 解雇；开火
     - n. 火；火灾
       - uncontrolled flames, light, and heat that destroy and damage things
   - 记忆

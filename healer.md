@@ -1,3 +1,7 @@
+![](./healer.webp)
+
+---
+
 - healer
   - 发音
     - 英 /'hiːlə/
@@ -11,4 +15,6 @@
     - v. healing 治疗（heal的现在分词）
     - vi. heal 痊愈
     - vt. heal 治愈，痊愈；和解
+  - 例句
+    - People came to the healer for help. 人们来找这位治疗者求助。
   - 补充

@@ -1,3 +1,7 @@
+![](./devour.webp)
+
+---
+
 - devour
   - 发音
     - 英 /dɪ'vauər/

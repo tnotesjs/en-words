@@ -1,8 +1,14 @@
+![](./fly.webp)
+
+---
+
 - fly
   - 发音
     - 英 /flaɪ/
     - 美 /flaɪ/
   - 词义
+    - v. 飞；飞行
+      - to move through the air
     - n. 苍蝇
       - a small flying insect with two wings
   - 同根词

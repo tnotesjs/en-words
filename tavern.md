@@ -1,3 +1,7 @@
+![](./tavern.webp)
+
+---
+
 - tavern
   - 发音
     - 英 /'tævərn/

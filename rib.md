@@ -1,9 +1,14 @@
+![](./rib.webp)
+
+---
+
 - rib
   - 发音
     - 英 /rɪb/
     - 美 /rɪb/
   - 词义
-    - n. 肋骨vt戏弄
+    - n. 肋骨
+    - vt. 戏弄
       - one of the 12 pairs of curved bones that surround your chest
   - 同根词
     - adj. ribbed 有棱纹的；有肋骨的；呈肋状的

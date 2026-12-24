@@ -1,3 +1,7 @@
+![](./candidate.webp)
+
+---
+
 - candidate
   - 发音
     - 英 /'kændɪdət/

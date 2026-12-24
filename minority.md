@@ -1,3 +1,7 @@
+![](./minority.webp)
+
+---
+
 - minority
   - 发音
     - 英 /maɪ'nɔːrəti/

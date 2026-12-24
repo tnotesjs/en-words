@@ -1,3 +1,7 @@
+![](./humour.webp)
+
+---
+
 - humour
   - 发音
     - 英 /'hjuːmə/

@@ -1,3 +1,7 @@
+![](./doctrine.webp)
+
+---
+
 - doctrine
   - 发音
     - 英 /'dɑːktrɪn/

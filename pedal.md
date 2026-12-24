@@ -1,3 +1,7 @@
+![](./pedal.webp)
+
+---
+
 - pedal
   - 发音
     - 英 /'ped(ə)l/
@@ -5,7 +9,7 @@
   - 词义
     - n. 踏板
       - one of the two parts of a bicycle that you push round with your feet to make the bicycle go forward
-    - v. 踩的踏板
+    - v. 踩踏板；骑自行车
       - to turn or push the pedals on a bicycle or other machine with your feet
   - 近义词
     - vi. 踩踏板；骑车

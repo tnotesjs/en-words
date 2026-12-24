@@ -1,9 +1,14 @@
+![](./doubt.webp)
+
+---
+
 - doubt
   - 发音
     - 英 /daʊt/
     - 美 /daʊt/
   - 词义
-    - n&v. 怀疑,怀疑
+    - n. 怀疑
+    - v. 怀疑
       - a feeling of being not sure whether something is true or right
   - 同根词
     - adj. doubtful 可疑的；令人生疑的；疑心的；不能确定的

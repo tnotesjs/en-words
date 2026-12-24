@@ -1,3 +1,7 @@
+![](./soybean.webp)
+
+---
+
 - soybean
   - 发音
     - 英 /'sɔɪbiːn/

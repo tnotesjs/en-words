@@ -1,3 +1,7 @@
+![](./devotion.webp)
+
+---
+
 - devotion
   - 发音
     - 英 /dɪ'vəʊʃ(ə)n/

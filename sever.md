@@ -1,3 +1,7 @@
+![](./sever.webp)
+
+---
+
 - sever
   - 发音
     - 英 /'sevə/

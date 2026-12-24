@@ -1,0 +1,41 @@
+![](./existing.webp)
+
+---
+
+- existing
+  - 发音
+    - 英 /ɪɡˈzɪstɪŋ/
+    - 美 /ɪɡˈzɪstɪŋ/
+  - 词义
+    - adj. 现存的，现行的
+      - having existence or being or actuality
+    - v. 存在，实有；生活，生活方式（exist 的现在分词形式）
+  - 记忆
+    - ex（出，外面）+ ist（站立）→ 在外面的世界得以立足 → 生存
+  - 同根词
+    - adj. existent 存在的；生存的
+    - n. existence 存在，实在；生存，生活；存在物，实在物
+    - n. existent 生存者；存在的事物
+    - vi. exist 存在；生存；生活；继续存在
+  - 近义词
+    - adj. 目前的；现存的
+      - actual
+      - passing
+      - living
+      - going
+    - v. 存在（exist的现在分词）
+      - consisting
+  - 短语
+    - existing state 目前状况
+    - existing condition 现存条件
+    - existing product 现有产品
+    - existing building 现有建筑物；原有房屋
+    - existing customer 现有客户
+    - existing market 现有市场
+    - existing circumstances n. 现状
+    - existing debt 未清偿债务
+  - 例句
+    - We plan to widen the scope of our existing activities by offering more language courses. 我们计划通过开设更多的语言课程扩大我们现有的活动范围。
+    - Professor Orr has developed interesting ways of tagging chemical molecules using existing laboratory lasers. 奥尔教授已经研发出了用现有的实验室激光给化学分子贴标签的有趣方法。
+    - We should be actively breaking down these existing barriers. 我们应当积极地打破这些现存的障碍。
+  - 补充

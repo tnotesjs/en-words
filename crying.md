@@ -1,0 +1,36 @@
+![](./crying.webp)
+
+---
+
+- crying
+  - 发音
+    - 英 /ˈkraɪɪŋ/
+    - 美 /ˈkraɪɪŋ/
+  - 词义
+    - adj. 极大的，显著的；叫喊的，嚎哭的
+      - noisy with or as if with loud cries and shouts
+    - n. 哭泣，哭泣声
+      - the process of shedding tears (usually accompanied by sobs or other inarticulate sounds)
+    - v. 哭泣，流泪；喊叫，大声说出；乞求；发出刺耳的叫声，吠；（小贩）沿街叫卖（cry 的现在分词）
+  - 同根词
+    - n. cry 叫喊；叫声；口号；呼叫
+    - vi. cry 哭；叫；喊
+    - vt. cry 叫喊；哭出；大声说
+  - 近义词
+    - adj. 叫喊的，嚎哭的；显著的
+      - obvious
+      - prominent
+      - marked
+      - noted
+      - outstanding
+    - v. 哭泣；喊叫；乞求（cry的ing形式）
+      - wailing
+      - hooting
+  - 短语
+    - for crying out loud 搞什么名堂（不耐烦的一种表现）；哎呀（生气时的叹词）
+    - burst out crying 突然哭起来
+  - 例句
+    - Please stop crying and tell me what's wrong. 快别哭了，告诉我出了什么事。
+    - She was laughing and crying at the same time. 她又哭又笑。
+    - She went over to the crying child and picked her up. 她走到啼哭的孩子身边，把她抱了起来。
+  - 补充

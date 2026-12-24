@@ -1,3 +1,7 @@
+![](./bowel.webp)
+
+---
+
 - bowel
   - 发音
     - 英 /'baʊəl/

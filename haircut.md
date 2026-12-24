@@ -1,3 +1,7 @@
+![](./haircut.webp)
+
+---
+
 - haircut
   - 发音
     - 英 /'herkʌt/

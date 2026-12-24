@@ -1,3 +1,7 @@
+![](./fraud.webp)
+
+---
+
 - fraud
   - 发音
     - 英 /frɔːd/
@@ -20,6 +24,6 @@
     - click fraud 点击欺诈
     - credit fraud 信用欺诈
   - 例句
-    - {"COLLOINEXA":["electoral fraud"]} 选举欺诈
+    - electoral fraud 选举欺诈
     - She was found guilty of fraud. 她被判犯有诈骗罪。
   - 补充

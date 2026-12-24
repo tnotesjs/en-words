@@ -1,3 +1,7 @@
+![](./discount.webp)
+
+---
+
 - discount
   - 发音
     - 英 /'dɪskaʊnt/

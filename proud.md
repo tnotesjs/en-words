@@ -1,3 +1,7 @@
+![](./proud.webp)
+
+---
+
 - proud
   - 发音
     - 英 /praʊd/

@@ -1,3 +1,7 @@
+![](./strangle.webp)
+
+---
+
 - strangle
   - 发音
     - 英 /'stræŋg(ə)l/

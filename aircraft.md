@@ -1,9 +1,13 @@
+![](./aircraft.webp)
+
+---
+
 - aircraft
   - 发音
     - 英 /'eəkrɑːft/
     - 美 /'ɛr'kræft/
   - 词义
-    - n. 航行器
+    - n. 航空器；飞机
       - a plane or other vehicle that can fly
   - 近义词
     - n. [航]飞机，航空器
@@ -29,4 +33,6 @@
     - aircraft skin 飞行器外壳，飞机蒙皮
     - aircraft construction 飞机构造
     - trainer aircraft 教练机；教练飞机
+  - 例句
+    - The aircraft landed safely. 这架飞机安全着陆了。
   - 补充

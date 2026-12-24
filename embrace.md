@@ -1,3 +1,7 @@
+![](./embrace.webp)
+
+---
+
 - embrace
   - 发音
     - 英 /ɪm'breɪs/

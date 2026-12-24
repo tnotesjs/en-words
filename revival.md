@@ -1,3 +1,7 @@
+![](./revival.webp)
+
+---
+
 - revival
   - 发音
     - 英 /rɪ'vaɪvl/

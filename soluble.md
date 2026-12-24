@@ -1,3 +1,7 @@
+![](./soluble.webp)
+
+---
+
 - soluble
   - 发音
     - 英 /'sɑːljəbl/

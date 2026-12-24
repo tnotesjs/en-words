@@ -1,0 +1,33 @@
+![](./managing.webp)
+
+---
+
+- managing
+  - 发音
+    - 英 /ˈmænɪdʒɪŋ/
+    - 美 /ˈmænɪdʒɪŋ/
+  - 词义
+    - adj. 主管的，管理的；节省的，节约的
+    - v. （manage 的现在分词）管理，处理，经营；操纵，控制；设法做到，勉力完成
+      - be successful; achieve a goal
+  - 记忆
+    - man（手）+ age（表示抽象名词）→ 用手操作 → 管理
+  - 近义词
+    - adj. [管理]管理的；节约的；爱管闲事的
+      - administrative
+      - regulatory
+      - economical
+      - saving
+    - v. 管理；设法对付（manage的ing形式）
+      - engineering
+      - controlling
+      - guiding
+  - 短语
+    - managing director n. 总经理，常务董事
+    - managing editor 总编辑
+    - managing partner 管理合伙人；执行合伙人
+  - 例句
+    - She rose through the ranks to become managing director. 她从普通员工逐步晋升为总经理。
+    - In a busy world, managing your time is increasingly important. 在一个忙碌的世界里，管理好你的时间越来越重要。
+    - If I succeed in managing one, I will open more. 如果我成功管理了一家店，我将会开更多分店。
+  - 补充

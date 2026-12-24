@@ -1,3 +1,7 @@
+![](./fusion.webp)
+
+---
+
 - fusion
   - 发音
     - 英 /'fjuːʒn/

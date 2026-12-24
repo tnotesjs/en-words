@@ -1,3 +1,7 @@
+![](./pathetic.webp)
+
+---
+
 - pathetic
   - 发音
     - 英 /pə'θetɪk/

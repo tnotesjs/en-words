@@ -1,3 +1,7 @@
+![](./belly.webp)
+
+---
+
 - belly
   - 发音
     - 英 /'belɪ/

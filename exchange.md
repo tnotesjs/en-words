@@ -1,3 +1,7 @@
+![](./exchange.webp)
+
+---
+
 - exchange
   - 发音
     - 英 /ɪks'tʃeɪndʒ/

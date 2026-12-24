@@ -1,3 +1,7 @@
+![](./heave.webp)
+
+---
+
 - heave
   - 发音
     - 英 /hiːv/

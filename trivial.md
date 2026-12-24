@@ -1,3 +1,7 @@
+![](./trivial.webp)
+
+---
+
 - trivial
   - 发音
     - 英 /'trɪviəl/

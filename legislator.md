@@ -1,3 +1,7 @@
+![](./legislator.webp)
+
+---
+
 - legislator
   - 发音
     - 英 /'ledʒisleitə/

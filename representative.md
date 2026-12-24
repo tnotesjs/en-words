@@ -1,3 +1,7 @@
+![](./representative.webp)
+
+---
+
 - representative
   - 发音
     - 英 /ˌreprɪ'zentətɪv/

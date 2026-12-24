@@ -1,3 +1,7 @@
+![](./essential.webp)
+
+---
+
 - essential
   - 发音
     - 英 /ɪ'senʃl/

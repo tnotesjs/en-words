@@ -1,8 +1,14 @@
+![](./jet.webp)
+
+---
+
 - jet
   - 发音
     - 英 /jɛt/
     - 美 /dʒɛt/
   - 词义
+    - n. 喷射；喷气流
+      - a thin stream of liquid or gas that is forced out of a small hole
     - n. 喷气式飞机
       - a fast plane with a jet engine
   - 同根词

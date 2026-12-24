@@ -1,3 +1,7 @@
+![](./despite.webp)
+
+---
+
 - despite
   - 发音
     - 英 /dɪ'spaɪt/

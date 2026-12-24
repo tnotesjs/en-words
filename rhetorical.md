@@ -1,3 +1,7 @@
+![](./rhetorical.webp)
+
+---
+
 - rhetorical
   - 发音
     - 英 /rɪ'tɒrɪk(ə)l/

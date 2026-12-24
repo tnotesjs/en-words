@@ -1,3 +1,7 @@
+![](./patriotic.webp)
+
+---
+
 - patriotic
   - 发音
     - 英 /ˌpætrɪˈɒtɪk/

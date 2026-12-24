@@ -1,3 +1,7 @@
+![](./fighting.webp)
+
+---
+
 - fighting
   - 发音
     - 英 /'faɪtɪŋ/

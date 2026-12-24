@@ -1,3 +1,7 @@
+![](./wrinkle.webp)
+
+---
+
 - wrinkle
   - 发音
     - 英 /'rɪŋkl/

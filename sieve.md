@@ -1,3 +1,7 @@
+![](./sieve.webp)
+
+---
+
 - sieve
   - 发音
     - 英 /sɪv/

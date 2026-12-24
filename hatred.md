@@ -1,3 +1,7 @@
+![](./hatred.webp)
+
+---
+
 - hatred
   - 发音
     - 英 /'heɪtrɪd/

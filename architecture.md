@@ -1,3 +1,7 @@
+![](./architecture.webp)
+
+---
+
 - architecture
   - 发音
     - 英 /'ɑːkɪtektʃə/

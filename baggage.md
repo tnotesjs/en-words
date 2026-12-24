@@ -1,3 +1,7 @@
+![](./baggage.webp)
+
+---
+
 - baggage
   - 发音
     - 英 /'bægɪdʒ/

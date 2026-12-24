@@ -1,3 +1,7 @@
+![](./critique.webp)
+
+---
+
 - critique
   - 发音
     - 英 /krɪ'tiːk/

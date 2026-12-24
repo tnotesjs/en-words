@@ -1,3 +1,7 @@
+![](./preliminary.webp)
+
+---
+
 - preliminary
   - 发音
     - 英 /prɪ'lɪmɪneri/

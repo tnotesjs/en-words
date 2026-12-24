@@ -1,3 +1,7 @@
+![](./serial.webp)
+
+---
+
 - serial
   - 发音
     - 英 /'sɪərɪəl/

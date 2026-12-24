@@ -1,3 +1,7 @@
+![](./boredom.webp)
+
+---
+
 - boredom
   - 发音
     - 英 /'bɔːdəm/

@@ -1,3 +1,7 @@
+![](./mankind.webp)
+
+---
+
 - mankind
   - 发音
     - 英 /,mæn'kaɪnd/

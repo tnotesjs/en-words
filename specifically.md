@@ -1,3 +1,7 @@
+![](./specifically.webp)
+
+---
+
 - specifically
   - 发音
     - 英 /spɪ'sɪfɪkəlɪ/

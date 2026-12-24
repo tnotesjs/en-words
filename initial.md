@@ -1,3 +1,7 @@
+![](./initial.webp)
+
+---
+
 - initial
   - 发音
     - 英 /ɪ'nɪʃl/

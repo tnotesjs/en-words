@@ -1,3 +1,7 @@
+![](./consolidation.webp)
+
+---
+
 - consolidation
   - 发音
     - 英 /kən,sɒlɪ'deɪʃən/

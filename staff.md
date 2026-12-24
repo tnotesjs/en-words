@@ -1,3 +1,7 @@
+![](./staff.webp)
+
+---
+
 - staff
   - 发音
     - 英 /stæf/

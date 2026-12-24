@@ -1,3 +1,7 @@
+![](./dynamics.webp)
+
+---
+
 - dynamics
   - 发音
     - 英 /daɪ'næmɪks/

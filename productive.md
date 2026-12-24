@@ -1,3 +1,7 @@
+![](./productive.webp)
+
+---
+
 - productive
   - 发音
     - 英 /prə'dʌktɪv/

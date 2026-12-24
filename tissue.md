@@ -1,8 +1,14 @@
+![](./tissue.webp)
+
+---
+
 - tissue
   - 发音
     - 英 /'tɪʃuː/
     - 美 /'tɪʃu/
   - 词义
+    - n. （生物）组织；纸巾
+      - the material that animals and plants are made of
     - n. 纸巾，面巾纸
       - a piece of soft thin paper, used especially for blowing your nose on
   - 近义词

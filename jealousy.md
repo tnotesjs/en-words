@@ -1,3 +1,7 @@
+![](./jealousy.webp)
+
+---
+
 - jealousy
   - 发音
     - 英 /'dʒeləsɪ/

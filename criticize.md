@@ -1,3 +1,7 @@
+![](./criticize.webp)
+
+---
+
 - criticize
   - 发音
     - 英 /'krɪtɪsaɪz/

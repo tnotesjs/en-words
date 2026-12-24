@@ -1,3 +1,7 @@
+![](./politely.webp)
+
+---
+
 - politely
   - 发音
     - 英 /pə'laitli/

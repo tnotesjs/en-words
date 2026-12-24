@@ -1,3 +1,7 @@
+![](./responsive.webp)
+
+---
+
 - responsive
   - 发音
     - 英 /rɪ'spɒnsɪv/

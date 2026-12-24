@@ -1,3 +1,7 @@
+![](./digit.webp)
+
+---
+
 - digit
   - 发音
     - 英 /'didʒit/

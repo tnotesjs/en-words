@@ -1,3 +1,7 @@
+![](./impair.webp)
+
+---
+
 - impair
   - 发音
     - 英 /ɪm'per/

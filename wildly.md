@@ -1,3 +1,7 @@
+![](./wildly.webp)
+
+---
+
 - wildly
   - 发音
     - 英 /'waildli/

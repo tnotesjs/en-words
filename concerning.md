@@ -1,3 +1,7 @@
+![](./concerning.webp)
+
+---
+
 - concerning
   - 发音
     - 英 /kən'sɜːnɪŋ/

@@ -1,3 +1,7 @@
+![](./recommend.webp)
+
+---
+
 - recommend
   - 发音
     - 英 /ˌrekə'mend/

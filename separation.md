@@ -1,3 +1,7 @@
+![](./separation.webp)
+
+---
+
 - separation
   - 发音
     - 英 /sepə'reɪʃ(ə)n/

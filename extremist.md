@@ -1,3 +1,7 @@
+![](./extremist.webp)
+
+---
+
 - extremist
   - 发音
     - 英 /ɪk'striːmɪst; ek-/

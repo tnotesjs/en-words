@@ -1,3 +1,7 @@
+![](./obligation.webp)
+
+---
+
 - obligation
   - 发音
     - 英 /ɒblɪ'geɪʃ(ə)n/

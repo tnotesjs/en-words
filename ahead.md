@@ -1,9 +1,14 @@
+![](./ahead.webp)
+
+---
+
 - ahead
   - 发音
     - 英 /ə'hed/
     - 美 /ə'hɛd/
   - 词义
-    - a&ad. 在前,向前
+    - adj. 在前
+    - adv. 向前
   - 近义词
     - adv. 领先；向前；预先
       - forth
@@ -35,4 +40,6 @@
     - ahead of the game 领先，占优势；捷足先登
     - get ahead of v. 胜过
     - think ahead 事先考虑；预见
+  - 例句
+    - Go ahead and start. 开始吧。
   - 补充

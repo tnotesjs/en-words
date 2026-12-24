@@ -1,3 +1,7 @@
+![](./romance.webp)
+
+---
+
 - romance
   - 发音
     - 英 /rə(ʊ)'mæns; 'rəʊmæns/

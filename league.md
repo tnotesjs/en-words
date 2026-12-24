@@ -1,3 +1,7 @@
+![](./league.webp)
+
+---
+
 - league
   - 发音
     - 英 /liːg/

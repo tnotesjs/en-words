@@ -1,3 +1,7 @@
+![](./familiar.webp)
+
+---
+
 - familiar
   - 发音
     - 英 /fə'mɪlɪə/

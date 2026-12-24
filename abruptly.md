@@ -1,3 +1,7 @@
+![](./abruptly.webp)
+
+---
+
 - abruptly
   - 发音
     - 英 /ə'brʌptli/

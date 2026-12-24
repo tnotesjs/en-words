@@ -1,3 +1,7 @@
+![](./afterward.webp)
+
+---
+
 - afterward
   - 发音
     - 英 /'ɑːftəwəd/

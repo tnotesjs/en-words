@@ -1,3 +1,7 @@
+![](./wireless.webp)
+
+---
+
 - wireless
   - 发音
     - 英 /ˈwʌɪəlɪs/

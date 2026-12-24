@@ -1,3 +1,7 @@
+![](./appreciate.webp)
+
+---
+
 - appreciate
   - 发音
     - 英 /ə'priːʃieɪt/

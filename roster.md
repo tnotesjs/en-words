@@ -1,3 +1,7 @@
+![](./roster.webp)
+
+---
+
 - roster
   - 发音
     - 英 /'rɒstə/

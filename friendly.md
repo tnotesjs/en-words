@@ -1,3 +1,7 @@
+![](./friendly.webp)
+
+---
+
 - friendly
   - 发音
     - 英 /ˈfrendlɪ/

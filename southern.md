@@ -1,3 +1,7 @@
+![](./southern.webp)
+
+---
+
 - southern
   - 发音
     - 英 /'sʌð(ə)n/

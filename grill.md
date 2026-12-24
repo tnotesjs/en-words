@@ -1,3 +1,7 @@
+![](./grill.webp)
+
+---
+
 - grill
   - 发音
     - 英 /grɪl/

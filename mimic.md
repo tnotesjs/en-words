@@ -1,3 +1,7 @@
+![](./mimic.webp)
+
+---
+
 - mimic
   - 发音
     - 英 /'mɪmɪk/

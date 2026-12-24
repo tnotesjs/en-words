@@ -1,3 +1,7 @@
+![](./regimen.webp)
+
+---
+
 - regimen
   - 发音
     - 英 /'redʒimen/

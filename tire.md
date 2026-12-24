@@ -1,9 +1,15 @@
+![](./tire.webp)
+
+---
+
 - tire
   - 发音
     - 英 /taɪə/
     - 美 /'taɪɚ/
   - 词义
-    - n&v. 疲劳,厌倦
+    - n. 轮胎
+    - n. 疲劳
+    - v. 厌倦
       - to start to feel tired, or make someone feel tired
   - 同根词
     - adj. tired 疲倦的；厌倦的，厌烦的

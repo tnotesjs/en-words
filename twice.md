@@ -1,3 +1,7 @@
+![](./twice.webp)
+
+---
+
 - twice
   - 发音
     - 英 /twaɪs/

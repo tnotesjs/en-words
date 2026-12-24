@@ -1,3 +1,7 @@
+![](./compose.webp)
+
+---
+
 - compose
   - 发音
     - 英 /kəm'pouz/

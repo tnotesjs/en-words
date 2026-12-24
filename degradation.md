@@ -1,3 +1,7 @@
+![](./degradation.webp)
+
+---
+
 - degradation
   - 发音
     - 英 /,degrə'deɪʃ(ə)n/

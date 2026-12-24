@@ -1,3 +1,7 @@
+![](./invention.webp)
+
+---
+
 - invention
   - 发音
     - 英 /ɪn'venʃ(ə)n/

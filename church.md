@@ -1,3 +1,7 @@
+![](./church.webp)
+
+---
+
 - church
   - 发音
     - 英 /tʃɜːtʃ/

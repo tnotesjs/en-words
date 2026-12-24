@@ -1,3 +1,7 @@
+![](./misconception.webp)
+
+---
+
 - misconception
   - 发音
     - 英 /mɪskən'sepʃ(ə)n/

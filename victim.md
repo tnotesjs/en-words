@@ -1,3 +1,7 @@
+![](./victim.webp)
+
+---
+
 - victim
   - 发音
     - 英 /'vɪktɪm/

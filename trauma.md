@@ -1,3 +1,7 @@
+![](./trauma.webp)
+
+---
+
 - trauma
   - 发音
     - 英 /'traumə/

@@ -1,3 +1,7 @@
+![](./fossil.webp)
+
+---
+
 - fossil
   - 发音
     - 英 /'fɑːsl/

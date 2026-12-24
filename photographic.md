@@ -1,3 +1,7 @@
+![](./photographic.webp)
+
+---
+
 - photographic
   - 发音
     - 英 /'fəutəˌgræfik/

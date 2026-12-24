@@ -1,3 +1,7 @@
+![](./annual.webp)
+
+---
+
 - annual
   - 发音
     - 英 /'ænjuəl/

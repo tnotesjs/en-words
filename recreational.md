@@ -1,3 +1,7 @@
+![](./recreational.webp)
+
+---
+
 - recreational
   - 发音
     - 英 /rekrɪ'eɪʃənl/

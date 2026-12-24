@@ -1,3 +1,7 @@
+![](./conceive.webp)
+
+---
+
 - conceive
   - 发音
     - 英 /kən'siːv/

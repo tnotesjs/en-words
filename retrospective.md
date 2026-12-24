@@ -1,3 +1,7 @@
+![](./retrospective.webp)
+
+---
+
 - retrospective
   - 发音
     - 英 /ˌretrə'spektɪv/

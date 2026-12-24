@@ -1,3 +1,7 @@
+![](./extremely.webp)
+
+---
+
 - extremely
   - 发音
     - 英 /ɪk'striːmlɪ; ek-/

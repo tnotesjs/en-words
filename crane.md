@@ -1,3 +1,7 @@
+![](./crane.webp)
+
+---
+
 - crane
   - 发音
     - 英 /kreɪn/

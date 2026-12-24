@@ -1,3 +1,7 @@
+![](./metaphor.webp)
+
+---
+
 - metaphor
   - 发音
     - 英 /'metəfər/

@@ -1,3 +1,7 @@
+![](./publish.webp)
+
+---
+
 - publish
   - 发音
     - 英 /'pʌblɪʃ/

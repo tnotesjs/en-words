@@ -1,3 +1,7 @@
+![](./broadcast.webp)
+
+---
+
 - broadcast
   - 发音
     - 英 /'brɔːdkæst/

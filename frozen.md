@@ -1,3 +1,7 @@
+![](./frozen.webp)
+
+---
+
 - frozen
   - 发音
     - 英 /'frəʊzn/

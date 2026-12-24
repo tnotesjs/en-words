@@ -1,3 +1,7 @@
+![](./plain.webp)
+
+---
+
 - plain
   - 发音
     - 英 /pleɪn/

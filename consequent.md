@@ -1,3 +1,7 @@
+![](./consequent.webp)
+
+---
+
 - consequent
   - 发音
     - 英 /'kɒnsɪkw(ə)nt/

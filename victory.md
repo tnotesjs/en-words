@@ -1,3 +1,7 @@
+![](./victory.webp)
+
+---
+
 - victory
   - 发音
     - 英 /'vɪkt(ə)rɪ/

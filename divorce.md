@@ -1,3 +1,7 @@
+![](./divorce.webp)
+
+---
+
 - divorce
   - 发音
     - 英 /dɪ'vɔːrs/

@@ -1,9 +1,13 @@
+![](./toxic.webp)
+
+---
+
 - toxic
   - 发音
     - 英 /'tɑːksɪk/
     - 美 /'tɑksɪk/
   - 词义
-    - adj. 有毒的；中毒的
+    - adj. 有毒的
       - containing poison, or caused by poisonous substances
   - 记忆
     - 逃(一)个是(一)个 → 酒里有毒， 赶快逃 → 有毒的

@@ -1,9 +1,13 @@
+![](./season.webp)
+
+---
+
 - season
   - 发音
     - 英 /'siːz(ə)n/
     - 美 /'sizn/
   - 词义
-    - n. 度假旺季；节期
+    - n. 季节；季
       - one of the main periods into which a year is divided, each of which has a particular type of weather. The seasons are spring, summer, autumn, and winter
   - 同根词
     - adj. seasonal 季节的；周期性的；依照季节的

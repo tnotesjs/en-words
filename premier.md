@@ -1,3 +1,7 @@
+![](./premier.webp)
+
+---
+
 - premier
   - 发音
     - 英 /prɪ'mɪr/

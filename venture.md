@@ -1,3 +1,7 @@
+![](./venture.webp)
+
+---
+
 - venture
   - 发音
     - 英 /'ventʃər/

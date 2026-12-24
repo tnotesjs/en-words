@@ -1,3 +1,7 @@
+![](./erotic.webp)
+
+---
+
 - erotic
   - 发音
     - 英 /ɪ'rɒtɪk/

@@ -1,3 +1,7 @@
+![](./technician.webp)
+
+---
+
 - technician
   - 发音
     - 英 /tek'nɪʃ(ə)n/

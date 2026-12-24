@@ -1,3 +1,7 @@
+![](./comedian.webp)
+
+---
+
 - comedian
   - 发音
     - 英 /kə'miːdɪən/

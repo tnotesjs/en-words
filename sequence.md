@@ -1,3 +1,7 @@
+![](./sequence.webp)
+
+---
+
 - sequence
   - 发音
     - 英 /'siːkwəns/

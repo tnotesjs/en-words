@@ -1,8 +1,13 @@
+![](./spring.webp)
+
+---
+
 - spring
   - 发音
     - 英 /sprɪŋ/
     - 美 /sprɪŋ/
   - 词义
+    - n. 弹簧；泉
     - n. 春天
       - the season between winter and summer when leaves and flowers appear
   - 记忆

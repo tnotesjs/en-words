@@ -1,3 +1,7 @@
+![](./rugged.webp)
+
+---
+
 - rugged
   - 发音
     - 英 /'rʌgɪd/

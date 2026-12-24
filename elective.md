@@ -1,3 +1,7 @@
+![](./elective.webp)
+
+---
+
 - elective
   - 发音
     - 英 /ɪ'lektɪv/

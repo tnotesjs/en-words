@@ -1,3 +1,7 @@
+![](./profitable.webp)
+
+---
+
 - profitable
   - 发音
     - 英 /'prɒfɪtəb(ə)l/

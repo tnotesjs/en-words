@@ -1,8 +1,14 @@
+![](./book.webp)
+
+---
+
 - book
   - 发音
     - 英 /bʊk/
     - 美 /bʊk/
   - 词义
+    - n. 书；书籍
+      - a set of printed pages fastened together
     - v. 预订
       - to make arrangements to stay in a place, eat in a restaurant, go to a theatre etc at a particular time in the future
   - 同根词

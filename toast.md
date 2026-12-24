@@ -1,3 +1,7 @@
+![](./toast.webp)
+
+---
+
 - toast
   - 发音
     - 英 /təʊst/

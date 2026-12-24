@@ -1,3 +1,7 @@
+![](./complication.webp)
+
+---
+
 - complication
   - 发音
     - 英 /kɒmplɪ'keɪʃ(ə)n/

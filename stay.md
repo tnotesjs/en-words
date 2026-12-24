@@ -1,8 +1,14 @@
+![](./stay.webp)
+
+---
+
 - stay
   - 发音
     - 英 /steɪ/
     - 美 /steɪ/
   - 词义
+    - v. 停留；保持
+      - to continue to be in a place or condition
     - n. 逗留；停留
       - a limited time of living in a place
   - 同根词

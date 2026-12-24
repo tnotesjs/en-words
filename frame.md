@@ -1,3 +1,7 @@
+![](./frame.webp)
+
+---
+
 - frame
   - 发音
     - 英 /freɪm/

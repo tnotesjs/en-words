@@ -1,3 +1,7 @@
+![](./smear.webp)
+
+---
+
 - smear
   - 发音
     - 英 /smɪr/

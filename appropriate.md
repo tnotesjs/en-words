@@ -1,3 +1,7 @@
+![](./appropriate.webp)
+
+---
+
 - appropriate
   - 发音
     - 英 /əˈprəʊprɪət;(for v.)əˈprəʊprɪeɪt/

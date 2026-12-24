@@ -1,3 +1,7 @@
+![](./summer.webp)
+
+---
+
 - summer
   - 发音
     - 英 /'sʌmə/

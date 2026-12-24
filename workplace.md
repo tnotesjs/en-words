@@ -1,3 +1,7 @@
+![](./workplace.webp)
+
+---
+
 - workplace
   - 发音
     - 英 /'wɜːkpleɪs/

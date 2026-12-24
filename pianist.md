@@ -1,3 +1,7 @@
+![](./pianist.webp)
+
+---
+
 - pianist
   - 发音
     - 英 /'pɪənɪst/

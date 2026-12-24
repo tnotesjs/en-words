@@ -1,3 +1,7 @@
+![](./ideology.webp)
+
+---
+
 - ideology
   - 发音
     - 英 /ˌaɪdi'ɑːlədʒi/

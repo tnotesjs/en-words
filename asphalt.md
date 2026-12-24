@@ -1,3 +1,7 @@
+![](./asphalt.webp)
+
+---
+
 - asphalt
   - 发音
     - 英 /'æsfælt; -əlt/

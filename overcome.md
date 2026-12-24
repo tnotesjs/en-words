@@ -1,3 +1,7 @@
+![](./overcome.webp)
+
+---
+
 - overcome
   - 发音
     - 英 /ˌouvər'kʌm/

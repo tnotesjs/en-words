@@ -1,3 +1,7 @@
+![](./renowned.webp)
+
+---
+
 - renowned
   - 发音
     - 英 /rɪ'naʊnd/

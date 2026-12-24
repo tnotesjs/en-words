@@ -1,3 +1,7 @@
+![](./adverse.webp)
+
+---
+
 - adverse
   - 发音
     - 英 /'ædvɜːrs/

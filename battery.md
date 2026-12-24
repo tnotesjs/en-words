@@ -1,3 +1,7 @@
+![](./battery.webp)
+
+---
+
 - battery
   - 发音
     - 英 /'bætri/

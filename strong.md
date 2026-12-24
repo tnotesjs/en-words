@@ -1,3 +1,7 @@
+![](./strong.webp)
+
+---
+
 - strong
   - 发音
     - 英 /strɒŋ/

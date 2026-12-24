@@ -1,6 +1,10 @@
+![](./accurately.webp)
+
+---
+
 - accurately
   - 发音
-    - 英 /undefined/
+    - 英 /ˈækjərətli/
     - 美 /ˈækjərətli/
   - 词义
     - adv. 精确地，准确地

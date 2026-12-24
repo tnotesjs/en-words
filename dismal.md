@@ -1,3 +1,7 @@
+![](./dismal.webp)
+
+---
+
 - dismal
   - 发音
     - 英 /'dɪzməl/

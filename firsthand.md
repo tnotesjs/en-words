@@ -1,3 +1,7 @@
+![](./firsthand.webp)
+
+---
+
 - firsthand
   - 发音
     - 英 /'fɜːst'hænd/
@@ -17,4 +21,6 @@
       - fair
   - 短语
     - firsthand information 第一手资料
+  - 例句
+    - She has firsthand experience of the problem. 她对这个问题有第一手经验。
   - 补充

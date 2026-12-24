@@ -1,3 +1,7 @@
+![](./observer.webp)
+
+---
+
 - observer
   - 发音
     - 英 /əb'zɜːvə/

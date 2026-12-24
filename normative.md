@@ -1,3 +1,7 @@
+![](./normative.webp)
+
+---
+
 - normative
   - 发音
     - 英 /'nɔːmətɪv/

@@ -1,3 +1,7 @@
+![](./cartridge.webp)
+
+---
+
 - cartridge
   - 发音
     - 英 /'kɑːtridʒ/

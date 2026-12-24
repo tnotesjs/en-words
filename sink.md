@@ -1,8 +1,14 @@
+![](./sink.webp)
+
+---
+
 - sink
   - 发音
     - 英 /sɪŋk/
     - 美 /sɪŋk/
   - 词义
+    - n. 水槽；洗涤槽
+      - a large open container in a kitchen or bathroom, used for washing dishes, hands etc
     - v. 下沉
       - to go down below the surface of water, mud etc
   - 同根词

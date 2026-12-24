@@ -1,3 +1,7 @@
+![](./highlight.webp)
+
+---
+
 - highlight
   - 发音
     - 英 /'haɪlaɪt/

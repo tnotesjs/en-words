@@ -1,3 +1,7 @@
+![](./biodiversity.webp)
+
+---
+
 - biodiversity
   - 发音
     - 英 /,baɪə(ʊ)daɪ'vɜːsɪtɪ/

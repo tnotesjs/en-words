@@ -1,3 +1,7 @@
+![](./master.webp)
+
+---
+
 - master
   - 发音
     - 英 /'mɑːstə/

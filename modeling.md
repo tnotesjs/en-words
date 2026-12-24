@@ -1,9 +1,13 @@
+![](./modeling.webp)
+
+---
+
 - modeling
   - 发音
     - 英 /'mɑːdlɪŋ/
     - 美 /'mɑdlɪŋ/
   - 词义
-    - n. 立体感；建模，造型
+    - n. 建模；造型；模特表演
       - the act or an instance of making a model 
   - 同根词
     - adj. model 模范的；作模型用的
@@ -28,4 +32,6 @@
     - stochastic modeling 随机模型
     - modeling algorithm 建模算法
     - behavior modeling 行为建模；行为模拟；行为模仿
+  - 例句
+    - She works in fashion modeling. 她从事时装模特工作。
   - 补充

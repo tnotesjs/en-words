@@ -1,3 +1,7 @@
+![](./slice.webp)
+
+---
+
 - slice
   - 发音
     - 英 /slaɪs/

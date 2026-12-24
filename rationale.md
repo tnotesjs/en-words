@@ -1,3 +1,7 @@
+![](./rationale.webp)
+
+---
+
 - rationale
   - 发音
     - 英 /,ræʃə'nɑːl/

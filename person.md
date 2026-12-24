@@ -1,3 +1,7 @@
+![](./person.webp)
+
+---
+
 - person
   - 发音
     - 英 /'pɜːs(ə)n/

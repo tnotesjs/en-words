@@ -1,3 +1,7 @@
+![](./disbelief.webp)
+
+---
+
 - disbelief
   - 发音
     - 英 /dɪsbɪ'liːf/

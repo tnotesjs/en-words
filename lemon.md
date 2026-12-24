@@ -1,3 +1,7 @@
+![](./lemon.webp)
+
+---
+
 - lemon
   - 发音
     - 英 /'lemən/

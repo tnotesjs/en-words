@@ -1,3 +1,7 @@
+![](./steady.webp)
+
+---
+
 - steady
   - 发音
     - 英 /'stedi/

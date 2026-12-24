@@ -1,3 +1,7 @@
+![](./stoop.webp)
+
+---
+
 - stoop
   - 发音
     - 英 /stuːp/

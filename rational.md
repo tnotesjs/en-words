@@ -1,3 +1,7 @@
+![](./rational.webp)
+
+---
+
 - rational
   - 发音
     - 英 /'ræʃ(ə)n(ə)l/

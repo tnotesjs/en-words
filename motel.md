@@ -1,3 +1,7 @@
+![](./motel.webp)
+
+---
+
 - motel
   - 发音
     - 英 /məʊ'tel/

@@ -1,3 +1,7 @@
+![](./implicate.webp)
+
+---
+
 - implicate
   - 发音
     - 英 /'ɪmplɪkeɪt/

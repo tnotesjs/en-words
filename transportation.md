@@ -1,3 +1,7 @@
+![](./transportation.webp)
+
+---
+
 - transportation
   - 发音
     - 英 /ˌtrænspɔːr'teɪʃn/

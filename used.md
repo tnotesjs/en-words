@@ -1,10 +1,14 @@
+![](./used.webp)
+
+---
+
 - used
   - 发音
     - 英 /juːzd/
     - 美 /juzd/
   - 词义
     - adj. 习惯的；二手的，使用过的
-    - v. 用（use的过去式）；（usedto）过去常做
+    - v. 用（use的过去式）；（used to）过去常常
   - 同根词
     - adj. usable 可用的；合用的（等于useable）
     - adj. useful 有用的，有益的；有帮助的

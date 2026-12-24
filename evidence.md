@@ -1,3 +1,7 @@
+![](./evidence.webp)
+
+---
+
 - evidence
   - 发音
     - 英 /'evɪdəns/

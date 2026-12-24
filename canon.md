@@ -1,7 +1,11 @@
+![](./canon.webp)
+
+---
+
 - canon
   - 发音
     - 英 /'kænən/
-    - 美 /undefined/
+    - 美 /'kænən/
   - 词义
     - n. 教规；正典，经典圣经；真作集
       - all the books that are recognized as being the most important pieces of literature

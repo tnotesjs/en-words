@@ -1,9 +1,14 @@
+![](./brood.webp)
+
+---
+
 - brood
   - 发音
     - 英 /bruːd/
     - 美 /brud/
   - 词义
-    - v. 沉思；孵蛋n一窝
+    - v. 沉思；孵蛋
+    - n. 一窝
       - to keep thinking about something that you are worried or upset about
   - 同根词
     - adj. brooding 沉思的；徘徊不去的

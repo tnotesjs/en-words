@@ -1,3 +1,7 @@
+![](./environmental.webp)
+
+---
+
 - environmental
   - 发音
     - 英 /ɪnˌvaɪrən'mentl/

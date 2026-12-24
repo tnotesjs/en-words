@@ -1,3 +1,7 @@
+![](./uneasy.webp)
+
+---
+
 - uneasy
   - 发音
     - 英 /ʌn'iːzɪ/

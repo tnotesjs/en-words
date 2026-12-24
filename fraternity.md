@@ -1,3 +1,7 @@
+![](./fraternity.webp)
+
+---
+
 - fraternity
   - 发音
     - 英 /frə'tɜːnɪtɪ/

@@ -1,7 +1,11 @@
+![](./low.webp)
+
+---
+
 - low
   - 发音
     - 英 /ləʊ/
-    - 美 /undefined/
+    - 美 /ləʊ/
   - 词义
     - adj. 矮的；低的
       - bad, or below an acceptable or usual level or quality

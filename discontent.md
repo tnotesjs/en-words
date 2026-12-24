@@ -1,9 +1,15 @@
+![](./discontent.webp)
+
+---
+
 - discontent
   - 发音
     - 英 /dɪskən'tent/
     - 美 /,dɪskən'tɛnt/
   - 词义
-    - n. 不满a不满的vt使不满
+    - n. 不满
+    - adj. 不满的
+    - vt. 使不满
       - a feeling of being unhappy and not satisfied with the situation you are in
   - 同根词
     - adj. discontented 不满的；不满意的

@@ -1,3 +1,7 @@
+![](./cloak.webp)
+
+---
+
 - cloak
   - 发音
     - 英 /kləʊk/
@@ -15,4 +19,6 @@
       - obscure
   - 短语
     - under the cloak of ◎在…的掩护下；趁着…
+  - 例句
+    - She wrapped a cloak around her shoulders. 她把斗篷披在肩上。
   - 补充

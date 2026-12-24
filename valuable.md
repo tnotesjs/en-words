@@ -1,3 +1,7 @@
+![](./valuable.webp)
+
+---
+
 - valuable
   - 发音
     - 英 /'væljʊəb(ə)l/

@@ -1,3 +1,7 @@
+![](./liberalization.webp)
+
+---
+
 - liberalization
   - 发音
     - 英 /,lɪbərəlaɪ'zeɪʃən/

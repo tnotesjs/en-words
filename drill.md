@@ -1,3 +1,7 @@
+![](./drill.webp)
+
+---
+
 - drill
   - 发音
     - 英 /drɪl/

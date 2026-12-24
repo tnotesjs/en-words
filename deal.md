@@ -1,8 +1,13 @@
+![](./deal.webp)
+
+---
+
 - deal
   - 发音
     - 英 /diːl/
     - 美 /dil/
   - 词义
+    - v. 处理；对付
     - n. 协议
       - an agreement or arrangement, especially in business or politics, that helps both sides involved
   - 记忆

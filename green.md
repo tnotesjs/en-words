@@ -1,3 +1,7 @@
+![](./green.webp)
+
+---
+
 - green
   - 发音
     - 英 /griːn/

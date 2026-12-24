@@ -1,3 +1,7 @@
+![](./bulletin.webp)
+
+---
+
 - bulletin
   - 发音
     - 英 /'bulətɪn/

@@ -1,3 +1,7 @@
+![](./judicial.webp)
+
+---
+
 - judicial
   - 发音
     - 英 /dʒuː'dɪʃ(ə)l/

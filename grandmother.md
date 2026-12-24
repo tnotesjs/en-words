@@ -1,3 +1,7 @@
+![](./grandmother.webp)
+
+---
+
 - grandmother
   - 发音
     - 英 /'græn(d)mʌðə/

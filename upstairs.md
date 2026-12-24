@@ -1,3 +1,7 @@
+![](./upstairs.webp)
+
+---
+
 - upstairs
   - 发音
     - 英 /ʌp'steəz/

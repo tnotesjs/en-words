@@ -1,3 +1,7 @@
+![](./novice.webp)
+
+---
+
 - novice
   - 发音
     - 英 /'nɑːvɪs/

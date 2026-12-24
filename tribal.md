@@ -1,3 +1,7 @@
+![](./tribal.webp)
+
+---
+
 - tribal
   - 发音
     - 英 /'traɪbl/

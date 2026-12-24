@@ -1,3 +1,7 @@
+![](./justice.webp)
+
+---
+
 - justice
   - 发音
     - 英 /'dʒʌstɪs/

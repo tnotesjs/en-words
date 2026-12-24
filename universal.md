@@ -1,3 +1,7 @@
+![](./universal.webp)
+
+---
+
 - universal
   - 发音
     - 英 /ˌjuːnɪ'vɜːrsl/

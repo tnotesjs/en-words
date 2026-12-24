@@ -1,3 +1,7 @@
+![](./first.webp)
+
+---
+
 - first
   - 发音
     - 英 /fɜːst/

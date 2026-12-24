@@ -1,3 +1,7 @@
+![](./cater.webp)
+
+---
+
 - cater
   - 发音
     - 英 /'keɪtər/

@@ -1,3 +1,7 @@
+![](./legislature.webp)
+
+---
+
 - legislature
   - 发音
     - 英 /'ledʒɪsleɪtʃər/

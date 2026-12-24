@@ -1,3 +1,7 @@
+![](./documentary.webp)
+
+---
+
 - documentary
   - 发音
     - 英 /ˌdɑːkju'mentri/

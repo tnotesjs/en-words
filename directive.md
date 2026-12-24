@@ -1,3 +1,7 @@
+![](./directive.webp)
+
+---
+
 - directive
   - 发音
     - 英 /dɪ'rektɪv; daɪ-/

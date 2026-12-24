@@ -1,3 +1,7 @@
+![](./disruptive.webp)
+
+---
+
 - disruptive
   - 发音
     - 英 /dɪs'rʌptɪv/

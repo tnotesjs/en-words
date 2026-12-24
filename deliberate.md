@@ -1,3 +1,7 @@
+![](./deliberate.webp)
+
+---
+
 - deliberate
   - 发音
     - 英 /dɪ'lɪb(ə)rət/

@@ -1,3 +1,7 @@
+![](./implicit.webp)
+
+---
+
 - implicit
   - 发音
     - 英 /ɪm'plɪsɪt/

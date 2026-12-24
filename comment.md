@@ -1,9 +1,14 @@
+![](./comment.webp)
+
+---
+
 - comment
   - 发音
     - 英 /'kɑːment/
     - 美 /'kɑmɛnt/
   - 词义
-    - v&n. 评论；注释
+    - v. 评论；注释
+    - n. 评论；注释
       - an opinion that you express about someone or something
   - 记忆
     - com(共同) + ment(想法； 思考) → 共同进行思考 → 评论

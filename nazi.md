@@ -1,7 +1,11 @@
+![](./nazi.webp)
+
+---
+
 - Nazi
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈnɑːtsi/
+    - 美 /ˈnɑːtsi/
   - 词义
     - n. 纳粹党人
       - a member of the National Socialist Party of Adolf Hitler which controlled Germany from 1933 to 1945

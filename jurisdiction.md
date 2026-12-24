@@ -1,3 +1,7 @@
+![](./jurisdiction.webp)
+
+---
+
 - jurisdiction
   - 发音
     - 英 /,dʒʊərɪs'dɪkʃ(ə)n/

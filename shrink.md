@@ -1,3 +1,7 @@
+![](./shrink.webp)
+
+---
+
 - shrink
   - 发音
     - 英 /ʃrɪŋk/

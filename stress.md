@@ -1,3 +1,7 @@
+![](./stress.webp)
+
+---
+
 - stress
   - 发音
     - 英 /stres/

@@ -1,3 +1,7 @@
+![](./foul.webp)
+
+---
+
 - foul
   - 发音
     - 英 /faul/

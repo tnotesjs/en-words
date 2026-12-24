@@ -1,3 +1,7 @@
+![](./therefore.webp)
+
+---
+
 - therefore
   - 发音
     - 英 /'ðerfɔːr/

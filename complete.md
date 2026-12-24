@@ -1,8 +1,15 @@
+![](./complete.webp)
+
+---
+
 - complete
   - 发音
     - 英 /kəm'pliːt/
     - 美 /kəm'plit/
   - 词义
+    - adj. 完整的；完全的
+      - including all parts
+    - v. 完成
     - v. 把⋯⋯填完整；使完全
       - to make something whole or perfect by adding what is missing
   - 记忆

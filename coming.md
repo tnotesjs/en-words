@@ -1,0 +1,36 @@
+![](./coming.webp)
+
+---
+
+- coming
+  - 发音
+    - 英 /ˈkʌmɪŋ/
+    - 美 /ˈkʌmɪŋ/
+  - 词义
+    - adj. 即将发生的，下一个的；有希望成功的，有前途的
+      - of the relatively near future
+    - n. 到来，来临
+      - the act of drawing spatially closer to something
+    - v. 来；到达；延伸到（come的现在分词形式）
+  - 同根词
+    - int. come 嗨！
+    - n. comer 来者，来的人；有成功希望的人
+    - vi. come 来；开始；出现；发生；变成；到达
+    - vt. come 做；假装；将满（…岁）
+  - 近义词
+    - adj. 即将到来的；接着的；前途有望的
+      - following
+      - oncoming
+    - n. 来到；到达
+      - arrival
+      - arrived at
+  - 短语
+    - coming soon 即将来临
+    - coming of age 成年；成熟
+    - coming from 来自
+    - coming out 出来；出版；公开
+  - 例句
+    - You're coming? I'm so pleased. 你要来呀？我太高兴了。
+    - You're both coming? Splendid! 你们俩都要来？太好了！
+    - Oh, look! The sun's coming out! 噢，看！太阳出来啦！
+  - 补充

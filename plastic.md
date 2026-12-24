@@ -1,3 +1,7 @@
+![](./plastic.webp)
+
+---
+
 - plastic
   - 发音
     - 英 /'plæstɪk/

@@ -1,3 +1,7 @@
+![](./indeed.webp)
+
+---
+
 - indeed
   - 发音
     - 英 /ɪn'diːd/

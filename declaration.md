@@ -1,3 +1,7 @@
+![](./declaration.webp)
+
+---
+
 - declaration
   - 发音
     - 英 /deklə'reɪʃ(ə)n/

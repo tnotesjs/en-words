@@ -1,3 +1,7 @@
+![](./execution.webp)
+
+---
+
 - execution
   - 发音
     - 英 /,eksɪ'kjuːʃ(ə)n/

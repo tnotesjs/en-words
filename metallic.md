@@ -1,3 +1,7 @@
+![](./metallic.webp)
+
+---
+
 - metallic
   - 发音
     - 英 /mə'tælɪk/

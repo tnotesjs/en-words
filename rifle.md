@@ -1,3 +1,7 @@
+![](./rifle.webp)
+
+---
+
 - rifle
   - 发音
     - 英 /'raɪf(ə)l/

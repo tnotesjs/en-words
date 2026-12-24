@@ -1,3 +1,7 @@
+![](./realm.webp)
+
+---
+
 - realm
   - 发音
     - 英 /relm/

@@ -1,3 +1,7 @@
+![](./scholarship.webp)
+
+---
+
 - scholarship
   - 发音
     - 英 /'skɑːlərʃɪp/

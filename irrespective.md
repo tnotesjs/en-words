@@ -1,3 +1,7 @@
+![](./irrespective.webp)
+
+---
+
 - irrespective
   - 发音
     - 英 /ɪrɪ'spektɪv/

@@ -1,3 +1,7 @@
+![](./nonsense.webp)
+
+---
+
 - nonsense
   - 发音
     - 英 /'nɑːnsens/

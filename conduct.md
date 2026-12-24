@@ -1,3 +1,7 @@
+![](./conduct.webp)
+
+---
+
 - conduct
   - 发音
     - 英 /'kɒndʌkt/

@@ -1,3 +1,7 @@
+![](./living.webp)
+
+---
+
 - living
   - 发音
     - 英 /'lɪvɪŋ/

@@ -1,3 +1,7 @@
+![](./smoothly.webp)
+
+---
+
 - smoothly
   - 发音
     - 英 /'smuːðli/

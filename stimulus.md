@@ -1,3 +1,7 @@
+![](./stimulus.webp)
+
+---
+
 - stimulus
   - 发音
     - 英 /'stɪmjələs/

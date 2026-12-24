@@ -1,3 +1,7 @@
+![](./essay.webp)
+
+---
+
 - essay
   - 发音
     - 英 /'eseɪ/

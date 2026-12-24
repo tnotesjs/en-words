@@ -1,3 +1,7 @@
+![](./sustainable.webp)
+
+---
+
 - sustainable
   - 发音
     - 英 /sə'steɪnəbl/

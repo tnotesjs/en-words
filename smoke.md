@@ -1,8 +1,14 @@
+![](./smoke.webp)
+
+---
+
 - smoke
   - 发音
     - 英 /sməʊk/
     - 美 /smok/
   - 词义
+    - n. 烟
+      - the grey, black, or white mixture of gas and very small pieces of carbon that is produced when something burns
     - v. 抽烟,吸烟
       - to suck or breathe in smoke from a cigarette, pipe etc or to do this regularly as a habit
   - 同根词

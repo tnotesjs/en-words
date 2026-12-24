@@ -1,10 +1,14 @@
+![](./twilight.webp)
+
+---
+
 - twilight
   - 发音
     - 英 /'twaɪlaɪt/
     - 美 /'twaɪlaɪt/
   - 词义
-    - adj. 黎明，黄昏；薄暮；衰退期；朦胧状态
-    - n. 黄昏；薄暮；衰退期；朦胧状态
+    - n. 黄昏；薄暮；衰退期
+    - adj. 黄昏的；暮光的
       - the small amount of light in the sky as the day ends
   - 近义词
     - n. 黎明，黄昏；薄暮；衰退期；朦胧状态

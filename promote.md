@@ -1,3 +1,7 @@
+![](./promote.webp)
+
+---
+
 - promote
   - 发音
     - 英 /prə'mout/

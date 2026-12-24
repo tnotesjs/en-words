@@ -1,3 +1,7 @@
+![](./dusty.webp)
+
+---
+
 - dusty
   - 发音
     - 英 /'dʌstɪ/

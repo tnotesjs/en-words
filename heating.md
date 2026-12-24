@@ -1,3 +1,7 @@
+![](./heating.webp)
+
+---
+
 - heating
   - 发音
     - 英 /'hiːtɪŋ/

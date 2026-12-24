@@ -1,3 +1,7 @@
+![](./attractive.webp)
+
+---
+
 - attractive
   - 发音
     - 英 /ə'træktɪv/

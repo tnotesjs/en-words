@@ -1,3 +1,7 @@
+![](./humility.webp)
+
+---
+
 - humility
   - 发音
     - 英 /hjʊ'mɪlɪtɪ/

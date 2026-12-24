@@ -1,3 +1,7 @@
+![](./aesthetics.webp)
+
+---
+
 - aesthetics
   - 发音
     - 英 /iːs'θetɪks; es-/

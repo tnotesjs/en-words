@@ -1,3 +1,7 @@
+![](./ultimately.webp)
+
+---
+
 - ultimately
   - 发音
     - 英 /'ʌltɪmətlɪ/

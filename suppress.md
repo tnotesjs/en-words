@@ -1,3 +1,7 @@
+![](./suppress.webp)
+
+---
+
 - suppress
   - 发音
     - 英 /sə'pres/

@@ -1,3 +1,7 @@
+![](./album.webp)
+
+---
+
 - album
   - 发音
     - 英 /'ælbəm/

@@ -1,3 +1,7 @@
+![](./permissible.webp)
+
+---
+
 - permissible
   - 发音
     - 英 /pə'mɪsɪb(ə)l/

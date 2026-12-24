@@ -1,3 +1,7 @@
+![](./paradox.webp)
+
+---
+
 - paradox
   - 发音
     - 英 /'pærədɑːks/

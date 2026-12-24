@@ -1,3 +1,7 @@
+![](./dizzy.webp)
+
+---
+
 - dizzy
   - 发音
     - 英 /'dɪzɪ/
@@ -5,7 +9,7 @@
   - 词义
     - adj. (指人)晕眩的
       - feeling unable to stand steadily, for example because you are looking down from a high place or because you are ill
-    - v. 使人晕眩的
+    - v. 使晕眩
   - 同根词
     - adv. dizzily 使人眼花地；头昏眼花地
     - n. dizziness 头晕；头昏眼花

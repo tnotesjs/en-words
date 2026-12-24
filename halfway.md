@@ -1,9 +1,14 @@
+![](./halfway.webp)
+
+---
+
 - halfway
   - 发音
     - 英 /hɑːf'weɪ; 'hɑːfweɪ/
     - 美 /,hæf'we/
   - 词义
-    - adj. 中途的ad半路地
+    - adj. 中途的
+    - adv. 半路地
       - at a middle point in space or time between two things
   - 同根词
     - adj. half 一半的；不完全的；半途的

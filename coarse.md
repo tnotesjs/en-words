@@ -1,3 +1,7 @@
+![](./coarse.webp)
+
+---
+
 - coarse
   - 发音
     - 英 /kɔːrs/

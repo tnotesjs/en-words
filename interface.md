@@ -1,3 +1,7 @@
+![](./interface.webp)
+
+---
+
 - interface
   - 发音
     - 英 /'ɪntərfeɪs/

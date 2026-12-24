@@ -1,3 +1,7 @@
+![](./scope.webp)
+
+---
+
 - scope
   - 发音
     - 英 /skoup/

@@ -1,3 +1,7 @@
+![](./feminine.webp)
+
+---
+
 - feminine
   - 发音
     - 英 /'femɪnɪn/

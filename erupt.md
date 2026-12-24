@@ -1,3 +1,7 @@
+![](./erupt.webp)
+
+---
+
 - erupt
   - 发音
     - 英 /ɪ'rʌpt/

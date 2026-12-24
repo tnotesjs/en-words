@@ -1,3 +1,7 @@
+![](./substantive.webp)
+
+---
+
 - substantive
   - 发音
     - 英 /'sʌbst(ə)ntɪv/
@@ -26,4 +30,6 @@
     - substantive law 实体法
     - substantive characteristics 本质特征
     - substantive right 实体权利；基本人权
+  - 例句
+    - They made substantive changes to the plan. 他们对计划做了实质性修改。
   - 补充

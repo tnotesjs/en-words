@@ -1,3 +1,7 @@
+![](./approve.webp)
+
+---
+
 - approve
   - 发音
     - 英 /ə'pruːv/

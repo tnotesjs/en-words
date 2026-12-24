@@ -1,3 +1,7 @@
+![](./proposition.webp)
+
+---
+
 - proposition
   - 发音
     - 英 /prɒpə'zɪʃ(ə)n/

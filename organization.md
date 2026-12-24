@@ -1,3 +1,7 @@
+![](./organization.webp)
+
+---
+
 - organization
   - 发音
     - 英 /ˌɔːɡənaɪ'zeɪʃn/

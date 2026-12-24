@@ -1,0 +1,31 @@
+![](./planner.webp)
+
+---
+
+- planner
+  - 发音
+    - 英 /ˈplænə(r)/
+    - 美 /ˈplænər/
+  - 词义
+    - n. 计划者，规划师，策划人；记事本，日程本（也指日程管理软件等规划工具）；（Planner）人名（德、捷）普兰纳
+      - a person who makes plans
+  - 同根词
+    - adj. planned 有计划的；根据计划的
+    - adj. planless 无计划的；无系统的；没用脑筋的
+    - n. plan 计划；平面图
+    - n. planning 规划；计划编制
+    - v. planning 计划；设计；预期（plan的ing形式）
+    - v. planned 打算（plan的过去分词）；设计
+    - vi. plan 计划；打算
+    - vt. plan 计划；设计；打算
+  - 近义词
+    - n. [建][经管][计划]计划者，规划师
+      - City Planner
+      - schemer
+  - 短语
+    - financial planner 财务计划员，财政预算员；财务计划师
+  - 例句
+    - The city planner decided to build an underground drainage system. 城市规划师决定建一个地下排水系统。
+    - The following appeared in a memo from a budget planner for the city of Grandview. 以下文字摘自格兰德维尤的一位预算规划师的备忘录。
+    - If you have a planner for school, make good use of it to record what you need to do. 如果你有一个学校记事簿，要充分利用它来记录你需要做什么。
+  - 补充

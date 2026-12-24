@@ -1,3 +1,7 @@
+![](./explode.webp)
+
+---
+
 - explode
   - 发音
     - 英 /ɪk'sploud/

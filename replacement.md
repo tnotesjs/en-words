@@ -1,3 +1,7 @@
+![](./replacement.webp)
+
+---
+
 - replacement
   - 发音
     - 英 /rɪ'pleɪsm(ə)nt/

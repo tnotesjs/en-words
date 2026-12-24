@@ -1,3 +1,7 @@
+![](./transcribe.webp)
+
+---
+
 - transcribe
   - 发音
     - 英 /træn'skraɪb/

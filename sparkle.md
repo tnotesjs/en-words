@@ -1,3 +1,7 @@
+![](./sparkle.webp)
+
+---
+
 - sparkle
   - 发音
     - 英 /'spɑːk(ə)l/

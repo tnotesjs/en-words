@@ -1,3 +1,7 @@
+![](./criticism.webp)
+
+---
+
 - criticism
   - 发音
     - 英 /'krɪtɪsɪz(ə)m/

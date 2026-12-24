@@ -1,3 +1,7 @@
+![](./plausible.webp)
+
+---
+
 - plausible
   - 发音
     - 英 /'plɔːzəbl/

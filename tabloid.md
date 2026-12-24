@@ -1,9 +1,13 @@
+![](./tabloid.webp)
+
+---
+
 - tabloid
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈtæblɔɪd/
+    - 美 /ˈtæblɔɪd/
   - 词义
-    - n. 小报,药片
+    - n. 小报；通俗报纸
       - a newspaper that has small pages, a lot of photographs, and stories mainly about sex, famous people etc rather than serious news
   - 近义词
     - n. 小报；药片；文摘；小型画报

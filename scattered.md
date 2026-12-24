@@ -1,3 +1,7 @@
+![](./scattered.webp)
+
+---
+
 - scattered
   - 发音
     - 英 /'skætəd/

@@ -1,3 +1,7 @@
+![](./tout.webp)
+
+---
+
 - tout
   - 发音
     - 英 /taut/

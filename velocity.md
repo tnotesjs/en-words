@@ -1,3 +1,7 @@
+![](./velocity.webp)
+
+---
+
 - velocity
   - 发音
     - 英 /və'lɑːsəti/

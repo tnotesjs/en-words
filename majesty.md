@@ -1,3 +1,7 @@
+![](./majesty.webp)
+
+---
+
 - majesty
   - 发音
     - 英 /'mædʒɪstɪ/

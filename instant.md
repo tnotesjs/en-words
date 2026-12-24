@@ -1,3 +1,7 @@
+![](./instant.webp)
+
+---
+
 - instant
   - 发音
     - 英 /'instənt/

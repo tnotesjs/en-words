@@ -1,3 +1,7 @@
+![](./outing.webp)
+
+---
+
 - outing
   - 发音
     - 英 /'aʊtɪŋ/

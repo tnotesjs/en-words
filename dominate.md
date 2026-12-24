@@ -1,3 +1,7 @@
+![](./dominate.webp)
+
+---
+
 - dominate
   - 发音
     - 英 /'dɑːmɪneɪt/

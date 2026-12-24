@@ -1,3 +1,7 @@
+![](./lofty.webp)
+
+---
+
 - lofty
   - 发音
     - 英 /'lɔːfti/

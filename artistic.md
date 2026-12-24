@@ -1,3 +1,7 @@
+![](./artistic.webp)
+
+---
+
 - artistic
   - 发音
     - 英 /ɑːr'tɪstɪk/

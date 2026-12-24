@@ -1,3 +1,7 @@
+![](./thirteen.webp)
+
+---
+
 - thirteen
   - 发音
     - 英 /θɜː'tiːn; 'θɜːtiːn/

@@ -1,3 +1,7 @@
+![](./dwarf.webp)
+
+---
+
 - dwarf
   - 发音
     - 英 /dwɔːrf/

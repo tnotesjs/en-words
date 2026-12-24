@@ -1,3 +1,7 @@
+![](./harness.webp)
+
+---
+
 - harness
   - 发音
     - 英 /'hɑːrnɪs/

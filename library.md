@@ -1,3 +1,7 @@
+![](./library.webp)
+
+---
+
 - library
   - 发音
     - 英 /ˈlaɪbrərɪ/

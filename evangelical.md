@@ -1,3 +1,7 @@
+![](./evangelical.webp)
+
+---
+
 - evangelical
   - 发音
     - 英 /iːvæn'dʒelɪk(ə)l; ev-/

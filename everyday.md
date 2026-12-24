@@ -1,3 +1,7 @@
+![](./everyday.webp)
+
+---
+
 - everyday
   - 发音
     - 英 /'evrɪdeɪ; -'deɪ/

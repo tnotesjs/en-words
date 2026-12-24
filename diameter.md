@@ -1,3 +1,7 @@
+![](./diameter.webp)
+
+---
+
 - diameter
   - 发音
     - 英 /daɪ'æmɪtər/

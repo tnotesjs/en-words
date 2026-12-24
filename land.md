@@ -1,10 +1,15 @@
+![](./land.webp)
+
+---
+
 - land
   - 发音
     - 英 /lænd/
     - 美 /lænd/
   - 词义
+    - n. 陆地；土地
     - v. 降落（或跳落、跌落）到地面（或水面上）
-      - to catch a fish
+      - to arrive on land after travelling by air or sea
   - 同根词
     - adj. landed 拥有土地的；陆地上的
     - adj. landless 无地产的；无陆地的

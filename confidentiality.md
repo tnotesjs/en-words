@@ -1,3 +1,7 @@
+![](./confidentiality.webp)
+
+---
+
 - confidentiality
   - 发音
     - 英 /ˌkɔnfiˌdenʃi'æləti/

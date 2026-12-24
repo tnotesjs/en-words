@@ -1,3 +1,7 @@
+![](./inconsistency.webp)
+
+---
+
 - inconsistency
   - 发音
     - 英 /ɪnkən'sɪst(ə)nsɪ/

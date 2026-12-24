@@ -1,3 +1,7 @@
+![](./petrol.webp)
+
+---
+
 - petrol
   - 发音
     - 英 /'petr(ə)l/

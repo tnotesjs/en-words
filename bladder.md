@@ -1,3 +1,7 @@
+![](./bladder.webp)
+
+---
+
 - bladder
   - 发音
     - 英 /'blædə/

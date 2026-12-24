@@ -1,3 +1,7 @@
+![](./mistake.webp)
+
+---
+
 - mistake
   - 发音
     - 英 /mɪ'steɪk/

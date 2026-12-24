@@ -1,3 +1,7 @@
+![](./housewife.webp)
+
+---
+
 - housewife
   - 发音
     - 英 /'haʊswaɪf/

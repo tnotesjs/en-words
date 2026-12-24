@@ -1,3 +1,7 @@
+![](./feather.webp)
+
+---
+
 - feather
   - 发音
     - 英 /'feðə/

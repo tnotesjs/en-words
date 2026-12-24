@@ -1,3 +1,7 @@
+![](./lighter.webp)
+
+---
+
 - lighter
   - 发音
     - 英 /'laɪtə/

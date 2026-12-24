@@ -1,3 +1,7 @@
+![](./patiently.webp)
+
+---
+
 - patiently
   - 发音
     - 英 /'peɪʃntlɪ/

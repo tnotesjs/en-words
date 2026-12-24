@@ -1,3 +1,7 @@
+![](./outspoken.webp)
+
+---
+
 - outspoken
   - 发音
     - 英 /aut'spoukən/

@@ -1,3 +1,7 @@
+![](./analogous.webp)
+
+---
+
 - analogous
   - 发音
     - 英 /ə'næləgəs/

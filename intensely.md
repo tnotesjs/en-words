@@ -1,3 +1,7 @@
+![](./intensely.webp)
+
+---
+
 - intensely
   - 发音
     - 英 /in'tensli/
@@ -17,4 +21,6 @@
     - adv. 强烈地；紧张地；热情地
       - warmly
       - consumingly
+  - 例句
+    - She answered intensely. 她激烈地地回答。
   - 补充

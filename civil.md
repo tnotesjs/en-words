@@ -1,3 +1,7 @@
+![](./civil.webp)
+
+---
+
 - civil
   - 发音
     - 英 /'sɪvl/

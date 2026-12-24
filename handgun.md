@@ -1,3 +1,7 @@
+![](./handgun.webp)
+
+---
+
 - handgun
   - 发音
     - 英 /'hæn(d)gʌn/

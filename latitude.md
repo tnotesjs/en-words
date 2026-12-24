@@ -1,3 +1,7 @@
+![](./latitude.webp)
+
+---
+
 - latitude
   - 发音
     - 英 /'lætɪtjuːd/

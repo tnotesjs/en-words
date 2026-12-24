@@ -1,9 +1,14 @@
+![](./spit.webp)
+
+---
+
 - spit
   - 发音
     - 英 /spɪt/
     - 美 /spɪt/
   - 词义
-    - n. 唾液v吐(唾沫)
+    - n. 唾液
+    - v. 吐(唾沫)
       - the watery liquid that is produced in your mouth
   - 同根词
     - n. spat 口角；蚝卵；蚝仔；掌击

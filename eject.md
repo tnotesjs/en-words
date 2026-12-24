@@ -1,3 +1,7 @@
+![](./eject.webp)
+
+---
+
 - eject
   - 发音
     - 英 /i'dʒekt/

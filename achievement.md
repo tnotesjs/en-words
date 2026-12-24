@@ -1,3 +1,7 @@
+![](./achievement.webp)
+
+---
+
 - achievement
   - 发音
     - 英 /ə'tʃiːvm(ə)nt/

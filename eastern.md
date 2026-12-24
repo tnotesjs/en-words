@@ -1,3 +1,7 @@
+![](./eastern.webp)
+
+---
+
 - eastern
   - 发音
     - 英 /'iːst(ə)n/

@@ -1,7 +1,11 @@
+![](./mercury.webp)
+
+---
+
 - mercury
   - 发音
     - 英 /'mɜːrkjəri/
-    - 美 /undefined/
+    - 美 /'mɜːrkjəri/
   - 词义
     - n. [M-]水星；水银，汞
       - Mercury is a silver-coloured liquid metal that is used especially in thermometers and barometers
@@ -24,4 +28,6 @@
     - mercury lamp 汞灯；水银灯
     - mercury contamination 汞污染
     - mercury chloride 氯化汞
+  - 例句
+    - Mercury is used in some thermometers. 有些温度计使用水银。
   - 补充

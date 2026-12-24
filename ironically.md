@@ -1,3 +1,7 @@
+![](./ironically.webp)
+
+---
+
 - ironically
   - 发音
     - 英 /aɪ'rɒnɪklɪ/

@@ -1,3 +1,7 @@
+![](./inevitably.webp)
+
+---
+
 - inevitably
   - 发音
     - 英 /ɪn'evɪtəbli/

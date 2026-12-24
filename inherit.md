@@ -1,3 +1,7 @@
+![](./inherit.webp)
+
+---
+
 - inherit
   - 发音
     - 英 /ɪn'herɪt/

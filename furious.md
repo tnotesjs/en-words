@@ -1,3 +1,7 @@
+![](./furious.webp)
+
+---
+
 - furious
   - 发音
     - 英 /'fjuriəs/

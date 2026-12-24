@@ -1,3 +1,7 @@
+![](./bourgeois.webp)
+
+---
+
 - bourgeois
   - 发音
     - 英 /'bʊəʒwɑː/

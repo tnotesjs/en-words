@@ -1,3 +1,7 @@
+![](./choice.webp)
+
+---
+
 - choice
   - 发音
     - 英 /tʃɒɪs/

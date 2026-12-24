@@ -1,3 +1,7 @@
+![](./contentious.webp)
+
+---
+
 - contentious
   - 发音
     - 英 /kən'tenʃəs/

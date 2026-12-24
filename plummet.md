@@ -1,9 +1,14 @@
+![](./plummet.webp)
+
+---
+
 - plummet
   - 发音
     - 英 /'plʌmɪt/
     - 美 /'plʌmɪt/
   - 词义
-    - n. 铅锤vi垂直落下
+    - n. 铅锤
+    - vi. 垂直落下
   - 同根词
     - n. plumbing 铅工业；铅管品制造
     - v. plumbing 探究；垂直悬挂；用铅锤测量；灌铅以增重（plumb的现在分词）
@@ -11,4 +16,6 @@
     - n. [测]铅锤，坠子
       - gravity weight
       - sinker
+  - 例句
+    - Prices plummeted after the news. 消息传出后价格暴跌。
   - 补充

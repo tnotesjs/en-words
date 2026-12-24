@@ -1,3 +1,7 @@
+![](./attend.webp)
+
+---
+
 - attend
   - 发音
     - 英 /ə'tend/

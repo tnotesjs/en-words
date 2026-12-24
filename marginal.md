@@ -1,3 +1,7 @@
+![](./marginal.webp)
+
+---
+
 - marginal
   - 发音
     - 英 /'mɑːdʒɪn(ə)l/

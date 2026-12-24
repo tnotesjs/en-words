@@ -1,3 +1,7 @@
+![](./school.webp)
+
+---
+
 - school
   - 发音
     - 英 /skuːl/

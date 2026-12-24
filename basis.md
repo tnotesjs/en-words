@@ -1,3 +1,7 @@
+![](./basis.webp)
+
+---
+
 - basis
   - 发音
     - 英 /'beɪsɪs/

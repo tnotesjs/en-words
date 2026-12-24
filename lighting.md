@@ -1,3 +1,7 @@
+![](./lighting.webp)
+
+---
+
 - lighting
   - 发音
     - 英 /'laɪtɪŋ/

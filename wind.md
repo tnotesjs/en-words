@@ -1,3 +1,7 @@
+![](./wind.webp)
+
+---
+
 - wind
   - 发音
     - 英 /wɪnd; (for v.) waɪnd/

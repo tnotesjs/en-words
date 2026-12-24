@@ -1,3 +1,7 @@
+![](./stew.webp)
+
+---
+
 - stew
   - 发音
     - 英 /stjuː/

@@ -1,3 +1,7 @@
+![](./ethanol.webp)
+
+---
+
 - ethanol
   - 发音
     - 英 /'eθənɔːl/

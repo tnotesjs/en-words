@@ -1,8 +1,14 @@
+![](./video.webp)
+
+---
+
 - video
   - 发音
     - 英 /'vɪdɪəʊ/
     - 美 /'vɪdɪo/
   - 词义
+    - n. 录像；视频
+      - a copy of a film or television programme, or the system of recording and showing moving pictures
     - adj. （电子）视频的
       - relating to or used in the process of recording and showing pictures on television
   - 记忆

@@ -1,8 +1,13 @@
+![](./puppy.webp)
+
+---
+
 - puppy
   - 发音
     - 英 /'pʌpɪ/
     - 美 /'pʌpi/
   - 词义
+    - n. 小狗，幼犬
       - a young dog
   - 同根词
     - adj. puppyish 小狗的；小狗天性的

@@ -1,3 +1,7 @@
+![](./leadership.webp)
+
+---
+
 - leadership
   - 发音
     - 英 /'liːdəʃɪp/

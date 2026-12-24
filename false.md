@@ -1,3 +1,7 @@
+![](./false.webp)
+
+---
+
 - false
   - 发音
     - 英 /fɔːls; fɒls/

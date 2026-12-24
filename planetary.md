@@ -1,3 +1,7 @@
+![](./planetary.webp)
+
+---
+
 - planetary
   - 发音
     - 英 /'plænəteri/

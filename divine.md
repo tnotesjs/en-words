@@ -1,3 +1,7 @@
+![](./divine.webp)
+
+---
+
 - divine
   - 发音
     - 英 /dɪ'vaɪn/

@@ -1,3 +1,7 @@
+![](./inexpensive.webp)
+
+---
+
 - inexpensive
   - 发音
     - 英 /ɪnɪk'spensɪv; ɪnek-/

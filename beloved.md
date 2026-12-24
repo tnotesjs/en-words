@@ -1,9 +1,14 @@
+![](./beloved.webp)
+
+---
+
 - beloved
   - 发音
     - 英 /bɪ'lʌvɪd; -'lʌvd/
     - 美 /bɪ'lʌvd/
   - 词义
-    - adj. 心爱的n所爱的人
+    - adj. 心爱的
+    - n. 所爱的人
       - loved very much by someone
   - 近义词
     - adj. 心爱的；挚爱的

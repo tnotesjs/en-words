@@ -1,3 +1,7 @@
+![](./ninety.webp)
+
+---
+
 - ninety
   - 发音
     - 英 /'naɪntɪ/

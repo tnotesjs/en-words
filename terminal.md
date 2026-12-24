@@ -1,3 +1,7 @@
+![](./terminal.webp)
+
+---
+
 - terminal
   - 发音
     - 英 /'tɜːrmɪnl/

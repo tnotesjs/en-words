@@ -1,3 +1,7 @@
+![](./estate.webp)
+
+---
+
 - estate
   - 发音
     - 英 /ɪ'steɪt/

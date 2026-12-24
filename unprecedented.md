@@ -1,3 +1,7 @@
+![](./unprecedented.webp)
+
+---
+
 - unprecedented
   - 发音
     - 英 /ʌn'presɪdentɪd/

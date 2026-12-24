@@ -1,9 +1,14 @@
+![](./lack.webp)
+
+---
+
 - lack
   - 发音
     - 英 /læk/
     - 美 /læk/
   - 词义
-    - n&vt. 缺乏，不足
+    - n. 缺乏
+    - vt. 缺乏；没有
       - when there is not enough of something, or none of it
   - 同根词
     - adj. lacking 缺乏的；没有的；不足的

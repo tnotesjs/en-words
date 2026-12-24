@@ -1,3 +1,7 @@
+![](./classmate.webp)
+
+---
+
 - classmate
   - 发音
     - 英 /'klɑːsmeɪt/

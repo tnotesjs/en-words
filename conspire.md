@@ -1,3 +1,7 @@
+![](./conspire.webp)
+
+---
+
 - conspire
   - 发音
     - 英 /kən'spaɪə/

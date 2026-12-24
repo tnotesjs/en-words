@@ -1,3 +1,7 @@
+![](./bathroom.webp)
+
+---
+
 - bathroom
   - 发音
     - 英 /'bɑːθruːm; -rʊm/

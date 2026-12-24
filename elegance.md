@@ -1,3 +1,7 @@
+![](./elegance.webp)
+
+---
+
 - elegance
   - 发音
     - 英 /'elɪg(ə)ns/
@@ -6,4 +10,6 @@
     - n. 高雅,典雅
   - 同根词
     - adj. elegant 高雅的，优雅的；讲究的
+  - 例句
+    - The room was decorated with elegance. 这个房间布置得很雅致。
   - 补充

@@ -1,3 +1,7 @@
+![](./receptive.webp)
+
+---
+
 - receptive
   - 发音
     - 英 /rɪ'septɪv/

@@ -1,0 +1,35 @@
+![](./organizer.webp)
+
+---
+
+- organizer
+  - 发音
+    - 英 /ˈɔːɡənaɪzə(r)/
+    - 美 /ˈɔːrɡənaɪzər/
+  - 词义
+    - n. 组织者，主办者，承办单位；工会、政党或社区等的组织者；个人记事簿，电子记事本（常作 personal organizer）；（生物学）组织导体
+      - a person who brings order and organization to an enterprise
+  - 记忆
+    - organ（组织）+ ize（表示动词，使……）→ 使有组织的 → 组织起来
+  - 同根词
+    - adj. organized 有组织的；安排有秩序的；做事有条理的
+    - adj. organizational 组织的；编制的
+    - adj. organised 有组织的；组织起来的（等于organized）
+    - adj. organismal 生物的；有机体的
+    - n. organization 组织；机构；体制；团体
+    - n. organism 有机体；生物体；微生物
+    - n. organisation 组织；团体（等于organization）
+    - v. organized 组织（organize的过去分词）
+    - v. organised 组织；构成（organise的过去式）
+    - vi. organize 组织起来；成立组织
+    - vi. organise 组织起来；组织工会
+    - vt. organize 组织；使有系统化；给予生机；组织成立工会等
+  - 近义词
+    - n. [胚]组织者；承办单位；[生物]组织导体
+      - constitutor
+      - systematizer
+  - 例句
+    - She was by reputation a good organizer. 久闻她是个出色的组织者。
+    - He became an organizer for the Democratic Party. 他成了民主党的一名组织者。
+    - She turned out to be an organizer par excellence. 结果表明她是一个非常出色的组织者。
+  - 补充

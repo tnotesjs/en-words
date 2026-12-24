@@ -1,3 +1,7 @@
+![](./clergy.webp)
+
+---
+
 - clergy
   - 发音
     - 英 /'klɜːdʒɪ/
@@ -15,4 +19,6 @@
     - n. 神职人员；牧师；僧侣
       - minister
       - priest
+  - 例句
+    - The clergy met to discuss the issue. 神职人员开会讨论这个问题。
   - 补充

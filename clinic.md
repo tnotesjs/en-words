@@ -1,3 +1,7 @@
+![](./clinic.webp)
+
+---
+
 - clinic
   - 发音
     - 英 /'klɪnɪk/

@@ -1,3 +1,7 @@
+![](./classroom.webp)
+
+---
+
 - classroom
   - 发音
     - 英 /'klɑːsruːm; -rʊm/

@@ -1,3 +1,7 @@
+![](./indignation.webp)
+
+---
+
 - indignation
   - 发音
     - 英 /ɪndɪg'neɪʃ(ə)n/

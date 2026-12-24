@@ -1,3 +1,7 @@
+![](./interestingly.webp)
+
+---
+
 - interestingly
   - 发音
     - 英 /'ɪntrəstɪŋlɪ/

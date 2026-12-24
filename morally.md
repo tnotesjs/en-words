@@ -1,3 +1,7 @@
+![](./morally.webp)
+
+---
+
 - morally
   - 发音
     - 英 /'mɒrəlɪ/

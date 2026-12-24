@@ -1,3 +1,7 @@
+![](./moisture.webp)
+
+---
+
 - moisture
   - 发音
     - 英 /'mɔɪstʃər/

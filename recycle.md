@@ -1,3 +1,7 @@
+![](./recycle.webp)
+
+---
+
 - recycle
   - 发音
     - 英 /riː'saɪk(ə)l/

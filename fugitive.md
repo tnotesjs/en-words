@@ -1,3 +1,7 @@
+![](./fugitive.webp)
+
+---
+
 - fugitive
   - 发音
     - 英 /'fjuːdʒɪtɪv/

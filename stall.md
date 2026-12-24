@@ -1,3 +1,7 @@
+![](./stall.webp)
+
+---
+
 - stall
   - 发音
     - 英 /stɔːl/

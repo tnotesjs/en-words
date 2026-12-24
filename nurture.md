@@ -1,3 +1,7 @@
+![](./nurture.webp)
+
+---
+
 - nurture
   - 发音
     - 英 /'nɜːrtʃər/

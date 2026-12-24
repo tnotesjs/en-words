@@ -1,3 +1,7 @@
+![](./renovate.webp)
+
+---
+
 - renovate
   - 发音
     - 英 /'renəveɪt/

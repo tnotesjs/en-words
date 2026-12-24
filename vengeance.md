@@ -1,3 +1,7 @@
+![](./vengeance.webp)
+
+---
+
 - vengeance
   - 发音
     - 英 /'ven(d)ʒ(ə)ns/

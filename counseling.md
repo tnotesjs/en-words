@@ -1,3 +1,7 @@
+![](./counseling.webp)
+
+---
+
 - counseling
   - 发音
     - 英 /'kaunsəlɪŋ/

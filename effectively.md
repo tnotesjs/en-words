@@ -1,3 +1,7 @@
+![](./effectively.webp)
+
+---
+
 - effectively
   - 发音
     - 英 /ɪ'fektɪvlɪ/

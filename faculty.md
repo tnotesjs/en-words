@@ -1,3 +1,7 @@
+![](./faculty.webp)
+
+---
+
 - faculty
   - 发音
     - 英 /'fæklti/

@@ -1,3 +1,7 @@
+![](./contributor.webp)
+
+---
+
 - contributor
   - 发音
     - 英 /kən'trɪbjətər/

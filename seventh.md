@@ -1,3 +1,7 @@
+![](./seventh.webp)
+
+---
+
 - seventh
   - 发音
     - 英 /'sev(ə)nθ/

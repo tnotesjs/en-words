@@ -1,3 +1,7 @@
+![](./bestseller.webp)
+
+---
+
 - bestseller
   - 发音
     - 英 /best'selə(r)/

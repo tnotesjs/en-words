@@ -1,3 +1,7 @@
+![](./taste.webp)
+
+---
+
 - taste
   - 发音
     - 英 /teɪst/

@@ -1,3 +1,7 @@
+![](./presently.webp)
+
+---
+
 - presently
   - 发音
     - 英 /'prez(ə)ntlɪ/

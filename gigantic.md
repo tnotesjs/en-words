@@ -1,3 +1,7 @@
+![](./gigantic.webp)
+
+---
+
 - gigantic
   - 发音
     - 英 /dʒaɪ'gæntɪk/

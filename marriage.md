@@ -1,3 +1,7 @@
+![](./marriage.webp)
+
+---
+
 - marriage
   - 发音
     - 英 /'mærɪdʒ/

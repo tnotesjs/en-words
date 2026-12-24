@@ -1,3 +1,7 @@
+![](./clarity.webp)
+
+---
+
 - clarity
   - 发音
     - 英 /'klærɪtɪ/

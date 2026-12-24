@@ -1,3 +1,7 @@
+![](./criminal.webp)
+
+---
+
 - criminal
   - 发音
     - 英 /'krɪmɪn(ə)l/

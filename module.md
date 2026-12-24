@@ -1,3 +1,7 @@
+![](./module.webp)
+
+---
+
 - module
   - 发音
     - 英 /'mɒdjuːl/

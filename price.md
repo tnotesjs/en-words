@@ -1,3 +1,7 @@
+![](./price.webp)
+
+---
+
 - price
   - 发音
     - 英 /praɪs/

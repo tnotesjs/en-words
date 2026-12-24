@@ -1,3 +1,7 @@
+![](./excavation.webp)
+
+---
+
 - excavation
   - 发音
     - 英 /ˌekskə'veɪʃn/
@@ -21,4 +25,6 @@
     - rock excavation 岩石开挖，开采岩石
     - excavation depth 挖掘深度
     - earth excavation 挖土工程；土方开挖
+  - 例句
+    - The excavation uncovered ancient tools. 这次发掘出土了古代工具。
   - 补充

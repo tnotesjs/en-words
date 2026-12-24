@@ -1,3 +1,7 @@
+![](./renewal.webp)
+
+---
+
 - renewal
   - 发音
     - 英 /rɪ'njuːəl/

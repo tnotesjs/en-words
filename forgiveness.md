@@ -1,3 +1,7 @@
+![](./forgiveness.webp)
+
+---
+
 - forgiveness
   - 发音
     - 英 /fə'gɪvnɪs/

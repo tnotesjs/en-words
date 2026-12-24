@@ -1,3 +1,7 @@
+![](./sandwich.webp)
+
+---
+
 - sandwich
   - 发音
     - 英 /'sæn(d)wɪdʒ; -wɪtʃ/

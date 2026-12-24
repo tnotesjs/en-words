@@ -1,3 +1,7 @@
+![](./woo.webp)
+
+---
+
 - woo
   - 发音
     - 英 /wuː/
@@ -17,4 +21,6 @@
       - pray for
   - 短语
     - john woo 吴宇森（知名华裔导演）
+  - 例句
+    - He tried to woo more customers. 他试图争取更多顾客。
   - 补充

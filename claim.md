@@ -1,9 +1,14 @@
+![](./claim.webp)
+
+---
+
 - claim
   - 发音
     - 英 /kleɪm/
     - 美 /klem/
   - 词义
-    - v&n. 声称，断言；要求；索赔
+    - v. 声称
+    - n. 断言；要求；索赔
       - to state that something is true, even though it has not been proved
   - 记忆
     - 本身为词根， 意为“大声叫喊” → 声称， 断言

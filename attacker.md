@@ -1,6 +1,10 @@
+![](./attacker.webp)
+
+---
+
 - attacker
   - 发音
-    - 英 /undefined/
+    - 英 /ə'tækɚ/
     - 美 /ə'tækɚ/
   - 词义
     - n. 攻击者

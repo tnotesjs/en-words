@@ -1,3 +1,7 @@
+![](./reduce.webp)
+
+---
+
 - reduce
   - 发音
     - 英 /rɪ'djuːs/

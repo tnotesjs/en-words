@@ -1,3 +1,7 @@
+![](./shadowy.webp)
+
+---
+
 - shadowy
   - 发音
     - 英 /'ʃædəʊɪ/

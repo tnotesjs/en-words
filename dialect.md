@@ -1,3 +1,7 @@
+![](./dialect.webp)
+
+---
+
 - dialect
   - 发音
     - 英 /'daɪəlekt/

@@ -1,3 +1,7 @@
+![](./separate.webp)
+
+---
+
 - separate
   - 发音
     - 英 /(for v.) ˈsepəreɪt; (for adj.) ˈseprət/

@@ -1,3 +1,7 @@
+![](./gaol.webp)
+
+---
+
 - gaol
   - 发音
     - 英 /dʒeɪl/
@@ -17,4 +21,6 @@
       - big house
       - slammer
       - correctional facility
+  - 例句
+    - He was sent to gaol for theft. 他因盗窃被关进监狱。
   - 补充

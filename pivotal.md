@@ -1,3 +1,7 @@
+![](./pivotal.webp)
+
+---
+
 - pivotal
   - 发音
     - 英 /'pɪvətl/

@@ -1,3 +1,7 @@
+![](./importance.webp)
+
+---
+
 - importance
   - 发音
     - 英 /ɪm'pɔːt(ə)ns/

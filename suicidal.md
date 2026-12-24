@@ -1,3 +1,7 @@
+![](./suicidal.webp)
+
+---
+
 - suicidal
   - 发音
     - 英 /s(j)uːɪ'saɪd(ə)l/

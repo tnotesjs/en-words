@@ -1,3 +1,7 @@
+![](./transfer.webp)
+
+---
+
 - transfer
   - 发音
     - 英 /'trænsˌfɜːr/

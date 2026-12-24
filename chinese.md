@@ -1,7 +1,11 @@
+![](./chinese.webp)
+
+---
+
 - Chinese
   - 发音
     - 英 /tʃaɪˈniːz/
-    - 美 /undefined/
+    - 美 /tʃaɪˈniːz/
   - 词义
     - n. 中国人；汉语
       - the language used in China

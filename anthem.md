@@ -1,3 +1,7 @@
+![](./anthem.webp)
+
+---
+
 - anthem
   - 发音
     - 英 /'ænθəm/
@@ -12,4 +16,6 @@
       - chorale
   - 短语
     - national anthem 国歌
+  - 例句
+    - The national anthem was played. 国歌奏响了。
   - 补充

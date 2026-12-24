@@ -1,3 +1,7 @@
+![](./supernova.webp)
+
+---
+
 - supernova
   - 发音
     - 英 /ˌsuːpər'nouvə/

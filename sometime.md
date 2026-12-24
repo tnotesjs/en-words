@@ -1,3 +1,7 @@
+![](./sometime.webp)
+
+---
+
 - sometime
   - 发音
     - 英 /'sʌmtaɪm/

@@ -1,3 +1,7 @@
+![](./bowling.webp)
+
+---
+
 - bowling
   - 发音
     - 英 /'bəʊlɪŋ/

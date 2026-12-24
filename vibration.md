@@ -1,3 +1,7 @@
+![](./vibration.webp)
+
+---
+
 - vibration
   - 发音
     - 英 /vaɪ'breɪʃn/

@@ -1,3 +1,7 @@
+![](./headlight.webp)
+
+---
+
 - headlight
   - 发音
     - 英 /'hedlaɪt/

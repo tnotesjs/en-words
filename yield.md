@@ -1,3 +1,7 @@
+![](./yield.webp)
+
+---
+
 - yield
   - 发音
     - 英 /jiːld/

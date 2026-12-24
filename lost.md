@@ -1,8 +1,14 @@
+![](./lost.webp)
+
+---
+
 - lost
   - 发音
     - 英 /lɒst/
     - 美 /lɔst/
   - 词义
+    - adj. 丢失的；迷路的
+      - not knowing where you are, or no longer possessed
     - adj. 迷路的
       - if you are lost, you do not know where you are and are unable to find your way somewhere
   - 同根词

@@ -1,9 +1,14 @@
+![](./referee.webp)
+
+---
+
 - referee
   - 发音
     - 英 /refə'riː/
     - 美 /,rɛfə'ri/
   - 词义
-    - n. 裁判员v裁判,仲裁
+    - n. 裁判员
+    - v. 裁判,仲裁
       - someone who makes sure that the rules of a sport such as football,  basketball  , or  boxing  , are followed
   - 同根词
     - n. reference 参考，参照；涉及，提及；参考书目；介绍信；证明书
@@ -20,4 +25,6 @@
       - reconcile
   - 短语
     - chief referee 总裁判；主裁判；裁判长
+  - 例句
+    - The referee stopped the game. 裁判暂停了比赛。
   - 补充

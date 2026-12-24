@@ -1,3 +1,7 @@
+![](./transmit.webp)
+
+---
+
 - transmit
   - 发音
     - 英 /træns'mɪt/

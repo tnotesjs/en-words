@@ -1,3 +1,7 @@
+![](./sculptor.webp)
+
+---
+
 - sculptor
   - 发音
     - 英 /'skʌlptə/

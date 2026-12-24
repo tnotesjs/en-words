@@ -1,3 +1,7 @@
+![](./knuckle.webp)
+
+---
+
 - knuckle
   - 发音
     - 英 /'nʌk(ə)l/

@@ -1,3 +1,7 @@
+![](./perennial.webp)
+
+---
+
 - perennial
   - 发音
     - 英 /pə'renɪəl/

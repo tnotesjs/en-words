@@ -1,3 +1,7 @@
+![](./rough.webp)
+
+---
+
 - rough
   - 发音
     - 英 /rʌf/

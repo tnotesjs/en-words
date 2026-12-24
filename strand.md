@@ -1,3 +1,7 @@
+![](./strand.webp)
+
+---
+
 - strand
   - 发音
     - 英 /strænd/

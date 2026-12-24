@@ -1,3 +1,7 @@
+![](./convenient.webp)
+
+---
+
 - convenient
   - 发音
     - 英 /kən'viːnɪənt/

@@ -1,3 +1,7 @@
+![](./bargain.webp)
+
+---
+
 - bargain
   - 发音
     - 英 /'bɑːrgən/

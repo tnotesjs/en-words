@@ -1,3 +1,7 @@
+![](./oxide.webp)
+
+---
+
 - oxide
   - 发音
     - 英 /'ɑːksaɪd/

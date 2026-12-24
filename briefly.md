@@ -1,3 +1,7 @@
+![](./briefly.webp)
+
+---
+
 - briefly
   - 发音
     - 英 /'briːflɪ/

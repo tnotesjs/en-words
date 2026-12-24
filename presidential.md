@@ -1,3 +1,7 @@
+![](./presidential.webp)
+
+---
+
 - presidential
   - 发音
     - 英 /,prezɪ'denʃəl/

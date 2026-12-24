@@ -1,3 +1,7 @@
+![](./locate.webp)
+
+---
+
 - locate
   - 发音
     - 英 /'loukeɪt/

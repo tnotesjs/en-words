@@ -1,3 +1,7 @@
+![](./thermometer.webp)
+
+---
+
 - thermometer
   - 发音
     - 英 /θə'mɒmɪtə/

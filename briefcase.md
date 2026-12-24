@@ -1,3 +1,7 @@
+![](./briefcase.webp)
+
+---
+
 - briefcase
   - 发音
     - 英 /'briːfkeɪs/

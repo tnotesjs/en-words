@@ -1,9 +1,14 @@
+![](./counsel.webp)
+
+---
+
 - counsel
   - 发音
     - 英 /'kaʊns(ə)l/
     - 美 /'kaʊnsl/
   - 词义
-    - n. 律师vt劝告，提议
+    - n. 律师
+    - vt. 劝告，提议
       - a type of lawyer who represents you in court
   - 同根词
     - n. counselor 顾问；法律顾问；参事（等于counsellor）

@@ -1,3 +1,7 @@
+![](./competitive.webp)
+
+---
+
 - competitive
   - 发音
     - 英 /kəm'petɪtɪv/

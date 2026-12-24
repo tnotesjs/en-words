@@ -1,3 +1,7 @@
+![](./worker.webp)
+
+---
+
 - worker
   - 发音
     - 英 /'wɜːkə/

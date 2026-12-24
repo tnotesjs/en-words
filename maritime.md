@@ -1,3 +1,7 @@
+![](./maritime.webp)
+
+---
+
 - maritime
   - 发音
     - 英 /'mærɪtaɪm/

@@ -1,3 +1,7 @@
+![](./feast.webp)
+
+---
+
 - feast
   - 发音
     - 英 /fiːst/

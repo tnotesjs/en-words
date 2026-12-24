@@ -1,3 +1,7 @@
+![](./moose.webp)
+
+---
+
 - moose
   - 发音
     - 英 /muːs/

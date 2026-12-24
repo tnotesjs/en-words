@@ -1,3 +1,7 @@
+![](./diver.webp)
+
+---
+
 - diver
   - 发音
     - 英 /'daɪvə/

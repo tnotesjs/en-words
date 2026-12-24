@@ -1,7 +1,11 @@
+![](./kit.webp)
+
+---
+
 - kit
   - 发音
     - 英 /kɪt/
-    - 美 /undefined/
+    - 美 /kɪt/
   - 词义
     - n. 成套工具,用具包
       - a set of tools, equipment etc that you use for a particular purpose or activity

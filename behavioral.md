@@ -1,3 +1,7 @@
+![](./behavioral.webp)
+
+---
+
 - behavioral
   - 发音
     - 英 /bi'heivjərəl/

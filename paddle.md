@@ -1,3 +1,7 @@
+![](./paddle.webp)
+
+---
+
 - paddle
   - 发音
     - 英 /'pædl/

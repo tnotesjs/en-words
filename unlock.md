@@ -1,3 +1,7 @@
+![](./unlock.webp)
+
+---
+
 - unlock
   - 发音
     - 英 /ʌn'lɒk/
@@ -12,4 +16,6 @@
     - vi. 解开；解出锁定；被开启
       - uncoil
       - disengage from
+  - 例句
+    - Please unlock the door. 请打开门锁。
   - 补充

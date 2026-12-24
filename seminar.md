@@ -1,3 +1,7 @@
+![](./seminar.webp)
+
+---
+
 - seminar
   - 发音
     - 英 /'semɪnɑːr/

@@ -1,3 +1,7 @@
+![](./assign.webp)
+
+---
+
 - assign
   - 发音
     - 英 /ə'saɪn/

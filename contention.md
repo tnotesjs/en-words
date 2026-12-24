@@ -1,3 +1,7 @@
+![](./contention.webp)
+
+---
+
 - contention
   - 发音
     - 英 /kən'tenʃ(ə)n/

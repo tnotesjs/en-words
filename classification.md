@@ -1,3 +1,7 @@
+![](./classification.webp)
+
+---
+
 - classification
   - 发音
     - 英 /,klæsɪfɪ'keɪʃ(ə)n/

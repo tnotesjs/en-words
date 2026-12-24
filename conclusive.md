@@ -1,3 +1,7 @@
+![](./conclusive.webp)
+
+---
+
 - conclusive
   - 发音
     - 英 /kən'kluːsɪv/

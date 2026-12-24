@@ -1,3 +1,7 @@
+![](./catalyst.webp)
+
+---
+
 - catalyst
   - 发音
     - 英 /'kætəlɪst/

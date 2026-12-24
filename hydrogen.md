@@ -1,3 +1,7 @@
+![](./hydrogen.webp)
+
+---
+
 - hydrogen
   - 发音
     - 英 /'haɪdrədʒən/

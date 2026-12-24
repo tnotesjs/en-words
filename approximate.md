@@ -1,3 +1,7 @@
+![](./approximate.webp)
+
+---
+
 - approximate
   - 发音
     - 英 /ə'prɒksɪmət/

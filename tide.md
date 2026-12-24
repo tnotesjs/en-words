@@ -1,9 +1,13 @@
+![](./tide.webp)
+
+---
+
 - tide
   - 发音
     - 英 /taɪd/
     - 美 /taɪd/
   - 词义
-    - v. 涨落
+    - v. 随潮漂流；度过（难关）
     - n. 潮，潮汐；潮流，趋势
       - the regular rising and falling of the level of the sea
   - 记忆

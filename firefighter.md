@@ -1,3 +1,7 @@
+![](./firefighter.webp)
+
+---
+
 - firefighter
   - 发音
     - 英 /'faɪəfaɪtə/

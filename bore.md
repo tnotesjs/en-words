@@ -1,9 +1,14 @@
+![](./bore.webp)
+
+---
+
 - bore
   - 发音
     - 英 /bɔː/
     - 美 /bɔr/
   - 词义
-    - v. 使厌烦n令人讨厌的人(或事)
+    - v. 使厌烦
+    - n. 令人讨厌的人(或事)
       - to make someone feel bored, especially by talking too much about something they are not interested in
   - 同根词
     - adj. boring 无聊的；令人厌烦的

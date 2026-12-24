@@ -1,3 +1,7 @@
+![](./editorial.webp)
+
+---
+
 - editorial
   - 发音
     - 英 /ˌedɪ'tɔːriəl/

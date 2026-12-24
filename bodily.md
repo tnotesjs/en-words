@@ -1,3 +1,7 @@
+![](./bodily.webp)
+
+---
+
 - bodily
   - 发音
     - 英 /'bɒdɪlɪ/

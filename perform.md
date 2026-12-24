@@ -1,3 +1,7 @@
+![](./perform.webp)
+
+---
+
 - perform
   - 发音
     - 英 /pər'fɔːrm/

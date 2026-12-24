@@ -1,3 +1,7 @@
+![](./directory.webp)
+
+---
+
 - directory
   - 发音
     - 英 /də'rektəri/

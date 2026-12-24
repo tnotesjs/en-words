@@ -1,3 +1,7 @@
+![](./lousy.webp)
+
+---
+
 - lousy
   - 发音
     - 英 /'laʊzɪ/

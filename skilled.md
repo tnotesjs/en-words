@@ -1,3 +1,7 @@
+![](./skilled.webp)
+
+---
+
 - skilled
   - 发音
     - 英 /skɪld/

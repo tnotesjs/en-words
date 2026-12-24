@@ -1,9 +1,13 @@
+![](./olive.webp)
+
+---
+
 - olive
   - 发音
     - 英 /'ɒlɪv/
     - 美 /'ɑlɪv/
   - 词义
-    - n. 橄榄树
+    - n. 橄榄；橄榄树
       - a small bitter egg-shaped black or green fruit, used as food and for making oil
   - 同根词
     - n. olivine [矿物] 橄榄石；黄绿

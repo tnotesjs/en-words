@@ -1,3 +1,7 @@
+![](./charter.webp)
+
+---
+
 - charter
   - 发音
     - 英 /'tʃɑːrtər/

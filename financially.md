@@ -1,3 +1,7 @@
+![](./financially.webp)
+
+---
+
 - financially
   - 发音
     - 英 /faɪ'nænʃəli/

@@ -1,3 +1,7 @@
+![](./assessment.webp)
+
+---
+
 - assessment
   - 发音
     - 英 /ə'sesmənt/

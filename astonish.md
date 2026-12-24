@@ -1,3 +1,7 @@
+![](./astonish.webp)
+
+---
+
 - astonish
   - 发音
     - 英 /ə'stɒnɪʃ/

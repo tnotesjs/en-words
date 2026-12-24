@@ -1,3 +1,7 @@
+![](./invest.webp)
+
+---
+
 - invest
   - 发音
     - 英 /ɪn'vest/

@@ -1,3 +1,7 @@
+![](./quickly.webp)
+
+---
+
 - quickly
   - 发音
     - 英 /'kwɪklɪ/

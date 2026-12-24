@@ -1,9 +1,13 @@
+![](./dna.webp)
+
+---
+
 - DNA
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˌdiː en ˈeɪ/
+    - 美 /ˌdiː en ˈeɪ/
   - 词义
-    - abbr. [生化]脱氧核糖核酸(=deoxyribonucleicacid)
+    - abbr. [生化]脱氧核糖核酸(=deoxyribonucleic acid)
   - 短语
     - genomic dna 染色体杂交品种
     - dna methylation 甲基化；DNA甲基化

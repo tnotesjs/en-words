@@ -1,6 +1,10 @@
+![](./midwestern.webp)
+
+---
+
 - midwestern
   - 发音
-    - 英 /undefined/
+    - 英 /ˌmɪd'wɛstən/
     - 美 /ˌmɪd'wɛstən/
   - 词义
     - adj. 美国中西部的

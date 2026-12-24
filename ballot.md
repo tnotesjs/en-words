@@ -1,3 +1,7 @@
+![](./ballot.webp)
+
+---
+
 - ballot
   - 发音
     - 英 /'bælət/

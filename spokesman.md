@@ -1,7 +1,11 @@
+![](./spokesman.webp)
+
+---
+
 - spokesman
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈspəʊksmən/
+    - 美 /ˈspoʊksmən/
   - 词义
     - n. 发言人
       - a man who has been chosen to speak officially for a group, organization, or government

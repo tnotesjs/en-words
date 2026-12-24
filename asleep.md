@@ -1,3 +1,7 @@
+![](./asleep.webp)
+
+---
+
 - asleep
   - 发音
     - 英 /ə'sliːp/

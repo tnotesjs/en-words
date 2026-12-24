@@ -1,3 +1,7 @@
+![](./majority.webp)
+
+---
+
 - majority
   - 发音
     - 英 /mə'dʒɒrɪtɪ/

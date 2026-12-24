@@ -1,3 +1,7 @@
+![](./genetically.webp)
+
+---
+
 - genetically
   - 发音
     - 英 /dʒe'netikəli/

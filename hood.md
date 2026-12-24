@@ -1,7 +1,11 @@
+![](./hood.webp)
+
+---
+
 - hood
   - 发音
     - 英 /hʊd/
-    - 美 /undefined/
+    - 美 /hʊd/
   - 词义
     - n. 头巾；覆盖；兜帽
       - a part of a coat, jacket etc that you can pull up to cover your head

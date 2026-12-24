@@ -1,7 +1,11 @@
+![](./systematical.webp)
+
+---
+
 - systematical
   - 发音
     - 英 /ˌsɪstə'mætɪk(l)/
-    - 美 /undefined/
+    - 美 /ˌsɪstə'mætɪk(l)/
   - 词义
     - adj. 有系统的，有计划的
   - 近义词

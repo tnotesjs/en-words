@@ -1,3 +1,7 @@
+![](./decent.webp)
+
+---
+
 - decent
   - 发音
     - 英 /'diːsnt/

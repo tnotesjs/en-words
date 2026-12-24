@@ -1,9 +1,14 @@
+![](./lubricate.webp)
+
+---
+
 - lubricate
   - 发音
     - 英 /'luːbrɪkeɪt/
     - 美 /'lubrɪket/
   - 词义
-    - v. 润滑v加润滑油
+    - v. 润滑
+    - v. 加润滑油
       - to put a lubricant on something in order to make it move more smoothly
   - 同根词
     - adj. lubricant 润滑的

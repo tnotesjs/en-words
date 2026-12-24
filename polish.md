@@ -1,8 +1,15 @@
+![](./polish.webp)
+
+---
+
 - polish
   - 发音
     - 英 /'pɑːlɪʃ/
     - 美 /'pɑlɪʃ/
   - 词义
+    - adj. 波兰的；波兰人的；波兰语的
+      - relating to Poland, its people, or its language
+    - n. 波兰语；波兰人
     - v. 磨光，擦亮；修改，润色
       - to make something smooth, bright, and shiny by rubbing it
     - n. 上光剂

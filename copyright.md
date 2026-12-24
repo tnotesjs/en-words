@@ -1,3 +1,7 @@
+![](./copyright.webp)
+
+---
+
 - copyright
   - 发音
     - 英 /'kɒpɪraɪt/

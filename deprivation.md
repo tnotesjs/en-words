@@ -1,3 +1,7 @@
+![](./deprivation.webp)
+
+---
+
 - deprivation
   - 发音
     - 英 /deprɪ'veɪʃ(ə)n/

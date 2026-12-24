@@ -1,3 +1,7 @@
+![](./comparison.webp)
+
+---
+
 - comparison
   - 发音
     - 英 /kəm'pærɪsn/

@@ -1,3 +1,7 @@
+![](./mosquito.webp)
+
+---
+
 - mosquito
   - 发音
     - 英 /mə'skiːtou/

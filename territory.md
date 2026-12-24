@@ -1,3 +1,7 @@
+![](./territory.webp)
+
+---
+
 - territory
   - 发音
     - 英 /'terətɔːri/

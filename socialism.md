@@ -1,3 +1,7 @@
+![](./socialism.webp)
+
+---
+
 - socialism
   - 发音
     - 英 /'səʊʃəlɪz(ə)m/

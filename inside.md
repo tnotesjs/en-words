@@ -1,3 +1,7 @@
+![](./inside.webp)
+
+---
+
 - inside
   - 发音
     - 英 /ɪn'saɪd/
@@ -7,7 +11,6 @@
       - the inner part of something, which is surrounded or hidden by the outer part
     - adv. 在里面；向室内
       - in or into a container or other closed space so as to be completely covered or surrounded
-    - prep. 在⋯⋯里面
     - prep. 在⋯⋯里面
     - adj. 里面的；内部的
       - in or facing the inner part of something

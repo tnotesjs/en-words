@@ -1,3 +1,7 @@
+![](./creative.webp)
+
+---
+
 - creative
   - 发音
     - 英 /kri'eɪtɪv/

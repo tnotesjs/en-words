@@ -1,3 +1,7 @@
+![](./truth.webp)
+
+---
+
 - truth
   - 发音
     - 英 /truːθ/

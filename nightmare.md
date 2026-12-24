@@ -1,3 +1,7 @@
+![](./nightmare.webp)
+
+---
+
 - nightmare
   - 发音
     - 英 /'naɪtmer/

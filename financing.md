@@ -1,3 +1,7 @@
+![](./financing.webp)
+
+---
+
 - financing
   - 发音
     - 英 /fai'nænsiŋ/

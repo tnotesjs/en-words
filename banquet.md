@@ -1,3 +1,7 @@
+![](./banquet.webp)
+
+---
+
 - banquet
   - 发音
     - 英 /'bæŋkwɪt/

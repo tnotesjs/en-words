@@ -1,9 +1,13 @@
+![](./diamond.webp)
+
+---
+
 - diamond
   - 发音
     - 英 /'daɪəmənd/
     - 美 /'daɪəmənd/
   - 词义
-    - n. 钻石,金钢石
+    - n. 钻石；金刚石
       - a clear, very hard valuable stone, used in jewellery and in industry
   - 近义词
     - n. [宝]钻石，[矿物]金刚石；[数]菱形；方块牌

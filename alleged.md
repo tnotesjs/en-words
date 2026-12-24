@@ -1,3 +1,7 @@
+![](./alleged.webp)
+
+---
+
 - alleged
   - 发音
     - 英 /ə'ledʒd/

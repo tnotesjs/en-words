@@ -1,3 +1,7 @@
+![](./product.webp)
+
+---
+
 - product
   - 发音
     - 英 /'prɒdʌkt/

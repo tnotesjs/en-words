@@ -1,3 +1,7 @@
+![](./cultivation.webp)
+
+---
+
 - cultivation
   - 发音
     - 英 /kʌltɪ'veɪʃn/

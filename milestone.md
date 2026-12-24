@@ -1,3 +1,7 @@
+![](./milestone.webp)
+
+---
+
 - milestone
   - 发音
     - 英 /'mailstəun/

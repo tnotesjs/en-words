@@ -1,3 +1,7 @@
+![](./scorn.webp)
+
+---
+
 - scorn
   - 发音
     - 英 /skɔːrn/

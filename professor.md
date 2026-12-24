@@ -1,3 +1,7 @@
+![](./professor.webp)
+
+---
+
 - professor
   - 发音
     - 英 /prə'fesə/

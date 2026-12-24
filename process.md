@@ -1,3 +1,7 @@
+![](./process.webp)
+
+---
+
 - process
   - 发音
     - 英 /'prɑːses/

@@ -1,3 +1,7 @@
+![](./subdivision.webp)
+
+---
+
 - subdivision
   - 发音
     - 英 /'sʌbdɪvɪʒ(ə)n; sʌbdɪ'vɪʒ(ə)n/

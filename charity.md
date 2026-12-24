@@ -1,3 +1,7 @@
+![](./charity.webp)
+
+---
+
 - charity
   - 发音
     - 英 /'tʃærɪtɪ/

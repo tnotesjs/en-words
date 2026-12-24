@@ -1,3 +1,7 @@
+![](./volume.webp)
+
+---
+
 - volume
   - 发音
     - 英 /'vɑːljuːm/

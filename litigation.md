@@ -1,3 +1,7 @@
+![](./litigation.webp)
+
+---
+
 - litigation
   - 发音
     - 英 /lɪtɪ'geɪʃ(ə)n/

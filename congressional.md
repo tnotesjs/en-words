@@ -1,3 +1,7 @@
+![](./congressional.webp)
+
+---
+
 - congressional
   - 发音
     - 英 /kən'greʃənl/

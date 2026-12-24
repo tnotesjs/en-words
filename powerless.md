@@ -1,3 +1,7 @@
+![](./powerless.webp)
+
+---
+
 - powerless
   - 发音
     - 英 /'pauəlis/
@@ -8,7 +12,6 @@
   - 记忆
     - power (权力， 力量) + less (无…的) → 无能力的
   - 同根词
-    - undefined. powerlessly 麻痹地
     - adj. power 借影响有权势人物以操纵权力的
     - adj. powerful 强大的；强有力的
     - adj. powered 有动力装置的；以…为动力的

@@ -1,3 +1,7 @@
+![](./contingent.webp)
+
+---
+
 - contingent
   - 发音
     - 英 /kən'tɪndʒ(ə)nt/

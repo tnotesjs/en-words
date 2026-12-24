@@ -1,3 +1,7 @@
+![](./conductor.webp)
+
+---
+
 - conductor
   - 发音
     - 英 /kən'dʌktə/

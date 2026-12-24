@@ -1,3 +1,7 @@
+![](./liquid.webp)
+
+---
+
 - liquid
   - 发音
     - 英 /'lɪkwɪd/

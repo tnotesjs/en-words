@@ -1,3 +1,7 @@
+![](./hammer.webp)
+
+---
+
 - hammer
   - 发音
     - 英 /'hæmər/

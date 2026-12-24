@@ -1,3 +1,7 @@
+![](./concise.webp)
+
+---
+
 - concise
   - 发音
     - 英 /kən'saɪs/

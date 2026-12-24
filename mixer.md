@@ -1,3 +1,7 @@
+![](./mixer.webp)
+
+---
+
 - mixer
   - 发音
     - 英 /'mɪksə/

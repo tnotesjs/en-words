@@ -1,3 +1,7 @@
+![](./entertainer.webp)
+
+---
+
 - entertainer
   - 发音
     - 英 /entə'teɪnə/

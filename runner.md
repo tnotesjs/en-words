@@ -1,3 +1,7 @@
+![](./runner.webp)
+
+---
+
 - runner
   - 发音
     - 英 /'rʌnə/

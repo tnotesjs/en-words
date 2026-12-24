@@ -1,3 +1,7 @@
+![](./apologize.webp)
+
+---
+
 - apologize
   - 发音
     - 英 /ə'pɑːlədʒaɪz/

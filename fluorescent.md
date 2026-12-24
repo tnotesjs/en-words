@@ -1,3 +1,7 @@
+![](./fluorescent.webp)
+
+---
+
 - fluorescent
   - 发音
     - 英 /flʊə'res(ə)nt; flɔː-/

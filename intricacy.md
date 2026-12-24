@@ -1,3 +1,7 @@
+![](./intricacy.webp)
+
+---
+
 - intricacy
   - 发音
     - 英 /'ɪntrɪkəsi/

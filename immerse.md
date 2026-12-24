@@ -1,3 +1,7 @@
+![](./immerse.webp)
+
+---
+
 - immerse
   - 发音
     - 英 /ɪ'mɜːrs/

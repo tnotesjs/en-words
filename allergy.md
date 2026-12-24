@@ -1,3 +1,7 @@
+![](./allergy.webp)
+
+---
+
 - allergy
   - 发音
     - 英 /'ælərdʒi/

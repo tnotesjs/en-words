@@ -1,3 +1,7 @@
+![](./parking.webp)
+
+---
+
 - parking
   - 发音
     - 英 /'pɑːrkɪŋ/

@@ -1,3 +1,7 @@
+![](./twitch.webp)
+
+---
+
 - twitch
   - 发音
     - 英 /twɪtʃ/

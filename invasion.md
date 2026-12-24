@@ -1,3 +1,7 @@
+![](./invasion.webp)
+
+---
+
 - invasion
   - 发音
     - 英 /ɪn'veɪʒn/

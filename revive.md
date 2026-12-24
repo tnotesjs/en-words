@@ -1,3 +1,7 @@
+![](./revive.webp)
+
+---
+
 - revive
   - 发音
     - 英 /rɪ'vaɪv/

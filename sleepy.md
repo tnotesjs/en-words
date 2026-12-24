@@ -1,3 +1,7 @@
+![](./sleepy.webp)
+
+---
+
 - sleepy
   - 发音
     - 英 /'sliːpɪ/

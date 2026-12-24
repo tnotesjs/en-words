@@ -1,3 +1,7 @@
+![](./intercourse.webp)
+
+---
+
 - intercourse
   - 发音
     - 英 /'ɪntəkɔːs/

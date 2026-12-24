@@ -1,3 +1,7 @@
+![](./redemption.webp)
+
+---
+
 - redemption
   - 发音
     - 英 /ri'dempʃən/

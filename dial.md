@@ -1,8 +1,13 @@
+![](./dial.webp)
+
+---
+
 - dial
   - 发音
     - 英 /'daɪəl/
     - 美 /'daɪəl/
   - 词义
+    - n. 拨号盘；刻度盘
     - v. 拨号
       - to press the buttons or turn the dial on a telephone in order to make a telephone call
   - 近义词

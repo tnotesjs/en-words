@@ -1,3 +1,7 @@
+![](./knife.webp)
+
+---
+
 - knife
   - 发音
     - 英 /naɪf/

@@ -1,9 +1,14 @@
+![](./poorly.webp)
+
+---
+
 - poorly
   - 发音
     - 英 /'pɔːlɪ; 'pʊəlɪ/
     - 美 /ˈpʊərlɪ; pʊrlɪ/
   - 词义
-    - adj. 不舒服的ad贫穷地
+    - adj. 不舒服的
+    - adv. 贫穷地
       - If someone is poorly, they are ill
   - 同根词
     - adj. poor 贫穷的；可怜的；贫乏的；卑鄙的

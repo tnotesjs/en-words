@@ -1,3 +1,7 @@
+![](./cruiser.webp)
+
+---
+
 - cruiser
   - 发音
     - 英 /'kruːzə/

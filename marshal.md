@@ -1,9 +1,14 @@
+![](./marshal.webp)
+
+---
+
 - marshal
   - 发音
     - 英 /'mɑːʃ(ə)l/
     - 美 /'mɑrʃəl/
   - 词义
-    - n. 元帅v整顿,排列
+    - n. 元帅
+    - v. 整顿,排列
       - an officer of the highest rank in the army or air force of some countries
   - 同根词
     - n. marshall 元帅；典礼官；执法官；法官的随行官员（等于judge's marshal）

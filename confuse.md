@@ -1,3 +1,7 @@
+![](./confuse.webp)
+
+---
+
 - confuse
   - 发音
     - 英 /kən'fjuːz/

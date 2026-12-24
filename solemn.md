@@ -1,3 +1,7 @@
+![](./solemn.webp)
+
+---
+
 - solemn
   - 发音
     - 英 /'sɑːləm/

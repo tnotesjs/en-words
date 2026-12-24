@@ -1,3 +1,7 @@
+![](./optimistic.webp)
+
+---
+
 - optimistic
   - 发音
     - 英 /ˌɑːptɪ'mɪstɪk/

@@ -1,3 +1,7 @@
+![](./alas.webp)
+
+---
+
 - alas
   - 发音
     - 英 /ə'læs; ə'lɑːs/
@@ -10,4 +14,6 @@
     - int. 唉（表悲伤、遗憾、恐惧、关切等等）
       - gosh
       - woe
+  - 例句
+    - People often say “alas”. 人们常说“alas”，意思是唉。
   - 补充

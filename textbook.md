@@ -1,3 +1,7 @@
+![](./textbook.webp)
+
+---
+
 - textbook
   - 发音
     - 英 /'teks(t)bʊk/

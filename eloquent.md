@@ -1,3 +1,7 @@
+![](./eloquent.webp)
+
+---
+
 - eloquent
   - 发音
     - 英 /'eləkwənt/

@@ -1,3 +1,7 @@
+![](./anticipate.webp)
+
+---
+
 - anticipate
   - 发音
     - 英 /æn'tɪsɪpeɪt/

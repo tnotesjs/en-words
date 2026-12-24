@@ -1,3 +1,7 @@
+![](./pillow.webp)
+
+---
+
 - pillow
   - 发音
     - 英 /'pɪləʊ/

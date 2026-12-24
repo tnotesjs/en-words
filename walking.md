@@ -1,0 +1,36 @@
+![](./walking.webp)
+
+---
+
+- walking
+  - 发音
+    - 英 /ˈwɔːkɪŋ/
+    - 美 /ˈwɔːkɪŋ/
+  - 词义
+    - n. 步行；散步
+      - the act of traveling by foot
+    - v. 步行（walk 的现在分词／动名词）
+    - adj. 步行的，行走的
+      - close enough to be walked to
+  - 近义词
+    - n. 步行；散步
+      - pedestrism
+      - ambulation
+    - v. 步行（walk的ing形式）
+      - hiking
+    - adj. 步行的
+      - pedestrian
+  - 短语
+    - walking distance 步行距离
+    - walking beam n. （蒸汽机的）步进梁；活动梁
+    - within walking distance 步行就能到
+    - walking stick n. 手杖
+    - walking street 步行街
+    - keep walking 勇往直前；永远向前；永不止步
+    - walking tractor 手扶拖拉机
+    - race walking 竞走
+  - 例句
+    - I prefer walking to climbing. 我喜欢散步多于喜欢爬山。
+    - I save on fares by walking to work. 我步行上班，可以省车钱。
+    - Conditions were perfect for walking. 那是散步最理想的环境。
+  - 补充

@@ -1,8 +1,14 @@
+![](./set.webp)
+
+---
+
 - Set
   - 发音
     - 英 /set/
     - 美 /sɛt/
   - 词义
+    - v. 放置；设置
+      - to put something in a particular place or condition
     - n. （同类事物的）（一）套，（一）副，（一）组
       - a group of similar things that belong together or are related in some way
   - 同根词

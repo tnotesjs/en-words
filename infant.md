@@ -1,3 +1,7 @@
+![](./infant.webp)
+
+---
+
 - infant
   - 发音
     - 英 /'ɪnfənt/

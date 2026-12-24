@@ -1,3 +1,7 @@
+![](./manuscript.webp)
+
+---
+
 - manuscript
   - 发音
     - 英 /'mænjʊskrɪpt/

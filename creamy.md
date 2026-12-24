@@ -1,3 +1,7 @@
+![](./creamy.webp)
+
+---
+
 - creamy
   - 发音
     - 英 /'kriːmɪ/

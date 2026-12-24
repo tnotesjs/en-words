@@ -1,3 +1,7 @@
+![](./swarm.webp)
+
+---
+
 - swarm
   - 发音
     - 英 /swɔːrm/

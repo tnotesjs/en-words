@@ -1,3 +1,7 @@
+![](./dictionary.webp)
+
+---
+
 - dictionary
   - 发音
     - 英 /'dɪkʃ(ə)n(ə)rɪ/

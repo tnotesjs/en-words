@@ -1,3 +1,7 @@
+![](./artery.webp)
+
+---
+
 - artery
   - 发音
     - 英 /'ɑːtəri/

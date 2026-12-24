@@ -1,3 +1,7 @@
+![](./magnificent.webp)
+
+---
+
 - magnificent
   - 发音
     - 英 /mæg'nɪfɪsnt/

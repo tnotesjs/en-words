@@ -1,3 +1,7 @@
+![](./rancher.webp)
+
+---
+
 - rancher
   - 发音
     - 英 /'ræntʃər/

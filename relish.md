@@ -1,3 +1,7 @@
+![](./relish.webp)
+
+---
+
 - relish
   - 发音
     - 英 /'reliʃ/
@@ -16,4 +20,6 @@
     - vt. 品味；喜爱；给…加佐料
       - enjoy
       - favour
+  - 例句
+    - She ate the sandwich with relish. 她津津有味地吃着三明治。
   - 补充

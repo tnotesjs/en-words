@@ -1,3 +1,7 @@
+![](./visibility.webp)
+
+---
+
 - visibility
   - 发音
     - 英 /vɪzɪ'bɪlɪtɪ/

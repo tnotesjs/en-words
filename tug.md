@@ -1,9 +1,13 @@
+![](./tug.webp)
+
+---
+
 - tug
   - 发音
     - 英 /tʌg/
     - 美 /tʌɡ/
   - 词义
-    - v. 拖，
+    - v. 拖；拉
       - to pull with one or more short, quick pulls
   - 记忆
     - 蚂蚁拖着(tug)虫子(bug)的尸体

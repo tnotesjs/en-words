@@ -1,3 +1,7 @@
+![](./football.webp)
+
+---
+
 - football
   - 发音
     - 英 /'fʊtbɔːl/

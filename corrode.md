@@ -1,3 +1,7 @@
+![](./corrode.webp)
+
+---
+
 - corrode
   - 发音
     - 英 /kə'rəʊd/

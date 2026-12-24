@@ -1,3 +1,7 @@
+![](./blend.webp)
+
+---
+
 - blend
   - 发音
     - 英 /blend/

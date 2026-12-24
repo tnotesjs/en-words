@@ -1,8 +1,14 @@
+![](./in.webp)
+
+---
+
 - in
   - 发音
     - 英 /ɪn/
     - 美 /ɪn/
   - 词义
+    - prep. 在……里面；在（某地）
+      - inside or within a place, area, or object
     - prep. 参加；加入,在……期间,用，按照，以（某方式或风格）
       - used to say how something is done or happens
   - 同根词

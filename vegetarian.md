@@ -1,3 +1,7 @@
+![](./vegetarian.webp)
+
+---
+
 - vegetarian
   - 发音
     - 英 /ˌvedʒə'teriən/

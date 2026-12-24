@@ -1,3 +1,7 @@
+![](./latter.webp)
+
+---
+
 - latter
   - 发音
     - 英 /'lætər/

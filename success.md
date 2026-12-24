@@ -1,3 +1,7 @@
+![](./success.webp)
+
+---
+
 - success
   - 发音
     - 英 /sək'ses/

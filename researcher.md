@@ -1,3 +1,7 @@
+![](./researcher.webp)
+
+---
+
 - researcher
   - 发音
     - 英 /rɪ'sɜ:tʃə/

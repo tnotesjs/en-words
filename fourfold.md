@@ -1,3 +1,7 @@
+![](./fourfold.webp)
+
+---
+
 - fourfold
   - 发音
     - 英 /ˈfɔ:fəʊld/

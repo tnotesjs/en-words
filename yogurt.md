@@ -1,3 +1,7 @@
+![](./yogurt.webp)
+
+---
+
 - yogurt
   - 发音
     - 英 /'jougərt/

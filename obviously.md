@@ -1,3 +1,7 @@
+![](./obviously.webp)
+
+---
+
 - obviously
   - 发音
     - 英 /'ɒbvɪəslɪ/

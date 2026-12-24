@@ -1,3 +1,7 @@
+![](./resonance.webp)
+
+---
+
 - resonance
   - 发音
     - 英 /'rezənəns/

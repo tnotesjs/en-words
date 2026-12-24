@@ -1,3 +1,7 @@
+![](./ozone.webp)
+
+---
+
 - ozone
   - 发音
     - 英 /'əuzəun/

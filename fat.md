@@ -1,8 +1,14 @@
+![](./fat.webp)
+
+---
+
 - fat
   - 发音
     - 英 /fæt/
     - 美 /fæt/
   - 词义
+    - n. 脂肪
+      - the substance under the skin of people and animals that helps keep them warm
     - adj. 肥胖的
       - weighing too much because you have too much flesh on your body
   - 同根词

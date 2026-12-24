@@ -1,3 +1,7 @@
+![](./publication.webp)
+
+---
+
 - publication
   - 发音
     - 英 /ˌpʌblɪ'keɪʃn/

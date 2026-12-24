@@ -1,3 +1,7 @@
+![](./characterization.webp)
+
+---
+
 - characterization
   - 发音
     - 英 /,kærəktərai'zeiʃən, -ri'z-/

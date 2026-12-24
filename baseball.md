@@ -1,3 +1,7 @@
+![](./baseball.webp)
+
+---
+
 - baseball
   - 发音
     - 英 /'beɪsbɔːl/

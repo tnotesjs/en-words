@@ -1,3 +1,7 @@
+![](./hesitation.webp)
+
+---
+
 - hesitation
   - 发音
     - 英 /ˌhezi'teiʃən/

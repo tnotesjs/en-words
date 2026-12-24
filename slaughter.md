@@ -1,3 +1,7 @@
+![](./slaughter.webp)
+
+---
+
 - slaughter
   - 发音
     - 英 /'slɔːtə/

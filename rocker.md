@@ -1,3 +1,7 @@
+![](./rocker.webp)
+
+---
+
 - rocker
   - 发音
     - 英 /'rɒkə/

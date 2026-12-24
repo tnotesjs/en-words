@@ -1,9 +1,14 @@
+![](./wage.webp)
+
+---
+
 - wage
   - 发音
     - 英 /weɪdʒ/
     - 美 /wedʒ/
   - 词义
-    - n. 工资v发动
+    - n. 工资
+    - v. 发动
       - money you earn that is paid according to the number of hours, days, or weeks that you work
   - 近义词
     - vi. 进行；发动；从事

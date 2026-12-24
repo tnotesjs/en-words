@@ -1,8 +1,14 @@
+![](./place.webp)
+
+---
+
 - place
   - 发音
     - 英 /pleɪs/
     - 美 /ples/
   - 词义
+    - n. 地方；地点
+      - a particular area, position, or building
     - v. 放置
       - to put something somewhere, especially with care
   - 同根词

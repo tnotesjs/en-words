@@ -1,3 +1,7 @@
+![](./squeeze.webp)
+
+---
+
 - squeeze
   - 发音
     - 英 /skwiːz/

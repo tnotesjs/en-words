@@ -1,3 +1,7 @@
+![](./needy.webp)
+
+---
+
 - needy
   - 发音
     - 英 /'niːdi/

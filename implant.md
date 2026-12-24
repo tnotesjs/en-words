@@ -1,3 +1,7 @@
+![](./implant.webp)
+
+---
+
 - implant
   - 发音
     - 英 /ɪm'plɑːnt/

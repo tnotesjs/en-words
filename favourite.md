@@ -1,3 +1,7 @@
+![](./favourite.webp)
+
+---
+
 - favourite
   - 发音
     - 英 /'feɪv(ə)rɪt/

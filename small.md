@@ -1,3 +1,7 @@
+![](./small.webp)
+
+---
+
 - small
   - 发音
     - 英 /smɔːl/

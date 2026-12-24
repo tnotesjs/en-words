@@ -1,3 +1,7 @@
+![](./lounge.webp)
+
+---
+
 - lounge
   - 发音
     - 英 /laundʒ/

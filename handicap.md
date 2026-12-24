@@ -1,3 +1,7 @@
+![](./handicap.webp)
+
+---
+
 - handicap
   - 发音
     - 英 /'hændɪkæp/

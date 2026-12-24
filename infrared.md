@@ -1,3 +1,7 @@
+![](./infrared.webp)
+
+---
+
 - infrared
   - 发音
     - 英 /ˌɪnfrə'red/

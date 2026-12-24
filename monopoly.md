@@ -1,3 +1,7 @@
+![](./monopoly.webp)
+
+---
+
 - monopoly
   - 发音
     - 英 /mə'nɑːpəli/

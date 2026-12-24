@@ -1,3 +1,7 @@
+![](./threat.webp)
+
+---
+
 - threat
   - 发音
     - 英 /θret/

@@ -1,3 +1,7 @@
+![](./headquarters.webp)
+
+---
+
 - headquarters
   - 发音
     - 英 /hed'kwɔːtəz/

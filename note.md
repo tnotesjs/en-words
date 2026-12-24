@@ -1,8 +1,14 @@
+![](./note.webp)
+
+---
+
 - note
   - 发音
     - 英 /nəʊt/
     - 美 /not/
   - 词义
+    - n. 笔记；便条；音符
+      - a short piece of writing to help you remember something
     - n. 短笺；便条
       - a short informal letter
   - 同根词

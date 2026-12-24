@@ -1,3 +1,7 @@
+![](./alteration.webp)
+
+---
+
 - alteration
   - 发音
     - 英 /ɔːltə'reɪʃ(ə)n; 'ɒl-/

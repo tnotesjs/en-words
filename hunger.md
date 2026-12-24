@@ -1,3 +1,7 @@
+![](./hunger.webp)
+
+---
+
 - hunger
   - 发音
     - 英 /'hʌŋgə/

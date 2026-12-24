@@ -1,3 +1,7 @@
+![](./pharmacy.webp)
+
+---
+
 - pharmacy
   - 发音
     - 英 /'fɑːrməsi/

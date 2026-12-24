@@ -1,3 +1,7 @@
+![](./famous.webp)
+
+---
+
 - famous
   - 发音
     - 英 /'feɪməs/

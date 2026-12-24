@@ -1,9 +1,14 @@
+![](./tow.webp)
+
+---
+
 - tow
   - 发音
     - 英 /tou/
     - 美 /to/
   - 词义
-    - vt&n. 拖，牵引
+    - vt. 拖
+    - n. 牵引
       - to pull a vehicle or ship along behind another vehicle, using a rope or chain
   - 记忆
     - 拉(tow)弓(bow)射箭

@@ -1,8 +1,13 @@
+![](./bar.webp)
+
+---
+
 - bar
   - 发音
     - 英 /bɑː/
     - 美 /bɑr/
   - 词义
+    - n. 酒吧
     - n. 条；棒；条状物
       - a small block of solid material that is longer than it is wide
   - 同根词

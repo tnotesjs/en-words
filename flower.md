@@ -1,3 +1,7 @@
+![](./flower.webp)
+
+---
+
 - flower
   - 发音
     - 英 /'flaʊə/

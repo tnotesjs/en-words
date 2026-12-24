@@ -1,3 +1,7 @@
+![](./reckon.webp)
+
+---
+
 - reckon
   - 发音
     - 英 /'rek(ə)n/

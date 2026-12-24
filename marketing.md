@@ -1,3 +1,7 @@
+![](./marketing.webp)
+
+---
+
 - marketing
   - 发音
     - 英 /'mɑːkɪtɪŋ/

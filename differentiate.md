@@ -1,3 +1,7 @@
+![](./differentiate.webp)
+
+---
+
 - differentiate
   - 发音
     - 英 /ˌdɪfə'renʃieɪt /

@@ -1,3 +1,7 @@
+![](./waterfall.webp)
+
+---
+
 - waterfall
   - 发音
     - 英 /'wɔːtəfɔːl/

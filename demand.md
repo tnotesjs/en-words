@@ -1,9 +1,14 @@
+![](./demand.webp)
+
+---
+
 - demand
   - 发音
     - 英 /dɪ'mɑːnd/
     - 美 /dɪ'mænd/
   - 词义
-    - n&v. 要求,需要
+    - n. 要求
+    - v. 要求；需要
       - the need or desire that people have for particular goods and services
   - 同根词
     - adj. demanding 苛求的；要求高的；吃力的

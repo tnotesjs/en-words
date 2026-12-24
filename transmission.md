@@ -1,9 +1,13 @@
+![](./transmission.webp)
+
+---
+
 - transmission
   - 发音
     - 英 /trænz'mɪʃ(ə)n; trɑːnz-; -ns-/
     - 美 /træns'mɪʃən/
   - 词义
-    - n. 播送,发射
+    - n. 传送；播送；传染
       - the process of sending out electronic signals, messages etc, using radio, television, or other similar equipment
   - 同根词
     - adj. transmitted 透射的

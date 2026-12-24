@@ -1,9 +1,13 @@
+![](./grade.webp)
+
+---
+
 - grade
   - 发音
     - 英 /greɪd/
     - 美 /ɡred/
   - 词义
-    - n. 年级
+    - n. 年级；等级；成绩
       - a particular level of quality that a product, material etc has
   - 同根词
     - adj. graduate 毕业的；研究生的

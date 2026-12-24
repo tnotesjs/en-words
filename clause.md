@@ -1,3 +1,7 @@
+![](./clause.webp)
+
+---
+
 - clause
   - 发音
     - 英 /klɔːz/

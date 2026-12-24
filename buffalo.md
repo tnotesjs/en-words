@@ -1,3 +1,7 @@
+![](./buffalo.webp)
+
+---
+
 - buffalo
   - 发音
     - 英 /'bʌfəlou/

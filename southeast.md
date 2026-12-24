@@ -1,3 +1,7 @@
+![](./southeast.webp)
+
+---
+
 - southeast
   - 发音
     - 英 /,saʊθ'iːst/

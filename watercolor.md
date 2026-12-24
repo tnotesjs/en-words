@@ -1,3 +1,7 @@
+![](./watercolor.webp)
+
+---
+
 - watercolor
   - 发音
     - 英 /'wɔ:tə,kʌlə, 'wɔ-/
@@ -11,4 +15,6 @@
       - aquarelle
   - 短语
     - watercolor painting 水彩画
+  - 例句
+    - She painted a watercolor of the lake. 她画了一幅湖的水彩画。
   - 补充

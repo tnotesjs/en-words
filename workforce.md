@@ -1,3 +1,7 @@
+![](./workforce.webp)
+
+---
+
 - workforce
   - 发音
     - 英 /'wɜːkfɔːs/

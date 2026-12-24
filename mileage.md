@@ -1,3 +1,7 @@
+![](./mileage.webp)
+
+---
+
 - mileage
   - 发音
     - 英 /'maɪlɪdʒ/

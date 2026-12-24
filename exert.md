@@ -1,3 +1,7 @@
+![](./exert.webp)
+
+---
+
 - exert
   - 发音
     - 英 /ɪg'zɜːrt/

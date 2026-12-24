@@ -1,3 +1,7 @@
+![](./pursue.webp)
+
+---
+
 - pursue
   - 发音
     - 英 /pər'sjuː/

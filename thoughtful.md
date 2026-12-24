@@ -1,3 +1,7 @@
+![](./thoughtful.webp)
+
+---
+
 - thoughtful
   - 发音
     - 英 /'θɔːtfʊl; -f(ə)l/

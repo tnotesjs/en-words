@@ -1,3 +1,7 @@
+![](./obstruction.webp)
+
+---
+
 - obstruction
   - 发音
     - 英 /əb'strʌkʃ(ə)n/

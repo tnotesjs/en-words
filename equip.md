@@ -1,3 +1,7 @@
+![](./equip.webp)
+
+---
+
 - equip
   - 发音
     - 英 /ɪ'kwɪp/

@@ -1,8 +1,13 @@
+![](./wood.webp)
+
+---
+
 - wood
   - 发音
     - 英 /wʊd/
     - 美 /wʊd/
   - 词义
+    - n. 木头；木材
     - n. （小）树林；林地
       - a small forest
   - 记忆

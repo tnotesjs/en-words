@@ -1,3 +1,7 @@
+![](./bishop.webp)
+
+---
+
 - bishop
   - 发音
     - 英 /'bɪʃəp/

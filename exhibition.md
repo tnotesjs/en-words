@@ -1,3 +1,7 @@
+![](./exhibition.webp)
+
+---
+
 - exhibition
   - 发音
     - 英 /ˌeksɪˈbɪʃn/

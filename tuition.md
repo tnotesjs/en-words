@@ -1,3 +1,7 @@
+![](./tuition.webp)
+
+---
+
 - tuition
   - 发音
     - 英 /tu'ɪʃn/

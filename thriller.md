@@ -1,3 +1,7 @@
+![](./thriller.webp)
+
+---
+
 - thriller
   - 发音
     - 英 /'θrɪlə/

@@ -1,3 +1,7 @@
+![](./correlate.webp)
+
+---
+
 - correlate
   - 发音
     - 英 /'kɒrəleɪt; -rɪ-/

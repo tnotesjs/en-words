@@ -1,3 +1,7 @@
+![](./manage.webp)
+
+---
+
 - Manage
   - 发音
     - 英 /'mænɪdʒ/

@@ -1,3 +1,7 @@
+![](./clasp.webp)
+
+---
+
 - clasp
   - 发音
     - 英 /klæsp/

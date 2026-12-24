@@ -1,0 +1,38 @@
+![](./voting.webp)
+
+---
+
+- voting
+  - 发音
+    - 英 /ˈvəʊtɪŋ/
+    - 美 /ˈvoʊtɪŋ/
+  - 词义
+    - n. 投票，选举，表决
+      - a choice that is made by counting the number of people in favor of each alternative
+    - v. 投票，选举，表决（vote 的现在分词/动名词）
+    - adj. 有投票权的；与投票、表决有关的
+  - 同根词
+    - n. vote 投票，选举；选票；得票数
+    - n. voter 选举人，投票人；有投票权者
+    - vi. vote 选举，投票
+    - vt. vote 提议，使投票；投票决定；公认
+  - 近义词
+    - n. 投票；选举
+      - election
+      - poll
+    - v. 投票（vote的ing形式）；选举
+      - balloting
+  - 短语
+    - voting right 投票权
+    - voting power 表决权，投票权
+    - voting trust 委托表决权；委托股票权
+    - voting stock 有投票权的股票
+    - cumulative voting 选民所领票数与候选人数相同的制度
+    - abstain from voting 放弃表决，投票时弃权
+    - voting rights act 选举权法；投票权法案（美国专为保证黑人等少数民族选举权的法案）
+    - proxy voting 代理投票
+  - 例句
+    - X denotes those not voting. X表示那些没有投票的。
+    - He was eliminated in the first round of voting. 他在第一轮投票中被淘汰。
+    - We should have had a proper discussion before voting. 我们本应在表决之前好好讨论一下才是。
+  - 补充

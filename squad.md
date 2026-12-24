@@ -1,3 +1,7 @@
+![](./squad.webp)
+
+---
+
 - squad
   - 发音
     - 英 /skwɒd/

@@ -1,3 +1,7 @@
+![](./ignorance.webp)
+
+---
+
 - ignorance
   - 发音
     - 英 /'ɪgn(ə)r(ə)ns/

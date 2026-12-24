@@ -1,3 +1,7 @@
+![](./attain.webp)
+
+---
+
 - attain
   - 发音
     - 英 /ə'teɪn/

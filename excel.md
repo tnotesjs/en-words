@@ -1,3 +1,7 @@
+![](./excel.webp)
+
+---
+
 - excel
   - 发音
     - 英 /ɪk'sel; ek-/

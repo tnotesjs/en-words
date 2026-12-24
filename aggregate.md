@@ -1,3 +1,7 @@
+![](./aggregate.webp)
+
+---
+
 - aggregate
   - 发音
     - 英 /'ægrɪgət; (for v.) ˈægrɪgeɪt/

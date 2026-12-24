@@ -1,3 +1,7 @@
+![](./definition.webp)
+
+---
+
 - definition
   - 发音
     - 英 /defɪ'nɪʃ(ə)n/

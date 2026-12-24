@@ -1,3 +1,7 @@
+![](./lasting.webp)
+
+---
+
 - lasting
   - 发音
     - 英 /'læstɪŋ/

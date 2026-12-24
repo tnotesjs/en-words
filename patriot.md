@@ -1,3 +1,7 @@
+![](./patriot.webp)
+
+---
+
 - patriot
   - 发音
     - 英 /'peɪtriət/

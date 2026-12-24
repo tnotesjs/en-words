@@ -1,3 +1,7 @@
+![](./decrease.webp)
+
+---
+
 - decrease
   - 发音
     - 英 /dɪ'kriːs/

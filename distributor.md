@@ -1,3 +1,7 @@
+![](./distributor.webp)
+
+---
+
 - distributor
   - 发音
     - 英 /dɪ'strɪbjʊtə/

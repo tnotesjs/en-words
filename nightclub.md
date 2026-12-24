@@ -1,3 +1,7 @@
+![](./nightclub.webp)
+
+---
+
 - nightclub
   - 发音
     - 英 /'naɪtklʌb/

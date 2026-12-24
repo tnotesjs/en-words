@@ -1,3 +1,7 @@
+![](./resentment.webp)
+
+---
+
 - resentment
   - 发音
     - 英 /rɪ'zentm(ə)nt/

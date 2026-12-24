@@ -1,3 +1,7 @@
+![](./plane.webp)
+
+---
+
 - plane
   - 发音
     - 英 /pleɪn/

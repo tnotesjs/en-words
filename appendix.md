@@ -1,3 +1,7 @@
+![](./appendix.webp)
+
+---
+
 - appendix
   - 发音
     - 英 /ə'pendɪks/

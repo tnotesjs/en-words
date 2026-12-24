@@ -1,3 +1,7 @@
+![](./mild.webp)
+
+---
+
 - mild
   - 发音
     - 英 /maɪld/

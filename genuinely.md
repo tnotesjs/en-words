@@ -1,3 +1,7 @@
+![](./genuinely.webp)
+
+---
+
 - genuinely
   - 发音
     - 英 /'dʒenjuinli/

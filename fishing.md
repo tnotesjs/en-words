@@ -1,3 +1,7 @@
+![](./fishing.webp)
+
+---
+
 - fishing
   - 发音
     - 英 /'fɪʃɪŋ/

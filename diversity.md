@@ -1,3 +1,7 @@
+![](./diversity.webp)
+
+---
+
 - diversity
   - 发音
     - 英 /dɪ'vɜːrsəti/

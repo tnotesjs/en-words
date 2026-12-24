@@ -1,3 +1,7 @@
+![](./gender.webp)
+
+---
+
 - gender
   - 发音
     - 英 /'dʒendər/

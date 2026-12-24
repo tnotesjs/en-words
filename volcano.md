@@ -1,3 +1,7 @@
+![](./volcano.webp)
+
+---
+
 - volcano
   - 发音
     - 英 /vɑːl'keɪnou/

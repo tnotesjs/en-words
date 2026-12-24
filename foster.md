@@ -1,3 +1,7 @@
+![](./foster.webp)
+
+---
+
 - foster
   - 发音
     - 英 /'fɔːstər/

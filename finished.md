@@ -1,3 +1,7 @@
+![](./finished.webp)
+
+---
+
 - finished
   - 发音
     - 英 /'fɪnɪʃt/

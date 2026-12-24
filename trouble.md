@@ -1,3 +1,7 @@
+![](./trouble.webp)
+
+---
+
 - trouble
   - 发音
     - 英 /'trʌb(ə)l/

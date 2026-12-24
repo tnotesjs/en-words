@@ -1,8 +1,13 @@
+![](./close.webp)
+
+---
+
 - close
   - 发音
     - 英 /kləʊs/
     - 美 /kloz/
   - 词义
+    - v. 关闭；结束
     - adj. （距离上）近的，接近的
       - not far from someone or something
     - adv. （距离上）接近地

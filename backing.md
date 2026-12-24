@@ -1,3 +1,7 @@
+![](./backing.webp)
+
+---
+
 - backing
   - 发音
     - 英 /'bækiŋ/

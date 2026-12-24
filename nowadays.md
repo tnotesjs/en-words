@@ -1,3 +1,7 @@
+![](./nowadays.webp)
+
+---
+
 - nowadays
   - 发音
     - 英 /'naʊədeɪz/

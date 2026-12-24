@@ -1,3 +1,7 @@
+![](./motherhood.webp)
+
+---
+
 - motherhood
   - 发音
     - 英 /'mʌðəhʊd/

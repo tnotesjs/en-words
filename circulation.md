@@ -1,3 +1,7 @@
+![](./circulation.webp)
+
+---
+
 - circulation
   - 发音
     - 英 /sɜːkjʊ'leɪʃ(ə)n/

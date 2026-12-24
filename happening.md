@@ -1,3 +1,7 @@
+![](./happening.webp)
+
+---
+
 - happening
   - 发音
     - 英 /'hæp(ə)nɪŋ/

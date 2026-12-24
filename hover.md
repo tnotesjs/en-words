@@ -1,3 +1,7 @@
+![](./hover.webp)
+
+---
+
 - hover
   - 发音
     - 英 /'hʌvər/

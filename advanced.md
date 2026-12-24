@@ -1,3 +1,7 @@
+![](./advanced.webp)
+
+---
+
 - advanced
   - 发音
     - 英 /əd'vænst/

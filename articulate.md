@@ -1,3 +1,7 @@
+![](./articulate.webp)
+
+---
+
 - articulate
   - 发音
     - 英 /ɑ:'tɪkjʊleɪt/

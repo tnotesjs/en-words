@@ -1,3 +1,7 @@
+![](./sober.webp)
+
+---
+
 - sober
   - 发音
     - 英 /'soubər/

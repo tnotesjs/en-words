@@ -1,3 +1,7 @@
+![](./dinner.webp)
+
+---
+
 - dinner
   - 发音
     - 英 /'dɪnə/

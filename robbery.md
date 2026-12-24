@@ -1,3 +1,7 @@
+![](./robbery.webp)
+
+---
+
 - robbery
   - 发音
     - 英 /'rɒb(ə)rɪ/

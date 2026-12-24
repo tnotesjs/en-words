@@ -1,3 +1,7 @@
+![](./starve.webp)
+
+---
+
 - starve
   - 发音
     - 英 /stɑːv/

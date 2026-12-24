@@ -1,3 +1,7 @@
+![](./compartment.webp)
+
+---
+
 - compartment
   - 发音
     - 英 /kəm'pɑːtm(ə)nt/

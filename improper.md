@@ -1,3 +1,7 @@
+![](./improper.webp)
+
+---
+
 - improper
   - 发音
     - 英 /ɪm'prɒpə/

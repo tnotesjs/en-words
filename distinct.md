@@ -1,3 +1,7 @@
+![](./distinct.webp)
+
+---
+
 - distinct
   - 发音
     - 英 /dɪ'stɪŋkt/

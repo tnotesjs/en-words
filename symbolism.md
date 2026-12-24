@@ -1,3 +1,7 @@
+![](./symbolism.webp)
+
+---
+
 - symbolism
   - 发音
     - 英 /'sɪmbəlɪz(ə)m/

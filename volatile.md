@@ -1,3 +1,7 @@
+![](./volatile.webp)
+
+---
+
 - volatile
   - 发音
     - 英 /'vɑːlətl/

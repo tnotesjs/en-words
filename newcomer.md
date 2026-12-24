@@ -1,3 +1,7 @@
+![](./newcomer.webp)
+
+---
+
 - newcomer
   - 发音
     - 英 /'njuːkʌmə/

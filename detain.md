@@ -1,3 +1,7 @@
+![](./detain.webp)
+
+---
+
 - detain
   - 发音
     - 英 /dɪ'teɪn/

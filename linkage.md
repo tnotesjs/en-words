@@ -1,3 +1,7 @@
+![](./linkage.webp)
+
+---
+
 - linkage
   - 发音
     - 英 /'lɪŋkɪdʒ/

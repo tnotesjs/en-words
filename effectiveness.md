@@ -1,3 +1,7 @@
+![](./effectiveness.webp)
+
+---
+
 - effectiveness
   - 发音
     - 英 /ɪ'fektɪvnɪs/

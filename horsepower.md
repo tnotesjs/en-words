@@ -1,3 +1,7 @@
+![](./horsepower.webp)
+
+---
+
 - horsepower
   - 发音
     - 英 /'hɔːspaʊə/

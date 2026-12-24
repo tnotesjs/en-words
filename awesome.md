@@ -1,3 +1,7 @@
+![](./awesome.webp)
+
+---
+
 - awesome
   - 发音
     - 英 /'ɔːsəm/

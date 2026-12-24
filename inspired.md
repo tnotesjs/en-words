@@ -1,3 +1,7 @@
+![](./inspired.webp)
+
+---
+
 - inspired
   - 发音
     - 英 /ɪn'spaɪərd/

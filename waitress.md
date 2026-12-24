@@ -1,3 +1,7 @@
+![](./waitress.webp)
+
+---
+
 - waitress
   - 发音
     - 英 /ˈweɪtrəs/
@@ -12,4 +16,6 @@
     - n. [劳经]女服务员；女侍者
       - chambermaid
       - usherette
+  - 例句
+    - The waitress took our order. 女服务员记下了我们点的菜。
   - 补充

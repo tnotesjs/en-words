@@ -1,3 +1,7 @@
+![](./drummer.webp)
+
+---
+
 - drummer
   - 发音
     - 英 /'drʌmə/

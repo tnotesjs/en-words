@@ -1,3 +1,7 @@
+![](./promising.webp)
+
+---
+
 - promising
   - 发音
     - 英 /'prɑːmɪsɪŋ/

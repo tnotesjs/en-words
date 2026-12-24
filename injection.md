@@ -1,3 +1,7 @@
+![](./injection.webp)
+
+---
+
 - injection
   - 发音
     - 英 /ɪn'dʒekʃ(ə)n/

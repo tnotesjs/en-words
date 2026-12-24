@@ -1,3 +1,7 @@
+![](./exhausted.webp)
+
+---
+
 - exhausted
   - 发音
     - 英 /ig'zɔːstid/

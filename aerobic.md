@@ -1,3 +1,7 @@
+![](./aerobic.webp)
+
+---
+
 - aerobic
   - 发音
     - 英 /eə'rəʊbɪk/

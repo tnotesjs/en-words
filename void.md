@@ -1,8 +1,14 @@
+![](./void.webp)
+
+---
+
 - void
   - 发音
     - 英 /vɒɪd/
     - 美 /vɔɪd/
   - 词义
+    - n. 空白；空虚
+      - a large empty space, or a feeling of great sadness or loneliness
     - adj. 无效的
       - a contract or official agreement that is void is not legal and has no effect
   - 同根词

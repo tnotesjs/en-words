@@ -1,3 +1,7 @@
+![](./auditor.webp)
+
+---
+
 - auditor
   - 发音
     - 英 /'ɔːdɪtə/
@@ -23,4 +27,6 @@
     - internal auditor 内部审计员
     - external auditor 外聘审计员
     - independent auditor 独立审计师；独立审计员
+  - 例句
+    - The auditor checked the company's accounts. 审计员核查了公司账目。
   - 补充

@@ -1,3 +1,7 @@
+![](./fashion.webp)
+
+---
+
 - fashion
   - 发音
     - 英 /'fæʃ(ə)n/

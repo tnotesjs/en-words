@@ -1,3 +1,7 @@
+![](./dryer.webp)
+
+---
+
 - dryer
   - 发音
     - 英 /'draɪə/

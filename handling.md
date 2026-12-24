@@ -1,0 +1,48 @@
+![](./handling.webp)
+
+---
+
+- handling
+  - 发音
+    - 英 /ˈhændlɪŋ/
+    - 美 /ˈhændlɪŋ/
+  - 词义
+    - n. 处理，应对，对待；（货物、物料等的）搬运，装卸，操作；（车辆、机械等的）操纵性能，操控性
+      - manual (or mechanical) carrying or moving or delivering or working with something
+    - v. handle 的现在分词；拿；处理；应付；操纵；操作；负责
+  - 记忆
+    - hand（手）+ le（表示工具）→ 开门的工具 → 把手
+  - 同根词
+    - adj. handled 有把手的；有把柄的
+    - n. handle [建] 把手；柄；手感；口实
+    - n. handler 处理者；管理者；拳击教练；（犬马等的）训练者
+    - v. handled 使用；负责；触摸；指挥（handle的过去分词）
+    - vi. handle 搬运；易于操纵
+    - vt. handle 处理；操作；运用；买卖；触摸
+  - 近义词
+    - n. 处理
+      - transactions
+      - disposal
+      - treating
+      - settlement
+      - computing
+    - adj. 操作的
+      - operational
+      - working
+    - v. 负责；对待（handle的ing形式）；触摸
+      - treating
+      - feeling
+  - 短语
+    - material handling 原料处理；物料运输
+    - handling capacity 吞吐量；处理能力；处理容量
+    - handling system 处理系统；装卸系统；搬运系统
+    - handling equipment 搬运设备；装卸设备；起重运输设备
+    - cargo handling 货物装卸，货物处理
+    - air handling 空气处理；通风；换气；空气调节
+    - materials handling 物料搬运；材料管理
+    - exception handling 异常处理，异常情况处理；例外处理
+  - 例句
+    - Her handling of the situation was masterly. 她对情势的处理非常巧妙。
+    - I was impressed by his handling of the affair. 他对此事的处理方式我甚感佩服。
+    - She was commended on her handling of the situation. 她因妥善处理了那个局面而受到表扬。
+  - 补充

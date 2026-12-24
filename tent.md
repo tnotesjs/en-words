@@ -1,3 +1,7 @@
+![](./tent.webp)
+
+---
+
 - tent
   - 发音
     - 英 /tent/

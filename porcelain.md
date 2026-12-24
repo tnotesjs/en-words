@@ -1,3 +1,7 @@
+![](./porcelain.webp)
+
+---
+
 - porcelain
   - 发音
     - 英 /'pɔːrsəlɪn/

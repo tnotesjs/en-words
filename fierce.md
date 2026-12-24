@@ -1,3 +1,7 @@
+![](./fierce.webp)
+
+---
+
 - fierce
   - 发音
     - 英 /fɪrs/

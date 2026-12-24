@@ -1,0 +1,48 @@
+![](./combined.webp)
+
+---
+
+- combined
+  - 发音
+    - 英 /kəmˈbaɪnd/
+    - 美 /kəmˈbaɪnd/
+  - 词义
+    - adj. 联合的，共同的；总和的，总计的
+      - involving the joint activity of two or more
+    - v. （使）结合，组合（combine 的过去式和过去分词形式）
+  - 记忆
+    - com（共同）+ bin（两个）+ e → 二者合一 → 结合，组合
+  - 同根词
+    - adj. combining 化合的，结合性的
+    - adj. combinatorial 组合的
+    - adj. combinational 组合的
+    - adj. combinable 可以化合的
+    - adj. combinative 结合的；可结合的；有结合力的
+    - adj. combinatory 有结合力的；结合的
+    - n. combination 结合；组合；联合；[化学] 化合
+    - n. combine 联合收割机；联合企业
+    - n. combinatory 组合
+    - v. combining 结合（combine的ing形式）
+    - vi. combine 联合，结合；化合
+    - vt. combine 使化合；使联合，使结合
+  - 近义词
+    - adj. [数]结合的；组合的
+      - bonding
+      - conjunct
+    - v. 使结合；联合（combine的过去分词）
+      - welded
+      - mingled
+  - 短语
+    - combined with 化合，联合；连同
+    - combined cycle 复合循环，联合循环
+    - combined action 共同作用；联合行动；复合作用
+    - combined system 复合系统；综合体系
+    - combined water 结合水，化合水
+    - combined model 组合模型
+    - combined type 组合式；混合型
+    - combined transport 联合运输
+  - 例句
+    - Only when combined with targets, can great efforts help people realize their full potential. 只有与目标相结合，努力才能帮助人们发挥其最大潜能。
+    - Focusing on STEM skills is important, but the reality is that STEM skills are enhanced and more relevant when combined with traditional, hands-on creative activities. 关注理工学科技能很重要，但事实上，与传统手艺创作活动相结合时，理工学科技能才会得到加强且更有价值。
+    - In the back room of the little bakery, his interest in design and his baking talent combined to work wonders—he shaped delicious masterpieces out of flour, butter and sugar. 在这家小面包房的后屋里，他对设计的兴趣和他在烘焙方面的天赋结合在一起创造了奇迹——他用面粉、黄油和糖做出了美味的大师级作品。
+  - 补充

@@ -1,3 +1,7 @@
+![](./quantitative.webp)
+
+---
+
 - quantitative
   - 发音
     - 英 /'kwɑːntəteɪtɪv/

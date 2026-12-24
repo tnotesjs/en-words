@@ -1,3 +1,7 @@
+![](./possess.webp)
+
+---
+
 - possess
   - 发音
     - 英 /pə'zes/

@@ -1,3 +1,7 @@
+![](./oxygen.webp)
+
+---
+
 - oxygen
   - 发音
     - 英 /'ɑːksɪdʒən/

@@ -1,3 +1,7 @@
+![](./wreckage.webp)
+
+---
+
 - wreckage
   - 发音
     - 英 /'rekɪdʒ/

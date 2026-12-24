@@ -1,3 +1,7 @@
+![](./interval.webp)
+
+---
+
 - interval
   - 发音
     - 英 /'ɪntərvl/

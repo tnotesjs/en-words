@@ -1,7 +1,11 @@
+![](./arsenal.webp)
+
+---
+
 - arsenal
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈɑːsənl/
+    - 美 /ˈɑːrsənl/
   - 词义
     - n. 兵工厂,军械库
       - An arsenal is a building where weapons and military equipment are stored

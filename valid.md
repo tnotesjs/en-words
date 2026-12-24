@@ -1,3 +1,7 @@
+![](./valid.webp)
+
+---
+
 - valid
   - 发音
     - 英 /'vælɪd/

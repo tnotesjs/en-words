@@ -1,3 +1,7 @@
+![](./minibus.webp)
+
+---
+
 - minibus
   - 发音
     - 英 /'mɪnɪbʌs/

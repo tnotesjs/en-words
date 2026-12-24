@@ -1,3 +1,7 @@
+![](./genuine.webp)
+
+---
+
 - genuine
   - 发音
     - 英 /'dʒenjuɪn/

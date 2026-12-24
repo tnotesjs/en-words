@@ -1,3 +1,7 @@
+![](./historically.webp)
+
+---
+
 - historically
   - 发音
     - 英 /hɪ'stɒrɪklɪ/

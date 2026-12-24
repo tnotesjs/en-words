@@ -1,3 +1,7 @@
+![](./murky.webp)
+
+---
+
 - murky
   - 发音
     - 英 /'mɜːki/

@@ -1,3 +1,7 @@
+![](./internal.webp)
+
+---
+
 - internal
   - 发音
     - 英 /ɪn'tɜːrnl/

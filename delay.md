@@ -1,3 +1,7 @@
+![](./delay.webp)
+
+---
+
 - delay
   - 发音
     - 英 /dɪ'leɪ/

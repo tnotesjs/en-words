@@ -1,3 +1,7 @@
+![](./everything.webp)
+
+---
+
 - everything
   - 发音
     - 英 /'evrɪθɪŋ/

@@ -1,3 +1,7 @@
+![](./county.webp)
+
+---
+
 - county
   - 发音
     - 英 /'kaʊntɪ/

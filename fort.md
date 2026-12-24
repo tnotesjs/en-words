@@ -1,3 +1,7 @@
+![](./fort.webp)
+
+---
+
 - fort
   - 发音
     - 英 /fɔːrt/
@@ -17,4 +21,6 @@
   - 短语
     - fort worth 沃思堡市（美国城市）
     - fort lauderdale 劳德代尔堡（美国佛罗里达州东南沿海城市）
+  - 例句
+    - The old fort stands on the hill. 那座古堡矗立在山上。
   - 补充

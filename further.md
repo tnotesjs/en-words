@@ -1,9 +1,14 @@
+![](./further.webp)
+
+---
+
 - further
   - 发音
     - 英 /'fɜːðə/
     - 美 /'fɝðɚ/
   - 词义
-    - a&ad. 更远的,更进一步地
+    - adj. 更远的
+    - adv. 更进一步地
   - 同根词
     - adj. furthermost 最远方的
     - adv. furthermore 此外；而且

@@ -1,9 +1,13 @@
+![](./totally.webp)
+
+---
+
 - totally
   - 发音
     - 英 /'təʊtəlɪ/
     - 美 /'totəli/
   - 词义
-    - adv. 完全地,整全地
+    - adv. 完全地；全部地
       - completely
   - 同根词
     - adj. total 全部的；完全的；整个的

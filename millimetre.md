@@ -1,6 +1,10 @@
+![](./millimetre.webp)
+
+---
+
 - millimetre
   - 发音
-    - 英 /undefined/
+    - 英 /'mili,mi:tə/
     - 美 /'mili,mi:tə/
   - 词义
     - n. 毫米；公厘

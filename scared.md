@@ -1,3 +1,7 @@
+![](./scared.webp)
+
+---
+
 - scared
   - 发音
     - 英 /skeəd/

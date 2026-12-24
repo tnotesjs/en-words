@@ -1,3 +1,7 @@
+![](./pencil.webp)
+
+---
+
 - pencil
   - 发音
     - 英 /'pens(ə)l; -sɪl/

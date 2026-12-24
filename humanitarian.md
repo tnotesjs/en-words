@@ -1,3 +1,7 @@
+![](./humanitarian.webp)
+
+---
+
 - humanitarian
   - 发音
     - 英 /hjuːˌmænɪ'teriən/

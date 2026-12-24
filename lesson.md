@@ -1,8 +1,14 @@
+![](./lesson.webp)
+
+---
+
 - lesson
   - 发音
     - 英 /'les(ə)n/
     - 美 /'lɛsn/
   - 词义
+    - n. 课；课程
+      - a period of time in which someone is taught a skill or subject
     - n. 经验；教训
       - something that provides experience or information that you can learn from and use
   - 近义词

@@ -1,3 +1,7 @@
+![](./spectacular.webp)
+
+---
+
 - spectacular
   - 发音
     - 英 /spek'tækjələr/

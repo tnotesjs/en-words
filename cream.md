@@ -1,3 +1,7 @@
+![](./cream.webp)
+
+---
+
 - cream
   - 发音
     - 英 /kriːm/

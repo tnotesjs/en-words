@@ -1,9 +1,13 @@
+![](./publicity.webp)
+
+---
+
 - publicity
   - 发音
     - 英 /pʌb'lɪsɪtɪ/
     - 美 /pʌb'lɪsəti/
   - 词义
-    - n. 公开
+    - n. 宣传；公众关注
       - When the news media and the public show a lot of interest in something, you can say that it is receiving publicity
   - 同根词
     - adj. public 公众的；政府的；公用的；公立的

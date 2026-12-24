@@ -1,3 +1,7 @@
+![](./concern.webp)
+
+---
+
 - concern
   - 发音
     - 英 /kən'sɜːrn/

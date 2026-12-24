@@ -1,3 +1,7 @@
+![](./industry.webp)
+
+---
+
 - industry
   - 发音
     - 英 /'ɪndəstrɪ/

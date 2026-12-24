@@ -1,3 +1,7 @@
+![](./gloomy.webp)
+
+---
+
 - gloomy
   - 发音
     - 英 /'gluːmi/

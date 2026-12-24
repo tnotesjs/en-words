@@ -1,3 +1,7 @@
+![](./straight.webp)
+
+---
+
 - straight
   - 发音
     - 英 /streɪt/

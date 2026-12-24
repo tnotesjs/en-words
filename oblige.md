@@ -1,3 +1,7 @@
+![](./oblige.webp)
+
+---
+
 - oblige
   - 发音
     - 英 /ə'blaɪdʒ/

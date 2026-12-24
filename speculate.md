@@ -1,3 +1,7 @@
+![](./speculate.webp)
+
+---
+
 - speculate
   - 发音
     - 英 /'spekjuleɪt/

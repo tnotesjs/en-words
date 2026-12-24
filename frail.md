@@ -1,3 +1,7 @@
+![](./frail.webp)
+
+---
+
 - frail
   - 发音
     - 英 /freɪl/
@@ -19,6 +23,6 @@
       - girl-o
       - chicklet
   - 例句
-    - {"COLLOINEXA":["frail elderly people"]} 年老体衰者
+    - frail elderly people 年老体衰者
     - her frail health 她虚弱的身体
   - 补充

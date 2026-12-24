@@ -1,3 +1,7 @@
+![](./ample.webp)
+
+---
+
 - ample
   - 发音
     - 英 /'æmpl/

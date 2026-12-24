@@ -1,3 +1,7 @@
+![](./artificial.webp)
+
+---
+
 - artificial
   - 发音
     - 英 /ˌɑːrtɪ'fɪʃl/

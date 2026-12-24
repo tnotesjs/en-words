@@ -1,3 +1,7 @@
+![](./charcoal.webp)
+
+---
+
 - charcoal
   - 发音
     - 英 /'tʃɑːrkoul/

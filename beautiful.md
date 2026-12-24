@@ -1,3 +1,7 @@
+![](./beautiful.webp)
+
+---
+
 - beautiful
   - 发音
     - 英 /ˈbju:tɪfl/

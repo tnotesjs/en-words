@@ -1,3 +1,7 @@
+![](./participation.webp)
+
+---
+
 - participation
   - 发音
     - 英 /pɑː,tɪsɪ'peɪʃn/

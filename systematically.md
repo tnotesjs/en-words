@@ -1,3 +1,7 @@
+![](./systematically.webp)
+
+---
+
 - systematically
   - 发音
     - 英 /,sɪstə'mætɪklɪ/

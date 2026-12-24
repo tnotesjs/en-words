@@ -1,3 +1,7 @@
+![](./shocked.webp)
+
+---
+
 - shocked
   - 发音
     - 英 /ʃɒkt/

@@ -1,3 +1,7 @@
+![](./plunge.webp)
+
+---
+
 - plunge
   - 发音
     - 英 /plʌndʒ/

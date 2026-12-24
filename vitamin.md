@@ -1,3 +1,7 @@
+![](./vitamin.webp)
+
+---
+
 - vitamin
   - 发音
     - 英 /'vɪtəmɪn; 'vaɪt-/

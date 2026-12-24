@@ -1,3 +1,7 @@
+![](./unsuccessful.webp)
+
+---
+
 - unsuccessful
   - 发音
     - 英 /ʌnsək'sesfʊl; -f(ə)l/

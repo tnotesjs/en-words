@@ -1,3 +1,7 @@
+![](./variant.webp)
+
+---
+
 - variant
   - 发音
     - 英 /'veriənt/

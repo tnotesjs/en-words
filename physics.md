@@ -1,3 +1,7 @@
+![](./physics.webp)
+
+---
+
 - physics
   - 发音
     - 英 /'fɪzɪks/

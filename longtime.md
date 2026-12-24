@@ -1,3 +1,7 @@
+![](./longtime.webp)
+
+---
+
 - longtime
   - 发音
     - 英 /'lɒŋtaɪm/

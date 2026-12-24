@@ -1,9 +1,13 @@
+![](./inconsistent.webp)
+
+---
+
 - inconsistent
   - 发音
     - 英 /ˌinkən'sistənt/
     - 美 /,ɪnkən'sɪstənt/
   - 词义
-    - adj. 不一致的；不协调的；矛盾
+    - adj. 不一致的；不协调的；矛盾的
       - two statements that are inconsistent cannot both be true
   - 记忆
     - in + consistent (一致的) → 不一致的

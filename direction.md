@@ -1,3 +1,7 @@
+![](./direction.webp)
+
+---
+
 - direction
   - 发音
     - 英 /dɪˈrekʃn, daɪ-;/

@@ -1,3 +1,7 @@
+![](./crust.webp)
+
+---
+
 - crust
   - 发音
     - 英 /krʌst/

@@ -1,3 +1,7 @@
+![](./hiker.webp)
+
+---
+
 - hiker
   - 发音
     - 英 /'haɪkə/

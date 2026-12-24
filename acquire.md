@@ -1,3 +1,7 @@
+![](./acquire.webp)
+
+---
+
 - acquire
   - 发音
     - 英 /ə'kwaɪər/

@@ -1,3 +1,7 @@
+![](./drain.webp)
+
+---
+
 - drain
   - 发音
     - 英 /dreɪn/

@@ -1,3 +1,7 @@
+![](./coffee.webp)
+
+---
+
 - coffee
   - 发音
     - 英 /'kɒfɪ/

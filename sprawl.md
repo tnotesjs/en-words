@@ -1,3 +1,7 @@
+![](./sprawl.webp)
+
+---
+
 - sprawl
   - 发音
     - 英 /sprɔːl/

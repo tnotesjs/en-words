@@ -1,3 +1,7 @@
+![](./growth.webp)
+
+---
+
 - growth
   - 发音
     - 英 /grəʊθ/

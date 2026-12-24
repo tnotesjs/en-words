@@ -1,8 +1,13 @@
+![](./tv.webp)
+
+---
+
 - TV
   - 发音
     - 英 /ˌti: ˈvi:/
     - 美 /ˌti vi/
   - 词义
+    - n. 电视；电视机
       - television
   - 短语
     - on tv 在电视上

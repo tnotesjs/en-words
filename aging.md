@@ -1,0 +1,45 @@
+![](./aging.webp)
+
+---
+
+- aging
+  - 发音
+    - 英 /ˈeɪdʒɪŋ/
+    - 美 /ˈeɪdʒɪŋ/
+  - 词义
+    - adj. 变老的，变旧的
+      - growing old
+    - n. 老化，变老
+      - the organic process of growing older and showing the effects of increasing age
+    - v. 变老，老化；（使）显老；（使）变陈（age 的现在分词形式）
+  - 同根词
+    - adj. ageing 变老的，老化的
+    - adj. aged 年老的；…岁的；老年人特有的
+    - adj. ageless 永恒的；不老的
+    - n. age 年龄；时代；寿命，使用年限；阶段
+    - n. ageing 老化；变老，成熟
+    - n. ageism 对老年人的歧视
+    - n. agedness 老年；高龄
+    - n. agism 歧视老年人（尤指在就业和住房方面）
+    - v. ageing 变老（age的现在分词）
+    - v. aged 老化（age的过去式）；成熟；变老
+    - vi. age 成熟；变老
+    - vt. age 使成熟；使变老，使上年纪
+  - 近义词
+    - n. 老化；陈化，熟化
+      - ageing
+      - senescence
+  - 短语
+    - aging process 老化过程
+    - aging population 老年人口；老化人口
+    - aging resistance 抗老化性；抗时效性
+    - aging test 老化试验；时效试验
+    - aging time 老化时间；成熟期，老化期
+    - accelerated aging 加速老化
+    - aging treatment 时效处理
+    - heat aging 热老化；热时效
+  - 例句
+    - Scientists would soon be able to manipulate human genes to control the aging process. 科学家将很快能够通过操控人类基因来控制衰老的过程。
+    - Dementia is not an inevitable part of the normal aging process. 痴呆症并不是正常衰老过程中不可避免的一部分。
+    - The language is almost intoxicating, an aging writer looking back on an ambitious yet simpler time. 那语言几乎令人陶醉，是一位年迈的作家在回顾雄心壮志却又更加单纯的时代。
+  - 补充

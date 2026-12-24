@@ -1,3 +1,7 @@
+![](./enact.webp)
+
+---
+
 - enact
   - 发音
     - 英 /ɪ'nækt/

@@ -1,3 +1,7 @@
+![](./switch.webp)
+
+---
+
 - switch
   - 发音
     - 英 /swɪtʃ/

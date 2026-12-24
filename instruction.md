@@ -1,10 +1,13 @@
+![](./instruction.webp)
+
+---
+
 - instruction
   - 发音
     - 英 /ɪn'strʌkʃn/
     - 美 /ɪn'strʌkʃən/
   - 词义
-    - adj. 说明用法的
-    - n. 教导；
+    - n. 教导；说明；指令
       - teaching that you are given in a particular skill or subject
   - 同根词
     - adj. instructive 有益的；教育性的

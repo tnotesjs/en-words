@@ -1,3 +1,7 @@
+![](./assassination.webp)
+
+---
+
 - assassination
   - 发音
     - 英 /əˌsæsɪˈneɪʃn/

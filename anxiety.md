@@ -1,3 +1,7 @@
+![](./anxiety.webp)
+
+---
+
 - anxiety
   - 发音
     - 英 /æŋ'zaɪətɪ/

@@ -1,3 +1,7 @@
+![](./beginning.webp)
+
+---
+
 - beginning
   - 发音
     - 英 /bɪ'gɪnɪŋ/

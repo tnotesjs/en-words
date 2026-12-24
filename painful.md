@@ -1,3 +1,7 @@
+![](./painful.webp)
+
+---
+
 - painful
   - 发音
     - 英 /'peɪnfʊl; -f(ə)l/

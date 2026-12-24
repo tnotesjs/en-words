@@ -1,3 +1,7 @@
+![](./possible.webp)
+
+---
+
 - possible
   - 发音
     - 英 /'pɒsɪb(ə)l/
@@ -40,7 +44,7 @@
     - possible error 可能误差
     - possible ore 远景储量；储藏矿量；可能矿量
   - 例句
-    - Is it possible toget tickets for the game? 有没有可能弄到比赛的门票？
+    - Is it possible to get tickets for the game? 有没有可能弄到比赛的门票？
     - It might be possible for the documents to be sent over. 这些文件也许可以发送过去。
     - Computer technology makes it possible for many people to work from home. 计算机技术让许多人可以在家里工作。
     - I want to avoid the rush hour traffic if possible . 如有可能我想避开交通高峰时间。

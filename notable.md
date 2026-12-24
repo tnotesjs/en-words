@@ -1,3 +1,7 @@
+![](./notable.webp)
+
+---
+
 - notable
   - 发音
     - 英 /'noutəbl/

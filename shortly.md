@@ -1,3 +1,7 @@
+![](./shortly.webp)
+
+---
+
 - shortly
   - 发音
     - 英 /'ʃɔːrtli/

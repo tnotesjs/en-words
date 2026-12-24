@@ -1,3 +1,7 @@
+![](./memorial.webp)
+
+---
+
 - memorial
   - 发音
     - 英 /mə'mɔːrɪəl/

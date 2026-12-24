@@ -1,3 +1,7 @@
+![](./domination.webp)
+
+---
+
 - domination
   - 发音
     - 英 /ˌdɒmɪ'neɪʃn/
@@ -24,4 +28,6 @@
       - disposal
       - grasp
       - hold
+  - 例句
+    - They resisted foreign domination. 他们反抗外国统治。
   - 补充

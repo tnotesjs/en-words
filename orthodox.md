@@ -1,3 +1,7 @@
+![](./orthodox.webp)
+
+---
+
 - orthodox
   - 发音
     - 英 /'ɔːrθədɑːks/

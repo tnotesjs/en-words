@@ -1,3 +1,7 @@
+![](./patent.webp)
+
+---
+
 - patent
   - 发音
     - 英 /'pæt(ə)nt; 'peɪt(ə)nt/

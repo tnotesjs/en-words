@@ -1,3 +1,7 @@
+![](./faintly.webp)
+
+---
+
 - faintly
   - 发音
     - 英 /'feɪntlɪ/

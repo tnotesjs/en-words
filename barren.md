@@ -1,3 +1,7 @@
+![](./barren.webp)
+
+---
+
 - barren
   - 发音
     - 英 /'bærən/

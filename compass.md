@@ -1,3 +1,7 @@
+![](./compass.webp)
+
+---
+
 - compass
   - 发音
     - 英 /'kʌmpəs/

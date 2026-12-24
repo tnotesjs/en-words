@@ -1,3 +1,7 @@
+![](./situate.webp)
+
+---
+
 - situate
   - 发音
     - 英 /'sɪtʃʊeɪt; -tjʊ-/
@@ -12,4 +16,6 @@
   - 近义词
     - vt. 使位于；使处于
       - reduce to
+  - 例句
+    - The hotel is situated near the station. 这家酒店位于车站附近。
   - 补充

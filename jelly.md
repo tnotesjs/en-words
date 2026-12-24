@@ -1,3 +1,7 @@
+![](./jelly.webp)
+
+---
+
 - jelly
   - 发音
     - 英 /'dʒeli/

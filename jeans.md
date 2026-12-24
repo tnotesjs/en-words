@@ -1,7 +1,11 @@
+![](./jeans.webp)
+
+---
+
 - jeans
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /dʒiːnz/
+    - 美 /dʒiːnz/
   - 词义
     - n. [用复数]牛仔裤
       - trousers made of denim(= a strong, usually blue, cotton cloth )

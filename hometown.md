@@ -1,3 +1,7 @@
+![](./hometown.webp)
+
+---
+
 - hometown
   - 发音
     - 英 /'həʊm'taʊn/

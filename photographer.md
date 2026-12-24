@@ -1,3 +1,7 @@
+![](./photographer.webp)
+
+---
+
 - photographer
   - 发音
     - 英 /fə'tɒgrəfə/

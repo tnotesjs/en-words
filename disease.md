@@ -1,3 +1,7 @@
+![](./disease.webp)
+
+---
+
 - disease
   - 发音
     - 英 /dɪ'ziːz/

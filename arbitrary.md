@@ -1,3 +1,7 @@
+![](./arbitrary.webp)
+
+---
+
 - arbitrary
   - 发音
     - 英 /'ɑːrbətreri/

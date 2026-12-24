@@ -1,3 +1,7 @@
+![](./metal.webp)
+
+---
+
 - metal
   - 发音
     - 英 /'met(ə)l/

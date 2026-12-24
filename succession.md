@@ -1,3 +1,7 @@
+![](./succession.webp)
+
+---
+
 - succession
   - 发音
     - 英 /sək'seʃ(ə)n/

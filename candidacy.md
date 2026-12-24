@@ -1,3 +1,7 @@
+![](./candidacy.webp)
+
+---
+
 - candidacy
   - 发音
     - 英 /'kændɪdəsi/

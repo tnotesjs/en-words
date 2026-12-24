@@ -1,3 +1,7 @@
+![](./ratify.webp)
+
+---
+
 - ratify
   - 发音
     - 英 /'rætɪfaɪ/

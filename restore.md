@@ -1,3 +1,7 @@
+![](./restore.webp)
+
+---
+
 - restore
   - 发音
     - 英 /rɪ'stɔːr/

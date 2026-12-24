@@ -1,3 +1,7 @@
+![](./newborn.webp)
+
+---
+
 - newborn
   - 发音
     - 英 /njuː'bɔːn; 'njuːbɔːn/

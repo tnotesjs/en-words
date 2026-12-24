@@ -1,3 +1,7 @@
+![](./bibliography.webp)
+
+---
+
 - bibliography
   - 发音
     - 英 /ˌbibli'ɔgrəfi/

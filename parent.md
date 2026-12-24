@@ -1,3 +1,7 @@
+![](./parent.webp)
+
+---
+
 - parent
   - 发音
     - 英 /'peər(ə)nt/

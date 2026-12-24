@@ -1,3 +1,7 @@
+![](./immune.webp)
+
+---
+
 - immune
   - 发音
     - 英 /ɪ'mjuːn/

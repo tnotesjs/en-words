@@ -1,3 +1,7 @@
+![](./desktop.webp)
+
+---
+
 - desktop
   - 发音
     - 英 /'desktɒp/

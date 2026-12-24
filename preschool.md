@@ -1,9 +1,14 @@
+![](./preschool.webp)
+
+---
+
 - preschool
   - 发音
     - 英 /'priːskuːl/
     - 美 /'pri'skʊl/
   - 词义
-    - adj. 未满学龄的n幼儿园
+    - adj. 未满学龄的
+    - n. 幼儿园
       - relating to the time in a child’s life before they are old enough to go to school
   - 同根词
     - n. preschooler （美）学龄前儿童

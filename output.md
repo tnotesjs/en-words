@@ -1,3 +1,7 @@
+![](./output.webp)
+
+---
+
 - output
   - 发音
     - 英 /'autput/

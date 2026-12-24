@@ -1,3 +1,7 @@
+![](./upgrade.webp)
+
+---
+
 - upgrade
   - 发音
     - 英 /ʌp'greɪd/

@@ -1,3 +1,7 @@
+![](./antenna.webp)
+
+---
+
 - antenna
   - 发音
     - 英 /æn'tenə/

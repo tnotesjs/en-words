@@ -1,3 +1,7 @@
+![](./bouquet.webp)
+
+---
+
 - bouquet
   - 发音
     - 英 /bu'keɪ/

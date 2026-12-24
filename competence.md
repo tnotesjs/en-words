@@ -1,3 +1,7 @@
+![](./competence.webp)
+
+---
+
 - competence
   - 发音
     - 英 /'kɑːmpɪtəns/

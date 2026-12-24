@@ -1,8 +1,14 @@
+![](./novel.webp)
+
+---
+
 - novel
   - 发音
     - 英 /'nɒv(ə)l/
     - 美 /ˈnɑːvl/
   - 词义
+    - adj. 新颖的
+      - new and different from anything known before
     - n. （长篇）小说
       - a long written story in which the characters and events are usually imaginary
   - 记忆

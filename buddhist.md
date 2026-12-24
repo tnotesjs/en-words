@@ -1,6 +1,10 @@
+![](./buddhist.webp)
+
+---
+
 - Buddhist
   - 发音
-    - 英 /undefined/
+    - 英 /'budist/
     - 美 /'budist/
   - 词义
     - n. 佛教徒

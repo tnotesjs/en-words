@@ -1,3 +1,7 @@
+![](./salute.webp)
+
+---
+
 - salute
   - 发音
     - 英 /sə'l(j)uːt/

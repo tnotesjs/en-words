@@ -1,3 +1,7 @@
+![](./deregulation.webp)
+
+---
+
 - deregulation
   - 发音
     - 英 /ˌdiːˌregju'leɪʃn/

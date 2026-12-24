@@ -1,3 +1,7 @@
+![](./imagine.webp)
+
+---
+
 - imagine
   - 发音
     - 英 /ɪ'mædʒɪn/

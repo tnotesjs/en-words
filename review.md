@@ -1,8 +1,15 @@
+![](./review.webp)
+
+---
+
 - review
   - 发音
     - 英 /rɪ'vjuː/
     - 美 /rɪ'vju/
   - 词义
+    - n. 复习；回顾；评论
+      - the process of studying again or looking back at something
+    - v. 复习；回顾
     - n. 评论（文章）
       - an article in a newspaper or magazine that gives an opinion about a new book, play, film etc
   - 记忆

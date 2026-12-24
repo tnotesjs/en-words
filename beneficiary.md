@@ -1,3 +1,7 @@
+![](./beneficiary.webp)
+
+---
+
 - beneficiary
   - 发音
     - 英 /benɪ'fɪʃ(ə)rɪ/

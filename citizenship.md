@@ -1,3 +1,7 @@
+![](./citizenship.webp)
+
+---
+
 - citizenship
   - 发音
     - 英 /'sɪtɪzən,ʃɪp/

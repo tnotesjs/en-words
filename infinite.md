@@ -1,3 +1,7 @@
+![](./infinite.webp)
+
+---
+
 - infinite
   - 发音
     - 英 /'ɪnfɪnət/

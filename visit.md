@@ -1,3 +1,7 @@
+![](./visit.webp)
+
+---
+
 - visit
   - 发音
     - 英 /'vɪzɪt/

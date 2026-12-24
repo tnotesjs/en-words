@@ -1,3 +1,7 @@
+![](./declare.webp)
+
+---
+
 - declare
   - 发音
     - 英 /dɪ'kler/

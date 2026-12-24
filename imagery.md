@@ -1,3 +1,7 @@
+![](./imagery.webp)
+
+---
+
 - imagery
   - 发音
     - 英 /'ɪmɪdʒ(ə)rɪ/

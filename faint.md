@@ -1,3 +1,7 @@
+![](./faint.webp)
+
+---
+
 - faint
   - 发音
     - 英 /feɪnt/

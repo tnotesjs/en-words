@@ -1,3 +1,7 @@
+![](./soothing.webp)
+
+---
+
 - soothing
   - 发音
     - 英 /'suːðɪŋ/

@@ -1,3 +1,7 @@
+![](./positive.webp)
+
+---
+
 - positive
   - 发音
     - 英 /'pɑːzətɪv/

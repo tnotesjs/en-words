@@ -1,3 +1,7 @@
+![](./orbital.webp)
+
+---
+
 - orbital
   - 发音
     - 英 /'ɔːrbɪtl/

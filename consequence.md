@@ -1,3 +1,7 @@
+![](./consequence.webp)
+
+---
+
 - consequence
   - 发音
     - 英 /'kɑːnsəkwens/

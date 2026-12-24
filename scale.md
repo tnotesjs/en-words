@@ -1,3 +1,7 @@
+![](./scale.webp)
+
+---
+
 - scale
   - 发音
     - 英 /skeɪl/

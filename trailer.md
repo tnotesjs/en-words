@@ -1,3 +1,7 @@
+![](./trailer.webp)
+
+---
+
 - trailer
   - 发音
     - 英 /'treɪlə/

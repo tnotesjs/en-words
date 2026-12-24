@@ -1,3 +1,7 @@
+![](./elevator.webp)
+
+---
+
 - elevator
   - 发音
     - 英 /'elɪveɪtə/

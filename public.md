@@ -1,3 +1,7 @@
+![](./public.webp)
+
+---
+
 - public
   - 发音
     - 英 /'pʌblɪk/

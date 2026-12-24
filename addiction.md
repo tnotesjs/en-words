@@ -1,3 +1,7 @@
+![](./addiction.webp)
+
+---
+
 - addiction
   - 发音
     - 英 /ə'dɪkʃ(ə)n/

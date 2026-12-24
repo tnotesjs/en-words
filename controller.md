@@ -1,3 +1,7 @@
+![](./controller.webp)
+
+---
+
 - controller
   - 发音
     - 英 /kən'trəʊlə/

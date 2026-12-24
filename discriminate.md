@@ -1,3 +1,7 @@
+![](./discriminate.webp)
+
+---
+
 - discriminate
   - 发音
     - 英 /dɪ'skrɪmɪneɪt/

@@ -1,3 +1,7 @@
+![](./lever.webp)
+
+---
+
 - lever
   - 发音
     - 英 /'liːvə/

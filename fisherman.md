@@ -1,3 +1,7 @@
+![](./fisherman.webp)
+
+---
+
 - fisherman
   - 发音
     - 英 /'fɪʃəmən/

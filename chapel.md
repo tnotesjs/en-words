@@ -1,3 +1,7 @@
+![](./chapel.webp)
+
+---
+
 - chapel
   - 发音
     - 英 /'tʃæpl/

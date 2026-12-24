@@ -1,3 +1,7 @@
+![](./librarian.webp)
+
+---
+
 - librarian
   - 发音
     - 英 /laɪ'breriən/

@@ -1,3 +1,7 @@
+![](./adjustment.webp)
+
+---
+
 - adjustment
   - 发音
     - 英 /ə'dʒʌs(t)m(ə)nt/

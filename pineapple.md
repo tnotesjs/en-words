@@ -1,3 +1,7 @@
+![](./pineapple.webp)
+
+---
+
 - pineapple
   - 发音
     - 英 /'paɪnæp(ə)l/

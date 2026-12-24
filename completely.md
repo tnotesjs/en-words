@@ -1,3 +1,7 @@
+![](./completely.webp)
+
+---
+
 - completely
   - 发音
     - 英 /kəm'pliːtlɪ/

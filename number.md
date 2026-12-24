@@ -1,8 +1,14 @@
+![](./number.webp)
+
+---
+
 - number
   - 发音
     - 英 /'nʌmbə/
     - 美 /'nʌmbɚ/
   - 词义
+    - n. 数字；数目
+      - a word or sign that represents an amount or quantity
     - n. 号码
       - a phone number
   - 同根词

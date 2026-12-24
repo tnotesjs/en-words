@@ -1,3 +1,7 @@
+![](./slender.webp)
+
+---
+
 - slender
   - 发音
     - 英 /'slendər/

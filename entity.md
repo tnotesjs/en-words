@@ -1,3 +1,7 @@
+![](./entity.webp)
+
+---
+
 - entity
   - 发音
     - 英 /'entəti/

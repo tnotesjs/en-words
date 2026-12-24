@@ -1,3 +1,7 @@
+![](./temptation.webp)
+
+---
+
 - temptation
   - 发音
     - 英 /tem(p)'teɪʃ(ə)n/

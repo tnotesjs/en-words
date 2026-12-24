@@ -1,3 +1,7 @@
+![](./insulin.webp)
+
+---
+
 - insulin
   - 发音
     - 英 /'ɪnsəlɪn/

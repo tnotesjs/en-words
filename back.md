@@ -1,8 +1,13 @@
+![](./back.webp)
+
+---
+
 - back
   - 发音
     - 英 /bæk/
     - 美 /bæk/
   - 词义
+    - n. 背；背部
     - adv. 向后；回到；返回
       - in, into, or to the place or position where someone or something was before
   - 同根词

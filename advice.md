@@ -1,3 +1,7 @@
+![](./advice.webp)
+
+---
+
 - advice
   - 发音
     - 英 /əd'vaɪs/

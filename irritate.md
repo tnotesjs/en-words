@@ -1,3 +1,7 @@
+![](./irritate.webp)
+
+---
+
 - irritate
   - 发音
     - 英 /'ɪrɪteɪt/

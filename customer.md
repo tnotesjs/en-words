@@ -1,3 +1,7 @@
+![](./customer.webp)
+
+---
+
 - customer
   - 发音
     - 英 /'kʌstəmə/

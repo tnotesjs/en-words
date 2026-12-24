@@ -1,3 +1,7 @@
+![](./equilibrium.webp)
+
+---
+
 - equilibrium
   - 发音
     - 英 /,iːkwɪ'lɪbrɪəm; ,ekwɪ-/

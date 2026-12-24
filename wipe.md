@@ -1,9 +1,14 @@
+![](./wipe.webp)
+
+---
+
 - wipe
   - 发音
     - 英 /waɪp/
     - 美 /waɪp/
   - 词义
-    - v&n. 擦，揩，抹
+    - v. 擦
+    - n. 揩，抹
       - to remove liquid, dirt, or marks by wiping
   - 同根词
     - n. wiper 擦拭之物；[通信] 弧刷；滑动片；擦拭者；手帕

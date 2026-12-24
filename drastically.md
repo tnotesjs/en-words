@@ -1,3 +1,7 @@
+![](./drastically.webp)
+
+---
+
 - drastically
   - 发音
     - 英 /'dræstikəli/
@@ -14,4 +18,6 @@
       - completely
       - fully
       - strongly
+  - 例句
+    - She answered drastically. 她大幅度地地回答。
   - 补充

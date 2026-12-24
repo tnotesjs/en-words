@@ -1,3 +1,7 @@
+![](./recording.webp)
+
+---
+
 - recording
   - 发音
     - 英 /rɪ'kɔːdɪŋ/

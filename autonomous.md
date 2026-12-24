@@ -1,3 +1,7 @@
+![](./autonomous.webp)
+
+---
+
 - autonomous
   - 发音
     - 英 /ɔː'tɑːnəməs/

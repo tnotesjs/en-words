@@ -1,3 +1,7 @@
+![](./approximately.webp)
+
+---
+
 - approximately
   - 发音
     - 英 /ə'prɔksimitli/
@@ -13,4 +17,6 @@
       - something
   - 短语
     - approximately equal 约等于，近似等于
+  - 例句
+    - She answered approximately. 她近似地地回答。
   - 补充

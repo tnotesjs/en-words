@@ -1,3 +1,7 @@
+![](./shifting.webp)
+
+---
+
 - shifting
   - 发音
     - 英 /'ʃɪftɪŋ/

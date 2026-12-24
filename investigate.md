@@ -1,3 +1,7 @@
+![](./investigate.webp)
+
+---
+
 - investigate
   - 发音
     - 英 /ɪn'vestɪgeɪt/

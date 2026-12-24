@@ -1,3 +1,7 @@
+![](./leading.webp)
+
+---
+
 - leading
   - 发音
     - 英 /'liːdɪŋ/

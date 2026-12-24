@@ -1,3 +1,7 @@
+![](./intimately.webp)
+
+---
+
 - intimately
   - 发音
     - 英 /'intimitli/

@@ -1,3 +1,7 @@
+![](./detach.webp)
+
+---
+
 - detach
   - 发音
     - 英 /dɪ'tætʃ/

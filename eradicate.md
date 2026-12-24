@@ -1,3 +1,7 @@
+![](./eradicate.webp)
+
+---
+
 - eradicate
   - 发音
     - 英 /ɪ'rædɪkeɪt/

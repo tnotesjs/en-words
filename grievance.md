@@ -1,3 +1,7 @@
+![](./grievance.webp)
+
+---
+
 - grievance
   - 发音
     - 英 /'griːv(ə)ns/

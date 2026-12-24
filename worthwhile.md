@@ -1,3 +1,7 @@
+![](./worthwhile.webp)
+
+---
+
 - worthwhile
   - 发音
     - 英 /wɜːθ'waɪl/

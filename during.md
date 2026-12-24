@@ -1,3 +1,7 @@
+![](./during.webp)
+
+---
+
 - during
   - 发音
     - 英 /'djʊərɪŋ/

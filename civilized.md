@@ -1,3 +1,7 @@
+![](./civilized.webp)
+
+---
+
 - civilized
   - 发音
     - 英 /ˈsɪvəlaɪzd/

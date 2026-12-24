@@ -1,3 +1,7 @@
+![](./forgive.webp)
+
+---
+
 - forgive
   - 发音
     - 英 /fə'gɪv/

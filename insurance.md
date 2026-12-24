@@ -1,3 +1,7 @@
+![](./insurance.webp)
+
+---
+
 - insurance
   - 发音
     - 英 /ɪn'ʃurəns/

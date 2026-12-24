@@ -1,3 +1,7 @@
+![](./tribunal.webp)
+
+---
+
 - tribunal
   - 发音
     - 英 /traɪ'bjuːn(ə)l; trɪ-/

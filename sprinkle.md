@@ -1,3 +1,7 @@
+![](./sprinkle.webp)
+
+---
+
 - sprinkle
   - 发音
     - 英 /'sprɪŋkl/

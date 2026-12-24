@@ -1,3 +1,7 @@
+![](./swirl.webp)
+
+---
+
 - swirl
   - 发音
     - 英 /swɜːrl/

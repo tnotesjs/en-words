@@ -1,3 +1,7 @@
+![](./someday.webp)
+
+---
+
 - someday
   - 发音
     - 英 /'sʌm,deɪ/

@@ -1,3 +1,7 @@
+![](./weather.webp)
+
+---
+
 - weather
   - 发音
     - 英 /'weðə/

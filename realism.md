@@ -1,3 +1,7 @@
+![](./realism.webp)
+
+---
+
 - realism
   - 发音
     - 英 /'rɪəlɪz(ə)m/

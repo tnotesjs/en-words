@@ -1,3 +1,7 @@
+![](./beast.webp)
+
+---
+
 - beast
   - 发音
     - 英 /biːst/

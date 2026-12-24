@@ -1,3 +1,7 @@
+![](./telescope.webp)
+
+---
+
 - telescope
   - 发音
     - 英 /'telɪskoup/

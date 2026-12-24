@@ -1,3 +1,7 @@
+![](./detail.webp)
+
+---
+
 - detail
   - 发音
     - 英 /'diːteɪl/

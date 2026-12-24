@@ -1,3 +1,7 @@
+![](./backwards.webp)
+
+---
+
 - backwards
   - 发音
     - 英 /'bækwədz/

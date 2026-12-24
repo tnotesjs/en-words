@@ -1,3 +1,7 @@
+![](./willing.webp)
+
+---
+
 - willing
   - 发音
     - 英 /'wɪlɪŋ/

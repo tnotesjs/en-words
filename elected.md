@@ -1,0 +1,34 @@
+![](./elected.webp)
+
+---
+
+- elected
+  - 发音
+    - 英 /ɪˈlektɪd/
+    - 美 /ɪˈlektɪd/
+  - 词义
+    - adj. 当选的，由选举产生的
+      - subject to popular election
+    - v. 选举，推选；决定做……，选择做……（elect 的过去式和过去分词，常接不定式）
+  - 记忆
+    - e（出）+ lect（挑选）→ 挑选出最好的 → 选举
+  - 同根词
+    - adj. elect 选出的；当选的；卓越的
+    - adj. elective 选修的；选举的；选任的
+    - adj. electoral 选举的；选举人的
+    - adj. electioneering 竞选活动的
+    - n. election 选举；当选；选择权；上帝的选拔
+    - n. elect 被选的人；特殊阶层；上帝的选民
+    - n. elective 选修课程
+    - n. elector 选举人；有选举权的人；总统选举人
+    - n. electioneer 从事选举活动；积极竞选的人
+    - n. electioneering 竞选活动
+    - v. electioneering 从事选举活动（electioneer的ing形式）
+    - vi. elect 作出选择；进行选举
+  - 短语
+    - president elect 当选总统（尚未就职的）
+  - 例句
+    - She was re-elected to parliament. 她再次当选为议员。
+    - He was elected perpetual president. 他被选为终身会长。
+    - She has never held an elected office. 她从未担任过由选举产生的职务。
+  - 补充

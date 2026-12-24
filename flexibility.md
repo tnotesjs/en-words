@@ -1,3 +1,7 @@
+![](./flexibility.webp)
+
+---
+
 - flexibility
   - 发音
     - 英 /ˌfleksə'bɪlətɪ/

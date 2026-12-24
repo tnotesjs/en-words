@@ -1,3 +1,7 @@
+![](./narcotic.webp)
+
+---
+
 - narcotic
   - 发音
     - 英 /nɑː'kɒtɪk/

@@ -1,3 +1,7 @@
+![](./cucumber.webp)
+
+---
+
 - cucumber
   - 发音
     - 英 /'kjuːkʌmbə/

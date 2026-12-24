@@ -1,3 +1,7 @@
+![](./oriental.webp)
+
+---
+
 - oriental
   - 发音
     - 英 /ɔːrɪ'ent(ə)l; ɒr-/

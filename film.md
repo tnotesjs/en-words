@@ -1,8 +1,14 @@
+![](./film.webp)
+
+---
+
 - film
   - 发音
     - 英 /fɪlm/
     - 美 /fɪlm/
   - 词义
+    - n. 胶片；薄膜
+      - the material used for photographs or films, or a thin layer of something
     - n. 电影
       - a story that is told using sound and moving pictures, shown at a cinema or on television
   - 同根词

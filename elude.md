@@ -1,3 +1,7 @@
+![](./elude.webp)
+
+---
+
 - elude
   - 发音
     - 英 /i'ljuːd/

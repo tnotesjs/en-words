@@ -1,3 +1,7 @@
+![](./absence.webp)
+
+---
+
 - absence
   - 发音
     - 英 /'æbsəns/

@@ -1,3 +1,7 @@
+![](./regulation.webp)
+
+---
+
 - regulation
   - 发音
     - 英 /regjʊ'leɪʃ(ə)n/

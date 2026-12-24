@@ -1,3 +1,7 @@
+![](./unleash.webp)
+
+---
+
 - unleash
   - 发音
     - 英 /ʌn'liːʃ/
@@ -12,4 +16,6 @@
     - vi. 不受约束；自由自在；放荡不羁
       - kick over the traces
       - have a free hand
+  - 例句
+    - The news unleashed a wave of anger. 这条消息引发了一波愤怒。
   - 补充

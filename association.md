@@ -1,3 +1,7 @@
+![](./association.webp)
+
+---
+
 - association
   - 发音
     - 英 /əsəʊsɪ'eɪʃ(ə)n; -ʃɪ-/

@@ -1,3 +1,7 @@
+![](./grief.webp)
+
+---
+
 - grief
   - 发音
     - 英 /griːf/

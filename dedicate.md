@@ -1,3 +1,7 @@
+![](./dedicate.webp)
+
+---
+
 - dedicate
   - 发音
     - 英 /'dedɪkeɪt/

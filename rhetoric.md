@@ -1,3 +1,7 @@
+![](./rhetoric.webp)
+
+---
+
 - rhetoric
   - 发音
     - 英 /'retərɪk/

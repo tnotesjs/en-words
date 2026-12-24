@@ -1,3 +1,7 @@
+![](./experimental.webp)
+
+---
+
 - experimental
   - 发音
     - 英 /ɪkˌsperɪ'mentl/

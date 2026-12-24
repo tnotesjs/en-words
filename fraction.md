@@ -1,3 +1,7 @@
+![](./fraction.webp)
+
+---
+
 - fraction
   - 发音
     - 英 /'frækʃn/

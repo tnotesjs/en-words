@@ -1,3 +1,7 @@
+![](./decoration.webp)
+
+---
+
 - decoration
   - 发音
     - 英 /dekə'reɪʃ(ə)n/

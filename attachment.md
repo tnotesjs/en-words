@@ -1,3 +1,7 @@
+![](./attachment.webp)
+
+---
+
 - attachment
   - 发音
     - 英 /ə'tætʃm(ə)nt/

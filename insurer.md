@@ -1,3 +1,7 @@
+![](./insurer.webp)
+
+---
+
 - insurer
   - 发音
     - 英 /ɪn'ʃʊərə/

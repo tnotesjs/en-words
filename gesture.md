@@ -1,3 +1,7 @@
+![](./gesture.webp)
+
+---
+
 - gesture
   - 发音
     - 英 /'dʒestʃə/

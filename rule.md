@@ -1,8 +1,14 @@
+![](./rule.webp)
+
+---
+
 - rule
   - 发音
     - 英 /ruːl/
     - 美 /rul/
   - 词义
+    - v. 统治；支配
+      - to have official power over a country or group of people
     - n. 规则；法则
       - an official instruction that says how things must be done or what is allowed, especially in a game, organization, or job
   - 同根词

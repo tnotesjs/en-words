@@ -1,3 +1,7 @@
+![](./certainty.webp)
+
+---
+
 - certainty
   - 发音
     - 英 /'sɜːt(ə)ntɪ; -tɪn-/

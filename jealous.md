@@ -1,3 +1,7 @@
+![](./jealous.webp)
+
+---
+
 - jealous
   - 发音
     - 英 /'dʒeləs/

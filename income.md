@@ -1,3 +1,7 @@
+![](./income.webp)
+
+---
+
 - income
   - 发音
     - 英 /'ɪnkʌm/

@@ -1,3 +1,7 @@
+![](./consistency.webp)
+
+---
+
 - consistency
   - 发音
     - 英 /kən'sɪstənsi/

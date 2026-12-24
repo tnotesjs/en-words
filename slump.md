@@ -1,3 +1,7 @@
+![](./slump.webp)
+
+---
+
 - slump
   - 发音
     - 英 /slʌmp/

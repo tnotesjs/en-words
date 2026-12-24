@@ -1,3 +1,7 @@
+![](./wince.webp)
+
+---
+
 - wince
   - 发音
     - 英 /wɪns/

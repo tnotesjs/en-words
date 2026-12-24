@@ -1,3 +1,7 @@
+![](./intuition.webp)
+
+---
+
 - intuition
   - 发音
     - 英 /ˌintjuː'iʃən/

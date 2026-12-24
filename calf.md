@@ -1,3 +1,7 @@
+![](./calf.webp)
+
+---
+
 - calf
   - 发音
     - 英 /kɑːf/
@@ -22,4 +26,6 @@
     - calf love 初恋；早恋（指少男少女之间短暂的爱情）
     - calf skin 小牛皮
     - golden calf 金牛犊（源出《圣经·出埃及记》）；金钱
+  - 例句
+    - The cow stood beside her calf. 母牛站在小牛旁边。
   - 补充

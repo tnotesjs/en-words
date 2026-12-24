@@ -1,3 +1,7 @@
+![](./competitor.webp)
+
+---
+
 - competitor
   - 发音
     - 英 /kəm'petɪtə/

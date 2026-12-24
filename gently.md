@@ -1,3 +1,7 @@
+![](./gently.webp)
+
+---
+
 - gently
   - 发音
     - 英 /'dʒentlɪ/

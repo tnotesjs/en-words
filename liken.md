@@ -1,3 +1,7 @@
+![](./liken.webp)
+
+---
+
 - liken
   - 发音
     - 英 /'laɪk(ə)n/

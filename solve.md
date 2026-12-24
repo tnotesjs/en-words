@@ -1,3 +1,7 @@
+![](./solve.webp)
+
+---
+
 - solve
   - 发音
     - 英 /sɒlv/

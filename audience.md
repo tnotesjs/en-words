@@ -1,3 +1,7 @@
+![](./audience.webp)
+
+---
+
 - audience
   - 发音
     - 英 /'ɔːdiəns/

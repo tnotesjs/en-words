@@ -1,3 +1,7 @@
+![](./sunshine.webp)
+
+---
+
 - sunshine
   - 发音
     - 英 /'sʌnʃaɪn/

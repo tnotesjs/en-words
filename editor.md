@@ -1,3 +1,7 @@
+![](./editor.webp)
+
+---
+
 - editor
   - 发音
     - 英 /'edɪtə/

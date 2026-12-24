@@ -1,3 +1,7 @@
+![](./stark.webp)
+
+---
+
 - stark
   - 发音
     - 英 /stɑːrk/

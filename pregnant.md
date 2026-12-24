@@ -1,3 +1,7 @@
+![](./pregnant.webp)
+
+---
+
 - pregnant
   - 发音
     - 英 /'pregnənt/

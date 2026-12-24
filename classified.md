@@ -1,3 +1,7 @@
+![](./classified.webp)
+
+---
+
 - classified
   - 发音
     - 英 /'klæsɪfaɪd/

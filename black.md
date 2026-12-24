@@ -1,3 +1,7 @@
+![](./black.webp)
+
+---
+
 - black
   - 发音
     - 英 /blæk/

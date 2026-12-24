@@ -1,3 +1,7 @@
+![](./intermittent.webp)
+
+---
+
 - intermittent
   - 发音
     - 英 /ɪntə'mɪt(ə)nt/

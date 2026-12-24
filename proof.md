@@ -1,3 +1,7 @@
+![](./proof.webp)
+
+---
+
 - proof
   - 发音
     - 英 /pruːf/

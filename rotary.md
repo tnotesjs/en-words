@@ -1,3 +1,7 @@
+![](./rotary.webp)
+
+---
+
 - rotary
   - 发音
     - 英 /'rəʊt(ə)rɪ/

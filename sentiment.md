@@ -1,3 +1,7 @@
+![](./sentiment.webp)
+
+---
+
 - sentiment
   - 发音
     - 英 /'sentɪm(ə)nt/

@@ -1,3 +1,7 @@
+![](./savvy.webp)
+
+---
+
 - savvy
   - 发音
     - 英 /'sævi/

@@ -1,3 +1,7 @@
+![](./creation.webp)
+
+---
+
 - creation
   - 发音
     - 英 /kriː'eɪʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./liberate.webp)
+
+---
+
 - liberate
   - 发音
     - 英 /'lɪbəreɪt/

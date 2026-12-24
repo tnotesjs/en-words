@@ -1,3 +1,7 @@
+![](./efficiency.webp)
+
+---
+
 - efficiency
   - 发音
     - 英 /ɪ'fɪʃnsi/

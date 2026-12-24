@@ -1,3 +1,7 @@
+![](./segregate.webp)
+
+---
+
 - segregate
   - 发音
     - 英 /'segrɪgeɪt/

@@ -1,7 +1,11 @@
+![](./page.webp)
+
+---
+
 - page
   - 发音
     - 英 /peɪdʒ/
-    - 美 /undefined/
+    - 美 /peɪdʒ/
   - 词义
     - n. 页；一页（纸）
       - one side of a piece of paper in a book, newspaper, document etc, or the sheet of paper itself

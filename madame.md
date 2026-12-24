@@ -1,3 +1,7 @@
+![](./madame.webp)
+
+---
+
 - madame
   - 发音
     - 英 /mɑː'dɑːm/
@@ -13,4 +17,6 @@
       - Mrs.
   - 短语
     - madame curie 居里夫人（波兰科学家）
+  - 例句
+    - Madame, your table is ready. 夫人，您的桌子准备好了。
   - 补充

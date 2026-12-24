@@ -1,3 +1,7 @@
+![](./butterfly.webp)
+
+---
+
 - butterfly
   - 发音
     - 英 /'bʌtəflaɪ/

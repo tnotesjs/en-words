@@ -1,3 +1,7 @@
+![](./adhere.webp)
+
+---
+
 - adhere
   - 发音
     - 英 /əd'hɪr/

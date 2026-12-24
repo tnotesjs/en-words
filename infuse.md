@@ -1,3 +1,7 @@
+![](./infuse.webp)
+
+---
+
 - infuse
   - 发音
     - 英 /in'fjuːz/

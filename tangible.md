@@ -1,3 +1,7 @@
+![](./tangible.webp)
+
+---
+
 - tangible
   - 发音
     - 英 /'tændʒəbl/

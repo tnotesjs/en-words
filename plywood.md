@@ -1,3 +1,7 @@
+![](./plywood.webp)
+
+---
+
 - plywood
   - 发音
     - 英 /'plaɪwud/

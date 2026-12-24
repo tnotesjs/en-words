@@ -1,3 +1,7 @@
+![](./retail.webp)
+
+---
+
 - retail
   - 发音
     - 英 /'riːteɪl/

@@ -1,3 +1,7 @@
+![](./lovely.webp)
+
+---
+
 - lovely
   - 发音
     - 英 /'lʌvlɪ/

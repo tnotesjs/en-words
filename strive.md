@@ -1,3 +1,7 @@
+![](./strive.webp)
+
+---
+
 - strive
   - 发音
     - 英 /straɪv/

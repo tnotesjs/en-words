@@ -1,9 +1,14 @@
+![](./lecture.webp)
+
+---
+
 - lecture
   - 发音
     - 英 /'lektʃə/
     - 美 /'lɛktʃɚ/
   - 词义
-    - n&v. 演讲
+    - n. 演讲
+    - v. 演讲
       - a long talk on a particular subject that someone gives to a group of people, especially to students in a university
   - 同根词
     - n. lecturer 讲师，演讲者

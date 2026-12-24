@@ -1,3 +1,7 @@
+![](./interactive.webp)
+
+---
+
 - interactive
   - 发音
     - 英 /ˌɪntər'æktɪv/

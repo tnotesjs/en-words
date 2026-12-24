@@ -1,3 +1,7 @@
+![](./intervention.webp)
+
+---
+
 - intervention
   - 发音
     - 英 /ɪntə'venʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./boulder.webp)
+
+---
+
 - boulder
   - 发音
     - 英 /'bouldər/

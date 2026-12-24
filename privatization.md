@@ -1,3 +1,7 @@
+![](./privatization.webp)
+
+---
+
 - privatization
   - 发音
     - 英 /ˌpraivətai'zeiʃən/

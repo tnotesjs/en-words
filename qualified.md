@@ -1,3 +1,7 @@
+![](./qualified.webp)
+
+---
+
 - qualified
   - 发音
     - 英 /'kwɑːlɪfaɪd/

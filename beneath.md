@@ -1,3 +1,7 @@
+![](./beneath.webp)
+
+---
+
 - beneath
   - 发音
     - 英 /bɪ'niːθ/

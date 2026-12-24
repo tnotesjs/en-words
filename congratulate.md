@@ -1,3 +1,7 @@
+![](./congratulate.webp)
+
+---
+
 - congratulate
   - 发音
     - 英 /kən'grætjʊleɪt/

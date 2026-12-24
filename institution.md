@@ -1,3 +1,7 @@
+![](./institution.webp)
+
+---
+
 - institution
   - 发音
     - 英 /ɪnstɪ'tjuːʃ(ə)n/

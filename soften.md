@@ -1,3 +1,7 @@
+![](./soften.webp)
+
+---
+
 - soften
   - 发音
     - 英 /'sɒf(ə)n/

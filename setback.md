@@ -1,3 +1,7 @@
+![](./setback.webp)
+
+---
+
 - setback
   - 发音
     - 英 /'setbæk/

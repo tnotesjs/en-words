@@ -1,3 +1,7 @@
+![](./fortnight.webp)
+
+---
+
 - fortnight
   - 发音
     - 英 /'fɔːtnaɪt/

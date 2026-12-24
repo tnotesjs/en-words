@@ -1,3 +1,7 @@
+![](./bucket.webp)
+
+---
+
 - bucket
   - 发音
     - 英 /'bʌkɪt/

@@ -1,3 +1,7 @@
+![](./anatomy.webp)
+
+---
+
 - anatomy
   - 发音
     - 英 /ə'nætəmi/

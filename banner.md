@@ -1,3 +1,7 @@
+![](./banner.webp)
+
+---
+
 - banner
   - 发音
     - 英 /'bænər/

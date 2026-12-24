@@ -1,7 +1,11 @@
+![](./rhythmic.webp)
+
+---
+
 - rhythmic
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈrɪðmɪk/
+    - 美 /ˈrɪðmɪk/
   - 词义
     - adj. 节奏的,合拍的
       - having a strong rhythm

@@ -1,3 +1,7 @@
+![](./mixture.webp)
+
+---
+
 - mixture
   - 发音
     - 英 /'mɪkstʃə/

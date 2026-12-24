@@ -1,3 +1,7 @@
+![](./compost.webp)
+
+---
+
 - compost
   - 发音
     - 英 /'kɒmpɒst/

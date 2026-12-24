@@ -1,3 +1,7 @@
+![](./cutting.webp)
+
+---
+
 - cutting
   - 发音
     - 英 /'kʌtɪŋ/

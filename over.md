@@ -1,8 +1,14 @@
+![](./over.webp)
+
+---
+
 - over
   - 发音
     - 英 /'əʊvə/
     - 美 /'ovɚ/
   - 词义
+    - prep. 在……上方；越过
+      - above or across something
     - adj. 完了的；结束的
   - 同根词
     - adj. overage 超龄的；过老的
@@ -41,4 +47,6 @@
     - be all over someone [口语]巴结(或讨好)某人
     - over easy 煎半熟蛋；煎两面；结束容易
     - over and done with 完结
+  - 例句
+    - The cat jumped over the fence. 猫跳过了篱笆。
   - 补充

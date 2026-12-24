@@ -1,3 +1,7 @@
+![](./aviation.webp)
+
+---
+
 - aviation
   - 发音
     - 英 /ˌeɪvi'eɪʃn/

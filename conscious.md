@@ -1,3 +1,7 @@
+![](./conscious.webp)
+
+---
+
 - conscious
   - 发音
     - 英 /'kɑːnʃəs/

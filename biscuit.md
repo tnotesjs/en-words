@@ -1,3 +1,7 @@
+![](./biscuit.webp)
+
+---
+
 - biscuit
   - 发音
     - 英 /'bɪskɪt/

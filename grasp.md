@@ -1,9 +1,14 @@
+![](./grasp.webp)
+
+---
+
 - grasp
   - 发音
     - 英 /græsp/
     - 美 /ɡræsp/
   - 词义
-    - vt&n. 抓住；掌握，理解，领会
+    - vt. 抓住；掌握
+    - n. 理解，领会
       - to take and hold something firmly
   - 记忆
     - 他紧紧抓住(grasp)她， 把她当成救命稻草(grass)

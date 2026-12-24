@@ -1,10 +1,16 @@
+![](./marrow.webp)
+
+---
+
 - marrow
   - 发音
     - 英 /'mærəʊ/
     - 美 /'mæro/
   - 词义
-    - n. 精华,活力
-      - Themarrowof something is the most important and basic part of it
+    - n. 骨髓
+      - the soft substance in the hollow parts of bones
+    - n. 精华；活力
+      - the most important and basic part of something
   - 近义词
     - n. 髓，[解剖]骨髓；精华；活力
       - essence

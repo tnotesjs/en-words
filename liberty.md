@@ -1,3 +1,7 @@
+![](./liberty.webp)
+
+---
+
 - liberty
   - 发音
     - 英 /'lɪbətɪ/

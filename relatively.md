@@ -1,3 +1,7 @@
+![](./relatively.webp)
+
+---
+
 - relatively
   - 发音
     - 英 /'relətivli/

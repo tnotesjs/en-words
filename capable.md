@@ -1,3 +1,7 @@
+![](./capable.webp)
+
+---
+
 - capable
   - 发音
     - 英 /'keɪpəb(ə)l/

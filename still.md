@@ -1,8 +1,14 @@
+![](./still.webp)
+
+---
+
 - still
   - 发音
     - 英 /stɪl/
     - 美 /stɪl/
   - 词义
+    - adv. 仍然；还
+      - continuing until now or until the time you are talking about
     - adj. 静止的；不动的
       - not moving
   - 记忆

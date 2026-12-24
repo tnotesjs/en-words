@@ -1,3 +1,7 @@
+![](./plaque.webp)
+
+---
+
 - plaque
   - 发音
     - 英 /plæk/

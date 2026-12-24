@@ -1,3 +1,7 @@
+![](./mission.webp)
+
+---
+
 - mission
   - 发音
     - 英 /'mɪʃn/

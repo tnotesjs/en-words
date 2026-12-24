@@ -1,3 +1,7 @@
+![](./reconsider.webp)
+
+---
+
 - reconsider
   - 发音
     - 英 /ˌriːkən'sidə/

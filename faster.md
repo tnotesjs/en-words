@@ -1,8 +1,14 @@
+![](./faster.webp)
+
+---
+
 - faster
   - 发音
     - 英 /fɑ:stə(r)/
     - 美 /'fastə/
   - 词义
+    - adj. 更快的（fast 的比较级）
+    - adv. 更快地（fast 的比较级）
   - 例句
     - Orders are starting to backlog faster than we can process them. 订货单正开始积压得比我们能对它们进行处理更快。(或：订单开始形成积压，我们来不及处理。)
     - "This is an industry that needs to change faster than it is and it needs outside prodding to do it," he says. “这是一个需要比现在变化更快的行业，而要做到这一点，它需要外部的刺激，”他表示。

@@ -1,3 +1,7 @@
+![](./freshman.webp)
+
+---
+
 - freshman
   - 发音
     - 英 /'freʃmən/
@@ -12,4 +16,6 @@
     - n. 新手，生手；大学一年级学生
       - rookie
       - tyro
+  - 例句
+    - She is a freshman at the university. 她是这所大学的一年级学生。
   - 补充

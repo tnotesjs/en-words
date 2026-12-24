@@ -1,8 +1,14 @@
+![](./board.webp)
+
+---
+
 - board
   - 发音
     - 英 /bɔːd/
     - 美 /bɔrd/
   - 词义
+    - n. 董事会；木板；董事会会议
+      - a group of people who control an organization, or a flat piece of wood
     - n. 布告板
       - a flat wide piece of wood, plastic etc that you can use to show information
   - 同根词

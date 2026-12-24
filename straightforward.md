@@ -1,3 +1,7 @@
+![](./straightforward.webp)
+
+---
+
 - straightforward
   - 发音
     - 英 /streɪt'fɔːwəd/

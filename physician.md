@@ -1,3 +1,7 @@
+![](./physician.webp)
+
+---
+
 - physician
   - 发音
     - 英 /fɪ'zɪʃn/

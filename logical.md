@@ -1,3 +1,7 @@
+![](./logical.webp)
+
+---
+
 - logical
   - 发音
     - 英 /'lɑːdʒɪkl/

@@ -1,8 +1,13 @@
+![](./order.webp)
+
+---
+
 - order
   - 发音
     - 英 /'ɔːdə/
     - 美 /'ɔrdɚ/
   - 词义
+    - n. 顺序；订购
     - n. 命令；指示
       - an instruction to do something that is given by someone in authority
   - 记忆

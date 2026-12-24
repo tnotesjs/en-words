@@ -1,3 +1,7 @@
+![](./bend.webp)
+
+---
+
 - bend
   - 发音
     - 英 /bend/

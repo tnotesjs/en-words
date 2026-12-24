@@ -1,3 +1,7 @@
+![](./grenade.webp)
+
+---
+
 - grenade
   - 发音
     - 英 /grə'neɪd/

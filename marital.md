@@ -1,3 +1,7 @@
+![](./marital.webp)
+
+---
+
 - marital
   - 发音
     - 英 /'mærɪt(ə)l/

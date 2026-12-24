@@ -1,3 +1,7 @@
+![](./humidity.webp)
+
+---
+
 - humidity
   - 发音
     - 英 /hjuː'mɪdəti/

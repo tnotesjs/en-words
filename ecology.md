@@ -1,3 +1,7 @@
+![](./ecology.webp)
+
+---
+
 - ecology
   - 发音
     - 英 /i'kɑːlədʒi/

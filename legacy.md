@@ -1,3 +1,7 @@
+![](./legacy.webp)
+
+---
+
 - legacy
   - 发音
     - 英 /'legəsɪ/

@@ -1,3 +1,7 @@
+![](./pottery.webp)
+
+---
+
 - pottery
   - 发音
     - 英 /'pɑːtəri/

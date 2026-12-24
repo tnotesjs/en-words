@@ -1,3 +1,7 @@
+![](./emergency.webp)
+
+---
+
 - emergency
   - 发音
     - 英 /ɪ'mɜːdʒ(ə)nsɪ/

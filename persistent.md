@@ -1,3 +1,7 @@
+![](./persistent.webp)
+
+---
+
 - persistent
   - 发音
     - 英 /pər'sɪstənt/

@@ -1,3 +1,7 @@
+![](./ceiling.webp)
+
+---
+
 - ceiling
   - 发音
     - 英 /'siːlɪŋ/

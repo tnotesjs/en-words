@@ -1,3 +1,7 @@
+![](./homemade.webp)
+
+---
+
 - homemade
   - 发音
     - 英 /ˌhəum'meid/

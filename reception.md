@@ -1,3 +1,7 @@
+![](./reception.webp)
+
+---
+
 - reception
   - 发音
     - 英 /rɪ'sepʃn/

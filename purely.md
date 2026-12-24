@@ -1,3 +1,7 @@
+![](./purely.webp)
+
+---
+
 - purely
   - 发音
     - 英 /'pjʊəlɪ/

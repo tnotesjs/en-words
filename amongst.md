@@ -1,3 +1,7 @@
+![](./amongst.webp)
+
+---
+
 - amongst
   - 发音
     - 英 /ə'mʌŋst/
@@ -11,4 +15,6 @@
     - prep. 在…之中；在…当中（等于among）
       - in the midst of
       - amidst
+  - 例句
+    - We talked amongst the plan. 我们在……中间这个计划进行了讨论。
   - 补充

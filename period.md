@@ -1,3 +1,7 @@
+![](./period.webp)
+
+---
+
 - period
   - 发音
     - 英 /'pɪərɪəd/

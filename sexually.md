@@ -1,9 +1,13 @@
+![](./sexually.webp)
+
+---
+
 - sexually
   - 发音
     - 英 /ˈsekʃʊəli/
     - 美 /'sɛkʃʊəli/
   - 词义
-    - adv. 性别地,两性之间地
+    - adv. 在性方面；就性别而言
   - 同根词
     - adj. sexual 性的；性别的；有性的
     - n. sexuality [胚] 性别；性欲；性征；性方面的事情（比如性行为或性能力）
@@ -11,4 +15,6 @@
     - vt. sexualize 使有性特征；使有性别
   - 短语
     - sexually transmitted disease 性病（由性交而引起的疾病）
+  - 例句
+    - She answered sexually. 她在性方面地回答。
   - 补充

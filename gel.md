@@ -1,9 +1,14 @@
+![](./gel.webp)
+
+---
+
 - gel
   - 发音
     - 英 /dʒel/
     - 美 /dʒɛl/
   - 词义
-    - n. 凝胶体v成冻胶
+    - n. 凝胶体
+    - v. 成冻胶
       - a thick wet substance that is used in beauty or cleaning products
   - 同根词
     - adj. gelatinous 凝胶状的，胶状的

@@ -1,3 +1,7 @@
+![](./mechanical.webp)
+
+---
+
 - mechanical
   - 发音
     - 英 /mɪ'kænɪk(ə)l/

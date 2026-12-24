@@ -1,3 +1,7 @@
+![](./software.webp)
+
+---
+
 - software
   - 发音
     - 英 /'sɒf(t)weə/

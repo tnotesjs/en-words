@@ -1,3 +1,7 @@
+![](./courtroom.webp)
+
+---
+
 - courtroom
   - 发音
     - 英 /'kɔːtruːm; -rʊm/
@@ -9,4 +13,6 @@
     - n. 法庭；审判室
       - forum
       - tribunal
+  - 例句
+    - The witness entered the courtroom. 证人走进了法庭。
   - 补充

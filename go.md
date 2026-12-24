@@ -1,8 +1,14 @@
+![](./go.webp)
+
+---
+
 - go
   - 发音
     - 英 /gəʊ/
     - 美 /go/
   - 词义
+    - v. 去；走；前往
+      - to move or travel to a place
     - n. 尝试；努力
       - an attempt to do something
   - 同根词

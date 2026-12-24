@@ -1,8 +1,13 @@
+![](./businessman.webp)
+
+---
+
 - businessman
   - 发音
     - 英 /'bɪznɪsmən/
     - 美 /'bɪznəsmæn/
   - 词义
+    - n. 商人；实业家
       - a man who works in business
   - 近义词
     - n. [贸易]商人

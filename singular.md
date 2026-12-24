@@ -1,3 +1,7 @@
+![](./singular.webp)
+
+---
+
 - singular
   - 发音
     - 英 /'sɪŋgjələr/

@@ -1,3 +1,7 @@
+![](./interpreter.webp)
+
+---
+
 - interpreter
   - 发音
     - 英 /in'təːpritə(r)/

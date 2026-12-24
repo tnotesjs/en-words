@@ -1,3 +1,7 @@
+![](./maybe.webp)
+
+---
+
 - maybe
   - 发音
     - 英 /'meɪbiː; -bɪ/

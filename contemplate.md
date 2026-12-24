@@ -1,3 +1,7 @@
+![](./contemplate.webp)
+
+---
+
 - contemplate
   - 发音
     - 英 /'kɑːntəmpleɪt/

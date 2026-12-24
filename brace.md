@@ -1,3 +1,7 @@
+![](./brace.webp)
+
+---
+
 - brace
   - 发音
     - 英 /breɪs/

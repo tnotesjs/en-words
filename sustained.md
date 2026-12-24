@@ -1,3 +1,7 @@
+![](./sustained.webp)
+
+---
+
 - sustained
   - 发音
     - 英 /sə'steɪnd/

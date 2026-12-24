@@ -1,3 +1,7 @@
+![](./contaminate.webp)
+
+---
+
 - contaminate
   - 发音
     - 英 /kən'tæmɪneɪt/

@@ -1,3 +1,7 @@
+![](./really.webp)
+
+---
+
 - really
   - 发音
     - 英 /'rɪəlɪ/

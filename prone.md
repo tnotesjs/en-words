@@ -1,3 +1,7 @@
+![](./prone.webp)
+
+---
+
 - prone
   - 发音
     - 英 /proun/

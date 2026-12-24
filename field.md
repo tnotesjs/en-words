@@ -1,8 +1,14 @@
+![](./field.webp)
+
+---
+
 - field
   - 发音
     - 英 /fiːld/
     - 美 /fild/
   - 词义
+    - n. 领域；场地
+      - a subject that people study or an area of activity
     - n. 牧场；田地
       - an area of land in the country, especially one where crops are grown or animals feed on grass
   - 同根词

@@ -1,3 +1,7 @@
+![](./west.webp)
+
+---
+
 - West
   - 发音
     - 英 /west/

@@ -1,3 +1,7 @@
+![](./chamber.webp)
+
+---
+
 - chamber
   - 发音
     - 英 /'tʃeɪmbər/

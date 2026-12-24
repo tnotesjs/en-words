@@ -1,0 +1,31 @@
+![](./perceived.webp)
+
+---
+
+- perceived
+  - 发音
+    - 英 /pəˈsiːvd/
+    - 美 /pərˈsiːvd/
+  - 词义
+    - adj. 感知到的，察觉到的；被认为的
+      - detected by instinct or inference rather than by recognized perceptual cues
+    - v. 感知，察觉；认为；领会（perceive 的过去式和过去分词）；be perceived as 被认为是，被视为
+  - 记忆
+    - per（完全，贯穿）+ ceiv（理解）+ e → 完全理解 → 理解，认知
+  - 同根词
+    - adj. perceptive 感知的，知觉的；有知觉力的
+    - adj. perceptible 可察觉的；可感知的；看得见的
+    - adj. perceivable 可知觉的，可感知的
+    - vi. perceive 感到，感知；认识到
+    - vt. perceive 察觉，感觉；理解；认知
+  - 近义词
+    - v. 感知；认为（perceive的过去分词）；领会
+      - regarded
+  - 短语
+    - perceived value 感知价值；知觉价值
+    - perceived quality 感知质量；品质认知度
+  - 例句
+    - These movies were not only making money; they were also perceived to be original. 这些电影不仅赚钱，它们还被认为是有创意的。
+    - A downgrade immediately increases borrowing costs as investors demand a premium to compensate for the higher perceived risk. 评级下调会立刻推高借贷成本，因为投资者会要求溢价，以补偿更高的感知风险。
+    - With the validity of science coming under attack, there's a need for scientific debates to be perceived as open and true to life. 随着科学的有效性受到攻击，有必要让科学辩论被视作开放且贴合实际的。
+  - 补充

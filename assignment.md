@@ -1,3 +1,7 @@
+![](./assignment.webp)
+
+---
+
 - assignment
   - 发音
     - 英 /ə'saɪnm(ə)nt/

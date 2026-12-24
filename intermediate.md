@@ -1,3 +1,7 @@
+![](./intermediate.webp)
+
+---
+
 - intermediate
   - 发音
     - 英 /ˌɪntər'miːdiət/

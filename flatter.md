@@ -1,3 +1,7 @@
+![](./flatter.webp)
+
+---
+
 - flatter
   - 发音
     - 英 /'flætə/

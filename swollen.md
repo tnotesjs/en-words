@@ -1,3 +1,7 @@
+![](./swollen.webp)
+
+---
+
 - swollen
   - 发音
     - 英 /'swəʊlən/

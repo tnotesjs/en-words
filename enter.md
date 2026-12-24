@@ -1,8 +1,14 @@
+![](./enter.webp)
+
+---
+
 - enter
   - 发音
     - 英 /'entə/
     - 美 /'ɛntɚ/
   - 词义
+    - v. 进入
+      - to go or come into a place
     - v. （使）参加；（使）报名
       - to start to take part in an activity, or become involved in a situation
   - 近义词

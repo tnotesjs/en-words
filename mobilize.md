@@ -1,3 +1,7 @@
+![](./mobilize.webp)
+
+---
+
 - mobilize
   - 发音
     - 英 /'məʊbəlaɪz/

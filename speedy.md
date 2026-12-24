@@ -1,3 +1,7 @@
+![](./speedy.webp)
+
+---
+
 - speedy
   - 发音
     - 英 /'spiːdɪ/

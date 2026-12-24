@@ -1,3 +1,7 @@
+![](./locality.webp)
+
+---
+
 - locality
   - 发音
     - 英 /lou'kæləti/

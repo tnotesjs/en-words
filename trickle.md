@@ -1,3 +1,7 @@
+![](./trickle.webp)
+
+---
+
 - trickle
   - 发音
     - 英 /'trɪk(ə)l/

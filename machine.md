@@ -1,3 +1,7 @@
+![](./machine.webp)
+
+---
+
 - machine
   - 发音
     - 英 /mə'ʃiːn/

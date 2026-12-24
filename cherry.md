@@ -1,3 +1,7 @@
+![](./cherry.webp)
+
+---
+
 - cherry
   - 发音
     - 英 /'tʃerɪ/

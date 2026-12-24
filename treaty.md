@@ -1,3 +1,7 @@
+![](./treaty.webp)
+
+---
+
 - treaty
   - 发音
     - 英 /'triːtɪ/

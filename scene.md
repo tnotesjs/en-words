@@ -1,3 +1,7 @@
+![](./scene.webp)
+
+---
+
 - scene
   - 发音
     - 英 /siːn/

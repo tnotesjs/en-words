@@ -1,3 +1,7 @@
+![](./gallery.webp)
+
+---
+
 - gallery
   - 发音
     - 英 /'gæləri/

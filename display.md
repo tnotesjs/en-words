@@ -1,9 +1,14 @@
+![](./display.webp)
+
+---
+
 - display
   - 发音
     - 英 /dɪ'spleɪ/
     - 美 /dɪ'sple/
   - 词义
-    - vt&n. 陈列；展示；显示
+    - vt. 陈列；展示；显示
+    - n. 陈列；展示；显示
       - an arrangement of things for people to look at or buy
   - 记忆
     - dis(分开) + play(播放， 表演) → 分别播放 → 陈列； 展示

@@ -1,3 +1,7 @@
+![](./appliance.webp)
+
+---
+
 - appliance
   - 发音
     - 英 /ə'plaɪəns/

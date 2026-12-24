@@ -1,3 +1,7 @@
+![](./historic.webp)
+
+---
+
 - historic
   - 发音
     - 英 /hɪ'stɒrɪk/

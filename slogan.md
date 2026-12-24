@@ -1,3 +1,7 @@
+![](./slogan.webp)
+
+---
+
 - slogan
   - 发音
     - 英 /'slougən/

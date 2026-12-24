@@ -1,3 +1,7 @@
+![](./sharply.webp)
+
+---
+
 - sharply
   - 发音
     - 英 /'ʃɑːrpli/
@@ -17,4 +21,6 @@
     - adv. 急剧地；锐利地
       - keenly
       - trenchantly
+  - 例句
+    - She answered sharply. 她急剧地地回答。
   - 补充

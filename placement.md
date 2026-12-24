@@ -1,0 +1,41 @@
+![](./placement.webp)
+
+---
+
+- placement
+  - 发音
+    - 英 /ˈpleɪsmənt/
+    - 美 /ˈpleɪsmənt/
+  - 词义
+    - n. 布置，摆放；（某人的）安置，安顿；实习工作；收容所，安置所；定位球
+      - the spatial property of the way in which something is placed
+  - 记忆
+    - place（放置）+ ment（表示名词）→ 安排
+  - 同根词
+    - adj. placed 名列前茅的
+    - adj. placeable 可被确定位置的；可被确定年代的；可被安置的
+    - n. place 地方；住所；座位
+    - n. placer 冲积矿；放置者
+    - v. placed 放置（place的过去分词形式）
+    - vi. place 名列前茅；取得名次
+    - vt. place 放置；任命；寄予
+  - 近义词
+    - n. 布置；定位球；人员配置
+      - arrangement
+      - positioning
+      - setting
+      - laying
+  - 短语
+    - private placement 发行债券时的直接销售；私人配售
+    - job placement 就业；工作安置；介绍工作
+    - concrete placement 混凝土浇注
+    - product placement 产品置入；植入式广告；置入性行销
+    - placement test 分级考试，安置考试；定职测验
+    - advanced placement 跳级，跳级生
+    - personnel placement 人员安置；人事定职
+    - placement service 安排就业服务；就业介绍机构
+  - 例句
+    - This procedure ensures correct placement of the catheter. 这个程序可保证导液管的正确置入。
+    - The children were waiting for placement in a foster care home. 孩子们正在等待被安置到寄养家庭里。
+    - Because of this, food product placement within the appliance is far more important than you probably realize. 因此，食物在冰箱中的摆放位置比想象中要重要得多。
+  - 补充

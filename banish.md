@@ -1,3 +1,7 @@
+![](./banish.webp)
+
+---
+
 - banish
   - 发音
     - 英 /'bænɪʃ/

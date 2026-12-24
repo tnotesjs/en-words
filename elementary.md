@@ -1,3 +1,7 @@
+![](./elementary.webp)
+
+---
+
 - elementary
   - 发音
     - 英 /ˌelɪ'mentri/

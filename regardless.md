@@ -1,3 +1,7 @@
+![](./regardless.webp)
+
+---
+
 - regardless
   - 发音
     - 英 /rɪ'gɑːrdləs/

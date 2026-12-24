@@ -1,9 +1,14 @@
+![](./christian.webp)
+
+---
+
 - christian
   - 发音
     - 英 /'krɪstɪən; -tʃ(ə)n/
     - 美 /'krɪstʃən/
   - 词义
-    - n. /a基督徒,基督教的
+    - n. 基督徒
+    - adj. 基督教的
       - A Christian is someone who follows the teachings of Jesus Christ
   - 短语
     - christian religion 基督教

@@ -1,3 +1,7 @@
+![](./roller.webp)
+
+---
+
 - roller
   - 发音
     - 英 /'rəʊlə/

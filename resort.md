@@ -1,3 +1,7 @@
+![](./resort.webp)
+
+---
+
 - resort
   - 发音
     - 英 /rɪ'zɔːrt/

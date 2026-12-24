@@ -1,3 +1,7 @@
+![](./cathedral.webp)
+
+---
+
 - cathedral
   - 发音
     - 英 /kə'θiːdr(ə)l/

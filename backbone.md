@@ -1,3 +1,7 @@
+![](./backbone.webp)
+
+---
+
 - backbone
   - 发音
     - 英 /'bækbəʊn/

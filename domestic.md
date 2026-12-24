@@ -1,3 +1,7 @@
+![](./domestic.webp)
+
+---
+
 - domestic
   - 发音
     - 英 /də'mestɪk/

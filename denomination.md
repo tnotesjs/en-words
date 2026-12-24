@@ -1,3 +1,7 @@
+![](./denomination.webp)
+
+---
+
 - denomination
   - 发音
     - 英 /dɪ,nɒmɪ'neɪʃ(ə)n/

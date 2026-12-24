@@ -1,3 +1,7 @@
+![](./dinosaur.webp)
+
+---
+
 - dinosaur
   - 发音
     - 英 /'daɪnəsɔːr/

@@ -1,3 +1,7 @@
+![](./operate.webp)
+
+---
+
 - operate
   - 发音
     - 英 /'ɑːpəreɪt/

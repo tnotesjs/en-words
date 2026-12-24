@@ -1,3 +1,7 @@
+![](./basically.webp)
+
+---
+
 - basically
   - 发音
     - 英 /'beɪsɪk(ə)lɪ/

@@ -1,3 +1,7 @@
+![](./printer.webp)
+
+---
+
 - printer
   - 发音
     - 英 /'prɪntə/

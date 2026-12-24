@@ -1,3 +1,7 @@
+![](./government.webp)
+
+---
+
 - government
   - 发音
     - 英 /ˈgʌvənmənt/

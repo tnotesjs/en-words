@@ -1,3 +1,7 @@
+![](./glitter.webp)
+
+---
+
 - glitter
   - 发音
     - 英 /'glɪtər/

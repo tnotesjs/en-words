@@ -1,8 +1,14 @@
+![](./rail.webp)
+
+---
+
 - rail
   - 发音
     - 英 /reɪl/
     - 美 /rel/
   - 词义
+    - n. 铁轨；铁路
+      - a metal bar that trains move along, or the railway system
     - n. 栏杆
       - a bar that is fastened along or around something, especially to stop you from going somewhere or from falling
     - v. 抱怨,责骂

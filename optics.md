@@ -1,3 +1,7 @@
+![](./optics.webp)
+
+---
+
 - optics
   - 发音
     - 英 /'ɔptiks/

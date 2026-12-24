@@ -1,3 +1,7 @@
+![](./predict.webp)
+
+---
+
 - predict
   - 发音
     - 英 /prɪ'dɪkt/

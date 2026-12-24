@@ -1,3 +1,7 @@
+![](./provocative.webp)
+
+---
+
 - provocative
   - 发音
     - 英 /prə'vɑːkətɪv/

@@ -1,3 +1,7 @@
+![](./correspondence.webp)
+
+---
+
 - correspondence
   - 发音
     - 英 /kɒrɪ'spɒnd(ə)ns/

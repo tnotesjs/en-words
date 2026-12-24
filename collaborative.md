@@ -1,3 +1,7 @@
+![](./collaborative.webp)
+
+---
+
 - collaborative
   - 发音
     - 英 /kə'læbəreɪtɪv/

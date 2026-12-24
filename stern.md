@@ -1,3 +1,7 @@
+![](./stern.webp)
+
+---
+
 - stern
   - 发音
     - 英 /stɜːn/

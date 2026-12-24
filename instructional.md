@@ -1,3 +1,7 @@
+![](./instructional.webp)
+
+---
+
 - instructional
   - 发音
     - 英 /ɪn'strʌkʃənl/

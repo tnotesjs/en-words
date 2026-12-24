@@ -1,8 +1,14 @@
+![](./iron.webp)
+
+---
+
 - Iron
   - 发音
     - 英 /'aiən/
     - 美 /'aɪɚn/
   - 词义
+    - n. 熨斗
+      - a piece of electrical equipment that you use for making clothes smooth
     - n. 铁
       - Iron is an element that usually takes the form of a hard, dark grey metal. It is used to make steel, and also forms part of many tools, buildings, and vehicles. Very small amounts of iron occur in your blood and in food. 
   - 同根词

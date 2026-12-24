@@ -1,8 +1,13 @@
+![](./dress.webp)
+
+---
+
 - dress
   - 发音
     - 英 /dres/
     - 美 /drɛs/
   - 词义
+    - v. 穿衣服
     - n. 连衣裙；礼服
       - a piece of clothing worn by a woman or girl that covers the top of her body and part or all of her legs
   - 同根词

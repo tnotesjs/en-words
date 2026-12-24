@@ -1,3 +1,7 @@
+![](./required.webp)
+
+---
+
 - required
   - 发音
     - 英 /ri'kwaiəd/

@@ -1,3 +1,7 @@
+![](./remnant.webp)
+
+---
+
 - remnant
   - 发音
     - 英 /'remnənt/

@@ -1,3 +1,7 @@
+![](./arbitration.webp)
+
+---
+
 - arbitration
   - 发音
     - 英 /ˌɑːbi'treiʃən/

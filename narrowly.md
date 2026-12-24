@@ -1,3 +1,7 @@
+![](./narrowly.webp)
+
+---
+
 - narrowly
   - 发音
     - 英 /'nærəʊlɪ/

@@ -1,3 +1,7 @@
+![](./virtually.webp)
+
+---
+
 - virtually
   - 发音
     - 英 /ˈvəːtʃʊəli/

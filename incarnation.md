@@ -1,3 +1,7 @@
+![](./incarnation.webp)
+
+---
+
 - incarnation
   - 发音
     - 英 /ɪnkɑː'neɪʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./around.webp)
+
+---
+
 - around
   - 发音
     - 英 /ə'raʊnd/

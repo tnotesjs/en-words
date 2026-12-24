@@ -1,3 +1,7 @@
+![](./clone.webp)
+
+---
+
 - clone
   - 发音
     - 英 /kloun/

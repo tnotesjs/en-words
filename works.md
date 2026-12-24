@@ -1,3 +1,7 @@
+![](./works.webp)
+
+---
+
 - works
   - 发音
     - 英 /'wɜːks/
@@ -32,4 +36,6 @@
     - water treatment works 净水厂；水处理厂
     - cement works 水泥厂；水泥建筑
     - preliminary works 初步工程；准备工程
+  - 例句
+    - The clock works well. 这个钟走得很准。
   - 补充

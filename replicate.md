@@ -1,3 +1,7 @@
+![](./replicate.webp)
+
+---
+
 - replicate
   - 发音
     - 英 /'replɪkeɪt/

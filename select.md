@@ -1,3 +1,7 @@
+![](./select.webp)
+
+---
+
 - select
   - 发音
     - 英 /sɪ'lekt/

@@ -1,9 +1,13 @@
+![](./telecommunications.webp)
+
+---
+
 - telecommunications
   - 发音
     - 英 /'telɪkə,mjuːnɪ'keɪʃənz/
     - 美 /'tɛləkə'mjʊnə'keʃənz/
   - 词义
-    - n. 通讯行业：服务类型变更，缴纳话费，账户总览等所有业务均可通过移动设备完成
+    - n. 电信；远程通信
   - 近义词
     - n. 通讯；电信学
       - communication

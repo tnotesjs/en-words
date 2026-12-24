@@ -1,3 +1,7 @@
+![](./architect.webp)
+
+---
+
 - architect
   - 发音
     - 英 /'ɑːrkɪtekt/

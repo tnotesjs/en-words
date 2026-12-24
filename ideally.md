@@ -1,3 +1,7 @@
+![](./ideally.webp)
+
+---
+
 - ideally
   - 发音
     - 英 /aɪ'dɪəl(l)ɪ; aɪ'diːəl(l)ɪ/

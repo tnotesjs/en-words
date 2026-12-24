@@ -1,3 +1,7 @@
+![](./despair.webp)
+
+---
+
 - despair
   - 发音
     - 英 /di'spɛə/

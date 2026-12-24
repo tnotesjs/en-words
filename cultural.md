@@ -1,3 +1,7 @@
+![](./cultural.webp)
+
+---
+
 - cultural
   - 发音
     - 英 /'kʌltʃ(ə)r(ə)l/

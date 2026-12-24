@@ -1,3 +1,7 @@
+![](./disciple.webp)
+
+---
+
 - disciple
   - 发音
     - 英 /dɪ'saɪpl/

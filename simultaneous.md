@@ -1,3 +1,7 @@
+![](./simultaneous.webp)
+
+---
+
 - simultaneous
   - 发音
     - 英 /ˌsaɪml'teɪniəs/

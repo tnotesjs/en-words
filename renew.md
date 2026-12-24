@@ -1,3 +1,7 @@
+![](./renew.webp)
+
+---
+
 - renew
   - 发音
     - 英 /rɪ'njuː/

@@ -1,3 +1,7 @@
+![](./coast.webp)
+
+---
+
 - coast
   - 发音
     - 英 /kəʊst/

@@ -1,3 +1,7 @@
+![](./spider.webp)
+
+---
+
 - spider
   - 发音
     - 英 /'spaɪdə/
@@ -15,4 +19,6 @@
     - spider silk 蜘蛛丝
     - spider web n. 蜘蛛网
     - red spider 红蜘蛛；山楂叶螨
+  - 例句
+    - A spider spun a web. 一只蜘蛛结了一张网。
   - 补充

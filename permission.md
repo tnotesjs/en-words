@@ -1,3 +1,7 @@
+![](./permission.webp)
+
+---
+
 - permission
   - 发音
     - 英 /pər'mɪʃn/

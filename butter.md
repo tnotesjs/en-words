@@ -1,3 +1,7 @@
+![](./butter.webp)
+
+---
+
 - butter
   - 发音
     - 英 /'bʌtər/

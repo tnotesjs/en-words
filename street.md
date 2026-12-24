@@ -1,3 +1,7 @@
+![](./street.webp)
+
+---
+
 - street
   - 发音
     - 英 /striːt/

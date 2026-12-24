@@ -1,3 +1,7 @@
+![](./irregular.webp)
+
+---
+
 - irregular
   - 发音
     - 英 /ɪ'regjələr/

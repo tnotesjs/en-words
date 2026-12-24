@@ -1,3 +1,7 @@
+![](./transcend.webp)
+
+---
+
 - transcend
   - 发音
     - 英 /træn'send/

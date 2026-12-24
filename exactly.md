@@ -1,3 +1,7 @@
+![](./exactly.webp)
+
+---
+
 - exactly
   - 发音
     - 英 /ɪg'zæk(t)lɪ/

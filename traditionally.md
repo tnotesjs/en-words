@@ -1,7 +1,11 @@
+![](./traditionally.webp)
+
+---
+
 - traditionally
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /trəˈdɪʃənəli/
+    - 美 /trəˈdɪʃənəli/
   - 词义
     - adv. 传统上,照惯例
   - 同根词

@@ -1,8 +1,14 @@
+![](./vomit.webp)
+
+---
+
 - vomit
   - 发音
     - 英 /'vɒmɪt/
     - 美 /'vɑmɪt/
   - 词义
+    - v. 呕吐
+      - to bring food or drink back up from your stomach and out through your mouth
     - n. 呕吐物
       - food or other substances that come up from your stomach and through your mouth when you vomit
   - 记忆

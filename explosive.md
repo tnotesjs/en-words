@@ -1,3 +1,7 @@
+![](./explosive.webp)
+
+---
+
 - explosive
   - 发音
     - 英 /ɪk'splousɪv/

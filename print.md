@@ -1,3 +1,7 @@
+![](./print.webp)
+
+---
+
 - print
   - 发音
     - 英 /prɪnt/

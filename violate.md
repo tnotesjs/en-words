@@ -1,3 +1,7 @@
+![](./violate.webp)
+
+---
+
 - violate
   - 发音
     - 英 /'vaɪəleɪt/

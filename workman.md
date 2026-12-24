@@ -1,3 +1,7 @@
+![](./workman.webp)
+
+---
+
 - workman
   - 发音
     - 英 /'wɜːkmən/

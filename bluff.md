@@ -1,3 +1,7 @@
+![](./bluff.webp)
+
+---
+
 - bluff
   - 发音
     - 英 /blʌf/

@@ -1,3 +1,7 @@
+![](./eighteen.webp)
+
+---
+
 - eighteen
   - 发音
     - 英 /eɪ'tiːn; 'eɪtiːn/

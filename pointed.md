@@ -1,3 +1,7 @@
+![](./pointed.webp)
+
+---
+
 - pointed
   - 发音
     - 英 /'pɔɪntɪd/

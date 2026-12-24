@@ -1,0 +1,33 @@
+![](./encouraging.webp)
+
+---
+
+- encouraging
+  - 发音
+    - 英 /ɪnˈkʌrɪdʒɪŋ; ɪnˈkʌrədʒɪŋ/
+    - 美 /ɪnˈkɜːrɪdʒɪŋ/
+  - 词义
+    - adj. 鼓舞人心的，鼓励的
+      - giving courage or confidence or hope
+    - v. 鼓励，激励；鼓动，怂恿，支持；刺激，促进（encourage 的现在分词形式）
+  - 记忆
+    - en（进入）+ courage（勇气）→ 使勇气进入 → 鼓励
+  - 同根词
+    - adj. encouraged 受到鼓舞的
+    - adv. encouragingly 鼓励地；勉励人地
+    - n. encouragement 鼓励
+    - vt. encourage 鼓励，怂恿；激励；支持
+  - 近义词
+    - adj. 令人鼓舞的；鼓励的，奖励的
+      - promotional
+      - animative
+    - v. 鼓励，支持（encourage的ing形式）
+      - supporting
+      - backing
+  - 短语
+    - encourage investment 鼓励投资
+  - 例句
+    - The results have been encouraging. 这些结果是鼓舞人心的。
+    - The early indications look encouraging. 初期的迹象看起来鼓舞人心。
+    - Jack threw in the odd encouraging comment. 杰克难得加了一句鼓励的话。
+  - 补充

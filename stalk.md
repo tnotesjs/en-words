@@ -1,3 +1,7 @@
+![](./stalk.webp)
+
+---
+
 - stalk
   - 发音
     - 英 /stɔːk/

@@ -1,8 +1,13 @@
+![](./shot.webp)
+
+---
+
 - shot
   - 发音
     - 英 /ʃɒt/
     - 美 /ʃɑt/
   - 词义
+    - n. 射击；一枪
     - n. 开枪
       - an act of firing a gun
   - 记忆

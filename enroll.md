@@ -1,3 +1,7 @@
+![](./enroll.webp)
+
+---
+
 - enroll
   - 发音
     - 英 /ɪn'roul/
@@ -20,4 +24,6 @@
       - go through
   - 短语
     - enroll in 参加；选课
+  - 例句
+    - She enrolled in a cooking class. 她报名参加了一个烹饪班。
   - 补充

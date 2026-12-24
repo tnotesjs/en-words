@@ -1,3 +1,7 @@
+![](./dictatorship.webp)
+
+---
+
 - dictatorship
   - 发音
     - 英 /dɪk'teɪtəʃɪp/

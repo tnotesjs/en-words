@@ -1,3 +1,7 @@
+![](./writing.webp)
+
+---
+
 - writing
   - 发音
     - 英 /'raɪtɪŋ/

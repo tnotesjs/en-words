@@ -1,3 +1,7 @@
+![](./finale.webp)
+
+---
+
 - finale
   - 发音
     - 英 /fɪ'nɑːlɪ; -leɪ/

@@ -1,3 +1,7 @@
+![](./ongoing.webp)
+
+---
+
 - ongoing
   - 发音
     - 英 /'ɑːngouɪŋ/

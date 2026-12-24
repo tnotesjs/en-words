@@ -1,3 +1,7 @@
+![](./dismiss.webp)
+
+---
+
 - dismiss
   - 发音
     - 英 /dɪs'mɪs/

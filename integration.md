@@ -1,3 +1,7 @@
+![](./integration.webp)
+
+---
+
 - integration
   - 发音
     - 英 /ɪntɪ'greɪʃ(ə)n/

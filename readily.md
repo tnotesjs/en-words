@@ -1,3 +1,7 @@
+![](./readily.webp)
+
+---
+
 - readily
   - 发音
     - 英 /'redɪli/

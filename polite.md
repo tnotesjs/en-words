@@ -1,3 +1,7 @@
+![](./polite.webp)
+
+---
+
 - polite
   - 发音
     - 英 /pə'laɪt/

@@ -1,3 +1,7 @@
+![](./marvel.webp)
+
+---
+
 - marvel
   - 发音
     - 英 /'mɑːrvl/

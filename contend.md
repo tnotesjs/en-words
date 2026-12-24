@@ -1,3 +1,7 @@
+![](./contend.webp)
+
+---
+
 - contend
   - 发音
     - 英 /kən'tend/

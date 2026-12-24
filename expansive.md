@@ -1,3 +1,7 @@
+![](./expansive.webp)
+
+---
+
 - expansive
   - 发音
     - 英 /ɪk'spænsɪv; ek-/

@@ -1,3 +1,7 @@
+![](./deposition.webp)
+
+---
+
 - deposition
   - 发音
     - 英 /,depə'zɪʃ(ə)n; diː-/

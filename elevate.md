@@ -1,3 +1,7 @@
+![](./elevate.webp)
+
+---
+
 - elevate
   - 发音
     - 英 /'elɪveɪt/

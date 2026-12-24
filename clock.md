@@ -1,3 +1,7 @@
+![](./clock.webp)
+
+---
+
 - clock
   - 发音
     - 英 /klɒk/

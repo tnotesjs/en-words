@@ -1,3 +1,7 @@
+![](./gravy.webp)
+
+---
+
 - gravy
   - 发音
     - 英 /'greɪvɪ/

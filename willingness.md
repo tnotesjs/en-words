@@ -1,3 +1,7 @@
+![](./willingness.webp)
+
+---
+
 - willingness
   - 发音
     - 英 /'wɪlɪŋnəs/

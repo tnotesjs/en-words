@@ -1,3 +1,7 @@
+![](./dictation.webp)
+
+---
+
 - dictation
   - 发音
     - 英 /dɪk'teɪʃ(ə)n/

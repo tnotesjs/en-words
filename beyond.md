@@ -1,3 +1,7 @@
+![](./beyond.webp)
+
+---
+
 - beyond
   - 发音
     - 英 /bɪ'jɒnd/

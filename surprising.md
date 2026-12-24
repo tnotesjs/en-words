@@ -1,3 +1,7 @@
+![](./surprising.webp)
+
+---
+
 - surprising
   - 发音
     - 英 /sə'praɪzɪŋ/

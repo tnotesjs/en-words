@@ -1,3 +1,7 @@
+![](./meaningful.webp)
+
+---
+
 - meaningful
   - 发音
     - 英 /'miːnɪŋfl/

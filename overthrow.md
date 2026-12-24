@@ -1,3 +1,7 @@
+![](./overthrow.webp)
+
+---
+
 - overthrow
   - 发音
     - 英 /ˌəuvə'θrəu/

@@ -1,8 +1,13 @@
+![](./mark.webp)
+
+---
+
 - mark
   - 发音
     - 英 /mɑːk/
-    - 美 /undefined/
+    - 美 /mɑːk/
   - 词义
+    - n. 标记；记号
     - n. 分数
       - a letter or number given by a teacher to show how good a student’s work is
   - 记忆

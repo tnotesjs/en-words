@@ -1,9 +1,14 @@
+![](./violet.webp)
+
+---
+
 - violet
   - 发音
     - 英 /'vaɪələt/
     - 美 /'vaɪələt/
   - 词义
-    - n. 紫罗兰a紫色的
+    - n. 紫罗兰
+    - adj. 紫色的
       - a plant with small dark purple flowers, or sometimes white or yellow ones
   - 近义词
     - n. 紫罗兰；堇菜；羞怯的人

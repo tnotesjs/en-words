@@ -1,3 +1,7 @@
+![](./character.webp)
+
+---
+
 - character
   - 发音
     - 英 /'kærəktə/

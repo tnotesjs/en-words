@@ -1,3 +1,7 @@
+![](./responsibility.webp)
+
+---
+
 - responsibility
   - 发音
     - 英 /rɪˌspɒnsəˈbɪlətɪ/

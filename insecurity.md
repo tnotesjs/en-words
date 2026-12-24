@@ -1,3 +1,7 @@
+![](./insecurity.webp)
+
+---
+
 - insecurity
   - 发音
     - 英 /ˌɪnsɪ'kjʊərətɪ/

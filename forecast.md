@@ -1,9 +1,14 @@
+![](./forecast.webp)
+
+---
+
 - forecast
   - 发音
     - 英 /'fɔːrkæst/
     - 美 /'fɔrkæst/
   - 词义
-    - vt&n. 预报；预测，预料
+    - vt. 预报；预测
+    - n. 预料
       - a description of what is likely to happen in the future, based on the information that you have now
   - 记忆
     - fore(前面) + cast(扔) → 预先扔下 → 预测， 预料

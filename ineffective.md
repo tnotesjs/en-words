@@ -1,3 +1,7 @@
+![](./ineffective.webp)
+
+---
+
 - ineffective
   - 发音
     - 英 /ɪnɪ'fektɪv/

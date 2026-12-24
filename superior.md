@@ -1,3 +1,7 @@
+![](./superior.webp)
+
+---
+
 - superior
   - 发音
     - 英 /suː'pɪriər/

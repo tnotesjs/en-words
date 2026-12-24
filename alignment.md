@@ -1,3 +1,7 @@
+![](./alignment.webp)
+
+---
+
 - alignment
   - 发音
     - 英 /ə'laɪnmənt/

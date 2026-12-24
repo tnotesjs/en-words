@@ -1,3 +1,7 @@
+![](./fixture.webp)
+
+---
+
 - fixture
   - 发音
     - 英 /'fɪkstʃə; -tjə/

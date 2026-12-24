@@ -1,3 +1,7 @@
+![](./climber.webp)
+
+---
+
 - climber
   - 发音
     - 英 /'klaɪmə/

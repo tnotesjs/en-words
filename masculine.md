@@ -1,3 +1,7 @@
+![](./masculine.webp)
+
+---
+
 - masculine
   - 发音
     - 英 /'mæskjʊlɪn/

@@ -1,3 +1,7 @@
+![](./hebrew.webp)
+
+---
+
 - Hebrew
   - 发音
     - 英 /'hi:bru:/

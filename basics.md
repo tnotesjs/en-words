@@ -1,3 +1,7 @@
+![](./basics.webp)
+
+---
+
 - basics
   - 发音
     - 英 /'beisiks/

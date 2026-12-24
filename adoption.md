@@ -1,3 +1,7 @@
+![](./adoption.webp)
+
+---
+
 - adoption
   - 发音
     - 英 /ə'dɒpʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./benign.webp)
+
+---
+
 - benign
   - 发音
     - 英 /bɪ'naɪn/

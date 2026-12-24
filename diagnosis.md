@@ -1,3 +1,7 @@
+![](./diagnosis.webp)
+
+---
+
 - diagnosis
   - 发音
     - 英 /ˌdaiəg'nəusis/

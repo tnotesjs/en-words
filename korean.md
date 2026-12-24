@@ -1,9 +1,14 @@
+![](./korean.webp)
+
+---
+
 - Korean
   - 发音
-    - 英 /kə'riən/
-    - 美 /kə'riən/
+    - 英 /kəˈriːən/
+    - 美 /kəˈriːən/
   - 词义
-    - n. 韩国人,韩国语a朝鲜人的,朝鲜语的
+    - n. 韩国人,韩国语
+    - adj. 朝鲜人的,朝鲜语的
       - A Korean is a North or South Korean citizen, or a person of North or South Korean origin
   - 近义词
     - adj. 韩国人的；朝鲜人的；韩国语的；朝鲜语的
@@ -16,4 +21,6 @@
     - korean pine 红松；海松
     - korean air 大韩航空公司
     - korean barbecue 韩国烤肉
+  - 例句
+    - She is learning Korean. 她正在学习韩语。
   - 补充

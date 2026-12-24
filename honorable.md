@@ -1,3 +1,7 @@
+![](./honorable.webp)
+
+---
+
 - honorable
   - 发音
     - 英 /'ɒnərəbl/
@@ -18,4 +22,6 @@
   - 短语
     - honorable mention n. 优秀奖；鼓励奖；荣誉奖
     - honorable member 荣誉会员
+  - 例句
+    - He made an honorable decision. 他做了一个体面的决定。
   - 补充

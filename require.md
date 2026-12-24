@@ -1,3 +1,7 @@
+![](./require.webp)
+
+---
+
 - require
   - 发音
     - 英 /rɪ'kwaɪə/

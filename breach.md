@@ -1,3 +1,7 @@
+![](./breach.webp)
+
+---
+
 - breach
   - 发音
     - 英 /briːtʃ/

@@ -1,3 +1,7 @@
+![](./noticeable.webp)
+
+---
+
 - noticeable
   - 发音
     - 英 /'noutɪsəbl/

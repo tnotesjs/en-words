@@ -1,3 +1,7 @@
+![](./situation.webp)
+
+---
+
 - situation
   - 发音
     - 英 /sɪtjʊ'eɪʃ(ə)n/

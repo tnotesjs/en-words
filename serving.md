@@ -1,0 +1,34 @@
+![](./serving.webp)
+
+---
+
+- serving
+  - 发音
+    - 英 /ˈsɜːvɪŋ/
+    - 美 /ˈsɜːrvɪŋ/
+  - 词义
+    - n. （食物或饮料的）一人份
+      - an individual quantity of food or drink taken as part of a meal
+    - adj. 上菜用的，分菜肴用的；目前任职的，（尤指）现役的
+    - v. 为……服务；供应，上（饮料、食物）；服役，供职于（serve 的现在分词形式）
+    - 【名】 （Serving）（美、瑞）塞尔温（人名）
+  - 同根词
+    - adj. service 服务性的；耐用的；服现役的
+    - n. service 服务，服侍；服役；仪式
+    - n. serve 发球，轮到发球
+    - n. serviceability 可用性，适用性；使用可靠性；[计] 可服务性；可维修性
+    - n. servicing 维修
+    - v. servicing 为…服务（service的ing形式）
+    - vi. serve 服役，服务；适合，足够；发球；招待，侍候
+    - vt. service 维修，检修；保养
+    - vt. serve 招待，供应；为…服务；对…有用；可作…用
+  - 近义词
+    - n. 服务；上菜；一份食物
+      - helping
+  - 短语
+    - serving side 发球方
+  - 例句
+    - Amanda Pease is one of almost forty volunteers serving in rural schools in Sierra Leone. 阿曼达·皮斯是在塞拉利昂乡村学校服务的近40名志愿者之一。
+    - As an active participant in various volunteer work, I have a lot of experience in serving others. 作为一个积极参与各种志愿活动的人，我在服务他人方面有很多经验。
+    - While serving on the Board, Morton came up with an idea to spread his belief in tree planting statewide. 在委员会任职期间，莫顿想出了一个在全州推广植树理念的主意。
+  - 补充

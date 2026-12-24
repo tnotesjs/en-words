@@ -1,3 +1,7 @@
+![](./profound.webp)
+
+---
+
 - profound
   - 发音
     - 英 /prə'faund/

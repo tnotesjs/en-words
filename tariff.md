@@ -1,3 +1,7 @@
+![](./tariff.webp)
+
+---
+
 - tariff
   - 发音
     - 英 /'tærɪf/

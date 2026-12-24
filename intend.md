@@ -1,3 +1,7 @@
+![](./intend.webp)
+
+---
+
 - intend
   - 发音
     - 英 /ɪn'tend/

@@ -1,3 +1,7 @@
+![](./artifact.webp)
+
+---
+
 - artifact
   - 发音
     - 英 /'ɑːrtɪfækt/

@@ -1,6 +1,10 @@
+![](./peacefully.webp)
+
+---
+
 - peacefully
   - 发音
-    - 英 /undefined/
+    - 英 /ˈpiːsfəli/
     - 美 /pisfəli/
   - 词义
     - adv. 平静地,和平地

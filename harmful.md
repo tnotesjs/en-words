@@ -1,3 +1,7 @@
+![](./harmful.webp)
+
+---
+
 - harmful
   - 发音
     - 英 /'hɑːmfʊl; -f(ə)l/

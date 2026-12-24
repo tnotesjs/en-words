@@ -1,3 +1,7 @@
+![](./demolish.webp)
+
+---
+
 - demolish
   - 发音
     - 英 /dɪ'mɑːlɪʃ/

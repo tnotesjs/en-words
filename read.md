@@ -1,3 +1,7 @@
+![](./read.webp)
+
+---
+
 - read
   - 发音
     - 英 /ri:d;red/

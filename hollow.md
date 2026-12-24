@@ -1,9 +1,13 @@
+![](./hollow.webp)
+
+---
+
 - hollow
   - 发音
     - 英 /'hɑːlou/
     - 美 /'hɑlo/
   - 词义
-    - adj. 空心的，中空的；凹陷的；空洞的，虚伪的；沉闷的，
+    - adj. 空心的，中空的；凹陷的；空洞的，虚伪的
       - having an empty space inside
     - vt. 挖空，凿空
   - 同根词

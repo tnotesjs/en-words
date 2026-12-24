@@ -1,9 +1,14 @@
+![](./honey.webp)
+
+---
+
 - honey
   - 发音
     - 英 /'hʌnɪ/
     - 美 /'hʌni/
   - 词义
-    - n. (蜂)蜜,宝贝a甜美的
+    - n. (蜂)蜜,宝贝
+    - adj. 甜美的
       - a sweet sticky substance produced by  bees  , used as food
   - 同根词
     - adj. honeyed 甜如蜜的；多蜜的；逢迎的；亲昵的

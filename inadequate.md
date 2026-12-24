@@ -1,3 +1,7 @@
+![](./inadequate.webp)
+
+---
+
 - inadequate
   - 发音
     - 英 /ɪn'ædɪkwət/

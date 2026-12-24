@@ -1,3 +1,7 @@
+![](./congregation.webp)
+
+---
+
 - congregation
   - 发音
     - 英 /kɒŋgrɪ'geɪʃ(ə)n/

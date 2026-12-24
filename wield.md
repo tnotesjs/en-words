@@ -1,3 +1,7 @@
+![](./wield.webp)
+
+---
+
 - wield
   - 发音
     - 英 /wiːld/

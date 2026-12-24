@@ -1,3 +1,7 @@
+![](./enthusiastic.webp)
+
+---
+
 - enthusiastic
   - 发音
     - 英 /ɪnˌθuːzi'æstɪk/

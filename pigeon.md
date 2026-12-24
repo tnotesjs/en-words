@@ -1,3 +1,7 @@
+![](./pigeon.webp)
+
+---
+
 - pigeon
   - 发音
     - 英 /'pɪdʒɪn/

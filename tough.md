@@ -1,3 +1,7 @@
+![](./tough.webp)
+
+---
+
 - tough
   - 发音
     - 英 /tʌf/

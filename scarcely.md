@@ -1,3 +1,7 @@
+![](./scarcely.webp)
+
+---
+
 - scarcely
   - 发音
     - 英 /'skeəslɪ/

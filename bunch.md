@@ -1,3 +1,7 @@
+![](./bunch.webp)
+
+---
+
 - bunch
   - 发音
     - 英 /bʌntʃ/

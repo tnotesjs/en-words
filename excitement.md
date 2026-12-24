@@ -1,3 +1,7 @@
+![](./excitement.webp)
+
+---
+
 - excitement
   - 发音
     - 英 /ɪk'saɪtmənt/

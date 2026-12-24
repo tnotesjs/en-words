@@ -1,3 +1,7 @@
+![](./primarily.webp)
+
+---
+
 - primarily
   - 发音
     - 英 /'praɪm(ə)rɪlɪ; praɪ'mer-/

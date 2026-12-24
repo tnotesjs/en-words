@@ -1,3 +1,7 @@
+![](./derive.webp)
+
+---
+
 - derive
   - 发音
     - 英 /dɪ'raɪv/

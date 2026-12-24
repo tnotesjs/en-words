@@ -1,3 +1,7 @@
+![](./harmony.webp)
+
+---
+
 - harmony
   - 发音
     - 英 /'hɑːrməni/

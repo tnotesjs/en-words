@@ -1,3 +1,7 @@
+![](./oppressive.webp)
+
+---
+
 - oppressive
   - 发音
     - 英 /ə'presɪv/

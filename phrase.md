@@ -1,3 +1,7 @@
+![](./phrase.webp)
+
+---
+
 - phrase
   - 发音
     - 英 /freɪz/

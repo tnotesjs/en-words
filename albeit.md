@@ -1,3 +1,7 @@
+![](./albeit.webp)
+
+---
+
 - albeit
   - 发音
     - 英 /ɔːl'biːit/

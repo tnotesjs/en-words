@@ -1,3 +1,7 @@
+![](./criminology.webp)
+
+---
+
 - criminology
   - 发音
     - 英 /ˌkrɪmɪ'nɑːlədʒi/

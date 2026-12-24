@@ -1,3 +1,7 @@
+![](./warranty.webp)
+
+---
+
 - warranty
   - 发音
     - 英 /'wɒr(ə)ntɪ/

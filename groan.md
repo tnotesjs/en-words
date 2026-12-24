@@ -1,3 +1,7 @@
+![](./groan.webp)
+
+---
+
 - groan
   - 发音
     - 英 /groun/

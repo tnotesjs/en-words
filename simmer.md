@@ -1,3 +1,7 @@
+![](./simmer.webp)
+
+---
+
 - simmer
   - 发音
     - 英 /'sɪmər/

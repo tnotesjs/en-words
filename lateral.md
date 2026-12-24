@@ -1,3 +1,7 @@
+![](./lateral.webp)
+
+---
+
 - lateral
   - 发音
     - 英 /'lætərəl/

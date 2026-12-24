@@ -1,3 +1,7 @@
+![](./bomber.webp)
+
+---
+
 - bomber
   - 发音
     - 英 /'bɒmə/

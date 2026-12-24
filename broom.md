@@ -1,3 +1,7 @@
+![](./broom.webp)
+
+---
+
 - broom
   - 发音
     - 英 /bruːm/

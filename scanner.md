@@ -1,3 +1,7 @@
+![](./scanner.webp)
+
+---
+
 - scanner
   - 发音
     - 英 /'skænə/

@@ -1,3 +1,7 @@
+![](./closet.webp)
+
+---
+
 - closet
   - 发音
     - 英 /'klɑːzət/

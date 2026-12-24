@@ -1,3 +1,7 @@
+![](./seriousness.webp)
+
+---
+
 - seriousness
   - 发音
     - 英 /'sɪərɪəsnəs/

@@ -1,3 +1,7 @@
+![](./warfare.webp)
+
+---
+
 - warfare
   - 发音
     - 英 /'wɔːfeə/

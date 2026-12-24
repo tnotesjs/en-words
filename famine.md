@@ -1,3 +1,7 @@
+![](./famine.webp)
+
+---
+
 - famine
   - 发音
     - 英 /'fæmɪn/

@@ -1,3 +1,7 @@
+![](./obscene.webp)
+
+---
+
 - obscene
   - 发音
     - 英 /əb'siːn/
@@ -16,6 +20,6 @@
       - coprological
   - 例句
     - Bradford made an obscene gesture. 布拉德福德做了个下流手势。
-    - {"GLOSS":["calls from an unknown person saying obscene things"],"COLLOINEXA":["obscene phone calls"]} 下流骚扰电话
+    - obscene phone calls 下流骚扰电话
     - obscene photographs 淫秽照片
   - 补充

@@ -1,3 +1,7 @@
+![](./scary.webp)
+
+---
+
 - scary
   - 发音
     - 英 /'skeərɪ/

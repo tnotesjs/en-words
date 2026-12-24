@@ -1,3 +1,7 @@
+![](./vicinity.webp)
+
+---
+
 - vicinity
   - 发音
     - 英 /və'sɪnəti/

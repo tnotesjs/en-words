@@ -1,7 +1,11 @@
+![](./phenomenal.webp)
+
+---
+
 - phenomenal
   - 发音
     - 英 /fɪ'nɒmɪn(ə)l/
-    - 美 /undefined/
+    - 美 /fɪ'nɒmɪn(ə)l/
   - 词义
     - adj. 现象的,显著的
   - 同根词

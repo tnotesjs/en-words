@@ -1,3 +1,7 @@
+![](./automated.webp)
+
+---
+
 - automated
   - 发音
     - 英 /'ɔːtəmeɪtɪd/

@@ -1,9 +1,14 @@
+![](./desire.webp)
+
+---
+
 - desire
   - 发音
     - 英 /dɪ'zaɪə/
     - 美 /dɪ'zaɪɚ/
   - 词义
-    - n&vt. 渴望,要求
+    - n. 渴望
+    - vt. 要求
       - a strong hope or wish
   - 同根词
     - adj. desirable 令人满意的；值得要的

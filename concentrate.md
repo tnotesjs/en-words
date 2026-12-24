@@ -1,9 +1,13 @@
+![](./concentrate.webp)
+
+---
+
 - concentrate
   - 发音
     - 英 /'kɑːnsntreɪt/
     - 美 /'kɑnsn'tret/
   - 词义
-    - v. 集中，专心；
+    - v. 集中，专心
       - to think very carefully about something that you are doing
   - 记忆
     - con(共同) + centr(中心) + ate → 聚集在一个中心 → 集中
@@ -44,4 +48,3 @@
     - Adrian was finding it difficult to concentrate. 阿德里安觉得自己很难集中注意力。
   - 补充
     - "Concentrate" 既可以表示物理上的浓缩，也可以表示精神上的集中，使用时需根据语境区分。
-    - ![图 0](https://cdn.jsdelivr.net/gh/tnotesjs/imgs@main/2025-06-25-22-19-18.png)

@@ -1,3 +1,7 @@
+![](./destined.webp)
+
+---
+
 - destined
   - 发音
     - 英 /'destɪnd/

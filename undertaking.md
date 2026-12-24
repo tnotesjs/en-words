@@ -1,3 +1,7 @@
+![](./undertaking.webp)
+
+---
+
 - undertaking
   - 发音
     - 英 /ˌʌndər'teɪkɪŋ/

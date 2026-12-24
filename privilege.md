@@ -1,3 +1,7 @@
+![](./privilege.webp)
+
+---
+
 - privilege
   - 发音
     - 英 /'prɪvəlɪdʒ/

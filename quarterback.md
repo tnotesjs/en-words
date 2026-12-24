@@ -1,0 +1,35 @@
+![](./quarterback.webp)
+
+---
+
+- quarterback
+  - 发音
+    - 英 /ˈkwɔːtəbæk/
+    - 美 /ˈkwɔːrtərbæk/
+  - 词义
+    - n. 美式橄榄球中负责组织进攻的四分卫
+      - (football) the person who plays quarterback
+    - vi. （美式橄榄球中）担任四分卫
+      - play the quarterback
+    - vt. （以四分卫身份）指挥进攻；领导、组织
+      - play the quarterback
+  - 同根词
+    - adj. quarterly 季度的，按季度的；一年四次的
+    - adj. quarterfinal 四分之一决赛的
+    - adj. quartering 成直角的；四等分的
+    - adv. quarterly 按季度，[农] 一季一次地；纵横四分地
+    - n. quarter 四分之一；地区；季度；一刻钟；两角五分；节；vi. 住宿；驻扎；vt. 将…四等分；供某人住宿；num. 四分之一
+    - n. quarterly 季刊
+    - n. quarterfinal 四分之一决赛
+    - n. quartering 四等分；四分法
+    - v. quartering 把…四等分（quarter的ing形式）
+  - 近义词
+    - vt. （以四分卫）指挥进攻；领导；操纵
+      - lead
+      - man
+      - guide
+  - 例句
+    - There was a rush on the quarterback. 对方球员冲向四分卫。
+    - Their quarterback is one tough hombre. 他们的四分卫是个壮汉。
+    - He demonstrated the all-round skills of a quarterback. 他展示了一个四分卫的全面技能。
+  - 补充

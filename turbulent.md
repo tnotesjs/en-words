@@ -1,3 +1,7 @@
+![](./turbulent.webp)
+
+---
+
 - turbulent
   - 发音
     - 英 /'tɜːrbjələnt/

@@ -1,3 +1,7 @@
+![](./chemistry.webp)
+
+---
+
 - chemistry
   - 发音
     - 英 /'kemɪstrɪ/

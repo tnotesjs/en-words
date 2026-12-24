@@ -1,3 +1,7 @@
+![](./verse.webp)
+
+---
+
 - verse
   - 发音
     - 英 /vɜːrs/

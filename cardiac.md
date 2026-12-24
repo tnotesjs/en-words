@@ -1,3 +1,7 @@
+![](./cardiac.webp)
+
+---
+
 - cardiac
   - 发音
     - 英 /'kɑːrdiæk/

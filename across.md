@@ -1,3 +1,7 @@
+![](./across.webp)
+
+---
+
 - across
   - 发音
     - 英 /ə'krɒs/

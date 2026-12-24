@@ -1,3 +1,7 @@
+![](./settler.webp)
+
+---
+
 - settler
   - 发音
     - 英 /'setlə/

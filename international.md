@@ -1,3 +1,7 @@
+![](./international.webp)
+
+---
+
 - international
   - 发音
     - 英 /ɪntə'næʃ(ə)n(ə)l/

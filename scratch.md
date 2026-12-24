@@ -1,3 +1,7 @@
+![](./scratch.webp)
+
+---
+
 - scratch
   - 发音
     - 英 /skrætʃ/

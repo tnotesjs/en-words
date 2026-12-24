@@ -1,3 +1,7 @@
+![](./tremendous.webp)
+
+---
+
 - tremendous
   - 发音
     - 英 /trə'mendəs/

@@ -1,3 +1,7 @@
+![](./fitness.webp)
+
+---
+
 - fitness
   - 发音
     - 英 /'fɪtnəs/

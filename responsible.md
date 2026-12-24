@@ -1,3 +1,7 @@
+![](./responsible.webp)
+
+---
+
 - responsible
   - 发音
     - 英 /rɪ'spɑːnsəbl/

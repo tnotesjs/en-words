@@ -1,3 +1,7 @@
+![](./champagne.webp)
+
+---
+
 - champagne
   - 发音
     - 英 /ʃæm'peɪn/

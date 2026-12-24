@@ -1,3 +1,7 @@
+![](./edible.webp)
+
+---
+
 - edible
   - 发音
     - 英 /'edəbl/

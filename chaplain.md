@@ -1,3 +1,7 @@
+![](./chaplain.webp)
+
+---
+
 - chaplain
   - 发音
     - 英 /'tʃæplɪn/

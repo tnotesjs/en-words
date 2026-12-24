@@ -1,9 +1,13 @@
+![](./evenly.webp)
+
+---
+
 - evenly
   - 发音
     - 英 /'i:vənlɪ/
     - 美 /'ivnli/
   - 词义
-    - adv. 一致地；平静地
+    - adv. 均匀地；平坦地
       - divided in an equal way
   - 同根词
     - adj. even [数] 偶数的；平坦的；相等的

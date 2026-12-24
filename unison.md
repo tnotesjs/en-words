@@ -1,3 +1,7 @@
+![](./unison.webp)
+
+---
+
 - unison
   - 发音
     - 英 /'juːnɪs(ə)n/
@@ -10,4 +14,6 @@
       - concert
   - 短语
     - in unison 一致地
+  - 例句
+    - The choir sang in unison. 合唱团齐声歌唱。
   - 补充

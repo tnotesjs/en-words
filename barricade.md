@@ -1,3 +1,7 @@
+![](./barricade.webp)
+
+---
+
 - barricade
   - 发音
     - 英 /,bærɪ'keɪd/

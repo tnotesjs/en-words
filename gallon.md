@@ -1,3 +1,7 @@
+![](./gallon.webp)
+
+---
+
 - gallon
   - 发音
     - 英 /'gælən/

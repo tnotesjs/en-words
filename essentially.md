@@ -1,3 +1,7 @@
+![](./essentially.webp)
+
+---
+
 - essentially
   - 发音
     - 英 /ɪ'senʃəli/

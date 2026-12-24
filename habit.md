@@ -1,3 +1,7 @@
+![](./habit.webp)
+
+---
+
 - habit
   - 发音
     - 英 /'hæbɪt/

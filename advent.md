@@ -1,7 +1,11 @@
+![](./advent.webp)
+
+---
+
 - advent
   - 发音
     - 英 /'ædvent/
-    - 美 /undefined/
+    - 美 /'ædvent/
   - 词义
     - n. 到来，来临；出现
       - Theadventof an important event, invention, or situation is the fact of it starting or coming into existence

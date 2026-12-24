@@ -1,3 +1,7 @@
+![](./seasoning.webp)
+
+---
+
 - seasoning
   - 发音
     - 英 /'siːzənɪŋ/

@@ -1,9 +1,13 @@
+![](./injury.webp)
+
+---
+
 - injury
   - 发音
     - 英 /'ɪn(d)ʒ(ə)rɪ/
     - 美 /'ɪndʒəri/
   - 词义
-    - n. 伤害,侮辱
+    - n. 伤害；损伤
       - a wound or damage to part of your body caused by an accident or attack
   - 同根词
     - adj. injured 受伤的；受损害的

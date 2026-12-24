@@ -1,3 +1,7 @@
+![](./relaxation.webp)
+
+---
+
 - relaxation
   - 发音
     - 英 /riːlæk'seɪʃ(ə)n/

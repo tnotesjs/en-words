@@ -1,8 +1,14 @@
+![](./about.webp)
+
+---
+
 - about
   - 发音
     - 英 /ə'baʊt/
     - 美 /ə'baʊt/
   - 词义
+    - prep. 关于；大约
+      - on the subject of; approximately
     - adv. 向四周；向各处
       - in many different directions within a place or in different parts of a place
   - 近义词

@@ -1,3 +1,7 @@
+![](./visually.webp)
+
+---
+
 - visually
   - 发音
     - 英 /ˈvɪʒʊəli/
@@ -14,4 +18,6 @@
     - adv. 形象化地；外表上；看得见地
       - externally
       - visibly
+  - 例句
+    - She answered visually. 她在视觉上地地回答。
   - 补充

@@ -1,14 +1,18 @@
+![](./grocer.webp)
+
+---
+
 - grocer
   - 发音
     - 英 /'grəʊsə/
     - 美 /ɡrosɚ/
   - 词义
-    - n. 杂货店；食品商
+    - n. 食品杂货商
       - someone who owns or works in a shop that sells food and other things used in the home
   - 同根词
     - n. grocery 食品杂货店
   - 近义词
-    - n. 杂货店；食品商
+    - n. 食品杂货商
       - general store
       - variety store
   - 例句

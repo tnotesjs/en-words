@@ -1,3 +1,7 @@
+![](./roll.webp)
+
+---
+
 - roll
   - 发音
     - 英 /roul/

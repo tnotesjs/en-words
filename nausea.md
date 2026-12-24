@@ -1,3 +1,7 @@
+![](./nausea.webp)
+
+---
+
 - nausea
   - 发音
     - 英 /'nɔːziə/
@@ -15,4 +19,6 @@
     - n. [临床]恶心，晕船；极端的憎恶
       - queasiness
       - naupathia
+  - 例句
+    - The medicine may cause nausea. 这种药可能引起恶心。
   - 补充

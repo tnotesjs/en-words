@@ -1,3 +1,7 @@
+![](./crumb.webp)
+
+---
+
 - crumb
   - 发音
     - 英 /krʌm/

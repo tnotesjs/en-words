@@ -1,0 +1,36 @@
+![](./warming.webp)
+
+---
+
+- warming
+  - 发音
+    - 英 /ˈwɔːmɪŋ/
+    - 美 /ˈwɔːrmɪŋ/
+  - 词义
+    - n. 加温，变暖，气温升高（常构成 global warming，即全球变暖）；（关系）升温，缓和；（Warming）（丹、瑞、美）瓦明（人名）
+      - the process of becoming warmer; a rising temperature
+    - adj. 让人感到温暖的，给人温暖感的
+      - imparting heat
+    - v. （使）变暖，加温（常与 up 连用：warming up，预热、加热）；（使关系）升温，变友好；（对某人）产生好感，（对某事）开始感兴趣（warm 的现在分词）
+  - 同根词
+    - adj. warm 温暖的；热情的
+    - adv. warmly 热情地；温暖地；亲切地
+    - n. warm 取暖；加热
+    - n. warmth 温暖；热情；激动
+    - n. warmer 取暖器；加热器；加热工人
+    - n. warmness 温暖；亲切
+    - vi. warm 同情；激动；变温暖
+    - vt. warm 使…兴奋；使…温暖；使…感兴趣
+  - 近义词
+    - n. 加温，暖和；气温升高
+      - heating
+    - v. 加温；兴奋；同情（warm的ing形式）
+      - heating
+  - 短语
+    - global warming 全球变暖
+    - warming up 预热，加热；暖机；热身运动
+  - 例句
+    - Trees can take in CO2 in the air and stop global warming. 树木可以吸收空气中的二氧化碳，阻止全球变暖。
+    - By painting buildings white, cities may slow down the warming process. 将建筑物刷成白色可能会减缓城市变暖的进程。
+    - In order to reduce global warming, emission of greenhouse gases needs to be reduced. 为了减缓全球变暖的现象，需要减少温室气体的排放。
+  - 补充

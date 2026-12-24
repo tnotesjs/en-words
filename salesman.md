@@ -1,3 +1,7 @@
+![](./salesman.webp)
+
+---
+
 - salesman
   - 发音
     - 英 /'seɪlzmən/

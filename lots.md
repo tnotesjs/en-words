@@ -1,0 +1,35 @@
+![](./lots.webp)
+
+---
+
+- lots
+  - 发音
+    - 英 /lɒts/
+    - 美 /lɑːts/
+  - 词义
+    - n. 大量，许多（常与 of 连用）；一堆，一批；地块；拍卖品；签，阄（用于 draw lots、cast lots，即抽签、抓阄）；命运（lot 的复数，较少用）
+      - a large number or amount
+    - adv. 很，非常
+    - v. 把（土地等）划分成块；把…分组；分配（lot 的第三人称单数形式）
+  - 近义词
+    - n. 大量，许多；一堆；命运（lot的复数）
+      - tons
+      - masses
+      - dozens
+    - adv. 很，非常
+      - greatly
+      - very
+      - extremely
+    - v. 抽签；分组；把（土地）划分成块（lot的三单形式）
+      - groups
+  - 短语
+    - lots and lots 许许多多
+    - cast lots 抓阄（决定做）；抽签
+    - draw lots 抽签，抽签决定
+    - lots of production 生产批量
+    - drawing lots 抽签
+  - 例句
+    - See you soon, lots of luv, Sue. 盼早日见到你，非常爱你的，休。
+    - We have lots of things in common besides music. 除了音乐，我们还有很多共通点。
+    - There are lots of books crammed with bright ideas. 有很多书都充满了巧妙新颖的点子。
+  - 补充

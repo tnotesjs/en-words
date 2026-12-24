@@ -1,3 +1,7 @@
+![](./assumption.webp)
+
+---
+
 - assumption
   - 发音
     - 英 /ə'sʌm(p)ʃ(ə)n/

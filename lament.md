@@ -1,3 +1,7 @@
+![](./lament.webp)
+
+---
+
 - lament
   - 发音
     - 英 /lə'ment/

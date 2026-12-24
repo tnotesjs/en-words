@@ -1,3 +1,7 @@
+![](./cooler.webp)
+
+---
+
 - cooler
   - 发音
     - 英 /'kuːlə/

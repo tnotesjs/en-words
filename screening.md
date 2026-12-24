@@ -1,3 +1,7 @@
+![](./screening.webp)
+
+---
+
 - screening
   - 发音
     - 英 /'skriːnɪŋ/

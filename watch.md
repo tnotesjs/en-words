@@ -1,8 +1,14 @@
+![](./watch.webp)
+
+---
+
 - watch
   - 发音
     - 英 /wɒtʃ/
     - 美 /wɑtʃ/
   - 词义
+    - v. 看；观看
+      - to look at someone or something for a period of time
     - n. 表；（通常指）手表
       - a small clock that you wear on your wrist or keep in your pocket
   - 同根词

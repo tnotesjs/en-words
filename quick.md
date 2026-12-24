@@ -1,9 +1,14 @@
+![](./quick.webp)
+
+---
+
 - quick
   - 发音
     - 英 /kwɪk/
     - 美 /kwɪk/
   - 词义
-    - a&ad. 快的,迅速的
+    - adj. 快的
+    - adv. 迅速地
   - 同根词
     - adj. quicker 快些（quick的形容词比较级）
     - adj. quickening 使活泼的；使复苏的

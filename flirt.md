@@ -1,3 +1,7 @@
+![](./flirt.webp)
+
+---
+
 - flirt
   - 发音
     - 英 /flɜːt/

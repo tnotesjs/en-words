@@ -1,3 +1,7 @@
+![](./portrait.webp)
+
+---
+
 - portrait
   - 发音
     - 英 /'pɔːrtrət/

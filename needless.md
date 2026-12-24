@@ -1,3 +1,7 @@
+![](./needless.webp)
+
+---
+
 - needless
   - 发音
     - 英 /'niːdlɪs/

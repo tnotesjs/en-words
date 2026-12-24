@@ -1,3 +1,7 @@
+![](./grace.webp)
+
+---
+
 - grace
   - 发音
     - 英 /greɪs/

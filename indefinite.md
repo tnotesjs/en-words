@@ -1,3 +1,7 @@
+![](./indefinite.webp)
+
+---
+
 - indefinite
   - 发音
     - 英 /ɪn'defɪnɪt/

@@ -1,3 +1,7 @@
+![](./specialize.webp)
+
+---
+
 - specialize
   - 发音
     - 英 /'speʃəlaɪz/

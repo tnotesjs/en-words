@@ -1,3 +1,7 @@
+![](./striking.webp)
+
+---
+
 - striking
   - 发音
     - 英 /'straɪkɪŋ/

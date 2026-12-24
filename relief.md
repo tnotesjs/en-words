@@ -1,3 +1,7 @@
+![](./relief.webp)
+
+---
+
 - relief
   - 发音
     - 英 /rɪ'liːf/

@@ -1,9 +1,13 @@
+![](./grumble.webp)
+
+---
+
 - grumble
   - 发音
     - 英 /'grʌmb(ə)l/
     - 美 /'ɡrʌmbl/
   - 词义
-    - adj. 嘟囔地说
+    - adv. 嘟囔地
     - n. 怨言
       - Grumble is also a noun
     - v. 发牢骚

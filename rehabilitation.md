@@ -1,3 +1,7 @@
+![](./rehabilitation.webp)
+
+---
+
 - rehabilitation
   - 发音
     - 英 /'riːhə,bɪlɪ'teɪʃən/

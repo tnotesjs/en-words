@@ -1,3 +1,7 @@
+![](./steer.webp)
+
+---
+
 - steer
   - 发音
     - 英 /stɪr/

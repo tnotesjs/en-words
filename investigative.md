@@ -1,3 +1,7 @@
+![](./investigative.webp)
+
+---
+
 - investigative
   - 发音
     - 英 /ɪn'vestɪgeɪtɪv/

@@ -1,3 +1,7 @@
+![](./concerned.webp)
+
+---
+
 - concerned
   - 发音
     - 英 /kən'sɜːnd/

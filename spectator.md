@@ -1,3 +1,7 @@
+![](./spectator.webp)
+
+---
+
 - spectator
   - 发音
     - 英 /'spekteɪtər/

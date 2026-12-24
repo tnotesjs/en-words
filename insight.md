@@ -1,3 +1,7 @@
+![](./insight.webp)
+
+---
+
 - insight
   - 发音
     - 英 /'ɪnsaɪt/

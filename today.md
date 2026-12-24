@@ -1,3 +1,7 @@
+![](./today.webp)
+
+---
+
 - today
   - 发音
     - 英 /tə'deɪ/

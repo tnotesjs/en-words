@@ -1,3 +1,7 @@
+![](./pure.webp)
+
+---
+
 - pure
   - 发音
     - 英 /pjur/

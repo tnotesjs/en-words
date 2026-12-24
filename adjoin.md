@@ -1,3 +1,7 @@
+![](./adjoin.webp)
+
+---
+
 - adjoin
   - 发音
     - 英 /ə'dʒɔɪn/

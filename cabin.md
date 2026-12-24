@@ -1,3 +1,7 @@
+![](./cabin.webp)
+
+---
+
 - cabin
   - 发音
     - 英 /'kæbɪn/

@@ -1,3 +1,7 @@
+![](./literacy.webp)
+
+---
+
 - literacy
   - 发音
     - 英 /'lɪtərəsi/

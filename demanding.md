@@ -1,3 +1,7 @@
+![](./demanding.webp)
+
+---
+
 - demanding
   - 发音
     - 英 /dɪ'mændɪŋ/

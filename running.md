@@ -1,3 +1,7 @@
+![](./running.webp)
+
+---
+
 - running
   - 发音
     - 英 /'rʌnɪŋ/

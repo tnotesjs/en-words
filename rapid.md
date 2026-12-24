@@ -1,3 +1,7 @@
+![](./rapid.webp)
+
+---
+
 - rapid
   - 发音
     - 英 /'ræpɪd/

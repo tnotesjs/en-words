@@ -1,3 +1,7 @@
+![](./import.webp)
+
+---
+
 - import
   - 发音
     - 英 /ɪm'pɔːt; 'ɪm-/

@@ -1,0 +1,37 @@
+![](./killing.webp)
+
+---
+
+- killing
+  - 发音
+    - 英 /ˈkɪlɪŋ/
+    - 美 /ˈkɪlɪŋ/
+  - 词义
+    - v. 杀死（kill 的现在分词和动名词）
+    - n. 谋杀，杀人；（非正式）暴利，发大财（常用于 make a killing）；猎获物；（Killing，首字母大写）基林（姓氏）
+      - an event that causes someone to die
+    - adj. 致命的，致死的；（非正式）极其滑稽的；（非正式）使人筋疲力尽的
+      - very funny
+  - 同根词
+    - adj. kill 致命的；致死的
+    - adv. killingly 吸引人地
+    - n. kill 杀戮；屠杀
+    - n. killer 杀手；致死；止痛药；宰杀的器具；断路器
+    - vi. kill 杀死
+    - vt. kill 杀死；扼杀；使终止；抵消
+  - 近义词
+    - adj. 杀害的；迷人的；使人筋疲力尽的
+      - taking
+      - charming
+    - n. 杀戮；谋杀；猎获物
+      - bag
+      - murder
+  - 短语
+    - killing time 消磨时间
+    - mercy killing 安乐死；无痛死亡
+    - make a killing 赚大钱，发大财；突然赚得/赢得一大笔钱；大有所获
+  - 例句
+    - The motive for the killing is unknown. 杀人的动机不明。
+    - Like everyone else, I deplore and condemn this killing. 我同所有人一样强烈谴责这桩凶杀案。
+    - He said the killing of innocent people was inexcusable. 他说滥杀无辜是不可原谅的。
+  - 补充

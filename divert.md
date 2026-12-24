@@ -1,3 +1,7 @@
+![](./divert.webp)
+
+---
+
 - divert
   - 发音
     - 英 /daɪ'vɜːrt/

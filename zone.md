@@ -1,3 +1,7 @@
+![](./zone.webp)
+
+---
+
 - zone
   - 发音
     - 英 /zoun/

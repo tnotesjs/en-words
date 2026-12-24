@@ -1,3 +1,7 @@
+![](./aloud.webp)
+
+---
+
 - aloud
   - 发音
     - 英 /ə'laʊd/

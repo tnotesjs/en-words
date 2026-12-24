@@ -1,3 +1,7 @@
+![](./suffering.webp)
+
+---
+
 - suffering
   - 发音
     - 英 /'sʌf(ə)rɪŋ/

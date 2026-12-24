@@ -1,3 +1,7 @@
+![](./consume.webp)
+
+---
+
 - consume
   - 发音
     - 英 /kən'suːm/

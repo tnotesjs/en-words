@@ -1,3 +1,7 @@
+![](./missing.webp)
+
+---
+
 - missing
   - 发音
     - 英 /'mɪsɪŋ/

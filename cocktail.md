@@ -1,3 +1,7 @@
+![](./cocktail.webp)
+
+---
+
 - cocktail
   - 发音
     - 英 /'kɒkteɪl/

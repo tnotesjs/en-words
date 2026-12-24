@@ -1,3 +1,7 @@
+![](./development.webp)
+
+---
+
 - development
   - 发音
     - 英 /dɪ'veləpm(ə)nt/

@@ -1,3 +1,7 @@
+![](./chaotic.webp)
+
+---
+
 - chaotic
   - 发音
     - 英 /keɪ'ɑːtɪk/

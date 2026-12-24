@@ -1,3 +1,7 @@
+![](./metabolic.webp)
+
+---
+
 - metabolic
   - 发音
     - 英 /ˌmetə'bɑːlɪk/

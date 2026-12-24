@@ -1,3 +1,7 @@
+![](./science.webp)
+
+---
+
 - science
   - 发音
     - 英 /'saɪəns/

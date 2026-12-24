@@ -1,3 +1,7 @@
+![](./depth.webp)
+
+---
+
 - depth
   - 发音
     - 英 /depθ/

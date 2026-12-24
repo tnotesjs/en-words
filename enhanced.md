@@ -1,3 +1,7 @@
+![](./enhanced.webp)
+
+---
+
 - enhanced
   - 发音
     - 英 /ɪn'hænst/

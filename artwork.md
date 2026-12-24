@@ -1,3 +1,7 @@
+![](./artwork.webp)
+
+---
+
 - artwork
   - 发音
     - 英 /'ɑːtwɜːk/

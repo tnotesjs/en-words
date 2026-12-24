@@ -1,3 +1,7 @@
+![](./alligator.webp)
+
+---
+
 - alligator
   - 发音
     - 英 /'ælɪgeɪtə/
@@ -13,4 +17,6 @@
       - seam
   - 短语
     - alligator sinensis 扬子鳄；中国鳄
+  - 例句
+    - An alligator was lying by the river. 一条短吻鳄躺在河边。
   - 补充

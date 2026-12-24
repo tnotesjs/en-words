@@ -1,3 +1,7 @@
+![](./blade.webp)
+
+---
+
 - blade
   - 发音
     - 英 /bleɪd/

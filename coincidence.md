@@ -1,3 +1,7 @@
+![](./coincidence.webp)
+
+---
+
 - coincidence
   - 发音
     - 英 /kəʊ'ɪnsɪd(ə)ns/

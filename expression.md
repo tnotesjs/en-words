@@ -1,3 +1,7 @@
+![](./expression.webp)
+
+---
+
 - expression
   - 发音
     - 英 /ɪkˈspreʃn/

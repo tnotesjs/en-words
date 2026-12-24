@@ -1,3 +1,7 @@
+![](./nuclear.webp)
+
+---
+
 - nuclear
   - 发音
     - 英 /'njuːklɪə/

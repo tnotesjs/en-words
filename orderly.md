@@ -1,3 +1,7 @@
+![](./orderly.webp)
+
+---
+
 - orderly
   - 发音
     - 英 /'ɔːd(ə)lɪ/

@@ -1,3 +1,7 @@
+![](./kindergarten.webp)
+
+---
+
 - kindergarten
   - 发音
     - 英 /'kɪndə,gɑːt(ə)n/

@@ -1,3 +1,7 @@
+![](./preserve.webp)
+
+---
+
 - preserve
   - 发音
     - 英 /prɪ'zɜːrv/

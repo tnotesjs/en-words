@@ -1,3 +1,7 @@
+![](./solo.webp)
+
+---
+
 - solo
   - 发音
     - 英 /'soulou/

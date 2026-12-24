@@ -1,3 +1,7 @@
+![](./pillar.webp)
+
+---
+
 - pillar
   - 发音
     - 英 /'pɪlə/

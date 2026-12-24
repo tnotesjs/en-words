@@ -1,9 +1,13 @@
+![](./action.webp)
+
+---
+
 - action
   - 发音
     - 英 /'ækʃ(ə)n/
     - 美 /'ækʃən/
   - 词义
-    - n. 举止；行为；情节
+    - n. 行动；行为；情节
       - the process of doing something, especially in order to achieve a particular thing
   - 记忆
     - act(行动)+ion(名词后缀)→行动

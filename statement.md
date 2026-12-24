@@ -1,3 +1,7 @@
+![](./statement.webp)
+
+---
+
 - statement
   - 发音
     - 英 /'steɪtm(ə)nt/

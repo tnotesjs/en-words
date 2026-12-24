@@ -1,3 +1,7 @@
+![](./political.webp)
+
+---
+
 - political
   - 发音
     - 英 /pə'lɪtɪk(ə)l/

@@ -1,3 +1,7 @@
+![](./installation.webp)
+
+---
+
 - installation
   - 发音
     - 英 /ɪnstə'leɪʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./reassure.webp)
+
+---
+
 - reassure
   - 发音
     - 英 /ˌriːə'ʃuə/

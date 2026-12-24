@@ -1,3 +1,7 @@
+![](./storyteller.webp)
+
+---
+
 - storyteller
   - 发音
     - 英 /'stɔːrɪtelə/

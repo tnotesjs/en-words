@@ -1,3 +1,7 @@
+![](./consistent.webp)
+
+---
+
 - consistent
   - 发音
     - 英 /kən'sɪstənt/

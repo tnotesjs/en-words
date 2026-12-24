@@ -1,3 +1,7 @@
+![](./tradition.webp)
+
+---
+
 - tradition
   - 发音
     - 英 /trə'dɪʃ(ə)n/

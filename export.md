@@ -1,9 +1,14 @@
+![](./export.webp)
+
+---
+
 - export
   - 发音
     - 英 /ˈekspɔːt；ɪkˈ-/
     - 美 /ˈekspɔːrt；ɪkˈ-/
   - 词义
-    - v&n. 输出,出口
+    - v. 输出
+    - n. 出口
       - the business of selling and sending goods to other countries
   - 同根词
     - adj. exportable 可输出的；可出口的

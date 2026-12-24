@@ -1,3 +1,7 @@
+![](./anybody.webp)
+
+---
+
 - anybody
   - 发音
     - 英 /'enɪbɒdɪ/
@@ -12,7 +16,7 @@
     - anybody else n. 别人
     - if anybody 要是有这样的人，如果有(符合这种要求的)人，倘若(或假如)有谁的话
   - 例句
-    - You should have a try, don't swallow anybody. 不要轻信任何人，你得亲自去试一试。
+    - Does anybody know the answer? 有人知道答案吗？
     - We shouldn't slight anybody even if he's a nobody. 我们不应该轻视任何人，即使他是一个小人物。
     - He stole away from the ball without telling anybody. 他没和任何人打招呼就从舞会上溜走了。
   - 补充

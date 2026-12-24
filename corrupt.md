@@ -1,3 +1,7 @@
+![](./corrupt.webp)
+
+---
+
 - corrupt
   - 发音
     - 英 /kə'rʌpt/

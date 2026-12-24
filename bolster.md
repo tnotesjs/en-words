@@ -1,3 +1,7 @@
+![](./bolster.webp)
+
+---
+
 - bolster
   - 发音
     - 英 /'boulstər/

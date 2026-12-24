@@ -1,3 +1,7 @@
+![](./trousers.webp)
+
+---
+
 - trousers
   - 发音
     - 英 /'traʊzəz/

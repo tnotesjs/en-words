@@ -1,3 +1,7 @@
+![](./rental.webp)
+
+---
+
 - rental
   - 发音
     - 英 /'rentl/

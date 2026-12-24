@@ -1,3 +1,7 @@
+![](./unhealthy.webp)
+
+---
+
 - unhealthy
   - 发音
     - 英 /ʌn'helθɪ/

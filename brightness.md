@@ -1,3 +1,7 @@
+![](./brightness.webp)
+
+---
+
 - brightness
   - 发音
     - 英 /'braɪtnɪs/

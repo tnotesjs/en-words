@@ -1,9 +1,14 @@
+![](./comfort.webp)
+
+---
+
 - comfort
   - 发音
     - 英 /'kʌmfət/
     - 美 /'kʌmfɚt/
   - 词义
-    - n. /v安慰
+    - n. 安慰
+    - v. 安慰
       - if someone or something gives you comfort, they make you feel calmer, happier, or more hopeful after you have been worried or unhappy
   - 同根词
     - adj. comfortable 舒适的，舒服的

@@ -1,3 +1,7 @@
+![](./handkerchief.webp)
+
+---
+
 - handkerchief
   - 发音
     - 英 /'hæŋkətʃɪf/

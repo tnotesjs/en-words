@@ -1,3 +1,7 @@
+![](./court.webp)
+
+---
+
 - court
   - 发音
     - 英 /kɔːrt/

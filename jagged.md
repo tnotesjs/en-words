@@ -1,3 +1,7 @@
+![](./jagged.webp)
+
+---
+
 - jagged
   - 发音
     - 英 /'dʒægɪd/

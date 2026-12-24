@@ -1,3 +1,7 @@
+![](./initiate.webp)
+
+---
+
 - initiate
   - 发音
     - 英 /ɪ'nɪʃɪeɪt/

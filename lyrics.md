@@ -1,3 +1,7 @@
+![](./lyrics.webp)
+
+---
+
 - lyrics
   - 发音
     - 英 /'lɪrɪks/

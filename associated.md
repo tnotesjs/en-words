@@ -1,0 +1,36 @@
+![](./associated.webp)
+
+---
+
+- associated
+  - 发音
+    - 英 /əˈsəʊsieɪtɪd; əˈsəʊʃieɪtɪd/
+    - 美 /əˈsoʊsieɪtɪd; əˈsoʊʃieɪtɪd/
+  - 词义
+    - adj. 有关联的，相关的；联合的，联营的
+      - related to or accompanying
+    - v. 联想，联系；支持；交往（associate 的过去式和过去分词形式）
+  - 同根词
+    - adj. associate 副的；联合的
+    - adj. associative 联想的；联合的；组合的
+    - n. associate 同事，伙伴；关联的事物
+    - n. association 协会，联盟，社团；联合；联想
+    - n. associationism 联想心理学；观念联合论
+    - vi. associate 交往；结交
+    - vt. associate 联想；使联合；使发生联系
+  - 近义词
+    - adj. 关联的；联合的
+      - linked
+      - joint
+  - 短语
+    - associated with 与…有关系；与…相联系
+    - associated press 美联社
+    - associated gas 伴产气
+    - associated matrix 关联矩阵，相伴矩阵
+    - associated person 相联人；相联者
+    - associated company 联营公司，联号
+  - 例句
+    - There's a reason tailored jackets are associated with being 'dressed for success'. 定制的西装与“成功着装”联系在一起是有原因的。
+    - Usually associated with positive meanings, green is most strongly connected with life. 绿色通常与积极的含义联系在一起，它与生活紧密相连。
+    - After the intervention, participants associated healthy eating with autonomy and social justice. 干预之后，参与者将健康饮食与自主性和社会正义联系起来。
+  - 补充

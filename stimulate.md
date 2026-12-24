@@ -1,3 +1,7 @@
+![](./stimulate.webp)
+
+---
+
 - stimulate
   - 发音
     - 英 /'stɪmjuleɪt/

@@ -1,3 +1,7 @@
+![](./fiber.webp)
+
+---
+
 - fiber
   - 发音
     - 英 /'faɪbər/
@@ -44,4 +48,6 @@
     - fiber can 棉条桶；纸板桶；纤维罐；纤维板桶
     - acrylic fiber n. 丙烯酸纤维
     - staple fiber 纺纱用的人造短纤维
+  - 例句
+    - Fruit is a good source of fiber. 水果是很好的纤维来源。
   - 补充

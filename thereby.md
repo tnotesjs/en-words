@@ -1,3 +1,7 @@
+![](./thereby.webp)
+
+---
+
 - thereby
   - 发音
     - 英 /ˌðer'baɪ/

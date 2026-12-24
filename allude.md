@@ -1,3 +1,7 @@
+![](./allude.webp)
+
+---
+
 - allude
   - 发音
     - 英 /ə'luːd/

@@ -1,3 +1,7 @@
+![](./alcohol.webp)
+
+---
+
 - alcohol
   - 发音
     - 英 /'ælkəhɒl/
@@ -37,6 +41,6 @@
     - sugar alcohol 糖醇
   - 例句
     - I don’t drink alcohol anymore. 我不再喝酒了。
-    - {"GLOSS":["when someone drinks too much"],"COLLOINEXA":["alcohol abuse"]} 酗酒
+    - alcohol abuse 酗酒
     - people with alcohol problems 有酗酒问题的人
   - 补充

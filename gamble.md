@@ -1,9 +1,14 @@
+![](./gamble.webp)
+
+---
+
 - gamble
   - 发音
     - 英 /'gæmbl/
     - 美 /'ɡæmbl/
   - 词义
-    - n&v. 投机，冒险；赌博，打赌
+    - n. 投机
+    - v. 冒险；赌博，打赌
       - to risk money or possessions on the result of something such as a game or a race, when you do not know for certain what the result will be
   - 记忆
     - 赌博(gamble)可不是小游戏(game)

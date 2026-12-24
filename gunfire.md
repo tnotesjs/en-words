@@ -1,3 +1,7 @@
+![](./gunfire.webp)
+
+---
+
 - gunfire
   - 发音
     - 英 /'gʌnfaɪə/

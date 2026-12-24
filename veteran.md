@@ -1,3 +1,7 @@
+![](./veteran.webp)
+
+---
+
 - veteran
   - 发音
     - 英 /'vet(ə)r(ə)n/

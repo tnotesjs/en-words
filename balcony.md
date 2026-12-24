@@ -1,3 +1,7 @@
+![](./balcony.webp)
+
+---
+
 - balcony
   - 发音
     - 英 /'bælkəni/

@@ -1,3 +1,7 @@
+![](./embassy.webp)
+
+---
+
 - embassy
   - 发音
     - 英 /'embəsɪ/

@@ -1,3 +1,7 @@
+![](./acceptance.webp)
+
+---
+
 - acceptance
   - 发音
     - 英 /ək'sept(ə)ns/

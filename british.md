@@ -1,3 +1,7 @@
+![](./british.webp)
+
+---
+
 - British
   - 发音
     - 英 /'brɪtɪʃ/

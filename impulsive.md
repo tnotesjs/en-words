@@ -1,3 +1,7 @@
+![](./impulsive.webp)
+
+---
+
 - impulsive
   - 发音
     - 英 /im'pʌlsiv/

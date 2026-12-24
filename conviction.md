@@ -1,3 +1,7 @@
+![](./conviction.webp)
+
+---
+
 - conviction
   - 发音
     - 英 /kən'vɪkʃ(ə)n/

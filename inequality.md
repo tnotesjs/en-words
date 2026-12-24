@@ -1,3 +1,7 @@
+![](./inequality.webp)
+
+---
+
 - inequality
   - 发音
     - 英 /ɪnɪ'kwɒlɪtɪ/

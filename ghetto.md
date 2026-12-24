@@ -1,3 +1,7 @@
+![](./ghetto.webp)
+
+---
+
 - ghetto
   - 发音
     - 英 /'getəʊ/

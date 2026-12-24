@@ -1,3 +1,7 @@
+![](./pronounce.webp)
+
+---
+
 - pronounce
   - 发音
     - 英 /prə'naʊns/

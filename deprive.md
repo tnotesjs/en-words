@@ -1,3 +1,7 @@
+![](./deprive.webp)
+
+---
+
 - deprive
   - 发音
     - 英 /dɪ'praɪv/

@@ -1,3 +1,7 @@
+![](./enterprise.webp)
+
+---
+
 - enterprise
   - 发音
     - 英 /'entərpraɪz/

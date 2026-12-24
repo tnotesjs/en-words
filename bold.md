@@ -1,3 +1,7 @@
+![](./bold.webp)
+
+---
+
 - bold
   - 发音
     - 英 /bould/

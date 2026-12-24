@@ -1,3 +1,7 @@
+![](./follower.webp)
+
+---
+
 - follower
   - 发音
     - 英 /'fɒləʊə/

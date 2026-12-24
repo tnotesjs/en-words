@@ -1,3 +1,7 @@
+![](./causal.webp)
+
+---
+
 - causal
   - 发音
     - 英 /'kɔːzl/

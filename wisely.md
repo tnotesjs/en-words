@@ -1,3 +1,7 @@
+![](./wisely.webp)
+
+---
+
 - wisely
   - 发音
     - 英 /'waizli/

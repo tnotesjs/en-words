@@ -1,3 +1,7 @@
+![](./equivalent.webp)
+
+---
+
 - equivalent
   - 发音
     - 英 /ɪ'kwɪvələnt/

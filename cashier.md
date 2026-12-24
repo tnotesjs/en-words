@@ -1,3 +1,7 @@
+![](./cashier.webp)
+
+---
+
 - cashier
   - 发音
     - 英 /kæ'ʃɪr/

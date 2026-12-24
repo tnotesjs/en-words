@@ -1,3 +1,7 @@
+![](./breakup.webp)
+
+---
+
 - breakup
   - 发音
     - 英 /'breɪkʌp/

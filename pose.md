@@ -1,3 +1,7 @@
+![](./pose.webp)
+
+---
+
 - pose
   - 发音
     - 英 /pouz/

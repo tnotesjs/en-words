@@ -1,3 +1,7 @@
+![](./something.webp)
+
+---
+
 - something
   - 发音
     - 英 /'sʌmθɪŋ/

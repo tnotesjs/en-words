@@ -1,3 +1,7 @@
+![](./considerate.webp)
+
+---
+
 - considerate
   - 发音
     - 英 /kən'sɪdərət/

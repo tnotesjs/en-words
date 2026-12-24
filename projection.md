@@ -1,9 +1,13 @@
+![](./projection.webp)
+
+---
+
 - projection
   - 发音
     - 英 /prə'dʒekʃ(ə)n/
     - 美 /prə'dʒɛkʃən/
   - 词义
-    - n. 发射
+    - n. 投影；投射；预测
       - the act of projecting a film or picture onto a screen
   - 同根词
     - adj. projecting 突出的；伸出的

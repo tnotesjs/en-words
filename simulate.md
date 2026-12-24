@@ -1,3 +1,7 @@
+![](./simulate.webp)
+
+---
+
 - simulate
   - 发音
     - 英 /'sɪmjuleɪt/

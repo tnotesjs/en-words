@@ -1,3 +1,7 @@
+![](./shutter.webp)
+
+---
+
 - shutter
   - 发音
     - 英 /'ʃʌtə/

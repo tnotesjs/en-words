@@ -1,3 +1,7 @@
+![](./privileged.webp)
+
+---
+
 - privileged
   - 发音
     - 英 /'prɪvəlɪdʒd/

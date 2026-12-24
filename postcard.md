@@ -1,3 +1,7 @@
+![](./postcard.webp)
+
+---
+
 - postcard
   - 发音
     - 英 /'pəʊs(t)kɑːd/

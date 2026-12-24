@@ -1,3 +1,7 @@
+![](./propose.webp)
+
+---
+
 - propose
   - 发音
     - 英 /prə'pouz/

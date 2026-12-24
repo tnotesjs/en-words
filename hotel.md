@@ -1,9 +1,13 @@
+![](./hotel.webp)
+
+---
+
 - hotel
   - 发音
     - 英 /həʊˈtel/
     - 美 /ho'tɛl/
   - 词义
-    - n. 饭店；宾馆
+    - n. 旅馆；酒店
       - a building where people pay to stay and eat meals
   - 同根词
     - n. hotelier 旅馆老板

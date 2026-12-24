@@ -1,3 +1,7 @@
+![](./compete.webp)
+
+---
+
 - compete
   - 发音
     - 英 /kəm'piːt/

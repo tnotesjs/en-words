@@ -1,3 +1,7 @@
+![](./potential.webp)
+
+---
+
 - potential
   - 发音
     - 英 /pə'tenʃl/

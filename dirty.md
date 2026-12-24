@@ -1,8 +1,13 @@
+![](./dirty.webp)
+
+---
+
 - dirty
   - 发音
     - 英 /'dɜːtɪ/
     - 美 /ˈdɝ​tɪ/
   - 词义
+    - adj. 脏的，肮脏的；下流的
       - covered in or marked by an unwanted substance
   - 同根词
     - adv. dirtily 龌龊地；下贱地

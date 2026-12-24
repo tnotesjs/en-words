@@ -1,3 +1,7 @@
+![](./surrender.webp)
+
+---
+
 - surrender
   - 发音
     - 英 /sə'rendər/

@@ -1,3 +1,7 @@
+![](./sprawling.webp)
+
+---
+
 - sprawling
   - 发音
     - 英 /'sprɔːlɪŋ/

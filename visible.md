@@ -1,3 +1,7 @@
+![](./visible.webp)
+
+---
+
 - visible
   - 发音
     - 英 /'vɪzəb/

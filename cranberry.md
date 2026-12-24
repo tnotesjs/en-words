@@ -1,3 +1,7 @@
+![](./cranberry.webp)
+
+---
+
 - cranberry
   - 发音
     - 英 /'krænb(ə)rɪ/

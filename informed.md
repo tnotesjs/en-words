@@ -1,3 +1,7 @@
+![](./informed.webp)
+
+---
+
 - informed
   - 发音
     - 英 /ɪn'fɔːrmd/

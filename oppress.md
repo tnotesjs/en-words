@@ -1,3 +1,7 @@
+![](./oppress.webp)
+
+---
+
 - oppress
   - 发音
     - 英 /ə'pres/

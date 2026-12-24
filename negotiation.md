@@ -1,9 +1,13 @@
+![](./negotiation.webp)
+
+---
+
 - negotiation
   - 发音
     - 英 /nɪˌgouʃi'eɪʃn/
     - 美 /nɪ,ɡoʃɪ'eʃən/
   - 词义
-    - n. 商议，谈判；流通
+    - n. 谈判；协商
       - official discussions between the repre­sentatives of opposing groups who are trying to reach an agreement, especially in business or politics
   - 记忆
     - 来自negotiate(v. 商议， 谈判)

@@ -1,3 +1,7 @@
+![](./airborne.webp)
+
+---
+
 - airborne
   - 发音
     - 英 /'erbɔːrn/

@@ -1,3 +1,7 @@
+![](./climax.webp)
+
+---
+
 - climax
   - 发音
     - 英 /'klaɪmæks/

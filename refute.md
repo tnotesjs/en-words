@@ -1,3 +1,7 @@
+![](./refute.webp)
+
+---
+
 - refute
   - 发音
     - 英 /rɪ'fjuːt/

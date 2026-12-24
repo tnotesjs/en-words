@@ -1,3 +1,7 @@
+![](./disrupt.webp)
+
+---
+
 - disrupt
   - 发音
     - 英 /dɪs'rʌpt/

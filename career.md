@@ -1,3 +1,7 @@
+![](./career.webp)
+
+---
+
 - career
   - 发音
     - 英 /kə'rɪr/

@@ -1,3 +1,7 @@
+![](./economy.webp)
+
+---
+
 - economy
   - 发音
     - 英 /ɪ'kɒnəmɪ/

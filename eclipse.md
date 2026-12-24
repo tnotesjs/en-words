@@ -1,3 +1,7 @@
+![](./eclipse.webp)
+
+---
+
 - eclipse
   - 发音
     - 英 /ɪ'klɪps/

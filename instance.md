@@ -1,3 +1,7 @@
+![](./instance.webp)
+
+---
+
 - instance
   - 发音
     - 英 /'ɪnstəns/

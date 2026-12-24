@@ -1,3 +1,7 @@
+![](./tongue.webp)
+
+---
+
 - tongue
   - 发音
     - 英 /tʌŋ/

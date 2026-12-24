@@ -1,3 +1,7 @@
+![](./alleviate.webp)
+
+---
+
 - alleviate
   - 发音
     - 英 /ə'liːvieɪt/

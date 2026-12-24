@@ -1,3 +1,7 @@
+![](./discourse.webp)
+
+---
+
 - discourse
   - 发音
     - 英 /'dɪskɔːs; -'kɔːs/

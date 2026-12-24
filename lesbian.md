@@ -1,3 +1,7 @@
+![](./lesbian.webp)
+
+---
+
 - lesbian
   - 发音
     - 英 /'lezbɪən/

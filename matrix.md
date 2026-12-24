@@ -1,3 +1,7 @@
+![](./matrix.webp)
+
+---
+
 - matrix
   - 发音
     - 英 /'meɪtrɪks/

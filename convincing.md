@@ -1,3 +1,7 @@
+![](./convincing.webp)
+
+---
+
 - convincing
   - 发音
     - 英 /kən'vɪnsɪŋ/

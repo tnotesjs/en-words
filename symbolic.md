@@ -1,3 +1,7 @@
+![](./symbolic.webp)
+
+---
+
 - symbolic
   - 发音
     - 英 /sɪm'bɒlɪk/

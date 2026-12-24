@@ -1,3 +1,7 @@
+![](./existence.webp)
+
+---
+
 - existence
   - 发音
     - 英 /ɪg'zɪstəns/

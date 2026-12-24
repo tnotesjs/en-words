@@ -1,9 +1,14 @@
+![](./republican.webp)
+
+---
+
 - republican
   - 发音
     - 英 /rɪ'pʌblɪk(ə)n/
     - 美 /rɪ'pʌblɪkən/
   - 词义
-    - a&n. 共和政体的,共和党人(的)
+    - adj. 共和政体的
+    - n. 共和党人；共和主义者
       - someone who believes in government by elected representatives only, with no king or queen
   - 同根词
     - n. republic 共和国；共和政体

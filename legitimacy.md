@@ -1,3 +1,7 @@
+![](./legitimacy.webp)
+
+---
+
 - legitimacy
   - 发音
     - 英 /lɪ'dʒɪtɪməsi/

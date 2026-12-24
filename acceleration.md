@@ -1,3 +1,7 @@
+![](./acceleration.webp)
+
+---
+
 - acceleration
   - 发音
     - 英 /əkselə'reɪʃ(ə)n/

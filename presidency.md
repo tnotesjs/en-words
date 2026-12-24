@@ -1,3 +1,7 @@
+![](./presidency.webp)
+
+---
+
 - presidency
   - 发音
     - 英 /'prezɪdənsi/

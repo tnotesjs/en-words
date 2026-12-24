@@ -1,7 +1,11 @@
+![](./beetle.webp)
+
+---
+
 - beetle
   - 发音
     - 英 /'biːt(ə)l/
-    - 美 /undefined/
+    - 美 /'biːt(ə)l/
   - 词义
     - n. 甲虫
       - an insect with a round hard back that is usually black

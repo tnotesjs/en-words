@@ -1,3 +1,7 @@
+![](./passion.webp)
+
+---
+
 - passion
   - 发音
     - 英 /'pæʃn/

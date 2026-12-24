@@ -1,3 +1,7 @@
+![](./solicit.webp)
+
+---
+
 - solicit
   - 发音
     - 英 /sə'lɪsɪt/

@@ -1,3 +1,7 @@
+![](./vacant.webp)
+
+---
+
 - vacant
   - 发音
     - 英 /'veɪkənt/

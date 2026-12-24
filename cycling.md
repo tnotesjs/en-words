@@ -1,8 +1,13 @@
+![](./cycling.webp)
+
+---
+
 - cycling
   - 发音
     - 英 /'saɪklɪŋ/
     - 美 /'saɪklɪŋ/
   - 词义
+    - n. 骑自行车（运动）
       - the activity of riding a bicycle
   - 记忆
     - cycl(周期)+e→循环

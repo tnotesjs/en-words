@@ -1,8 +1,14 @@
+![](./study.webp)
+
+---
+
 - study
   - 发音
     - 英 /'stʌdɪ/
     - 美 /'stʌdi/
   - 词义
+    - n. 学习；研究
+      - the activity of learning about a subject, or a piece of research
     - v. 学习；研究
       - to learn about a subject at school, university etc
   - 同根词

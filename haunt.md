@@ -1,3 +1,7 @@
+![](./haunt.webp)
+
+---
+
 - haunt
   - 发音
     - 英 /hɔːnt/

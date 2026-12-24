@@ -1,3 +1,7 @@
+![](./helpless.webp)
+
+---
+
 - helpless
   - 发音
     - 英 /'helplɪs/

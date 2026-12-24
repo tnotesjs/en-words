@@ -1,3 +1,7 @@
+![](./uniform.webp)
+
+---
+
 - uniform
   - 发音
     - 英 /'juːnɪfɔːrm/

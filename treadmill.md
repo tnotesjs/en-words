@@ -1,3 +1,7 @@
+![](./treadmill.webp)
+
+---
+
 - treadmill
   - 发音
     - 英 /'tredmɪl/

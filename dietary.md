@@ -1,3 +1,7 @@
+![](./dietary.webp)
+
+---
+
 - dietary
   - 发音
     - 英 /'daɪət(ə)rɪ/

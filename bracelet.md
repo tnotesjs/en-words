@@ -1,3 +1,7 @@
+![](./bracelet.webp)
+
+---
+
 - bracelet
   - 发音
     - 英 /ˈbreɪslət/

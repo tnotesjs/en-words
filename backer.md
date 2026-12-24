@@ -1,3 +1,7 @@
+![](./backer.webp)
+
+---
+
 - backer
   - 发音
     - 英 /'bækə/

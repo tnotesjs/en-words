@@ -1,3 +1,7 @@
+![](./umbrella.webp)
+
+---
+
 - umbrella
   - 发音
     - 英 /ʌm'brelə/

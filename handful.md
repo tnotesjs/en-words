@@ -1,3 +1,7 @@
+![](./handful.webp)
+
+---
+
 - handful
   - 发音
     - 英 /'hændful/

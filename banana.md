@@ -1,3 +1,7 @@
+![](./banana.webp)
+
+---
+
 - banana
   - 发音
     - 英 /bə'nɑːnə/

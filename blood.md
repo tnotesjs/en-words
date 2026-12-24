@@ -1,3 +1,7 @@
+![](./blood.webp)
+
+---
+
 - blood
   - 发音
     - 英 /blʌd/

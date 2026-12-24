@@ -1,3 +1,7 @@
+![](./dissident.webp)
+
+---
+
 - dissident
   - 发音
     - 英 /'dɪsɪd(ə)nt/

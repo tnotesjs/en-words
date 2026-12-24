@@ -1,3 +1,7 @@
+![](./golden.webp)
+
+---
+
 - golden
   - 发音
     - 英 /'gəʊld(ə)n/

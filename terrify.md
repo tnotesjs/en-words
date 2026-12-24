@@ -1,3 +1,7 @@
+![](./terrify.webp)
+
+---
+
 - terrify
   - 发音
     - 英 /'terifai/

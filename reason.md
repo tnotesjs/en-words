@@ -1,3 +1,7 @@
+![](./reason.webp)
+
+---
+
 - reason
   - 发音
     - 英 /'riːz(ə)n/

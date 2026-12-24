@@ -1,3 +1,7 @@
+![](./mention.webp)
+
+---
+
 - mention
   - 发音
     - 英 /'menʃ(ə)n/

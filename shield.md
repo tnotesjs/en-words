@@ -1,3 +1,7 @@
+![](./shield.webp)
+
+---
+
 - shield
   - 发音
     - 英 /ʃiːld/

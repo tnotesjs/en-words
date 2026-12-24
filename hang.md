@@ -1,10 +1,16 @@
+![](./hang.webp)
+
+---
+
 - hang
   - 发音
     - 英 /hæŋ/
     - 美 /hæŋ/
   - 词义
+    - v. 绞死；吊死
+      - to kill someone by dropping them with a rope around their neck
     - v. (hung,hung)悬挂；吊
-      - to kill someone by dropping them with a rope around their neck, or to die in this way, especially as a punishment for a serious crime
+      - to put something somewhere so that the top part is held in position but the bottom part is free to move
   - 同根词
     - adj. hanging 悬挂着的
     - n. hanger 衣架；挂钩；绞刑执行者

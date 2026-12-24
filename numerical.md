@@ -1,3 +1,7 @@
+![](./numerical.webp)
+
+---
+
 - numerical
   - 发音
     - 英 /njuː'merɪk(ə)l/

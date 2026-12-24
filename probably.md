@@ -1,3 +1,7 @@
+![](./probably.webp)
+
+---
+
 - probably
   - 发音
     - 英 /'prɒbəblɪ/

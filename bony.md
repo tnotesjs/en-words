@@ -1,3 +1,7 @@
+![](./bony.webp)
+
+---
+
 - bony
   - 发音
     - 英 /'bouni/

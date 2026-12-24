@@ -1,8 +1,13 @@
+![](./ring.webp)
+
+---
+
 - ring
   - 发音
     - 英 /rɪŋ/
     - 美 /rɪŋ/
   - 词义
+    - n. 戒指；环
     - v. (rang,rung)鸣响；发出铃声
       - to make a bell make a sound, especially to call someone’s attention to you or to call someone to help you
   - 记忆

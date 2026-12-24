@@ -1,3 +1,7 @@
+![](./environment.webp)
+
+---
+
 - environment
   - 发音
     - 英 /ɪnˈvaɪrənmənt/

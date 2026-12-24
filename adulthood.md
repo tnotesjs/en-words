@@ -1,3 +1,7 @@
+![](./adulthood.webp)
+
+---
+
 - adulthood
   - 发音
     - 英 /'ædʌlthʊd/

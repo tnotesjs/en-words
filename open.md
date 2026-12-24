@@ -1,8 +1,14 @@
+![](./open.webp)
+
+---
+
 - open
   - 发音
     - 英 /'əʊp(ə)n/
     - 美 /'opən/
   - 词义
+    - v. 打开
+      - to move a door, window etc so that people, things, air etc can pass through, or to be moved in this way
     - adj. 营业的；开放的
       - not closed, so that things, people, air etc can go in and out or be put in and out
   - 同根词

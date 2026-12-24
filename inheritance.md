@@ -1,3 +1,7 @@
+![](./inheritance.webp)
+
+---
+
 - inheritance
   - 发音
     - 英 /ɪn'herɪtəns/

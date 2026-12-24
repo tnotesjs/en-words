@@ -1,3 +1,7 @@
+![](./stint.webp)
+
+---
+
 - stint
   - 发音
     - 英 /stɪnt/
@@ -18,4 +22,6 @@
       - tuck in
   - 短语
     - stint someone of something 节制某人享用某物
+  - 例句
+    - She did a two-year stint abroad. 她在国外工作了两年。
   - 补充

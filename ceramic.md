@@ -1,3 +1,7 @@
+![](./ceramic.webp)
+
+---
+
 - ceramic
   - 发音
     - 英 /sə'ræmɪk/

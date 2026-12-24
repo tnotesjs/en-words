@@ -1,3 +1,7 @@
+![](./almost.webp)
+
+---
+
 - almost
   - 发音
     - 英 /'ɔːlməʊst/

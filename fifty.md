@@ -1,3 +1,7 @@
+![](./fifty.webp)
+
+---
+
 - fifty
   - 发音
     - 英 /'fɪftɪ/

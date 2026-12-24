@@ -1,3 +1,7 @@
+![](./worthy.webp)
+
+---
+
 - worthy
   - 发音
     - 英 /ˈwəːði/

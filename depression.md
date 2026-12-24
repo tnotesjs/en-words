@@ -1,3 +1,7 @@
+![](./depression.webp)
+
+---
+
 - depression
   - 发音
     - 英 /dɪ'preʃ(ə)n/

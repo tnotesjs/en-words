@@ -1,3 +1,7 @@
+![](./standing.webp)
+
+---
+
 - standing
   - 发音
     - 英 /'stændɪŋ/

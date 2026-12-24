@@ -1,9 +1,13 @@
+![](./assertive.webp)
+
+---
+
 - assertive
   - 发音
     - 英 /ə'səːtiv/
     - 美 /ə'sɝtɪv/
   - 词义
-    - adj. 断言的，肯定的
+    - adj. 坚定自信的；断言的
       - behaving in a confident way, so that people notice you
   - 同根词
     - adj. assertable 可断言的

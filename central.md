@@ -1,3 +1,7 @@
+![](./central.webp)
+
+---
+
 - central
   - 发音
     - 英 /'sentr(ə)l/

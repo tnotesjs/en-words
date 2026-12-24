@@ -1,3 +1,7 @@
+![](./barrier.webp)
+
+---
+
 - barrier
   - 发音
     - 英 /'bæriər/

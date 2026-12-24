@@ -1,3 +1,7 @@
+![](./distraction.webp)
+
+---
+
 - distraction
   - 发音
     - 英 /dɪ'strækʃ(ə)n/

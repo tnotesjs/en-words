@@ -1,3 +1,7 @@
+![](./dispense.webp)
+
+---
+
 - dispense
   - 发音
     - 英 /dɪ'spens/

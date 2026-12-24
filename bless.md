@@ -1,3 +1,7 @@
+![](./bless.webp)
+
+---
+
 - bless
   - 发音
     - 英 /bles/

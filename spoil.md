@@ -1,3 +1,7 @@
+![](./spoil.webp)
+
+---
+
 - spoil
   - 发音
     - 英 /spɔɪl/

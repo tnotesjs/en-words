@@ -1,3 +1,7 @@
+![](./employee.webp)
+
+---
+
 - employee
   - 发音
     - 英 /emplɒɪ'iː; em'plɒɪiː; ɪm-/

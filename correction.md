@@ -1,3 +1,7 @@
+![](./correction.webp)
+
+---
+
 - correction
   - 发音
     - 英 /kə'rekʃ(ə)n/

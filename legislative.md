@@ -1,3 +1,7 @@
+![](./legislative.webp)
+
+---
+
 - legislative
   - 发音
     - 英 /'ledʒɪsleɪtɪv/

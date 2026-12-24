@@ -1,9 +1,13 @@
+![](./periodically.webp)
+
+---
+
 - periodically
   - 发音
     - 英 /,pɪərɪ'ɒdɪkəlɪ/
     - 美 /pɪrɪˈɑdɪklɪ/
   - 词义
-    - adv. 偶然地，定期地
+    - adv. 定期地；周期性地
   - 同根词
     - adj. period 某一时代的
     - adj. periodical [数] 周期的；定期的
@@ -15,4 +19,6 @@
     - adv. 定期地；周期性地；偶尔；间歇
       - regularly
       - termly
+  - 例句
+    - She answered periodically. 她偶然地地回答。
   - 补充

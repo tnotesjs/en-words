@@ -1,3 +1,7 @@
+![](./meadow.webp)
+
+---
+
 - meadow
   - 发音
     - 英 /'medəʊ/

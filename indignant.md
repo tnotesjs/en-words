@@ -1,3 +1,7 @@
+![](./indignant.webp)
+
+---
+
 - indignant
   - 发音
     - 英 /ɪn'dɪgnənt/

@@ -1,3 +1,7 @@
+![](./encompass.webp)
+
+---
+
 - encompass
   - 发音
     - 英 /ɪn'kʌmpəs/

@@ -1,3 +1,7 @@
+![](./brutality.webp)
+
+---
+
 - brutality
   - 发音
     - 英 /bruː'tæləti/

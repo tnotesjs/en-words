@@ -1,3 +1,7 @@
+![](./making.webp)
+
+---
+
 - making
   - 发音
     - 英 /'meɪkɪŋ/

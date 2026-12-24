@@ -1,3 +1,7 @@
+![](./economics.webp)
+
+---
+
 - economics
   - 发音
     - 英 /iːkə'nɒmɪks; ek-/

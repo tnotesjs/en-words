@@ -1,3 +1,7 @@
+![](./pregnancy.webp)
+
+---
+
 - pregnancy
   - 发音
     - 英 /'pregnənsɪ/

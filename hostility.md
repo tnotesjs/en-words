@@ -1,3 +1,7 @@
+![](./hostility.webp)
+
+---
+
 - hostility
   - 发音
     - 英 /hɒ'stɪlɪtɪ/

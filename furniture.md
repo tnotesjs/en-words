@@ -1,3 +1,7 @@
+![](./furniture.webp)
+
+---
+
 - furniture
   - 发音
     - 英 /'fɜːnɪtʃə/

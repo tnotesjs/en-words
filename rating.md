@@ -1,3 +1,7 @@
+![](./rating.webp)
+
+---
+
 - rating
   - 发音
     - 英 /'reɪtɪŋ/

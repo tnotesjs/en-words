@@ -1,9 +1,13 @@
+![](./temporarily.webp)
+
+---
+
 - temporarily
   - 发音
     - 英 /'temp(ə)r(ər)ɪlɪ/
     - 美 /ˈtɛmpəˌrɛrili/
   - 词义
-    - adv. 临时
+    - adv. 临时地；暂时地
   - 同根词
     - adj. temporary 暂时的，临时的
     - n. temporary 临时工，临时雇员

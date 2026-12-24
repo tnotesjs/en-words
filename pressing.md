@@ -1,3 +1,7 @@
+![](./pressing.webp)
+
+---
+
 - pressing
   - 发音
     - 英 /'presɪŋ/

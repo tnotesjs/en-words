@@ -1,3 +1,7 @@
+![](./probation.webp)
+
+---
+
 - probation
   - 发音
     - 英 /prəu'beiʃən/

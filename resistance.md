@@ -1,3 +1,7 @@
+![](./resistance.webp)
+
+---
+
 - resistance
   - 发音
     - 英 /rɪ'zɪst(ə)ns/

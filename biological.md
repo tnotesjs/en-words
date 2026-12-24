@@ -1,3 +1,7 @@
+![](./biological.webp)
+
+---
+
 - biological
   - 发音
     - 英 /baɪə(ʊ)'lɒdʒɪk(ə)l/

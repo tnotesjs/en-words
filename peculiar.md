@@ -1,3 +1,7 @@
+![](./peculiar.webp)
+
+---
+
 - peculiar
   - 发音
     - 英 /pɪ'kjuːliər/

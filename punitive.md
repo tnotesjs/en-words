@@ -1,3 +1,7 @@
+![](./punitive.webp)
+
+---
+
 - punitive
   - 发音
     - 英 /'pjuːnitiv/

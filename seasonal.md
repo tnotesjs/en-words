@@ -1,3 +1,7 @@
+![](./seasonal.webp)
+
+---
+
 - seasonal
   - 发音
     - 英 /'siːz(ə)n(ə)l/

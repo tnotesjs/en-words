@@ -1,3 +1,7 @@
+![](./gland.webp)
+
+---
+
 - gland
   - 发音
     - 英 /glænd/

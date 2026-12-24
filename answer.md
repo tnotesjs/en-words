@@ -1,9 +1,13 @@
+![](./answer.webp)
+
+---
+
 - answer
   - 发音
     - 英 /'ɑːnsə/
     - 美 /'ænsɚ/
   - 词义
-    - v. 应门；回答
+    - v. 回答；应门
       - to say something to someone as a reply when they have asked you a question, made a suggestion etc
   - 同根词
     - adj. answerable 应负责任的；可回答的；有责任的

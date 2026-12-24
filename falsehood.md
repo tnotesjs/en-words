@@ -1,3 +1,7 @@
+![](./falsehood.webp)
+
+---
+
 - falsehood
   - 发音
     - 英 /'fɔːlshʊd; 'fɒls-/

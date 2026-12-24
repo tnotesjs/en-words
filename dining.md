@@ -1,3 +1,7 @@
+![](./dining.webp)
+
+---
+
 - dining
   - 发音
     - 英 /daɪnɪŋ/
@@ -17,4 +21,6 @@
     - dining chair 餐椅
     - dining car 餐车
     - dining room set 起居室配套家具
+  - 例句
+    - The hotel has a large dining room. 这家酒店有一个大餐厅。
   - 补充

@@ -1,3 +1,7 @@
+![](./dilute.webp)
+
+---
+
 - dilute
   - 发音
     - 英 /daɪ'luːt/

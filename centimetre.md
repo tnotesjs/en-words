@@ -1,3 +1,7 @@
+![](./centimetre.webp)
+
+---
+
 - centimetre
   - 发音
     - 英 /'sentɪmiːtə/

@@ -1,3 +1,7 @@
+![](./watertight.webp)
+
+---
+
 - watertight
   - 发音
     - 英 /'wɔːtətaɪt/

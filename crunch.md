@@ -1,9 +1,14 @@
+![](./crunch.webp)
+
+---
+
 - crunch
   - 发音
     - 英 /krʌn(t)ʃ/
     - 美 /krʌntʃ/
   - 词义
-    - vi&n. 嘎吱嘎吱地响(声)
+    - vi. 嘎吱嘎吱地响(声)
+    - n. 嘎吱嘎吱地响(声)
       - a noise like the sound of something being crushed
   - 同根词
     - adj. crunchy 易碎的；发嘎吱嘎吱声的

@@ -1,3 +1,7 @@
+![](./capitalism.webp)
+
+---
+
 - capitalism
   - 发音
     - 英 /'kæpɪt(ə)lɪz(ə)m/

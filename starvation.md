@@ -1,3 +1,7 @@
+![](./starvation.webp)
+
+---
+
 - starvation
   - 发音
     - 英 /stɑː'veɪʃn/

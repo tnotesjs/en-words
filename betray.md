@@ -1,3 +1,7 @@
+![](./betray.webp)
+
+---
+
 - betray
   - 发音
     - 英 /bɪ'treɪ/

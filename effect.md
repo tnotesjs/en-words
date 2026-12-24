@@ -1,3 +1,7 @@
+![](./effect.webp)
+
+---
+
 - effect
   - 发音
     - 英 /ɪ'fekt/

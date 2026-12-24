@@ -1,3 +1,7 @@
+![](./feeble.webp)
+
+---
+
 - feeble
   - 发音
     - 英 /'fiːbl/

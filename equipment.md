@@ -1,3 +1,7 @@
+![](./equipment.webp)
+
+---
+
 - equipment
   - 发音
     - 英 /ɪ'kwɪpm(ə)nt/

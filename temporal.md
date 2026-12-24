@@ -1,3 +1,7 @@
+![](./temporal.webp)
+
+---
+
 - temporal
   - 发音
     - 英 /'temp(ə)r(ə)l/

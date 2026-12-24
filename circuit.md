@@ -1,3 +1,7 @@
+![](./circuit.webp)
+
+---
+
 - circuit
   - 发音
     - 英 /'sɜːrkɪt/

@@ -1,3 +1,7 @@
+![](./collaborate.webp)
+
+---
+
 - collaborate
   - 发音
     - 英 /kə'læbəreɪt/

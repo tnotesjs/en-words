@@ -1,3 +1,7 @@
+![](./infect.webp)
+
+---
+
 - infect
   - 发音
     - 英 /ɪn'fekt/

@@ -1,3 +1,7 @@
+![](./dissertation.webp)
+
+---
+
 - dissertation
   - 发音
     - 英 /,dɪsə'teɪʃ(ə)n/

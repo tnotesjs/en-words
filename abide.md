@@ -1,3 +1,7 @@
+![](./abide.webp)
+
+---
+
 - abide
   - 发音
     - 英 /ə'baɪd/

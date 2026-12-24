@@ -1,3 +1,7 @@
+![](./skinny.webp)
+
+---
+
 - skinny
   - 发音
     - 英 /'skɪnɪ/

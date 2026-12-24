@@ -1,3 +1,7 @@
+![](./geologist.webp)
+
+---
+
 - geologist
   - 发音
     - 英 /dʒɪ'ɒlədʒɪst/

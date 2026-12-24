@@ -1,3 +1,7 @@
+![](./oblivious.webp)
+
+---
+
 - oblivious
   - 发音
     - 英 /ə'blɪviəs/

@@ -1,3 +1,7 @@
+![](./loosely.webp)
+
+---
+
 - loosely
   - 发音
     - 英 /'lu:slɪ/

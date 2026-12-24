@@ -1,3 +1,7 @@
+![](./musical.webp)
+
+---
+
 - musical
   - 发音
     - 英 /'mjuːzɪk(ə)l/

@@ -1,3 +1,7 @@
+![](./medal.webp)
+
+---
+
 - medal
   - 发音
     - 英 /'med(ə)l/

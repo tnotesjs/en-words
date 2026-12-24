@@ -1,3 +1,7 @@
+![](./prayer.webp)
+
+---
+
 - prayer
   - 发音
     - 英 /preə/

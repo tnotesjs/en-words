@@ -1,3 +1,7 @@
+![](./turnover.webp)
+
+---
+
 - turnover
   - 发音
     - 英 /'tɜːnəʊvə/

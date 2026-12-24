@@ -1,3 +1,7 @@
+![](./entertainment.webp)
+
+---
+
 - entertainment
   - 发音
     - 英 /entə'teɪnm(ə)nt/

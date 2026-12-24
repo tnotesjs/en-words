@@ -1,3 +1,7 @@
+![](./sideline.webp)
+
+---
+
 - sideline
   - 发音
     - 英 /'saɪdlaɪn/
@@ -17,4 +21,6 @@
     - on the sideline 袖手旁观；置身局外；不参与
     - farm and sideline products 农副产品
     - sideline product 副业产品
+  - 例句
+    - Photography is his sideline. 摄影是他的副业。
   - 补充

@@ -1,3 +1,7 @@
+![](./billion.webp)
+
+---
+
 - billion
   - 发音
     - 英 /'bɪljən/

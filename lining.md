@@ -1,3 +1,7 @@
+![](./lining.webp)
+
+---
+
 - lining
   - 发音
     - 英 /'laɪnɪŋ/

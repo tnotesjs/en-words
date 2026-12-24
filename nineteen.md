@@ -1,3 +1,7 @@
+![](./nineteen.webp)
+
+---
+
 - nineteen
   - 发音
     - 英 /naɪn'tiːn; 'naɪntiːn/

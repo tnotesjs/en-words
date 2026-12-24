@@ -1,3 +1,7 @@
+![](./child.webp)
+
+---
+
 - child
   - 发音
     - 英 /tʃaɪld/

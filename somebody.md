@@ -1,3 +1,7 @@
+![](./somebody.webp)
+
+---
+
 - somebody
   - 发音
     - 英 /'sʌmbədɪ/

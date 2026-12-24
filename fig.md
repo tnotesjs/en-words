@@ -1,3 +1,7 @@
+![](./fig.webp)
+
+---
+
 - fig
   - 发音
     - 英 /fɪg/
@@ -21,4 +25,6 @@
   - 短语
     - fig tree n. 无花果树
     - fig leaf n. 遮羞布；无花果树叶
+  - 例句
+    - She ate a ripe fig. 她吃了一颗熟无花果。
   - 补充

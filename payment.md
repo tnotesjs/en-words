@@ -1,3 +1,7 @@
+![](./payment.webp)
+
+---
+
 - payment
   - 发音
     - 英 /'peɪm(ə)nt/

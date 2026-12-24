@@ -1,3 +1,7 @@
+![](./restrain.webp)
+
+---
+
 - restrain
   - 发音
     - 英 /rɪ'streɪn/

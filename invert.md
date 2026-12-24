@@ -1,3 +1,7 @@
+![](./invert.webp)
+
+---
+
 - invert
   - 发音
     - 英 /ɪn'vɜːrt/

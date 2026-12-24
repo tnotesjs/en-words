@@ -1,3 +1,7 @@
+![](./stair.webp)
+
+---
+
 - stair
   - 发音
     - 英 /steə/

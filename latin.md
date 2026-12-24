@@ -1,3 +1,7 @@
+![](./latin.webp)
+
+---
+
 - Latin
   - 发音
     - 英 /'lætn/

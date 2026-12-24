@@ -1,9 +1,14 @@
+![](./mob.webp)
+
+---
+
 - mob
   - 发音
     - 英 /mɒb/
     - 美 /mɑb/
   - 词义
-    - n. 暴民vt成群围住,聚众袭击
+    - n. 暴民
+    - vt. 成群围住,聚众袭击
       - a large noisy crowd, especially one that is angry and violent
   - 同根词
     - adj. mobbish 暴徒似的；滋扰的；无纪律的

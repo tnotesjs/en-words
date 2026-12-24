@@ -1,3 +1,7 @@
+![](./freezing.webp)
+
+---
+
 - freezing
   - 发音
     - 英 /'friːzɪŋ/

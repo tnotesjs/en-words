@@ -1,3 +1,7 @@
+![](./pants.webp)
+
+---
+
 - pants
   - 发音
     - 英 /pænts/

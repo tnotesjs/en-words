@@ -1,3 +1,7 @@
+![](./repertoire.webp)
+
+---
+
 - repertoire
   - 发音
     - 英 /'repərtwɑːr/

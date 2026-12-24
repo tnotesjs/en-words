@@ -1,3 +1,7 @@
+![](./mince.webp)
+
+---
+
 - mince
   - 发音
     - 英 /mɪns/

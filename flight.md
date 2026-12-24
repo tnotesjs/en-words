@@ -1,3 +1,7 @@
+![](./flight.webp)
+
+---
+
 - flight
   - 发音
     - 英 /flaɪt/

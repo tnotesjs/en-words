@@ -1,3 +1,7 @@
+![](./reign.webp)
+
+---
+
 - reign
   - 发音
     - 英 /reɪn/

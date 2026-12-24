@@ -1,3 +1,7 @@
+![](./poultry.webp)
+
+---
+
 - poultry
   - 发音
     - 英 /'pəʊltrɪ/

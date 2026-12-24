@@ -1,3 +1,7 @@
+![](./assert.webp)
+
+---
+
 - assert
   - 发音
     - 英 /ə'sɜːrt/

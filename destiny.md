@@ -1,3 +1,7 @@
+![](./destiny.webp)
+
+---
+
 - destiny
   - 发音
     - 英 /'destɪnɪ/

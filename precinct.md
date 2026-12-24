@@ -1,3 +1,7 @@
+![](./precinct.webp)
+
+---
+
 - precinct
   - 发音
     - 英 /'priːsɪŋ(k)t/

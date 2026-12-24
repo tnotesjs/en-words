@@ -1,3 +1,7 @@
+![](./customary.webp)
+
+---
+
 - customary
   - 发音
     - 英 /'kʌstəm(ə)rɪ/

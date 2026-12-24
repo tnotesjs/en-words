@@ -1,3 +1,7 @@
+![](./pluralism.webp)
+
+---
+
 - pluralism
   - 发音
     - 英 /'plurəlɪzəm /

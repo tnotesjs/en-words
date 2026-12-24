@@ -1,3 +1,7 @@
+![](./campaign.webp)
+
+---
+
 - campaign
   - 发音
     - 英 /kæm'peɪn/

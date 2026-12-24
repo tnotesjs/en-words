@@ -1,3 +1,7 @@
+![](./garden.webp)
+
+---
+
 - garden
   - 发音
     - 英 /'gɑːd(ə)n/

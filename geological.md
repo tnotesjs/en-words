@@ -1,3 +1,7 @@
+![](./geological.webp)
+
+---
+
 - geological
   - 发音
     - 英 /dʒɪə'lɒdʒɪkl/

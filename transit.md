@@ -1,3 +1,7 @@
+![](./transit.webp)
+
+---
+
 - transit
   - 发音
     - 英 /'trænzɪt/

@@ -1,8 +1,14 @@
+![](./time.webp)
+
+---
+
 - time
   - 发音
     - 英 /taɪm/
     - 美 /taɪm/
   - 词义
+    - n. 时间
+      - what is measured in minutes, hours, days, etc.
     - n. 次；回
       - an occasion when something happens or someone does something
   - 同根词

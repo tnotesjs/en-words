@@ -1,3 +1,7 @@
+![](./evacuate.webp)
+
+---
+
 - evacuate
   - 发音
     - 英 /ɪ'vækjueɪt/

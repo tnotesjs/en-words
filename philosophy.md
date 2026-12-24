@@ -1,3 +1,7 @@
+![](./philosophy.webp)
+
+---
+
 - philosophy
   - 发音
     - 英 /fə'lɑːsəfi/

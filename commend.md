@@ -1,3 +1,7 @@
+![](./commend.webp)
+
+---
+
 - commend
   - 发音
     - 英 /kə'mend/

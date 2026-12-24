@@ -1,3 +1,7 @@
+![](./cement.webp)
+
+---
+
 - cement
   - 发音
     - 英 /sɪ'ment/

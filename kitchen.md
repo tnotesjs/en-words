@@ -1,3 +1,7 @@
+![](./kitchen.webp)
+
+---
+
 - kitchen
   - 发音
     - 英 /'kɪtʃɪn; -tʃ(ə)n/

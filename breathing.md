@@ -1,3 +1,7 @@
+![](./breathing.webp)
+
+---
+
 - breathing
   - 发音
     - 英 /'briːðɪŋ/

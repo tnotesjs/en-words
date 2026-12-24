@@ -1,9 +1,14 @@
+![](./crowd.webp)
+
+---
+
 - crowd
   - 发音
     - 英 /kraʊd/
     - 美 /kraʊd/
   - 词义
-    - n. 人群v拥挤
+    - n. 人群
+    - v. 拥挤
       - a large group of people who have gathered together to do something, for example to watch something or protest about something
   - 同根词
     - adj. crowded 拥挤的；塞满的

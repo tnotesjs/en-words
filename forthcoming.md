@@ -1,3 +1,7 @@
+![](./forthcoming.webp)
+
+---
+
 - forthcoming
   - 发音
     - 英 /fɔːθ'kʌmɪŋ/

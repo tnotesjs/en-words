@@ -1,3 +1,7 @@
+![](./facet.webp)
+
+---
+
 - facet
   - 发音
     - 英 /'fæsɪt/

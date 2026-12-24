@@ -1,3 +1,7 @@
+![](./trillion.webp)
+
+---
+
 - trillion
   - 发音
     - 英 /'trɪljən/

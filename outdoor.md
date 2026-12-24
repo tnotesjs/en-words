@@ -1,3 +1,7 @@
+![](./outdoor.webp)
+
+---
+
 - outdoor
   - 发音
     - 英 /'aʊtdɔː/

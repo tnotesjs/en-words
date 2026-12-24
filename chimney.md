@@ -1,3 +1,7 @@
+![](./chimney.webp)
+
+---
+
 - chimney
   - 发音
     - 英 /'tʃɪmnɪ/

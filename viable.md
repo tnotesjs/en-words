@@ -1,7 +1,11 @@
+![](./viable.webp)
+
+---
+
 - viable
   - 发音
     - 英 /'vaɪəbl/
-    - 美 /undefined/
+    - 美 /'vaɪəbl/
   - 词义
     - adj. 可行的，可实施的；可生长发育的
       - a viable idea, plan, or method can work successfully

@@ -1,3 +1,7 @@
+![](./simulation.webp)
+
+---
+
 - simulation
   - 发音
     - 英 /,sɪmjʊ'leɪʃən/

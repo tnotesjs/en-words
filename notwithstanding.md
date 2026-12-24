@@ -1,9 +1,14 @@
+![](./notwithstanding.webp)
+
+---
+
 - notwithstanding
   - 发音
     - 英 /ˌnɑːtwɪθ'stændɪŋ/
     - 美 /,nɑtwɪθ'stændɪŋ/
   - 词义
-    - ad&prep. 虽然，尽管如此
+    - adv. 虽然
+    - prep. 尽管如此
       - in spite of something
   - 近义词
     - adv. 尽管，仍然

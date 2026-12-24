@@ -1,3 +1,7 @@
+![](./cooperation.webp)
+
+---
+
 - cooperation
   - 发音
     - 英 /kouˌɑːpə'reɪʃn/

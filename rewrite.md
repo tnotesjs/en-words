@@ -1,3 +1,7 @@
+![](./rewrite.webp)
+
+---
+
 - rewrite
   - 发音
     - 英 /riː'raɪt/

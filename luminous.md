@@ -1,3 +1,7 @@
+![](./luminous.webp)
+
+---
+
 - luminous
   - 发音
     - 英 /'luːmɪnəs/

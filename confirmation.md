@@ -1,3 +1,7 @@
+![](./confirmation.webp)
+
+---
+
 - confirmation
   - 发音
     - 英 /kɒnfə'meɪʃ(ə)n/

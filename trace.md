@@ -1,3 +1,7 @@
+![](./trace.webp)
+
+---
+
 - trace
   - 发音
     - 英 /treɪs/

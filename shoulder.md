@@ -1,3 +1,7 @@
+![](./shoulder.webp)
+
+---
+
 - shoulder
   - 发音
     - 英 /'ʃəʊldə/

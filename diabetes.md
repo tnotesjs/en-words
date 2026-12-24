@@ -1,3 +1,7 @@
+![](./diabetes.webp)
+
+---
+
 - diabetes
   - 发音
     - 英 /,daɪə'biːtiːz/

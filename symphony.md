@@ -1,3 +1,7 @@
+![](./symphony.webp)
+
+---
+
 - symphony
   - 发音
     - 英 /'sɪmfəni/

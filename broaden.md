@@ -1,3 +1,7 @@
+![](./broaden.webp)
+
+---
+
 - broaden
   - 发音
     - 英 /'brɔːd(ə)n/

@@ -1,3 +1,7 @@
+![](./pakistani.webp)
+
+---
+
 - Pakistani
   - 发音
     - 英 /,pæki'stæni/

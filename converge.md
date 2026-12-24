@@ -1,3 +1,7 @@
+![](./converge.webp)
+
+---
+
 - converge
   - 发音
     - 英 /kən'vɜːrdʒ/

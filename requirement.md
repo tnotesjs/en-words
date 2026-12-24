@@ -1,3 +1,7 @@
+![](./requirement.webp)
+
+---
+
 - requirement
   - 发音
     - 英 /rɪ'kwaɪəm(ə)nt/

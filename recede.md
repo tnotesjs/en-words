@@ -1,3 +1,7 @@
+![](./recede.webp)
+
+---
+
 - recede
   - 发音
     - 英 /rɪ'siːd/

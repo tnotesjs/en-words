@@ -1,3 +1,7 @@
+![](./crate.webp)
+
+---
+
 - crate
   - 发音
     - 英 /kreɪt/

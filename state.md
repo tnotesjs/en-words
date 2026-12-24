@@ -1,8 +1,14 @@
+![](./state.webp)
+
+---
+
 - state
   - 发音
     - 英 /steɪt/
     - 美 /stet/
   - 词义
+    - n. 状态；国家；州
+      - the condition of something, or a country or its political region
     - n. 州；邦
       - one of the areas with limited law-making powers that together make up a country controlled by a central government, such as the US and Australia
   - 同根词
@@ -43,7 +49,7 @@
     - state owned 国有的；国营的
     - state of the art 当前发展状况，目前发展水平
     - stress state 应力状态，应激状态
-    - existing state 目现状况
+    - existing state 目前状况
     - mental state 精神状态
     - static state 静态状态
     - state space 状态矢量空间

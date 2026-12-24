@@ -1,3 +1,7 @@
+![](./wheelchair.webp)
+
+---
+
 - wheelchair
   - 发音
     - 英 /'wiːltʃeə/

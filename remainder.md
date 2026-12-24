@@ -1,3 +1,7 @@
+![](./remainder.webp)
+
+---
+
 - remainder
   - 发音
     - 英 /rɪ'meɪndər/

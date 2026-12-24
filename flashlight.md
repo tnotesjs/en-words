@@ -1,3 +1,7 @@
+![](./flashlight.webp)
+
+---
+
 - flashlight
   - 发音
     - 英 /'flæʃlaɪt/
@@ -16,4 +20,6 @@
     - n. 手电筒；闪光灯
       - electric torch
       - falshlight
+  - 例句
+    - He used a flashlight in the dark. 他在黑暗中使用手电筒。
   - 补充

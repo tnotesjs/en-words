@@ -1,3 +1,7 @@
+![](./apartheid.webp)
+
+---
+
 - apartheid
   - 发音
     - 英 /ə'pɑːtheɪt; ə'pɑːtaɪd/

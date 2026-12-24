@@ -1,3 +1,7 @@
+![](./whilst.webp)
+
+---
+
 - whilst
   - 发音
     - 英 /waɪlst/

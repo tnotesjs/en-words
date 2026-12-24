@@ -1,3 +1,7 @@
+![](./teach.webp)
+
+---
+
 - teach
   - 发音
     - 英 /tiːtʃ/
@@ -19,5 +23,5 @@
     - teach english 教英语
     - teach school 教书；当教师
   - 例句
-    - She taught me fractions and counting. 他教我分数和计算。
+    - She taught me fractions and counting. 她教我分数和计算。
   - 补充

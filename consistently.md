@@ -1,3 +1,7 @@
+![](./consistently.webp)
+
+---
+
 - consistently
   - 发音
     - 英 /kən'sistəntli/

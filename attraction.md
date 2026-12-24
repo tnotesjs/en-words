@@ -1,3 +1,7 @@
+![](./attraction.webp)
+
+---
+
 - attraction
   - 发音
     - 英 /ə'trækʃ(ə)n/

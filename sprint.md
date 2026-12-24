@@ -1,3 +1,7 @@
+![](./sprint.webp)
+
+---
+
 - sprint
   - 发音
     - 英 /sprɪnt/

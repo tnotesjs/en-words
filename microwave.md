@@ -1,3 +1,7 @@
+![](./microwave.webp)
+
+---
+
 - microwave
   - 发音
     - 英 /'maɪkrəweɪv/

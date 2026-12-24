@@ -1,3 +1,7 @@
+![](./colony.webp)
+
+---
+
 - colony
   - 发音
     - 英 /'kɑːləni/

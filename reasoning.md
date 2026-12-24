@@ -1,3 +1,7 @@
+![](./reasoning.webp)
+
+---
+
 - reasoning
   - 发音
     - 英 /'riːzəniŋ/

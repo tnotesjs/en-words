@@ -1,3 +1,7 @@
+![](./paradise.webp)
+
+---
+
 - paradise
   - 发音
     - 英 /'pærədaɪs/

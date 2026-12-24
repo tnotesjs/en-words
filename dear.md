@@ -1,8 +1,13 @@
+![](./dear.webp)
+
+---
+
 - dear
   - 发音
     - 英 /dɪə/
     - 美 /dɪr/
   - 词义
+    - adj. 昂贵的
     - adj. （用于信开头某人的名字前）亲爱的
       - used before someone’s name or title to begin a letter
   - 记忆

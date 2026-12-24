@@ -1,3 +1,7 @@
+![](./conjure.webp)
+
+---
+
 - conjure
   - 发音
     - 英 /'kʌndʒər/

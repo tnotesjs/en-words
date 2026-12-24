@@ -1,3 +1,7 @@
+![](./retain.webp)
+
+---
+
 - retain
   - 发音
     - 英 /rɪ'teɪn/

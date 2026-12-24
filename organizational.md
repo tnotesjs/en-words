@@ -1,3 +1,7 @@
+![](./organizational.webp)
+
+---
+
 - organizational
   - 发音
     - 英 /ˌɔːɡənaɪˈzeɪʃənl/

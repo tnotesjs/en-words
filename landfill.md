@@ -1,3 +1,7 @@
+![](./landfill.webp)
+
+---
+
 - landfill
   - 发音
     - 英 /'lændfɪl/

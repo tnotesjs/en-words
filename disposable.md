@@ -1,3 +1,7 @@
+![](./disposable.webp)
+
+---
+
 - disposable
   - 发音
     - 英 /dɪ'spəʊzəb(ə)l/

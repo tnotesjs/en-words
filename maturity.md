@@ -1,3 +1,7 @@
+![](./maturity.webp)
+
+---
+
 - maturity
   - 发音
     - 英 /mə'turəti/

@@ -1,3 +1,7 @@
+![](./pinpoint.webp)
+
+---
+
 - pinpoint
   - 发音
     - 英 /'pɪnpɔɪnt/

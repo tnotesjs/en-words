@@ -1,3 +1,7 @@
+![](./fairway.webp)
+
+---
+
 - fairway
   - 发音
     - 英 /'feəweɪ/
@@ -8,4 +12,6 @@
   - 近义词
     - n. 航路；水上飞机升降用的水面跑道；（高尔夫球场上的）平坦球道
       - water-way
+  - 例句
+    - The ball landed on the fairway. 球落在了球道上。
   - 补充

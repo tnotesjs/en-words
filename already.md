@@ -1,3 +1,7 @@
+![](./already.webp)
+
+---
+
 - already
   - 发音
     - 英 /ɔːl'redɪ/

@@ -1,3 +1,7 @@
+![](./adoptive.webp)
+
+---
+
 - adoptive
   - 发音
     - 英 /ə'dɒptɪv/

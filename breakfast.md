@@ -1,3 +1,7 @@
+![](./breakfast.webp)
+
+---
+
 - breakfast
   - 发音
     - 英 /'brekfəst/

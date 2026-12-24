@@ -1,3 +1,7 @@
+![](./electron.webp)
+
+---
+
 - electron
   - 发音
     - 英 /ɪ'lektrɑːn/

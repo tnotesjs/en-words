@@ -1,3 +1,7 @@
+![](./circular.webp)
+
+---
+
 - circular
   - 发音
     - 英 /'sɜːrkjələr/

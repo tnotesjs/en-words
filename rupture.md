@@ -1,3 +1,7 @@
+![](./rupture.webp)
+
+---
+
 - rupture
   - 发音
     - 英 /'rʌptʃər/

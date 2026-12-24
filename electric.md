@@ -1,3 +1,7 @@
+![](./electric.webp)
+
+---
+
 - electric
   - 发音
     - 英 /ɪ'lektrɪk/

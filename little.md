@@ -1,3 +1,7 @@
+![](./little.webp)
+
+---
+
 - little
   - 发音
     - 英 /'lɪt(ə)l/

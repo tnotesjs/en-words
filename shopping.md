@@ -1,3 +1,7 @@
+![](./shopping.webp)
+
+---
+
 - shopping
   - 发音
     - 英 /'ʃɒpɪŋ/

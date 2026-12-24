@@ -1,3 +1,7 @@
+![](./diaper.webp)
+
+---
+
 - diaper
   - 发音
     - 英 /'daɪpər/

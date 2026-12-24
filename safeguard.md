@@ -1,3 +1,7 @@
+![](./safeguard.webp)
+
+---
+
 - safeguard
   - 发音
     - 英 /'seifgɑːd/

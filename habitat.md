@@ -1,3 +1,7 @@
+![](./habitat.webp)
+
+---
+
 - habitat
   - 发音
     - 英 /'hæbɪtæt/

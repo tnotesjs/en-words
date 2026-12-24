@@ -1,3 +1,7 @@
+![](./touching.webp)
+
+---
+
 - touching
   - 发音
     - 英 /'tʌtʃɪŋ/

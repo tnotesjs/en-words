@@ -1,3 +1,7 @@
+![](./premature.webp)
+
+---
+
 - premature
   - 发音
     - 英 /ˌpriːmə'tʃur/

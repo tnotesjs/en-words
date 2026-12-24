@@ -1,3 +1,7 @@
+![](./stage.webp)
+
+---
+
 - stage
   - 发音
     - 英 /steɪdʒ/

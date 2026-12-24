@@ -1,3 +1,7 @@
+![](./faulty.webp)
+
+---
+
 - faulty
   - 发音
     - 英 /'fɔːltɪ; 'fɒltɪ/

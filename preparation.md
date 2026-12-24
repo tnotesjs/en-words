@@ -1,3 +1,7 @@
+![](./preparation.webp)
+
+---
+
 - preparation
   - 发音
     - 英 /,prepə'reɪʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./politically.webp)
+
+---
+
 - politically
   - 发音
     - 英 /pə'litikli/

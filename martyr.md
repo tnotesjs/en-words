@@ -1,3 +1,7 @@
+![](./martyr.webp)
+
+---
+
 - martyr
   - 发音
     - 英 /'mɑːtə/

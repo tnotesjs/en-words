@@ -1,3 +1,7 @@
+![](./cracker.webp)
+
+---
+
 - cracker
   - 发音
     - 英 /'krækə/
@@ -20,4 +24,6 @@
     - catalytic cracker n. 催化裂化器
     - prawn cracker 龙虾片；虾片
     - nut cracker 坚果破壳器，坚果脱壳机；胡桃钳
+  - 例句
+    - She ate cheese and crackers. 她吃了奶酪和饼干。
   - 补充

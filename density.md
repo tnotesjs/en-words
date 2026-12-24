@@ -1,3 +1,7 @@
+![](./density.webp)
+
+---
+
 - density
   - 发音
     - 英 /'densɪtɪ/

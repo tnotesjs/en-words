@@ -1,3 +1,7 @@
+![](./factory.webp)
+
+---
+
 - factory
   - 发音
     - 英 /'fækt(ə)rɪ/

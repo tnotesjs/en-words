@@ -1,0 +1,39 @@
+![](./established.webp)
+
+---
+
+- established
+  - 发音
+    - 英 /ɪˈstæblɪʃt/
+    - 美 /ɪˈstæblɪʃt/
+  - 词义
+    - adj. 确立已久的，早已投入使用的；资深的，知名的；（植物）已生根的，长势良好的；已被认可的，已被接受的（尤指英国国教）
+      - brought about or set up or accepted; especially long established
+    - v. 建立，设立；证实，确定；发现，找出（establish 的过去式和过去分词形式）
+  - 记忆
+    - e（表示强调）+ stabl（建立）+ ish（表示动词）→ 建立
+  - 同根词
+    - n. establishment 确立，制定；公司；设施
+    - vi. establish 植物定植
+    - vt. establish 建立；创办；安置
+  - 近义词
+    - adj. 确定的；已制定的，已建立的
+      - fixed
+      - defined
+      - positive
+      - assured
+      - affirmatory
+  - 短语
+    - be established in v. 立足于；开业于
+    - established company 知名公司
+    - established practice 惯例；成规
+    - established conventions 既有的惯例；既定惯例
+    - established procedure 规定的生产或试验程序
+    - established fact 既成事实，确定的事实
+    - established church n. 国教；英国国教；圣公会
+    - established area 发展完备的地区
+  - 例句
+    - By then she was established as a star. 那时她作为明星的地位已经确立。
+    - I have established a good working relationship with my boss. 我与老板已经建立起良好的工作关系。
+    - It was this campaign that established the paper's reputation. 正是这场运动确立了这家报纸的声誉。
+  - 补充

@@ -1,3 +1,7 @@
+![](./farmland.webp)
+
+---
+
 - farmland
   - 发音
     - 英 /'fɑːmlænd/

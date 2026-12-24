@@ -1,3 +1,7 @@
+![](./fascination.webp)
+
+---
+
 - fascination
   - 发音
     - 英 /,fæsɪ'neɪʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./purity.webp)
+
+---
+
 - purity
   - 发音
     - 英 /'pjurəti/
@@ -28,5 +32,5 @@
     - optical purity 光学纯度
   - 例句
     - the purity of tap water 自来水的纯净度
-    - {"COLLOINEXA":["spiritual purity"]} 心灵的纯洁
+    - spiritual purity 心灵的纯洁
   - 补充

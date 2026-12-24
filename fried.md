@@ -1,3 +1,7 @@
+![](./fried.webp)
+
+---
+
 - fried
   - 发音
     - 英 /fraɪd/

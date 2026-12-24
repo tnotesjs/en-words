@@ -1,3 +1,7 @@
+![](./eighteenth.webp)
+
+---
+
 - eighteenth
   - 发音
     - 英 /'eɪ'tiːnθ/

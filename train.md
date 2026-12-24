@@ -1,8 +1,13 @@
+![](./train.webp)
+
+---
+
 - train
   - 发音
     - 英 /treɪn/
     - 美 /tren/
   - 词义
+    - n. 火车
     - v. （体育）训练，操练
       - to teach someone the skills of a particular job or activity, or to be taught these skills
   - 同根词

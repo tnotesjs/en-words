@@ -1,3 +1,7 @@
+![](./terrific.webp)
+
+---
+
 - terrific
   - 发音
     - 英 /tə'rɪfɪk/

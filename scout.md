@@ -1,3 +1,7 @@
+![](./scout.webp)
+
+---
+
 - scout
   - 发音
     - 英 /skaut/

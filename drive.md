@@ -1,3 +1,7 @@
+![](./drive.webp)
+
+---
+
 - drive
   - 发音
     - 英 /draɪv/

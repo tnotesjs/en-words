@@ -1,6 +1,10 @@
+![](./believer.webp)
+
+---
+
 - believer
   - 发音
-    - 英 /undefined/
+    - 英 /bɪ'livɚ/
     - 美 /bɪ'livɚ/
   - 词义
     - n. 信徒；教徒

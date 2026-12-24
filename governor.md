@@ -1,3 +1,7 @@
+![](./governor.webp)
+
+---
+
 - governor
   - 发音
     - 英 /'gʌv(ə)nə/

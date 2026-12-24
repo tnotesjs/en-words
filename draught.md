@@ -1,3 +1,7 @@
+![](./draught.webp)
+
+---
+
 - draught
   - 发音
     - 英 /drɑːft/

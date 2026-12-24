@@ -1,3 +1,7 @@
+![](./death.webp)
+
+---
+
 - death
   - 发音
     - 英 /deθ/

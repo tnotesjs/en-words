@@ -1,3 +1,7 @@
+![](./avoidance.webp)
+
+---
+
 - avoidance
   - 发音
     - 英 /ə'vɒɪdəns/

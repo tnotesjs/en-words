@@ -1,3 +1,7 @@
+![](./circumstance.webp)
+
+---
+
 - circumstance
   - 发音
     - 英 /'sɜːrkəmstæns/

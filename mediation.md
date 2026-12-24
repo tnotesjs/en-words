@@ -1,3 +1,7 @@
+![](./mediation.webp)
+
+---
+
 - mediation
   - 发音
     - 英 /ˌmiːdi'eiʃən/

@@ -1,3 +1,7 @@
+![](./adequately.webp)
+
+---
+
 - adequately
   - 发音
     - 英 /'ædikwitli/

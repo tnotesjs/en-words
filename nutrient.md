@@ -1,3 +1,7 @@
+![](./nutrient.webp)
+
+---
+
 - nutrient
   - 发音
     - 英 /'nuːtriənt/

@@ -1,3 +1,7 @@
+![](./prolonged.webp)
+
+---
+
 - prolonged
   - 发音
     - 英 /prə'lɔːŋd/

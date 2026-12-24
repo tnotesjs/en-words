@@ -1,3 +1,7 @@
+![](./rural.webp)
+
+---
+
 - rural
   - 发音
     - 英 /'rurəl/

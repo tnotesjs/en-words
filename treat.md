@@ -1,8 +1,13 @@
+![](./treat.webp)
+
+---
+
 - treat
   - 发音
     - 英 /triːt/
     - 美 /trit/
   - 词义
+    - v. 对待；处理
     - v. 医治；治疗
       - to try to cure an illness or injury by using drugs, hospital care, operations etc
   - 记忆

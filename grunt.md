@@ -1,3 +1,7 @@
+![](./grunt.webp)
+
+---
+
 - grunt
   - 发音
     - 英 /grʌnt/

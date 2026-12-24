@@ -1,3 +1,7 @@
+![](./rejection.webp)
+
+---
+
 - rejection
   - 发音
     - 英 /rɪ'dʒekʃ(ə)n/

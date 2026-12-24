@@ -1,3 +1,7 @@
+![](./exclusively.webp)
+
+---
+
 - exclusively
   - 发音
     - 英 /ɪk'skluːsɪvlɪ/

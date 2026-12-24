@@ -1,3 +1,7 @@
+![](./sensitivity.webp)
+
+---
+
 - sensitivity
   - 发音
     - 英 /sensɪ'tɪvɪtɪ/

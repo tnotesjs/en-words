@@ -1,3 +1,7 @@
+![](./quarterly.webp)
+
+---
+
 - quarterly
   - 发音
     - 英 /'kwɔːrtərli/

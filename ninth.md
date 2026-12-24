@@ -1,3 +1,7 @@
+![](./ninth.webp)
+
+---
+
 - ninth
   - 发音
     - 英 /'naɪnθ/

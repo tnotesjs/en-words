@@ -1,3 +1,7 @@
+![](./describe.webp)
+
+---
+
 - describe
   - 发音
     - 英 /dɪ'skraɪb/

@@ -1,3 +1,7 @@
+![](./permanent.webp)
+
+---
+
 - permanent
   - 发音
     - 英 /'pɜːrmənənt/

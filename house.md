@@ -1,3 +1,7 @@
+![](./house.webp)
+
+---
+
 - house
   - 发音
     - 英 /haʊs/

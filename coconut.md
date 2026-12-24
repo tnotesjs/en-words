@@ -1,3 +1,7 @@
+![](./coconut.webp)
+
+---
+
 - coconut
   - 发音
     - 英 /'kəʊkənʌt/

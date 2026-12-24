@@ -1,9 +1,13 @@
+![](./regional.webp)
+
+---
+
 - regional
   - 发音
     - 英 /'riːdʒənl/
     - 美 /'ridʒənl/
   - 词义
-    - adj. 整个地区的,地域性地
+    - adj. 地区的；区域的
       - relating to a particular region or area
   - 同根词
     - adv. regionally 地域性地，地方地

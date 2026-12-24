@@ -1,3 +1,7 @@
+![](./purchase.webp)
+
+---
+
 - purchase
   - 发音
     - 英 /'pɜːrtʃəs/

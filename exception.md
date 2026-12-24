@@ -1,3 +1,7 @@
+![](./exception.webp)
+
+---
+
 - exception
   - 发音
     - 英 /ɪk'sepʃn/

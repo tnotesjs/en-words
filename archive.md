@@ -1,3 +1,7 @@
+![](./archive.webp)
+
+---
+
 - archive
   - 发音
     - 英 /'ɑːrkaɪv/

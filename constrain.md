@@ -1,3 +1,7 @@
+![](./constrain.webp)
+
+---
+
 - constrain
   - 发音
     - 英 /kən'streɪn/

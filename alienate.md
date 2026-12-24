@@ -1,3 +1,7 @@
+![](./alienate.webp)
+
+---
+
 - alienate
   - 发音
     - 英 /'eɪliəneɪt/

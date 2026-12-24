@@ -1,3 +1,7 @@
+![](./plentiful.webp)
+
+---
+
 - plentiful
   - 发音
     - 英 /'plentɪfʊl; -f(ə)l/

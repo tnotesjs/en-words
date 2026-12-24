@@ -1,3 +1,7 @@
+![](./movement.webp)
+
+---
+
 - movement
   - 发音
     - 英 /'muːvm(ə)nt/

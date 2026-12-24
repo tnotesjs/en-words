@@ -1,3 +1,7 @@
+![](./preside.webp)
+
+---
+
 - preside
   - 发音
     - 英 /prɪ'zaɪd/

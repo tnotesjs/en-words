@@ -1,3 +1,7 @@
+![](./crime.webp)
+
+---
+
 - crime
   - 发音
     - 英 /kraɪm/

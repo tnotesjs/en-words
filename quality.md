@@ -1,3 +1,7 @@
+![](./quality.webp)
+
+---
+
 - quality
   - 发音
     - 英 /'kwɑːləti/

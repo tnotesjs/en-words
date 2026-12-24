@@ -1,9 +1,14 @@
+![](./tip.webp)
+
+---
+
 - tip
   - 发音
     - 英 /tɪp/
     - 美 /tɪp/
   - 词义
-    - n. 末端,小费v倾斜
+    - n. 末端,小费
+    - v. 倾斜
       - the end of something, especially something pointed
   - 同根词
     - adj. tipped 焊接在尖头上的，镶齿的

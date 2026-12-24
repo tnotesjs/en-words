@@ -1,3 +1,7 @@
+![](./trail.webp)
+
+---
+
 - trail
   - 发音
     - 英 /treɪl/

@@ -1,3 +1,7 @@
+![](./ominous.webp)
+
+---
+
 - ominous
   - 发音
     - 英 /'ɔminəs/

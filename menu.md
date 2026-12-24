@@ -1,3 +1,7 @@
+![](./menu.webp)
+
+---
+
 - menu
   - 发音
     - 英 /'menjuː/

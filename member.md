@@ -1,3 +1,7 @@
+![](./member.webp)
+
+---
+
 - member
   - 发音
     - 英 /'membə/

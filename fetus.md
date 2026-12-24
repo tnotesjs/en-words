@@ -1,3 +1,7 @@
+![](./fetus.webp)
+
+---
+
 - fetus
   - 发音
     - 英 /'fiːtəs/

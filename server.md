@@ -1,3 +1,7 @@
+![](./server.webp)
+
+---
+
 - server
   - 发音
     - 英 /'sɜːvə/

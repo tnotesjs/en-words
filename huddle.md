@@ -1,3 +1,7 @@
+![](./huddle.webp)
+
+---
+
 - huddle
   - 发音
     - 英 /'hʌdl/

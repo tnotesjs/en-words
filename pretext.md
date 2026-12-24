@@ -1,3 +1,7 @@
+![](./pretext.webp)
+
+---
+
 - pretext
   - 发音
     - 英 /'priːtekst/

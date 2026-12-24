@@ -1,3 +1,7 @@
+![](./tomato.webp)
+
+---
+
 - tomato
   - 发音
     - 英 /tə'mɑːtəʊ/

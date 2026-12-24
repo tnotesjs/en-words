@@ -1,3 +1,7 @@
+![](./machinery.webp)
+
+---
+
 - machinery
   - 发音
     - 英 /mə'ʃiːnəri/

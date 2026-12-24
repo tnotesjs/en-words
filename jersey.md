@@ -1,3 +1,7 @@
+![](./jersey.webp)
+
+---
+
 - jersey
   - 发音
     - 英 /'dʒə:zi/
@@ -14,4 +18,6 @@
     - single jersey 单面针织物；平纹；单面汗布
     - double jersey 双面平纹布；双面针织物
     - cotton jersey 棉毛衫；全棉单面布；针织绵布
+  - 例句
+    - He wore a football jersey. 他穿着一件足球运动衫。
   - 补充

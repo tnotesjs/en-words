@@ -1,9 +1,14 @@
+![](./judge.webp)
+
+---
+
 - judge
   - 发音
     - 英 /dʒʌdʒ/
     - 美 /dʒʌdʒ/
   - 词义
-    - n. 法官,裁判员v断定,裁决
+    - n. 法官,裁判员
+    - v. 断定,裁决
       - the official in control of a court, who decides how criminals should be punished
   - 同根词
     - adj. judicial 公正的，明断的；法庭的；审判上的

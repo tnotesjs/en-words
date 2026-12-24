@@ -1,3 +1,7 @@
+![](./sighting.webp)
+
+---
+
 - sighting
   - 发音
     - 英 /'saɪtɪŋ/

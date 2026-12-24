@@ -1,3 +1,7 @@
+![](./education.webp)
+
+---
+
 - education
   - 发音
     - 英 /ˌedʒʊˈkeɪʃn/

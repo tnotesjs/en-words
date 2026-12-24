@@ -1,3 +1,7 @@
+![](./strength.webp)
+
+---
+
 - strength
   - 发音
     - 英 /streŋθ; streŋkθ/

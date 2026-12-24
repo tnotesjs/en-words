@@ -1,3 +1,7 @@
+![](./rebel.webp)
+
+---
+
 - rebel
   - 发音
     - 英 /'reb(ə)l/

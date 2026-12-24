@@ -1,3 +1,7 @@
+![](./manufacture.webp)
+
+---
+
 - manufacture
   - 发音
     - 英 /ˌmænju'fæktʃər/

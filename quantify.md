@@ -1,3 +1,7 @@
+![](./quantify.webp)
+
+---
+
 - quantify
   - 发音
     - 英 /'kwɑːntɪfaɪ/

@@ -1,3 +1,7 @@
+![](./orchestra.webp)
+
+---
+
 - orchestra
   - 发音
     - 英 /'ɔːrkɪstrə/

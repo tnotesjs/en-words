@@ -1,3 +1,7 @@
+![](./standpoint.webp)
+
+---
+
 - standpoint
   - 发音
     - 英 /'stæn(d)pɒɪnt/

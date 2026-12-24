@@ -1,3 +1,7 @@
+![](./signal.webp)
+
+---
+
 - signal
   - 发音
     - 英 /'sɪgnəl/

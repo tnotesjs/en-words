@@ -1,3 +1,7 @@
+![](./subsidize.webp)
+
+---
+
 - subsidize
   - 发音
     - 英 /ˈsʌbsɪdaɪz/

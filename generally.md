@@ -1,3 +1,7 @@
+![](./generally.webp)
+
+---
+
 - generally
   - 发音
     - 英 /'dʒen(ə)rəlɪ/

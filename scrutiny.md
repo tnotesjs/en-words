@@ -1,3 +1,7 @@
+![](./scrutiny.webp)
+
+---
+
 - scrutiny
   - 发音
     - 英 /'skruːtini/

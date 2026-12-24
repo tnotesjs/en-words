@@ -1,11 +1,17 @@
+![](./base.webp)
+
+---
+
 - base
   - 发音
     - 英 /beɪs/
     - 美 /bes/
   - 词义
+    - n. 基础；底部；基地
+      - the lowest part or the main idea something develops from
     - adj. 卑鄙的，不道德的
       - not having good moral principles
-    - vt. 把设在；
+    - vt. 以……为基地；把……设在
       - to have your main place of work, business etc in a particular place
   - 记忆
     - bas(底部) + e → 基础

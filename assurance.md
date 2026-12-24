@@ -1,3 +1,7 @@
+![](./assurance.webp)
+
+---
+
 - assurance
   - 发音
     - 英 /ə'ʃuərəns/

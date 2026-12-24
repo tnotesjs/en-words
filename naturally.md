@@ -1,3 +1,7 @@
+![](./naturally.webp)
+
+---
+
 - naturally
   - 发音
     - 英 /'nætʃrəli/

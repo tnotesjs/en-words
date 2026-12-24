@@ -1,3 +1,7 @@
+![](./exclaim.webp)
+
+---
+
 - exclaim
   - 发音
     - 英 /ɪk'skleɪm/

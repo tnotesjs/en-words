@@ -1,3 +1,7 @@
+![](./explanation.webp)
+
+---
+
 - explanation
   - 发音
     - 英 /eksplə'neɪʃ(ə)n/

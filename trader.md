@@ -1,3 +1,7 @@
+![](./trader.webp)
+
+---
+
 - trader
   - 发音
     - 英 /'treɪdə/

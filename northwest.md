@@ -1,3 +1,7 @@
+![](./northwest.webp)
+
+---
+
 - northwest
   - 发音
     - 英 /,nɔ:θ'west/

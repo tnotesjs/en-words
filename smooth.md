@@ -1,3 +1,7 @@
+![](./smooth.webp)
+
+---
+
 - smooth
   - 发音
     - 英 /smuːð/

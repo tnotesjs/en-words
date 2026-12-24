@@ -1,3 +1,7 @@
+![](./menace.webp)
+
+---
+
 - menace
   - 发音
     - 英 /'menəs/

@@ -1,3 +1,7 @@
+![](./resource.webp)
+
+---
+
 - resource
   - 发音
     - 英 /'riːsɔːrs/

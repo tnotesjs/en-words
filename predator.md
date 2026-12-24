@@ -1,3 +1,7 @@
+![](./predator.webp)
+
+---
+
 - predator
   - 发音
     - 英 /'predətər/

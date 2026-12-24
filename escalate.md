@@ -1,3 +1,7 @@
+![](./escalate.webp)
+
+---
+
 - escalate
   - 发音
     - 英 /'eskəleit/

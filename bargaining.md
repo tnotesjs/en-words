@@ -1,3 +1,7 @@
+![](./bargaining.webp)
+
+---
+
 - bargaining
   - 发音
     - 英 /'bɑːɡɪnɪŋ/

@@ -1,3 +1,7 @@
+![](./account.webp)
+
+---
+
 - account
   - 发音
     - 英 /ə'kaunt/

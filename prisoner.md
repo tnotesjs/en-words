@@ -1,10 +1,13 @@
+![](./prisoner.webp)
+
+---
+
 - prisoner
   - 发音
     - 英 /'prɪz(ə)nə/
     - 美 /'prɪznɚ/
   - 词义
-    - adj. 囚犯的
-    - n. 战俘
+    - n. 囚犯；俘虏
       - someone who is taken by force and kept somewhere
   - 近义词
     - n. 囚犯，犯人；俘虏；刑事被告

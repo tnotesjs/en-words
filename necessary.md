@@ -1,3 +1,7 @@
+![](./necessary.webp)
+
+---
+
 - necessary
   - 发音
     - 英 /ˈnesɪsərɪ/

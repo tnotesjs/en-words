@@ -1,3 +1,7 @@
+![](./territorial.webp)
+
+---
+
 - territorial
   - 发音
     - 英 /,terɪ'tɔːrɪəl/

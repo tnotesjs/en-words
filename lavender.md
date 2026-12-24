@@ -1,3 +1,7 @@
+![](./lavender.webp)
+
+---
+
 - lavender
   - 发音
     - 英 /'lævəndər/

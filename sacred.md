@@ -1,3 +1,7 @@
+![](./sacred.webp)
+
+---
+
 - sacred
   - 发音
     - 英 /'seɪkrɪd/

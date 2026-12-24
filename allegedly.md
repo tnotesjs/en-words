@@ -1,3 +1,7 @@
+![](./allegedly.webp)
+
+---
+
 - allegedly
   - 发音
     - 英 /ə'ledʒɪdlɪ/

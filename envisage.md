@@ -1,9 +1,13 @@
+![](./envisage.webp)
+
+---
+
 - envisage
   - 发音
     - 英 /ɪn'vɪzɪdʒ; en-/
     - 美 /ɪn'vɪzɪdʒ/
   - 词义
-    - v. 正视，面对；想像
+    - v. 设想；想象
       - If you envisage something, you imagine that it is true, real, or likely to happen
   - 近义词
     - vt. 正视，面对；想像

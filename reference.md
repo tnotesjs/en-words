@@ -1,3 +1,7 @@
+![](./reference.webp)
+
+---
+
 - reference
   - 发音
     - 英 /'refrəns/

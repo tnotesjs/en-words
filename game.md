@@ -1,8 +1,14 @@
+![](./game.webp)
+
+---
+
 - game
   - 发音
     - 英 /geɪm/
     - 美 /ɡem/
   - 词义
+    - n. 游戏；比赛
+      - an activity or sport with rules
     - n. 运动项目
       - how well someone plays a particular game or sport
   - 同根词

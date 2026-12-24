@@ -1,3 +1,7 @@
+![](./contribution.webp)
+
+---
+
 - contribution
   - 发音
     - 英 /kɒntrɪ'bjuːʃ(ə)n/

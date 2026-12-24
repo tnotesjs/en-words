@@ -1,3 +1,7 @@
+![](./brown.webp)
+
+---
+
 - brown
   - 发音
     - 英 /braʊn/

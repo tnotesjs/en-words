@@ -1,3 +1,7 @@
+![](./bolt.webp)
+
+---
+
 - bolt
   - 发音
     - 英 /boult/

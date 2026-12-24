@@ -1,3 +1,7 @@
+![](./joint.webp)
+
+---
+
 - joint
   - 发音
     - 英 /dʒɔɪnt/

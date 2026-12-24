@@ -1,9 +1,14 @@
+![](./outright.webp)
+
+---
+
 - outright
   - 发音
     - 英 /aʊt'raɪt/
     - 美 /'aʊtraɪt/
   - 词义
-    - adj. 直率的,彻底的ad直率地,彻底地
+    - adj. 直率的,彻底的
+    - adv. 直率地,彻底地
       - clear and direct
   - 近义词
     - adv. 全部地；立刻地；率直地；一直向前；痛快地

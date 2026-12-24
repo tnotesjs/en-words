@@ -1,3 +1,7 @@
+![](./memo.webp)
+
+---
+
 - memo
   - 发音
     - 英 /'memou/

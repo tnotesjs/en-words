@@ -1,3 +1,7 @@
+![](./vital.webp)
+
+---
+
 - vital
   - 发音
     - 英 /'vaɪtl/

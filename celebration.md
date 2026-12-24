@@ -1,3 +1,7 @@
+![](./celebration.webp)
+
+---
+
 - celebration
   - 发音
     - 英 /selɪ'breɪʃ(ə)n/

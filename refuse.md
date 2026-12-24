@@ -1,3 +1,7 @@
+![](./refuse.webp)
+
+---
+
 - refuse
   - 发音
     - 英 /rɪ'fjuːz/

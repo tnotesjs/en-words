@@ -1,8 +1,14 @@
+![](./mind.webp)
+
+---
+
 - mind
   - 发音
     - 英 /maɪnd/
     - 美 /maɪnd/
   - 词义
+    - n. 头脑；心思
+    - v. 介意
     - v. 介意；讨厌；反对
       - to feel annoyed or upset about something
   - 记忆

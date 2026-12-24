@@ -1,3 +1,7 @@
+![](./return.webp)
+
+---
+
 - return
   - 发音
     - 英 /rɪ'tɜːn/

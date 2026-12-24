@@ -1,3 +1,7 @@
+![](./devastation.webp)
+
+---
+
 - devastation
   - 发音
     - 英 /,devə'steɪʃn/

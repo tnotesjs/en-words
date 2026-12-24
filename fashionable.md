@@ -1,3 +1,7 @@
+![](./fashionable.webp)
+
+---
+
 - fashionable
   - 发音
     - 英 /'fæʃ(ə)nəb(ə)l/

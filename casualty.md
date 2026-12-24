@@ -1,3 +1,7 @@
+![](./casualty.webp)
+
+---
+
 - casualty
   - 发音
     - 英 /'kæʒuəlti/

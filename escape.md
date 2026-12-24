@@ -1,3 +1,7 @@
+![](./escape.webp)
+
+---
+
 - escape
   - 发音
     - 英 /ɪ'skeɪp; e-/

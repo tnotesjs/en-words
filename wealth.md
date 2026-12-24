@@ -1,3 +1,7 @@
+![](./wealth.webp)
+
+---
+
 - wealth
   - 发音
     - 英 /welθ/

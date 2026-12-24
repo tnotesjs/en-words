@@ -1,3 +1,7 @@
+![](./facility.webp)
+
+---
+
 - facility
   - 发音
     - 英 /fə'sɪləti/

@@ -1,3 +1,7 @@
+![](./terribly.webp)
+
+---
+
 - terribly
   - 发音
     - 英 /'terəbli/

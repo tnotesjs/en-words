@@ -1,3 +1,7 @@
+![](./urgency.webp)
+
+---
+
 - urgency
   - 发音
     - 英 /'ɜːdʒ(ə)nsɪ/
@@ -14,4 +18,6 @@
     - n. 紧急；催促；紧急的事
       - exigency
       - instancy
+  - 例句
+    - The doctor understood the urgency of the case. 医生明白这个病例的紧迫性。
   - 补充

@@ -1,3 +1,7 @@
+![](./accountancy.webp)
+
+---
+
 - accountancy
   - 发音
     - 英 /ə'kaʊnt(ə)nsɪ/
@@ -17,4 +21,6 @@
       - accounting principles
   - 短语
     - accountancy profession 会计专业；会计员
+  - 例句
+    - He studied accountancy at college. 他在大学学习会计。
   - 补充

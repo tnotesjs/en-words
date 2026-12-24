@@ -1,3 +1,7 @@
+![](./await.webp)
+
+---
+
 - await
   - 发音
     - 英 /ə'weɪt/

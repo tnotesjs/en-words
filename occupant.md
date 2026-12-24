@@ -1,3 +1,7 @@
+![](./occupant.webp)
+
+---
+
 - occupant
   - 发音
     - 英 /'ɒkjʊp(ə)nt/

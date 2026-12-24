@@ -1,3 +1,7 @@
+![](./yoke.webp)
+
+---
+
 - yoke
   - 发音
     - 英 /jouk/

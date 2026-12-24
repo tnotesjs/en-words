@@ -1,3 +1,7 @@
+![](./scenery.webp)
+
+---
+
 - scenery
   - 发音
     - 英 /'siːn(ə)rɪ/

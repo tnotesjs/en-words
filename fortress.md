@@ -1,3 +1,7 @@
+![](./fortress.webp)
+
+---
+
 - fortress
   - 发音
     - 英 /'fɔːtrɪs/

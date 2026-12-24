@@ -1,3 +1,7 @@
+![](./fruit.webp)
+
+---
+
 - fruit
   - 发音
     - 英 /fruːt/
@@ -45,7 +49,7 @@
     - fruit basket 果篮，水果篮
   - 例句
     - Try to eat plenty of fresh fruit . 尽量多吃新鲜水果。
-    - {"COLLOINEXA":["fruit and vegetables"]} 水果和蔬菜
+    - fruit and vegetables 水果和蔬菜
     - a glass of fruit juice 一杯果汁
     - a large garden with fruit trees 种了果树的大花园
   - 补充

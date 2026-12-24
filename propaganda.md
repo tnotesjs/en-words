@@ -1,3 +1,7 @@
+![](./propaganda.webp)
+
+---
+
 - propaganda
   - 发音
     - 英 /ˌprɔpə'gændə/

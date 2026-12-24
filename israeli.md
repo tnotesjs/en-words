@@ -1,3 +1,7 @@
+![](./israeli.webp)
+
+---
+
 - Israeli
   - 发音
     - 英 /iz'reili/

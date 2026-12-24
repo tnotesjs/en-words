@@ -1,3 +1,7 @@
+![](./anymore.webp)
+
+---
+
 - anymore
   - 发音
     - 英 /enɪ'mɔː/

@@ -1,3 +1,7 @@
+![](./formal.webp)
+
+---
+
 - formal
   - 发音
     - 英 /'fɔːrml/

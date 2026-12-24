@@ -1,3 +1,7 @@
+![](./diversion.webp)
+
+---
+
 - diversion
   - 发音
     - 英 /daɪ'vɜːrʒn/

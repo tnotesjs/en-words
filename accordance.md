@@ -1,3 +1,7 @@
+![](./accordance.webp)
+
+---
+
 - accordance
   - 发音
     - 英 /ə'kɔːd(ə)ns/

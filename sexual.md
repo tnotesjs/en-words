@@ -1,3 +1,7 @@
+![](./sexual.webp)
+
+---
+
 - sexual
   - 发音
     - 英 /'sekʃʊəl; -sjʊəl/

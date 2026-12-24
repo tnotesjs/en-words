@@ -1,3 +1,7 @@
+![](./motor.webp)
+
+---
+
 - motor
   - 发音
     - 英 /'moutər/

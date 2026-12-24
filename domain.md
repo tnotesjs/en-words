@@ -1,3 +1,7 @@
+![](./domain.webp)
+
+---
+
 - domain
   - 发音
     - 英 /dou'meɪn/

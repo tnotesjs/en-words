@@ -1,3 +1,7 @@
+![](./distant.webp)
+
+---
+
 - distant
   - 发音
     - 英 /'dɪstənt/

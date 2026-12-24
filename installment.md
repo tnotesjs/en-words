@@ -1,3 +1,7 @@
+![](./installment.webp)
+
+---
+
 - installment
   - 发音
     - 英 /ɪn'stɔːlmənt/

@@ -1,3 +1,7 @@
+![](./flock.webp)
+
+---
+
 - flock
   - 发音
     - 英 /flɑːk/

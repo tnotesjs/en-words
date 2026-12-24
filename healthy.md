@@ -1,3 +1,7 @@
+![](./healthy.webp)
+
+---
+
 - healthy
   - 发音
     - 英 /'helθɪ/

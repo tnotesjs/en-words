@@ -1,3 +1,7 @@
+![](./postal.webp)
+
+---
+
 - postal
   - 发音
     - 英 /'pəʊst(ə)l/

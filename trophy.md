@@ -1,3 +1,7 @@
+![](./trophy.webp)
+
+---
+
 - trophy
   - 发音
     - 英 /'trəʊfɪ/

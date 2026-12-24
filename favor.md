@@ -1,3 +1,7 @@
+![](./favor.webp)
+
+---
+
 - favor
   - 发音
     - 英 /'feɪvər/
@@ -38,4 +42,6 @@
     - curry favor with 巴结；拍马屁
     - in favor with 得…宠爱；受…鼓励
     - have a favor 劳驾；请您帮个忙
+  - 例句
+    - Could you do me a favor? 你能帮我一个忙吗？
   - 补充

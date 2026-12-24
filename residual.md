@@ -1,3 +1,7 @@
+![](./residual.webp)
+
+---
+
 - residual
   - 发音
     - 英 /rɪ'zɪdjʊəl/

@@ -1,3 +1,7 @@
+![](./cosmos.webp)
+
+---
+
 - cosmos
   - 发音
     - 英 /'kɑːzmous/

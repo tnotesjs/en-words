@@ -1,3 +1,7 @@
+![](./cellular.webp)
+
+---
+
 - cellular
   - 发音
     - 英 /'seljʊlə/

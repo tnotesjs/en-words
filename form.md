@@ -1,8 +1,14 @@
+![](./form.webp)
+
+---
+
 - form
   - 发音
     - 英 /fɔːm/
     - 美 /fɔrm/
   - 词义
+    - n. 表格
+      - a printed document with spaces for you to write information
     - n. 种类；类型；形态；存在形式
       - a particular type of something that exists in many different varieties
   - 同根词

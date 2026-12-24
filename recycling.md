@@ -1,3 +1,7 @@
+![](./recycling.webp)
+
+---
+
 - recycling
   - 发音
     - 英 /riː'saɪklɪŋ/

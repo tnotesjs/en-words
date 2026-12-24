@@ -1,3 +1,7 @@
+![](./orientation.webp)
+
+---
+
 - orientation
   - 发音
     - 英 /ˌɔːriən'teɪʃn/

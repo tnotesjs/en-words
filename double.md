@@ -1,3 +1,7 @@
+![](./double.webp)
+
+---
+
 - double
   - 发音
     - 英 /'dʌb(ə)l/

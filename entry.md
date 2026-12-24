@@ -1,8 +1,14 @@
+![](./entry.webp)
+
+---
+
 - entry
   - 发音
     - 英 /ˈentrɪ/
     - 美 /'ɛntri/
   - 词义
+    - n. 进入；入口；条目
+      - the act of going in, or one item in a list
     - n. 进入权；进入许可
       - the act of going into something
   - 记忆

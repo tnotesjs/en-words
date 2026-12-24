@@ -1,3 +1,7 @@
+![](./stifle.webp)
+
+---
+
 - stifle
   - 发音
     - 英 /'staɪf(ə)l/

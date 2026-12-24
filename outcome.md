@@ -1,3 +1,7 @@
+![](./outcome.webp)
+
+---
+
 - outcome
   - 发音
     - 英 /'autkʌm/

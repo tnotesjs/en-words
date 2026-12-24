@@ -1,3 +1,7 @@
+![](./assist.webp)
+
+---
+
 - assist
   - 发音
     - 英 /ə'sɪst/

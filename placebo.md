@@ -1,3 +1,7 @@
+![](./placebo.webp)
+
+---
+
 - placebo
   - 发音
     - 英 /plə'siːbou/
@@ -9,4 +13,6 @@
     - plac(平静的) + ebo → 安慰剂
   - 短语
     - placebo effect n. 安慰剂效果
+  - 例句
+    - Some patients received a placebo. 一些患者服用了安慰剂。
   - 补充

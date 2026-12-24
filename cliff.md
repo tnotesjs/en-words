@@ -1,3 +1,7 @@
+![](./cliff.webp)
+
+---
+
 - cliff
   - 发音
     - 英 /klɪf/

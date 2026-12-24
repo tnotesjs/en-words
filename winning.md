@@ -1,0 +1,42 @@
+![](./winning.webp)
+
+---
+
+- winning
+  - 发音
+    - 英 /ˈwɪnɪŋ/
+    - 美 /ˈwɪnɪŋ/
+  - 词义
+    - adj. （常作定语）获胜的，胜利的；（票券、奖项等）中奖的，获奖的；制胜的；迷人的，吸引人的，讨人喜欢的
+      - bringing success
+    - v. （win 的现在分词/动名词）在战斗、比赛、游戏等中赢，获胜；赢得（奖品等）；通过努力得到（某物）
+    - n. （常用复数 winnings）赢得的钱（尤指赌博等赢来的钱）；（Winning）（美、英）温宁（人名）
+      - money won, especially by gambling
+  - 同根词
+    - adj. winless 未赢的；从来没胜过的
+    - adv. winningly 娇媚地；迷人地
+    - n. win 赢；胜利
+    - n. winner 胜利者
+    - vi. win 赢；获胜；成功
+    - vt. win 赢得；在…中获胜；劝诱
+  - 近义词
+    - adj. 胜利的；获胜的
+      - victorious
+      - triumphal
+    - n. 胜利；获得；成功
+      - victory
+      - success
+      - acquisition
+      - prosperity
+      - getting
+    - v. 获胜（win的ing形式）
+      - prevailing
+  - 短语
+    - winning streak 连胜
+    - winning team 获胜队伍
+    - winning shot 决胜球
+  - 例句
+    - He captained the winning team in 1991. 他于1991年率队夺得胜利。
+    - She gave him another of her winning smiles. 她又给了他一个迷人的微笑。
+    - The winning captain held the trophy in the air. 获胜队的队长把奖杯高举到空中。
+  - 补充

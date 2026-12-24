@@ -1,3 +1,7 @@
+![](./seeker.webp)
+
+---
+
 - seeker
   - 发音
     - 英 /'siːkə/

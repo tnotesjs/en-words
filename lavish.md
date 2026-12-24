@@ -1,3 +1,7 @@
+![](./lavish.webp)
+
+---
+
 - lavish
   - 发音
     - 英 /'lævɪʃ/

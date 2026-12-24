@@ -1,3 +1,7 @@
+![](./tumble.webp)
+
+---
+
 - tumble
   - 发音
     - 英 /'tʌmb(ə)l/

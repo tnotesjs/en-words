@@ -1,3 +1,7 @@
+![](./sweetheart.webp)
+
+---
+
 - sweetheart
   - 发音
     - 英 /'swiːthɑːt/

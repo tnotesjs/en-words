@@ -1,3 +1,7 @@
+![](./access.webp)
+
+---
+
 - access
   - 发音
     - 英 /'ækses/

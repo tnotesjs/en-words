@@ -1,3 +1,7 @@
+![](./dedication.webp)
+
+---
+
 - dedication
   - 发音
     - 英 /ˌdedɪ'keɪʃn/

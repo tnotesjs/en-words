@@ -1,3 +1,7 @@
+![](./sharpen.webp)
+
+---
+
 - sharpen
   - 发音
     - 英 /'ʃɑːrpən/

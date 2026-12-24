@@ -1,3 +1,7 @@
+![](./chilly.webp)
+
+---
+
 - chilly
   - 发音
     - 英 /'tʃɪli/

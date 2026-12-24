@@ -1,3 +1,7 @@
+![](./frequency.webp)
+
+---
+
 - frequency
   - 发音
     - 英 /'friːkw(ə)nsɪ/

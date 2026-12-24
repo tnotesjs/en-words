@@ -1,3 +1,7 @@
+![](./determined.webp)
+
+---
+
 - determined
   - 发音
     - 英 /dɪ'tɜːmɪnd/

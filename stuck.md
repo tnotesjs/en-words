@@ -1,9 +1,15 @@
+![](./stuck.webp)
+
+---
+
 - stuck
   - 发音
     - 英 /stʌk/
     - 美 /stʌk/
   - 词义
+    - adj. 卡住的，困住的；无法移动的
       - impossible or unable to move from a particular position
+    - v. 粘住；刺（stick 的过去式和过去分词）
   - 同根词
     - adj. sticker 汽车价目标签的；汽车标签价的
     - adj. sticking 粘的；有粘性的

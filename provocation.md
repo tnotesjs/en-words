@@ -1,3 +1,7 @@
+![](./provocation.webp)
+
+---
+
 - provocation
   - 发音
     - 英 /,prɒvə'keɪʃ(ə)n/

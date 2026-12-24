@@ -1,3 +1,7 @@
+![](./uncommon.webp)
+
+---
+
 - uncommon
   - 发音
     - 英 /ʌn'kɒmən/

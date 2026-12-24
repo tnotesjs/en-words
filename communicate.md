@@ -1,3 +1,7 @@
+![](./communicate.webp)
+
+---
+
 - communicate
   - 发音
     - 英 /kə'mjuːnɪkeɪt/

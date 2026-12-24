@@ -1,8 +1,14 @@
+![](./ladder.webp)
+
+---
+
 - ladder
   - 发音
     - 英 /'lædə/
     - 美 /'lædɚ/
   - 词义
+    - n. 梯子
+      - a piece of equipment used for climbing up to or down from high places
     - n. 阶梯；途径；梯状物
       - a piece of equipment used for climbing up to or down from high places. A ladder has two bars that are connected by rungs(= short bars that you use as steps ) .
     - v. 成名；发迹

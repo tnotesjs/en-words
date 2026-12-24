@@ -1,9 +1,13 @@
+![](./industrialized.webp)
+
+---
+
 - industrialized
   - 发音
     - 英 /ɪnˈdʌstriəlaɪzd/
     - 美 /in'dʌstriəlaizd/
   - 词义
-    - adj. 工业的
+    - adj. 工业化的
       - an industrialized country or place has a lot of factories, mines etc
   - 同根词
     - adj. industrial 工业的，产业的；从事工业的；供工业用的；来自勤劳的

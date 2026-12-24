@@ -1,3 +1,7 @@
+![](./thrust.webp)
+
+---
+
 - thrust
   - 发音
     - 英 /θrʌst/

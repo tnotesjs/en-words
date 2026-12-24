@@ -1,3 +1,7 @@
+![](./cadet.webp)
+
+---
+
 - cadet
   - 发音
     - 英 /kə'det/

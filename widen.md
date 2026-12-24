@@ -1,3 +1,7 @@
+![](./widen.webp)
+
+---
+
 - widen
   - 发音
     - 英 /'waɪd(ə)n/

@@ -1,3 +1,7 @@
+![](./italian.webp)
+
+---
+
 - Italian
   - 发音
     - 英 /ɪˈtælɪən/

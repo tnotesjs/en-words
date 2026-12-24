@@ -1,8 +1,14 @@
+![](./experiment.webp)
+
+---
+
 - experiment
   - 发音
     - 英 /ɪk'sperɪm(ə)nt; ek-/
     - 美 /ekˈspɪrəment; ɪkˈspɪrəment; ekˈsperəmənt; ɪkˈsperəmənt/
   - 词义
+    - v. 做实验；尝试
+      - to try using various ideas, methods etc to find out how good or effective they are
     - n. 实验
       - a scientific test done to find out how something reacts under certain conditions, or to find out if a particular idea is true
   - 记忆

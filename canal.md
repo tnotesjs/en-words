@@ -1,3 +1,7 @@
+![](./canal.webp)
+
+---
+
 - canal
   - 发音
     - 英 /kə'næl/

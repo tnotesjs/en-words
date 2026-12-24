@@ -1,3 +1,7 @@
+![](./click.webp)
+
+---
+
 - click
   - 发音
     - 英 /klɪk/

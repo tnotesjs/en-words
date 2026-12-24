@@ -1,3 +1,7 @@
+![](./manifest.webp)
+
+---
+
 - manifest
   - 发音
     - 英 /'mænɪfest/

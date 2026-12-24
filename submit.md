@@ -1,3 +1,7 @@
+![](./submit.webp)
+
+---
+
 - submit
   - 发音
     - 英 /səb'mɪt/

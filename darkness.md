@@ -1,6 +1,10 @@
+![](./darkness.webp)
+
+---
+
 - darkness
   - 发音
-    - 英 /undefined/
+    - 英 /'dɑrknəs/
     - 美 /'dɑrknəs/
   - 词义
     - n. 黑暗,漆黑

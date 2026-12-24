@@ -1,3 +1,7 @@
+![](./calendar.webp)
+
+---
+
 - calendar
   - 发音
     - 英 /'kælɪndə/

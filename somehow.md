@@ -1,3 +1,7 @@
+![](./somehow.webp)
+
+---
+
 - somehow
   - 发音
     - 英 /'sʌmhaʊ/

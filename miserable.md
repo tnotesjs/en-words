@@ -1,3 +1,7 @@
+![](./miserable.webp)
+
+---
+
 - miserable
   - 发音
     - 英 /'mɪzrəbl/

@@ -1,3 +1,7 @@
+![](./wedding.webp)
+
+---
+
 - wedding
   - 发音
     - 英 /'wedɪŋ/

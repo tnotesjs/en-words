@@ -1,3 +1,7 @@
+![](./blaze.webp)
+
+---
+
 - blaze
   - 发音
     - 英 /bleɪz/

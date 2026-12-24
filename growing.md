@@ -1,0 +1,38 @@
+![](./growing.webp)
+
+---
+
+- growing
+  - 发音
+    - 英 /ˈɡrəʊɪŋ/
+    - 美 /ˈɡroʊɪŋ/
+  - 词义
+    - adj. 增长的，增加的
+      - increasing in size or degree or amount
+    - v. 长大，成长；成活，生长；栽种，种植（grow 的现在分词形式）
+  - 同根词
+    - adj. grown 长大的；成年的；长满某物的
+    - n. growth 增长；发展；生长；种植
+    - n. grower 栽培者；生长物
+    - v. grown 生长；变成；栽培（grow的过去分词）
+    - vi. grow 发展；生长；渐渐变得…
+    - vt. grow 使生长；种植；扩展
+  - 近义词
+    - adj. 发展的；成长的
+      - developmental
+      - changing
+      - evolutionary
+  - 短语
+    - growing up 成长；长大
+    - growing season 生长期，生育期；生长季节
+    - growing period 生长期
+    - growing point 生长点；成长点
+    - growing environment 生长环境
+    - growing pains [医]发育期痛；青少年发育期的关节痛
+    - plant growing 植物栽培
+    - growing rate 生长速率；增幅
+  - 例句
+    - There is a growing realization that changes must be made. 越来越多的人认识到改革势在必行。
+    - Exports of Australian wine are growing at a phenomenal rate. 澳大利亚葡萄酒的出口正以惊人的速度增长。
+    - A growing number of people are returning to full-time education. 越来越多的人重返学校接受全日制教育。
+  - 补充

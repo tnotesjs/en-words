@@ -1,3 +1,7 @@
+![](./exceedingly.webp)
+
+---
+
 - exceedingly
   - 发音
     - 英 /ɪk'siːdɪŋlɪ; ek-/

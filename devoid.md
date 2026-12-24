@@ -1,3 +1,7 @@
+![](./devoid.webp)
+
+---
+
 - devoid
   - 发音
     - 英 /dɪ'vɔɪd/

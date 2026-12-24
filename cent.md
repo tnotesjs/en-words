@@ -1,3 +1,7 @@
+![](./cent.webp)
+
+---
+
 - cent
   - 发音
     - 英 /sent/

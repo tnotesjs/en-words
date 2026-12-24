@@ -1,9 +1,14 @@
+![](./cripple.webp)
+
+---
+
 - cripple
   - 发音
     - 英 /'krɪp(ə)l/
     - 美 /'krɪpl/
   - 词义
-    - n. 跛子v削弱
+    - n. 跛子
+    - v. 削弱
       - someone who is unable to walk properly because their legs are damaged or injured - now considered offensive
   - 同根词
     - adj. crippling 造成严重后果的
@@ -20,4 +25,6 @@
     - adj. 跛的；[医]残废的
       - disabled
       - spavined
+  - 例句
+    - The accident could cripple the economy. 这场事故可能严重削弱经济。
   - 补充

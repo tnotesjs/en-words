@@ -1,3 +1,7 @@
+![](./delete.webp)
+
+---
+
 - delete
   - 发音
     - 英 /dɪ'liːt/

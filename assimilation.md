@@ -1,3 +1,7 @@
+![](./assimilation.webp)
+
+---
+
 - assimilation
   - 发音
     - 英 /əˌsɪmə'leɪʃn/

@@ -1,3 +1,7 @@
+![](./sanction.webp)
+
+---
+
 - sanction
   - 发音
     - 英 /'sæŋkʃn/

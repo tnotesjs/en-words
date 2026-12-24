@@ -1,3 +1,7 @@
+![](./himself.webp)
+
+---
+
 - himself
   - 发音
     - 英 /hɪm'self/
@@ -8,5 +12,5 @@
     - by himself 由他独力地
     - all by himself adv. 独自地
   - 例句
-    - He stroked the name of himself with his pen. 他用钢笔划掉了他自己的名字。
+    - He can take care of himself. 他能照顾好自己。
   - 补充

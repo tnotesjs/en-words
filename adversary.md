@@ -1,3 +1,7 @@
+![](./adversary.webp)
+
+---
+
 - adversary
   - 发音
     - 英 /'ædvərseri/

@@ -1,3 +1,7 @@
+![](./accessible.webp)
+
+---
+
 - accessible
   - 发音
     - 英 /ək'sesəbl/

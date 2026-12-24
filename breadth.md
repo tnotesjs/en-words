@@ -1,3 +1,7 @@
+![](./breadth.webp)
+
+---
+
 - breadth
   - 发音
     - 英 /bredθ; -t-/

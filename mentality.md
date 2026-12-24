@@ -1,3 +1,7 @@
+![](./mentality.webp)
+
+---
+
 - mentality
   - 发音
     - 英 /men'tælɪtɪ/

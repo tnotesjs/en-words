@@ -1,3 +1,7 @@
+![](./bride.webp)
+
+---
+
 - bride
   - 发音
     - 英 /braɪd/

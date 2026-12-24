@@ -1,3 +1,7 @@
+![](./contingency.webp)
+
+---
+
 - contingency
   - 发音
     - 英 /kən'tindʒənsi/

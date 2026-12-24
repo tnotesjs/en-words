@@ -1,9 +1,14 @@
+![](./spy.webp)
+
+---
+
 - spy
   - 发音
     - 英 /spaɪ/
     - 美 /spaɪ/
   - 词义
-    - n. 间谍,侦探v侦察
+    - n. 间谍,侦探
+    - v. 侦察
       - someone whose job is to find out secret information about another country, organization, or group
   - 同根词
     - n. spying 间谍活动；侦探

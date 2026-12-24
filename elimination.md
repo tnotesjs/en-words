@@ -1,3 +1,7 @@
+![](./elimination.webp)
+
+---
+
 - elimination
   - 发音
     - 英 /ɪ,lɪmɪ'neɪʃən/

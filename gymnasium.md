@@ -1,3 +1,7 @@
+![](./gymnasium.webp)
+
+---
+
 - gymnasium
   - 发音
     - 英 /dʒɪm'neɪziəm/

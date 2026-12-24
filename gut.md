@@ -1,10 +1,16 @@
+![](./gut.webp)
+
+---
+
 - gut
   - 发音
     - 英 /gʌt/
     - 美 /ɡʌt/
   - 词义
+    - n. 胆量；直觉
+      - courage, or a strong feeling about something that is not based on facts
     - n. 内脏
-      - the parts inside a machine or piece of equipment
+      - the tube in your body that food goes through when it leaves your stomach
   - 同根词
     - adj. gutless 无胆量的；没勇气的；没有生气的
   - 近义词

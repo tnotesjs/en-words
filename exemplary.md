@@ -1,3 +1,7 @@
+![](./exemplary.webp)
+
+---
+
 - exemplary
   - 发音
     - 英 /ɪg'zempləri/

@@ -1,3 +1,7 @@
+![](./deploy.webp)
+
+---
+
 - deploy
   - 发音
     - 英 /dɪ'plɔɪ/

@@ -1,3 +1,7 @@
+![](./white.webp)
+
+---
+
 - white
   - 发音
     - 英 /waɪt/

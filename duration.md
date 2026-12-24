@@ -1,3 +1,7 @@
+![](./duration.webp)
+
+---
+
 - duration
   - 发音
     - 英 /djʊ'reɪʃ(ə)n/

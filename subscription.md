@@ -1,3 +1,7 @@
+![](./subscription.webp)
+
+---
+
 - subscription
   - 发音
     - 英 /səb'skrɪpʃn/

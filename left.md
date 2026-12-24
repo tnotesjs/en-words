@@ -1,3 +1,7 @@
+![](./left.webp)
+
+---
+
 - left
   - 发音
     - 英 /left/

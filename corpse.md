@@ -1,3 +1,7 @@
+![](./corpse.webp)
+
+---
+
 - corpse
   - 发音
     - 英 /kɔːps/

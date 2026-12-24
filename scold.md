@@ -1,3 +1,7 @@
+![](./scold.webp)
+
+---
+
 - scold
   - 发音
     - 英 /skəʊld/

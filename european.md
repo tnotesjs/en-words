@@ -1,8 +1,13 @@
+![](./european.webp)
+
+---
+
 - European
   - 发音
     - 英 /ˌjʊərəˈpɪən/
     - 美 /'jʊrə'piən/
   - 词义
+    - n. 欧洲人
     - adj. 欧洲的
       - relating to Europe or its people
   - 短语

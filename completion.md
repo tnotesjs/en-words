@@ -1,3 +1,7 @@
+![](./completion.webp)
+
+---
+
 - completion
   - 发音
     - 英 /kəm'pliːʃn/

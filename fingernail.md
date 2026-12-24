@@ -1,3 +1,7 @@
+![](./fingernail.webp)
+
+---
+
 - fingernail
   - 发音
     - 英 /'fɪŋgəneɪl/

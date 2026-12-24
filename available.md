@@ -1,3 +1,7 @@
+![](./available.webp)
+
+---
+
 - available
   - 发音
     - 英 /ə'veɪləbl/

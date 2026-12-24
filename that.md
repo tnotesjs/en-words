@@ -1,3 +1,7 @@
+![](./that.webp)
+
+---
+
 - that
   - 发音
     - 英 /ðæt; ðət/
@@ -16,4 +20,6 @@
   - 短语
     - that there [粗俗语]那…；那个…
     - that far 那么远；到那里为止
+  - 例句
+    - That is the book I told you about. 那就是我跟你说过的那本书。
   - 补充

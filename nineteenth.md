@@ -1,3 +1,7 @@
+![](./nineteenth.webp)
+
+---
+
 - nineteenth
   - 发音
     - 英 /'naɪn'tiːnθ/

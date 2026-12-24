@@ -1,3 +1,7 @@
+![](./announce.webp)
+
+---
+
 - announce
   - 发音
     - 英 /ə'nauns/

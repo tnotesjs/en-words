@@ -1,9 +1,14 @@
+![](./muslim.webp)
+
+---
+
 - Muslim
   - 发音
     - 英 /ˈmʊzlɪm;ˈmʌzlɪm;ˈmʊzləm;ˈmʌzləm/
     - 美 /ˈmʊzlɪm;ˈmʌzlɪm;ˈmʊzləm;ˈmʌzləm/
   - 词义
-    - n & adj. 穆斯林（的）；伊斯兰教信徒（的）
+    - n. 穆斯林（的）；伊斯兰教信徒（的）
+    - adj. 穆斯林（的）；伊斯兰教信徒（的）
       - someone whose religion is Islam
   - 短语
     - muslim brotherhood 穆斯林兄弟会；穆斯林联盟；回教兄弟会

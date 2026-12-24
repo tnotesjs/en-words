@@ -1,3 +1,7 @@
+![](./wisdom.webp)
+
+---
+
 - wisdom
   - 发音
     - 英 /'wɪzdəm/

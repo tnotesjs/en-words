@@ -1,3 +1,7 @@
+![](./manner.webp)
+
+---
+
 - manner
   - 发音
     - 英 /'mænər/

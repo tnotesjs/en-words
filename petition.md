@@ -1,3 +1,7 @@
+![](./petition.webp)
+
+---
+
 - petition
   - 发音
     - 英 /pə'tɪʃn/

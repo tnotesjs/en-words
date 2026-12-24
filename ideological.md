@@ -1,3 +1,7 @@
+![](./ideological.webp)
+
+---
+
 - ideological
   - 发音
     - 英 /,aɪdɪəʊ'lɒdʒɪkəl/

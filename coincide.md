@@ -1,3 +1,7 @@
+![](./coincide.webp)
+
+---
+
 - coincide
   - 发音
     - 英 /ˌkouɪn'saɪd/

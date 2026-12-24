@@ -1,3 +1,7 @@
+![](./tension.webp)
+
+---
+
 - tension
   - 发音
     - 英 /'tenʃn/

@@ -1,3 +1,7 @@
+![](./find.webp)
+
+---
+
 - find
   - 发音
     - 英 /faɪnd/

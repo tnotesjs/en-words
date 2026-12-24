@@ -1,3 +1,7 @@
+![](./crawl.webp)
+
+---
+
 - crawl
   - 发音
     - 英 /krɔːl/

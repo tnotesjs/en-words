@@ -1,3 +1,7 @@
+![](./restructure.webp)
+
+---
+
 - restructure
   - 发音
     - 英 /ˌriː'strʌktʃər/

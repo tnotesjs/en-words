@@ -1,3 +1,7 @@
+![](./injure.webp)
+
+---
+
 - injure
   - 发音
     - 英 /'ɪndʒə/

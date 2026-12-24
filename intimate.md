@@ -1,3 +1,7 @@
+![](./intimate.webp)
+
+---
+
 - intimate
   - 发音
     - 英 /'ɪntɪmət/

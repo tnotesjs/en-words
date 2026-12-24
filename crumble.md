@@ -1,3 +1,7 @@
+![](./crumble.webp)
+
+---
+
 - crumble
   - 发音
     - 英 /'krʌmb(ə)l/

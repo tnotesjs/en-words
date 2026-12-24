@@ -1,3 +1,7 @@
+![](./integrated.webp)
+
+---
+
 - integrated
   - 发音
     - 英 /'ɪntɪgreɪtɪd/

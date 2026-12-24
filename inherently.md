@@ -1,3 +1,7 @@
+![](./inherently.webp)
+
+---
+
 - inherently
   - 发音
     - 英 /ɪn'hɪrəntli/
@@ -13,4 +17,6 @@
     - adv. 内在地；固有地；天性地
       - internally
       - intrinsically
+  - 例句
+    - She answered inherently. 她固有地地回答。
   - 补充

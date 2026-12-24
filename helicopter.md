@@ -1,3 +1,7 @@
+![](./helicopter.webp)
+
+---
+
 - helicopter
   - 发音
     - 英 /'helɪkɒptə/

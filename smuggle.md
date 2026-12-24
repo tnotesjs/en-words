@@ -1,3 +1,7 @@
+![](./smuggle.webp)
+
+---
+
 - smuggle
   - 发音
     - 英 /'smʌg(ə)l/

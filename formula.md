@@ -1,3 +1,7 @@
+![](./formula.webp)
+
+---
+
 - formula
   - 发音
     - 英 /'fɔːrmjələ/

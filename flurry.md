@@ -1,3 +1,7 @@
+![](./flurry.webp)
+
+---
+
 - flurry
   - 发音
     - 英 /'flʌrɪ/
@@ -17,4 +21,6 @@
       - fire
   - 短语
     - in a flurry 慌慌张张；仓皇
+  - 例句
+    - A flurry of snow covered the road. 一阵小雪覆盖了道路。
   - 补充

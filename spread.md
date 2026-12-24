@@ -1,3 +1,7 @@
+![](./spread.webp)
+
+---
+
 - spread
   - 发音
     - 英 /spred/

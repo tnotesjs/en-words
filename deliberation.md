@@ -1,3 +1,7 @@
+![](./deliberation.webp)
+
+---
+
 - deliberation
   - 发音
     - 英 /dɪ,lɪbə'reɪʃ(ə)n/

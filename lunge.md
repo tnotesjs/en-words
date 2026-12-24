@@ -1,9 +1,14 @@
+![](./lunge.webp)
+
+---
+
 - lunge
   - 发音
     - 英 /lʌndʒ/
     - 美 /lʌndʒ/
   - 词义
-    - vi&n. 猛冲，猛扑
+    - vi. 猛冲
+    - n. 猛扑
       - to make a sudden strong movement towards someone or something, especially to attack them
   - 记忆
     - 长途跋涉后， 一看到休息室(lounge)就猛冲(lunge)过去

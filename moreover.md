@@ -1,3 +1,7 @@
+![](./moreover.webp)
+
+---
+
 - moreover
   - 发音
     - 英 /mɔːr'əʊvə/

@@ -1,3 +1,7 @@
+![](./orange.webp)
+
+---
+
 - orange
   - 发音
     - 英 /'ɒrɪn(d)ʒ/

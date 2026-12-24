@@ -1,3 +1,7 @@
+![](./assimilate.webp)
+
+---
+
 - assimilate
   - 发音
     - 英 /ə'sɪməleɪt/

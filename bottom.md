@@ -1,3 +1,7 @@
+![](./bottom.webp)
+
+---
+
 - bottom
   - 发音
     - 英 /'bɒtəm/

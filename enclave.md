@@ -1,3 +1,7 @@
+![](./enclave.webp)
+
+---
+
 - enclave
   - 发音
     - 英 /'enkleɪv/

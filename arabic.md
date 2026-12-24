@@ -1,8 +1,13 @@
+![](./arabic.webp)
+
+---
+
 - Arabic
   - 发音
     - 英 /'ærəbik/
     - 美 /ˈærəbɪk/
   - 词义
+    - adj. 阿拉伯的；阿拉伯语的
     - n. 阿拉伯语
       - the language or writing of the Arabs, which is the main language of North Africa and the Middle East
   - 短语

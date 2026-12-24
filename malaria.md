@@ -1,3 +1,7 @@
+![](./malaria.webp)
+
+---
+
 - malaria
   - 发音
     - 英 /mə'leərɪə/

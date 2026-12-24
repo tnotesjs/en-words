@@ -1,3 +1,7 @@
+![](./reiterate.webp)
+
+---
+
 - reiterate
   - 发音
     - 英 /ri'ɪtəreɪt/

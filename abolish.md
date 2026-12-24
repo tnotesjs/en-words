@@ -1,3 +1,7 @@
+![](./abolish.webp)
+
+---
+
 - abolish
   - 发音
     - 英 /ə'bɑːlɪʃ/

@@ -1,8 +1,13 @@
+![](./antibiotic.webp)
+
+---
+
 - antibiotic
   - 发音
     - 英 /ˌæntibaɪ'ɑːtɪk/
     - 美 /,æntɪbaɪ'ɑtɪk; ˌæntaɪ-/
   - 词义
+    - n. 抗生素
     - adj. 抗菌的
   - 记忆
     - anti(反) + bio(生命) + tic → 抗生素

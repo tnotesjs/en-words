@@ -1,3 +1,7 @@
+![](./surroundings.webp)
+
+---
+
 - surroundings
   - 发音
     - 英 /sə'raundɪŋz/

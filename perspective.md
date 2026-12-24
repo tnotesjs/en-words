@@ -1,3 +1,7 @@
+![](./perspective.webp)
+
+---
+
 - perspective
   - 发音
     - 英 /pər'spektɪv/

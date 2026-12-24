@@ -1,0 +1,33 @@
+![](./x-ray.webp)
+
+---
+
+- X-ray
+  - 发音
+    - 英 /ˈeks reɪ/
+    - 美 /ˈeks reɪ/
+  - 词义
+    - n. X 射线，X 光；X 光照片；X 光检查；像 X 光一样（能看透外表）；（无线电通讯中使用的）字母 X 的代码词
+      - electromagnetic radiation of short wavelength produced when high-speed electrons strike a solid target
+    - v. 用 X 光拍片（或检查）
+      - examine by taking x-rays
+    - adj. X 光的；与 X 射线有关的
+  - 近义词
+    - n. [物]射线；射线照片
+      - ray
+      - radiograph
+    - adj. X光的；与X射线有关的
+      - rontgen
+  - 短语
+    - x-ray diffraction X射线衍射
+    - x-ray photoelectron spectroscopy [光谱]X射线光电子能谱学
+    - x-ray machine X光机；爱克斯光机
+    - chest x-ray 胸部x光片；胸腔X 光摄影
+    - x-ray film x射线胶片；爱克斯光片
+    - x-ray tube 爱克斯光管；爱克斯射线管
+    - x-ray crystallography X射线结晶学；X射线晶体学
+  - 例句
+    - I had to go for an X-ray. 我得去做X光检查。
+    - The X-ray showed there was no break in his leg. X光照片显示他的腿没有骨折。
+    - A clerk had slipped the wrong tab on Tony's X-ray. 一位职员失手把一个错误的标签贴到了托尼的X光片上。
+  - 补充

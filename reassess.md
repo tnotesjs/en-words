@@ -1,3 +1,7 @@
+![](./reassess.webp)
+
+---
+
 - reassess
   - 发音
     - 英 /ˌriːə'ses/

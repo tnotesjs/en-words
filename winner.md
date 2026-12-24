@@ -1,3 +1,7 @@
+![](./winner.webp)
+
+---
+
 - winner
   - 发音
     - 英 /'wɪnə/

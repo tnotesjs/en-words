@@ -1,8 +1,14 @@
+![](./play.webp)
+
+---
+
 - Play
   - 发音
     - 英 /pleɪ/
     - 美 /ple/
   - 词义
+    - v. 玩；演奏；播放
+      - to do things for enjoyment, or to perform music
     - n. 剧本；戏剧
       - a story that is written to be performed by actors, especially in a theatre
   - 同根词

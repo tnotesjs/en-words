@@ -1,3 +1,7 @@
+![](./registered.webp)
+
+---
+
 - registered
   - 发音
     - 英 /'redʒistəd/

@@ -1,3 +1,7 @@
+![](./arrange.webp)
+
+---
+
 - arrange
   - 发音
     - 英 /ə'reɪndʒ/

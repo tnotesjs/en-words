@@ -1,3 +1,7 @@
+![](./certainly.webp)
+
+---
+
 - certainly
   - 发音
     - 英 /ˈsəːt(ə)nli/

@@ -1,3 +1,7 @@
+![](./glove.webp)
+
+---
+
 - glove
   - 发音
     - 英 /glʌv/

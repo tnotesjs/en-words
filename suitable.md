@@ -1,3 +1,7 @@
+![](./suitable.webp)
+
+---
+
 - suitable
   - 发音
     - 英 /'suːtəb(ə)l/

@@ -1,3 +1,7 @@
+![](./heroic.webp)
+
+---
+
 - heroic
   - 发音
     - 英 /hɪ'rəʊɪk/

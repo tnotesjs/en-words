@@ -1,8 +1,13 @@
+![](./stick.webp)
+
+---
+
 - stick
   - 发音
     - 英 /stɪk/
     - 美 /stɪk/
   - 词义
+    - n. 棍；棒
     - v. (stuck,stuck)粘；粘贴
       - to attach something to something else using a substance, or to become attached to a surface
   - 同根词

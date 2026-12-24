@@ -1,3 +1,7 @@
+![](./cassette.webp)
+
+---
+
 - cassette
   - 发音
     - 英 /kə'set/

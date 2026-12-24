@@ -1,3 +1,7 @@
+![](./humble.webp)
+
+---
+
 - humble
   - 发音
     - 英 /'hʌmbl/

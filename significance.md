@@ -1,3 +1,7 @@
+![](./significance.webp)
+
+---
+
 - significance
   - 发音
     - 英 /sɪg'nɪfɪk(ə)ns/

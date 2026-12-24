@@ -1,8 +1,14 @@
+![](./only.webp)
+
+---
+
 - only
   - 发音
     - 英 /'əʊnlɪ/
     - 美 /onlɪ/
   - 词义
+    - adj. 唯一的
+      - used to say that there is one person or thing and no others
     - adv. 仅仅；只
       - not more than a particular number, age etc
   - 同根词

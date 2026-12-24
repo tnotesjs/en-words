@@ -1,3 +1,7 @@
+![](./location.webp)
+
+---
+
 - location
   - 发音
     - 英 /lə(ʊ)'keɪʃ(ə)n/

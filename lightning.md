@@ -1,3 +1,7 @@
+![](./lightning.webp)
+
+---
+
 - lightning
   - 发音
     - 英 /'laɪtnɪŋ/

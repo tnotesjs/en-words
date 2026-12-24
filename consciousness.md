@@ -1,3 +1,7 @@
+![](./consciousness.webp)
+
+---
+
 - consciousness
   - 发音
     - 英 /'kɒnʃəsnɪs/

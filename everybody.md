@@ -1,3 +1,7 @@
+![](./everybody.webp)
+
+---
+
 - everybody
   - 发音
     - 英 /'evrɪbɒdɪ/

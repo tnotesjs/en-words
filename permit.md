@@ -1,3 +1,7 @@
+![](./permit.webp)
+
+---
+
 - permit
   - 发音
     - 英 /pə'mɪt/

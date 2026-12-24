@@ -1,3 +1,7 @@
+![](./insistence.webp)
+
+---
+
 - insistence
   - 发音
     - 英 /ɪn'sɪstəns/

@@ -1,3 +1,7 @@
+![](./overtake.webp)
+
+---
+
 - overtake
   - 发音
     - 英 /əʊvə'teɪk/

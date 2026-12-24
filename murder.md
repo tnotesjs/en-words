@@ -1,3 +1,7 @@
+![](./murder.webp)
+
+---
+
 - murder
   - 发音
     - 英 /'mɜːdə/

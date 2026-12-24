@@ -1,3 +1,7 @@
+![](./disappointing.webp)
+
+---
+
 - disappointing
   - 发音
     - 英 /dɪsə'pɒɪntɪŋ/

@@ -1,3 +1,7 @@
+![](./recruit.webp)
+
+---
+
 - recruit
   - 发音
     - 英 /rɪ'kruːt/

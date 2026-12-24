@@ -1,3 +1,7 @@
+![](./boost.webp)
+
+---
+
 - boost
   - 发音
     - 英 /buːst/

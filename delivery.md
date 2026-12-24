@@ -1,3 +1,7 @@
+![](./delivery.webp)
+
+---
+
 - delivery
   - 发音
     - 英 /dɪ'lɪv(ə)rɪ/

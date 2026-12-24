@@ -1,3 +1,7 @@
+![](./advisable.webp)
+
+---
+
 - advisable
   - 发音
     - 英 /əd'vaɪzəbl/

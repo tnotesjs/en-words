@@ -1,3 +1,7 @@
+![](./fertile.webp)
+
+---
+
 - fertile
   - 发音
     - 英 /'fɜːrtl/

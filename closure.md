@@ -1,3 +1,7 @@
+![](./closure.webp)
+
+---
+
 - closure
   - 发音
     - 英 /'kləʊʒə/

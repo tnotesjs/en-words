@@ -1,3 +1,7 @@
+![](./religion.webp)
+
+---
+
 - religion
   - 发音
     - 英 /rɪ'lɪdʒən/

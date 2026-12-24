@@ -1,3 +1,7 @@
+![](./vibrate.webp)
+
+---
+
 - vibrate
   - 发音
     - 英 /'vaɪbreɪt/

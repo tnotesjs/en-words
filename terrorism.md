@@ -1,3 +1,7 @@
+![](./terrorism.webp)
+
+---
+
 - terrorism
   - 发音
     - 英 /'terərɪzəm/

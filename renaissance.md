@@ -1,3 +1,7 @@
+![](./renaissance.webp)
+
+---
+
 - renaissance
   - 发音
     - 英 /'renəsɑːns/

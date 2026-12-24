@@ -1,3 +1,7 @@
+![](./criterion.webp)
+
+---
+
 - criterion
   - 发音
     - 英 /kraɪ'tɪriən/

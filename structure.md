@@ -1,3 +1,7 @@
+![](./structure.webp)
+
+---
+
 - structure
   - 发音
     - 英 /'strʌktʃə/

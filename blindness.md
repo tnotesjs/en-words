@@ -1,3 +1,7 @@
+![](./blindness.webp)
+
+---
+
 - blindness
   - 发音
     - 英 /'blaɪndnəs/

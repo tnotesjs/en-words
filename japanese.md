@@ -1,3 +1,7 @@
+![](./japanese.webp)
+
+---
+
 - Japanese
   - 发音
     - 英 /ˌdʒæpə'ni:z/

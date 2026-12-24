@@ -1,3 +1,7 @@
+![](./rectangular.webp)
+
+---
+
 - rectangular
   - 发音
     - 英 /rek'tæŋgjʊlə/

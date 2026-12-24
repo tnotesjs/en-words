@@ -1,3 +1,7 @@
+![](./exist.webp)
+
+---
+
 - exist
   - 发音
     - 英 /ɪg'zɪst; eg-/

@@ -1,3 +1,7 @@
+![](./extension.webp)
+
+---
+
 - extension
   - 发音
     - 英 /ɪk'stenʃn/

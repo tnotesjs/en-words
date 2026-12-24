@@ -1,3 +1,7 @@
+![](./desperate.webp)
+
+---
+
 - desperate
   - 发音
     - 英 /'despərət/

@@ -1,3 +1,7 @@
+![](./migrate.webp)
+
+---
+
 - migrate
   - 发音
     - 英 /'maɪgreɪt/

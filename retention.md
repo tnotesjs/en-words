@@ -1,3 +1,7 @@
+![](./retention.webp)
+
+---
+
 - retention
   - 发音
     - 英 /rɪ'tenʃ(ə)n/

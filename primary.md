@@ -1,8 +1,14 @@
+![](./primary.webp)
+
+---
+
 - primary
   - 发音
     - 英 /'praɪm(ə)rɪ/
     - 美 /'praɪmɛri/
   - 词义
+    - adj. 主要的；首要的
+      - main or most important
     - adj. 初等的；初级的
       - relating to the education of children between 5 and 11 years old
   - 记忆

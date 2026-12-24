@@ -1,3 +1,7 @@
+![](./scrutinize.webp)
+
+---
+
 - scrutinize
   - 发音
     - 英 /'skruːtənaɪz/

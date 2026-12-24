@@ -1,8 +1,14 @@
+![](./sign.webp)
+
+---
+
 - sign
   - 发音
     - 英 /saɪn/
     - 美 /saɪn/
   - 词义
+    - v. 签名；签署
+      - to write your signature on something
     - n. 迹象；标志；招牌
       - an event, fact etc that shows that something is happening or that something is true or exists
   - 记忆

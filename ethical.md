@@ -1,3 +1,7 @@
+![](./ethical.webp)
+
+---
+
 - ethical
   - 发音
     - 英 /'eθɪkl/

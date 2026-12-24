@@ -1,3 +1,7 @@
+![](./stadium.webp)
+
+---
+
 - stadium
   - 发音
     - 英 /'steɪdɪəm/

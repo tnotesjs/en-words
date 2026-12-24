@@ -1,3 +1,7 @@
+![](./rouse.webp)
+
+---
+
 - rouse
   - 发音
     - 英 /rauz/

@@ -1,3 +1,7 @@
+![](./reflection.webp)
+
+---
+
 - reflection
   - 发音
     - 英 /rɪ'flekʃn/

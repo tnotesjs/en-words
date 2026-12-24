@@ -1,0 +1,35 @@
+![](./written.webp)
+
+---
+
+- written
+  - 发音
+    - 英 /ˈrɪtn/
+    - 美 /ˈrɪtn/
+  - 词义
+    - adj. 书面的，（协议、规定、法律等）成文的，（测验、工作等）书面的
+      - set down in writing in any of various ways
+    - v. 书写；写作；写信（write 的过去分词形式）
+  - 同根词
+    - n. writing 书写；作品；著作；[法] 笔迹
+    - v. writing 书写（write的ing形式）
+    - vi. write 写，写字；写作，作曲；写信
+    - vt. write 写，书写；写信给；著述
+  - 近义词
+    - adj. 书面的，成文的；文字的
+      - printed
+      - documented
+  - 短语
+    - written by 由…所写
+    - written english 书面英语
+    - written consent 书面同意；同意书
+    - written notice 书面通知
+    - written form 书写形式
+    - written language 书面语；书面语言
+    - written permission 书面许可证；签单
+    - written statement 书面声明；文告
+  - 例句
+    - Her written English is impeccable. 她写的英语无可挑剔。
+    - I'm sorry I haven't written to you for so long. 真抱歉，我这么长时间未给你写信了。
+    - She has written the foreword to a book of recipes. 她为一本食谱写了前言。
+  - 补充

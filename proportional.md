@@ -1,3 +1,7 @@
+![](./proportional.webp)
+
+---
+
 - proportional
   - 发音
     - 英 /prə'pɔːʃ(ə)n(ə)l/

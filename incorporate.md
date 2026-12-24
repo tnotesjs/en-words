@@ -1,7 +1,11 @@
+![](./incorporate.webp)
+
+---
+
 - incorporate
   - 发音
     - 英 /ɪn'kɔːrpəreɪt/
-    - 美 /undefined/
+    - 美 /ɪn'kɔːrpəreɪt/
   - 词义
     - vt. 纳入，合并；包含；吸收；注册成立
       - to include something as part of a group, system, plan etc

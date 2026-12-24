@@ -1,3 +1,7 @@
+![](./scoring.webp)
+
+---
+
 - scoring
   - 发音
     - 英 /'skɔːrɪŋ/

@@ -1,3 +1,7 @@
+![](./warning.webp)
+
+---
+
 - warning
   - 发音
     - 英 /'wɔːnɪŋ/

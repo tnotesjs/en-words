@@ -1,3 +1,7 @@
+![](./bitterly.webp)
+
+---
+
 - bitterly
   - 发音
     - 英 /'bɪtəlɪ/

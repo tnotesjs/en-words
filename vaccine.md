@@ -1,3 +1,7 @@
+![](./vaccine.webp)
+
+---
+
 - vaccine
   - 发音
     - 英 /væk'siːn/

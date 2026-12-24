@@ -1,3 +1,7 @@
+![](./inclination.webp)
+
+---
+
 - inclination
   - 发音
     - 英 /ˌɪnklɪ'neɪʃn/

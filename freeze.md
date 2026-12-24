@@ -1,3 +1,7 @@
+![](./freeze.webp)
+
+---
+
 - freeze
   - 发音
     - 英 /friːz/

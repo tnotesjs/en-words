@@ -1,8 +1,13 @@
+![](./case.webp)
+
+---
+
 - case
   - 发音
     - 英 /keɪs/
     - 美 /kes/
   - 词义
+    - n. 案件；箱子
     - n. 事例,情形
       - an example of a particular situation or of something happening
   - 同根词

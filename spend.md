@@ -1,3 +1,7 @@
+![](./spend.webp)
+
+---
+
 - spend
   - 发音
     - 英 /spend/

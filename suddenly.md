@@ -1,3 +1,7 @@
+![](./suddenly.webp)
+
+---
+
 - suddenly
   - 发音
     - 英 /ˈsʌdnlɪ/

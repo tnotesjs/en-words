@@ -1,3 +1,7 @@
+![](./expire.webp)
+
+---
+
 - expire
   - 发音
     - 英 /ɪk'spaɪər/

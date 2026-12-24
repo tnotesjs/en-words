@@ -1,3 +1,7 @@
+![](./attention.webp)
+
+---
+
 - attention
   - 发音
     - 英 /ə'tenʃ(ə)n/

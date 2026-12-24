@@ -1,3 +1,7 @@
+![](./setup.webp)
+
+---
+
 - setup
   - 发音
     - 英 /'setʌp/

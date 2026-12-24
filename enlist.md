@@ -1,3 +1,7 @@
+![](./enlist.webp)
+
+---
+
 - enlist
   - 发音
     - 英 /ɪn'lɪst/
@@ -17,4 +21,6 @@
       - recruit
   - 短语
     - enlist in v. 应募，参军
+  - 例句
+    - He decided to enlist in the army. 他决定参军。
   - 补充

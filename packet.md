@@ -1,3 +1,7 @@
+![](./packet.webp)
+
+---
+
 - packet
   - 发音
     - 英 /'pækɪt/

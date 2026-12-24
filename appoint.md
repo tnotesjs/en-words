@@ -1,3 +1,7 @@
+![](./appoint.webp)
+
+---
+
 - appoint
   - 发音
     - 英 /ə'pɒɪnt/

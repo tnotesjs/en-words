@@ -1,3 +1,7 @@
+![](./monkey.webp)
+
+---
+
 - monkey
   - 发音
     - 英 /'mʌŋkɪ/

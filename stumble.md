@@ -1,3 +1,7 @@
+![](./stumble.webp)
+
+---
+
 - stumble
   - 发音
     - 英 /'stʌmbl/

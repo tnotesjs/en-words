@@ -1,3 +1,7 @@
+![](./educated.webp)
+
+---
+
 - educated
   - 发音
     - 英 /'edʒukeɪtɪd/

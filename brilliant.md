@@ -1,3 +1,7 @@
+![](./brilliant.webp)
+
+---
+
 - brilliant
   - 发音
     - 英 /'brɪliənt/

@@ -1,3 +1,7 @@
+![](./psychologist.webp)
+
+---
+
 - psychologist
   - 发音
     - 英 /saɪ'kɒlədʒɪst/

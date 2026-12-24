@@ -1,3 +1,7 @@
+![](./pardon.webp)
+
+---
+
 - pardon
   - 发音
     - 英 /ˈpɑːdn/

@@ -1,3 +1,7 @@
+![](./absurd.webp)
+
+---
+
 - absurd
   - 发音
     - 英 /əb'sɜːrd/

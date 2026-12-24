@@ -1,3 +1,7 @@
+![](./afford.webp)
+
+---
+
 - afford
   - 发音
     - 英 /ə'fɔːd/

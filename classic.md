@@ -1,3 +1,7 @@
+![](./classic.webp)
+
+---
+
 - classic
   - 发音
     - 英 /'klæsɪk/

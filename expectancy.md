@@ -1,3 +1,7 @@
+![](./expectancy.webp)
+
+---
+
 - expectancy
   - 发音
     - 英 /ɪk'spekt(ə)nsɪ; ek-/

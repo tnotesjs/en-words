@@ -1,9 +1,14 @@
+![](./aim.webp)
+
+---
+
 - aim
   - 发音
     - 英 /eɪm/
     - 美 /em/
   - 词义
-    - n. 目标v对瞄准,打算
+    - n. 目标
+    - v. 对瞄准,打算
       - to point a gun or weapon at someone or something you want to shoot
   - 同根词
     - adj. aimless 没有目标的；无目的的

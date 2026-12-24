@@ -1,3 +1,7 @@
+![](./autobiography.webp)
+
+---
+
 - autobiography
   - 发音
     - 英 /ɔːtəbaɪ'ɒgrəfɪ/

@@ -1,3 +1,7 @@
+![](./skillful.webp)
+
+---
+
 - skillful
   - 发音
     - 英 /'skilful/

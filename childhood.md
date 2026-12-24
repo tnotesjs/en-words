@@ -1,3 +1,7 @@
+![](./childhood.webp)
+
+---
+
 - childhood
   - 发音
     - 英 /'tʃaɪldhʊd/

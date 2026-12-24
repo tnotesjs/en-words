@@ -1,3 +1,7 @@
+![](./autopsy.webp)
+
+---
+
 - autopsy
   - 发音
     - 英 /'ɔːtɔpsi/

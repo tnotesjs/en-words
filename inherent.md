@@ -1,3 +1,7 @@
+![](./inherent.webp)
+
+---
+
 - inherent
   - 发音
     - 英 /ɪn'hɪrənt/

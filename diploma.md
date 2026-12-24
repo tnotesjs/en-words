@@ -1,3 +1,7 @@
+![](./diploma.webp)
+
+---
+
 - diploma
   - 发音
     - 英 /dɪ'pləʊmə/

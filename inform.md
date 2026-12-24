@@ -1,3 +1,7 @@
+![](./inform.webp)
+
+---
+
 - inform
   - 发音
     - 英 /ɪn'fɔːrm/

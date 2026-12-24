@@ -1,3 +1,7 @@
+![](./modernity.webp)
+
+---
+
 - modernity
   - 发音
     - 英 /mə'dɜːrnəti/

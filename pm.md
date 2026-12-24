@@ -1,7 +1,13 @@
+![](./pm.webp)
+
+---
+
 - PM
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˌpiː ˈem/
+    - 美 /ˌpiː ˈem/
   - 词义
-    - abbr. （拉）下午（PostMeridiem，等于afternoon）；调相（PhaseModulation）
+    - abbr. 下午（post meridiem）；首相（prime minister）
+  - 例句
+    - The meeting starts at 3 pm. 会议下午三点开始。
   - 补充

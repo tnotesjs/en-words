@@ -1,3 +1,7 @@
+![](./drunk.webp)
+
+---
+
 - drunk
   - 发音
     - 英 /drʌŋk/

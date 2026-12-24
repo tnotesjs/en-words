@@ -1,3 +1,7 @@
+![](./fundraising.webp)
+
+---
+
 - fundraising
   - 发音
     - 英 /'fʌndˌreiziŋ/

@@ -1,3 +1,7 @@
+![](./alphabet.webp)
+
+---
+
 - alphabet
   - 发音
     - 英 /'ælfəbet/

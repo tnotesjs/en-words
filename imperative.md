@@ -1,3 +1,7 @@
+![](./imperative.webp)
+
+---
+
 - imperative
   - 发音
     - 英 /ɪm'perətɪv/

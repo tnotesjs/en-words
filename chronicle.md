@@ -1,3 +1,7 @@
+![](./chronicle.webp)
+
+---
+
 - chronicle
   - 发音
     - 英 /'krɑːnɪkl/

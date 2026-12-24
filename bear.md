@@ -1,8 +1,13 @@
+![](./bear.webp)
+
+---
+
 - bear
   - 发音
     - 英 /beə/
     - 美 /bɛr/
   - 词义
+    - v. 忍受；承担；生育
     - n. 熊
       - a large strong animal with thick fur, that eats flesh, fruit, and insects
   - 记忆

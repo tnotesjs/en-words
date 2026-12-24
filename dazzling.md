@@ -1,3 +1,7 @@
+![](./dazzling.webp)
+
+---
+
 - dazzling
   - 发音
     - 英 /'dæzlɪŋ/

@@ -1,3 +1,7 @@
+![](./systemic.webp)
+
+---
+
 - systemic
   - 发音
     - 英 /sɪ'stemɪk; -'stiːm-/

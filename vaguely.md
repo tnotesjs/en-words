@@ -1,9 +1,13 @@
+![](./vaguely.webp)
+
+---
+
 - vaguely
   - 发音
     - 英 /'veɪglɪ/
     - 美 /'veɡli/
   - 词义
-    - adv. 含糊地,暧昧地
+    - adv. 含糊地；模糊地
       - not clearly or exactly
   - 同根词
     - adj. vague 模糊的；含糊的；不明确的；暧昧的

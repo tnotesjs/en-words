@@ -1,8 +1,14 @@
+![](./globe.webp)
+
+---
+
 - globe
   - 发音
     - 英 /gləʊb/
     - 美 /ɡlob/
   - 词义
+    - n. 地球
+      - the Earth
     - n. 球体,地球仪
       - a round object with a map of the Earth drawn on it
   - 同根词

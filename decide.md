@@ -1,3 +1,7 @@
+![](./decide.webp)
+
+---
+
 - decide
   - 发音
     - 英 /dɪ'saɪd/

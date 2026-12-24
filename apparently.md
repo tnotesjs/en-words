@@ -1,9 +1,13 @@
+![](./apparently.webp)
+
+---
+
 - apparently
   - 发音
     - 英 /ə'pærəntlɪ/
     - 美 /ə'pærəntli/
   - 词义
-    - adv. 据说
+    - adv. 显然；看来；据说
       - used to say that you have heard that something is true, although you are not completely sure about it
   - 同根词
     - adj. apparent 显然的；表面上的

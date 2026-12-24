@@ -1,3 +1,7 @@
+![](./killer.webp)
+
+---
+
 - killer
   - 发音
     - 英 /'kɪlə/

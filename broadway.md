@@ -1,9 +1,14 @@
+![](./broadway.webp)
+
+---
+
 - broadway
   - 发音
     - 英 /'brɔːdweɪ/
     - 美 /ˈbrɔːdˌweɪ/
   - 词义
-    - n& a. 百老汇大街(的)
+    - n. 百老汇大街
+    - adj. 百老汇的
   - 短语
     - broadway musical 百老汇音乐剧
     - broadway show 百老汇歌舞剧

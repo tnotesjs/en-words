@@ -1,3 +1,7 @@
+![](./strawberry.webp)
+
+---
+
 - strawberry
   - 发音
     - 英 /'strɔːb(ə)rɪ/

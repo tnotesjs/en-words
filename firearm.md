@@ -1,3 +1,7 @@
+![](./firearm.webp)
+
+---
+
 - firearm
   - 发音
     - 英 /'faɪərɑːm/

@@ -1,3 +1,7 @@
+![](./lens.webp)
+
+---
+
 - lens
   - 发音
     - 英 /lenz/

@@ -1,3 +1,7 @@
+![](./depict.webp)
+
+---
+
 - depict
   - 发音
     - 英 /dɪ'pɪkt/

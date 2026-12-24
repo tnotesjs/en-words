@@ -1,3 +1,7 @@
+![](./obtain.webp)
+
+---
+
 - obtain
   - 发音
     - 英 /əb'teɪn/

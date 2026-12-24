@@ -1,8 +1,14 @@
+![](./ad.webp)
+
+---
+
 - AD
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /æd/
+    - 美 /æd/
   - 词义
+    - n. 广告（advertisement 的缩略）
+    - abbr. 公元（Anno Domini）
       - used to show that a date is a particular number of years after the birth of Christ
   - 短语
     - ad hoc adj. 特别的；临时；专设

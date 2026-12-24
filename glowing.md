@@ -1,3 +1,7 @@
+![](./glowing.webp)
+
+---
+
 - glowing
   - 发音
     - 英 /'glouɪŋ/

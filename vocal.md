@@ -1,3 +1,7 @@
+![](./vocal.webp)
+
+---
+
 - vocal
   - 发音
     - 英 /'voukl/

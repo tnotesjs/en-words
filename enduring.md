@@ -1,3 +1,7 @@
+![](./enduring.webp)
+
+---
+
 - enduring
   - 发音
     - 英 /ɪn'durɪŋ/

@@ -1,8 +1,14 @@
+![](./english.webp)
+
+---
+
 - English
   - 发音
     - 英 /'ɪŋɡlɪʃ/
     - 美 /'ɪŋɡlɪʃ/
   - 词义
+    - adj. 英国的；英语的
+      - relating to England or the English language
     - n. 英语
       - the language used in Britain, the US, Australia, and some other countries
     - adj. 来自英格兰的

@@ -1,3 +1,7 @@
+![](./valve.webp)
+
+---
+
 - valve
   - 发音
     - 英 /vælv/

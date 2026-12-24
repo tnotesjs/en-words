@@ -1,3 +1,7 @@
+![](./extraordinary.webp)
+
+---
+
 - extraordinary
   - 发音
     - 英 /ɪk'strɔːrdəneri/

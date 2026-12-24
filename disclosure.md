@@ -1,3 +1,7 @@
+![](./disclosure.webp)
+
+---
+
 - disclosure
   - 发音
     - 英 /dɪs'kləʊʒə/

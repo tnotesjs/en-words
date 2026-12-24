@@ -1,3 +1,7 @@
+![](./cosmic.webp)
+
+---
+
 - cosmic
   - 发音
     - 英 /'kɑːzmɪk/

@@ -1,10 +1,16 @@
+![](./ground.webp)
+
+---
+
 - ground
   - 发音
     - 英 /graʊnd/
     - 美 /ɡraʊnd/
   - 词义
+    - n. 理由；场地
+      - a reason for what you say or do, or an area of land used for a particular purpose
     - n. 地面
-      - a situation in which something develops quickly or successfully
+      - the surface of the earth
   - 同根词
     - adj. grinding 磨的；刺耳的；令人难以忍受的
     - n. grind 磨；苦工作

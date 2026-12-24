@@ -1,3 +1,7 @@
+![](./diesel.webp)
+
+---
+
 - diesel
   - 发音
     - 英 /'diːz(ə)l/

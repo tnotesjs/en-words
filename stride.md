@@ -1,3 +1,7 @@
+![](./stride.webp)
+
+---
+
 - stride
   - 发音
     - 英 /straɪd/

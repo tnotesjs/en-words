@@ -1,3 +1,7 @@
+![](./electronic.webp)
+
+---
+
 - electronic
   - 发音
     - 英 /ɪˌlekˈtrɒnɪk/

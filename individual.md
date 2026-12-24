@@ -1,3 +1,7 @@
+![](./individual.webp)
+
+---
+
 - individual
   - 发音
     - 英 /ˌɪndɪ'vɪdʒuəl/

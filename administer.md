@@ -1,3 +1,7 @@
+![](./administer.webp)
+
+---
+
 - administer
   - 发音
     - 英 /əd'mɪnɪstər/

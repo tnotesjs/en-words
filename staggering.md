@@ -1,3 +1,7 @@
+![](./staggering.webp)
+
+---
+
 - staggering
   - 发音
     - 英 /'stægərɪŋ/

@@ -1,3 +1,7 @@
+![](./insurgent.webp)
+
+---
+
 - insurgent
   - 发音
     - 英 /in'səːdʒənt/

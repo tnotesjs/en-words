@@ -1,3 +1,7 @@
+![](./regarding.webp)
+
+---
+
 - regarding
   - 发音
     - 英 /rɪ'gɑːdɪŋ/

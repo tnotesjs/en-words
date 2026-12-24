@@ -1,3 +1,7 @@
+![](./journalist.webp)
+
+---
+
 - journalist
   - 发音
     - 英 /'dʒɜːn(ə)lɪst/

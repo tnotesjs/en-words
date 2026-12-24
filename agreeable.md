@@ -1,3 +1,7 @@
+![](./agreeable.webp)
+
+---
+
 - agreeable
   - 发音
     - 英 /ə'griːəbl/

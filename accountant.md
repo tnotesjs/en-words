@@ -1,3 +1,7 @@
+![](./accountant.webp)
+
+---
+
 - accountant
   - 发音
     - 英 /ə'kaʊnt(ə)nt/

@@ -1,9 +1,13 @@
+![](./survive.webp)
+
+---
+
 - survive
   - 发音
     - 英 /sər'vaɪv/
     - 美 /sɚ'vaɪv/
   - 词义
-    - v. 幸免，幸存；继续存在，存货；艰难度过；比…长命
+    - v. 幸免，幸存；继续存在，存活；艰难度过；比…长命
       - If a person or living thing survives in a dangerous situation such as an accident or an illness, they do not die
   - 记忆
     - sur + viv(生活) + e → 活下来 → 幸存

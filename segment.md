@@ -1,3 +1,7 @@
+![](./segment.webp)
+
+---
+
 - segment
   - 发音
     - 英 /'segmənt/

@@ -1,3 +1,7 @@
+![](./family.webp)
+
+---
+
 - family
   - 发音
     - 英 /ˈfæməlɪ/

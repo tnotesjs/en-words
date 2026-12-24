@@ -1,3 +1,7 @@
+![](./aspect.webp)
+
+---
+
 - aspect
   - 发音
     - 英 /'æspekt/

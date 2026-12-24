@@ -1,3 +1,7 @@
+![](./hungry.webp)
+
+---
+
 - hungry
   - 发音
     - 英 /'hʌŋgrɪ/

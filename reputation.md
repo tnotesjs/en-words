@@ -1,3 +1,7 @@
+![](./reputation.webp)
+
+---
+
 - reputation
   - 发音
     - 英 /ˌrepju'teɪʃn/

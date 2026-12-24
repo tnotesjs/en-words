@@ -1,3 +1,7 @@
+![](./graceful.webp)
+
+---
+
 - graceful
   - 发音
     - 英 /'greɪsfʊl; -f(ə)l/

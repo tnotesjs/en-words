@@ -1,3 +1,7 @@
+![](./where.webp)
+
+---
+
 - where
   - 发音
     - 英 /weə/

@@ -1,3 +1,7 @@
+![](./deeply.webp)
+
+---
+
 - deeply
   - 发音
     - 英 /'diːplɪ/

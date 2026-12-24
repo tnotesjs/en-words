@@ -1,3 +1,7 @@
+![](./skull.webp)
+
+---
+
 - skull
   - 发音
     - 英 /skʌl/

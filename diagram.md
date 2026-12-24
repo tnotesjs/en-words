@@ -1,3 +1,7 @@
+![](./diagram.webp)
+
+---
+
 - diagram
   - 发音
     - 英 /'daɪəgræm/

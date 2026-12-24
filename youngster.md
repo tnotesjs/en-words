@@ -1,3 +1,7 @@
+![](./youngster.webp)
+
+---
+
 - youngster
   - 发音
     - 英 /'jʌŋstə/

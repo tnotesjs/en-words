@@ -1,3 +1,7 @@
+![](./verdict.webp)
+
+---
+
 - verdict
   - 发音
     - 英 /'vɜːrdɪkt/

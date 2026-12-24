@@ -1,9 +1,14 @@
+![](./bypass.webp)
+
+---
+
 - bypass
   - 发音
     - 英 /'baɪpɑːs/
     - 美 /'baɪpæs/
   - 词义
-    - v. 绕开,忽视n旁道
+    - v. 绕开,忽视
+    - n. 旁道
       - to avoid obeying a rule, system, or someone in an official position
   - 近义词
     - vt. 绕开；忽视；设旁路；迂回

@@ -1,3 +1,7 @@
+![](./relocate.webp)
+
+---
+
 - relocate
   - 发音
     - 英 /riːlə(ʊ)'keɪt/

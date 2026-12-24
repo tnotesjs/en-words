@@ -1,3 +1,7 @@
+![](./clown.webp)
+
+---
+
 - clown
   - 发音
     - 英 /klaʊn/

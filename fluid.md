@@ -1,3 +1,7 @@
+![](./fluid.webp)
+
+---
+
 - fluid
   - 发音
     - 英 /'fluːɪd/

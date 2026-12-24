@@ -1,3 +1,7 @@
+![](./violence.webp)
+
+---
+
 - violence
   - 发音
     - 英 /'vaɪəl(ə)ns/

@@ -1,3 +1,7 @@
+![](./institutional.webp)
+
+---
+
 - institutional
   - 发音
     - 英 /ɪnstɪ'tjuːʃ(ə)n(ə)l/

@@ -1,3 +1,7 @@
+![](./indicate.webp)
+
+---
+
 - indicate
   - 发音
     - 英 /'ɪndɪkeɪt/

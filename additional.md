@@ -1,3 +1,7 @@
+![](./additional.webp)
+
+---
+
 - additional
   - 发音
     - 英 /ə'dɪʃ(ə)n(ə)l/

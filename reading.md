@@ -1,3 +1,7 @@
+![](./reading.webp)
+
+---
+
 - reading
   - 发音
     - 英 /'riːdɪŋ/

@@ -1,3 +1,7 @@
+![](./peninsula.webp)
+
+---
+
 - peninsula
   - 发音
     - 英 /pə'nɪnsələ/

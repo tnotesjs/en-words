@@ -1,3 +1,7 @@
+![](./agenda.webp)
+
+---
+
 - agenda
   - 发音
     - 英 /ə'dʒendə/

@@ -1,8 +1,13 @@
+![](./as.webp)
+
+---
+
 - As
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /æz; əz/
+    - 美 /æz; əz/
   - 词义
+    - conj. 当……时；因为；如同
     - prep. 作为；当
       - used to say what job, duty, use, or appearance someone or something has
   - 近义词

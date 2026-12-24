@@ -1,3 +1,7 @@
+![](./severe.webp)
+
+---
+
 - severe
   - 发音
     - 英 /sɪ'vɪr/

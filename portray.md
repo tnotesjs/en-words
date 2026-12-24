@@ -1,3 +1,7 @@
+![](./portray.webp)
+
+---
+
 - portray
   - 发音
     - 英 /pɔːr'treɪ/

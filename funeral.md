@@ -1,3 +1,7 @@
+![](./funeral.webp)
+
+---
+
 - funeral
   - 发音
     - 英 /'fjuːn(ə)r(ə)l/

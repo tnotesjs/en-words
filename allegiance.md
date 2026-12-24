@@ -1,3 +1,7 @@
+![](./allegiance.webp)
+
+---
+
 - allegiance
   - 发音
     - 英 /ə'liːdʒəns/

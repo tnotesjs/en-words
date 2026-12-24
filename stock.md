@@ -1,3 +1,7 @@
+![](./stock.webp)
+
+---
+
 - stock
   - 发音
     - 英 /stɑːk/

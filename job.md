@@ -1,7 +1,11 @@
+![](./job.webp)
+
+---
+
 - job
   - 发音
     - 英 /dʒɒb/
-    - 美 /undefined/
+    - 美 /dʒɒb/
   - 词义
     - n. 工作
       - the regular paid work that you do for an employer

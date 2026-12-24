@@ -1,3 +1,7 @@
+![](./transnational.webp)
+
+---
+
 - transnational
   - 发音
     - 英 /ˌtrænz'næʃnəl/

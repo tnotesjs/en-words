@@ -1,3 +1,7 @@
+![](./indifference.webp)
+
+---
+
 - indifference
   - 发音
     - 英 /ɪn'dɪfrəns/

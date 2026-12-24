@@ -1,3 +1,7 @@
+![](./bankrupt.webp)
+
+---
+
 - bankrupt
   - 发音
     - 英 /'bæŋkrʌpt/

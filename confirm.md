@@ -1,3 +1,7 @@
+![](./confirm.webp)
+
+---
+
 - confirm
   - 发音
     - 英 /kən'fɜːrm/

@@ -1,3 +1,7 @@
+![](./expectation.webp)
+
+---
+
 - expectation
   - 发音
     - 英 /ekspek'teɪʃ(ə)n/

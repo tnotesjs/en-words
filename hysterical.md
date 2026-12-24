@@ -1,3 +1,7 @@
+![](./hysterical.webp)
+
+---
+
 - hysterical
   - 发音
     - 英 /hi'sterikəl/

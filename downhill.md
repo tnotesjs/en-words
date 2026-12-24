@@ -1,7 +1,11 @@
+![](./downhill.webp)
+
+---
+
 - downhill
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˌdaʊnˈhɪl/
+    - 美 /ˌdaʊnˈhɪl/
   - 词义
     - adv. 下坡；向下
   - 例句

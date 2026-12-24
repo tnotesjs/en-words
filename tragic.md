@@ -1,3 +1,7 @@
+![](./tragic.webp)
+
+---
+
 - tragic
   - 发音
     - 英 /'trædʒɪk/

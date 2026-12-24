@@ -1,3 +1,7 @@
+![](./lender.webp)
+
+---
+
 - lender
   - 发音
     - 英 /'lendə/

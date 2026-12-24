@@ -1,3 +1,7 @@
+![](./handwriting.webp)
+
+---
+
 - handwriting
   - 发音
     - 英 /'hændraɪtɪŋ/

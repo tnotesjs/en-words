@@ -1,3 +1,7 @@
+![](./fault.webp)
+
+---
+
 - fault
   - 发音
     - 英 /fɔːlt/

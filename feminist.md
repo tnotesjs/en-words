@@ -1,3 +1,7 @@
+![](./feminist.webp)
+
+---
+
 - feminist
   - 发音
     - 英 /'femənɪst/

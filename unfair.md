@@ -1,3 +1,7 @@
+![](./unfair.webp)
+
+---
+
 - unfair
   - 发音
     - 英 /ʌn'feə/

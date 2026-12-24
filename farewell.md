@@ -1,3 +1,7 @@
+![](./farewell.webp)
+
+---
+
 - farewell
   - 发音
     - 英 /feə'wel/

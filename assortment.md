@@ -1,3 +1,7 @@
+![](./assortment.webp)
+
+---
+
 - assortment
   - 发音
     - 英 /ə'sɔːrtmənt/

@@ -1,9 +1,14 @@
+![](./miniature.webp)
+
+---
+
 - miniature
   - 发音
     - 英 /'mɪnɪtʃə/
     - 美 /ˈmɪniətʃɚ; ˈmɪnɪtʃɚ/
   - 词义
-    - adj. 小型的，微小的n微小的模型
+    - adj. 小型的，微小的
+    - n. 微小的模型
       - much smaller than normal
   - 同根词
     - abbr. mini 微型汽车（minicar）；微型计算机（minicomputer）

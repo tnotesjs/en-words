@@ -1,3 +1,7 @@
+![](./incident.webp)
+
+---
+
 - incident
   - 发音
     - 英 /'ɪnsɪdənt/

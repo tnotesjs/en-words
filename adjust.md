@@ -1,3 +1,7 @@
+![](./adjust.webp)
+
+---
+
 - adjust
   - 发音
     - 英 /ə'dʒʌst/

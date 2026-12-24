@@ -1,3 +1,7 @@
+![](./belong.webp)
+
+---
+
 - belong
   - 发音
     - 英 /bɪ'lɒŋ/

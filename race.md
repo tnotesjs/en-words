@@ -1,8 +1,13 @@
+![](./race.webp)
+
+---
+
 - race
   - 发音
     - 英 /reɪs/
     - 美 /res/
   - 词义
+    - n. 种族；民族
     - n. 赛跑；比赛
       - a competition in which people or animals compete to run, drive etc fastest and finish first
   - 记忆

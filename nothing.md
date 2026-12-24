@@ -1,3 +1,7 @@
+![](./nothing.webp)
+
+---
+
 - nothing
   - 发音
     - 英 /'nʌθɪŋ/

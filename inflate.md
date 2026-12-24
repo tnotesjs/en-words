@@ -1,3 +1,7 @@
+![](./inflate.webp)
+
+---
+
 - inflate
   - 发音
     - 英 /ɪn'fleɪt/

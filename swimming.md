@@ -1,3 +1,7 @@
+![](./swimming.webp)
+
+---
+
 - swimming
   - 发音
     - 英 /'swɪmɪŋ/

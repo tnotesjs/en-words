@@ -1,3 +1,7 @@
+![](./parallel.webp)
+
+---
+
 - parallel
   - 发音
     - 英 /'pærəlel/

@@ -1,7 +1,11 @@
+![](./eve.webp)
+
+---
+
 - eve
   - 发音
     - 英 /iːv/
-    - 美 /undefined/
+    - 美 /iːv/
   - 词义
     - n. （尤指宗教节假日的）前夕；前夜
       - the night or day before an important day

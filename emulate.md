@@ -1,9 +1,13 @@
+![](./emulate.webp)
+
+---
+
 - emulate
   - 发音
     - 英 /'emjuleit/
     - 美 /'ɛmjulet/
   - 词义
-    - n. 仿效；超越
+    - v. 仿效；超越
   - 记忆
     - 来自emul (竞争) + ate → 与…竞争的目的不是仿效， 而是超越
   - 同根词

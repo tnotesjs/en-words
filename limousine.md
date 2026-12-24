@@ -1,3 +1,7 @@
+![](./limousine.webp)
+
+---
+
 - limousine
   - 发音
     - 英 /'lɪməziːn; ,lɪmə'ziːn/
@@ -7,4 +11,6 @@
       - a very large, expensive, and comfortable car, driven by someone who is paid to drive
   - 短语
     - limousine service 服务客车；豪华轿车服务
+  - 例句
+    - They arrived in a limousine. 他们坐豪华轿车到达。
   - 补充

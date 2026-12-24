@@ -1,3 +1,7 @@
+![](./anchor.webp)
+
+---
+
 - anchor
   - 发音
     - 英 /'æŋkər/

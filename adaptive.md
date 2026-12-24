@@ -1,3 +1,7 @@
+![](./adaptive.webp)
+
+---
+
 - adaptive
   - 发音
     - 英 /ə'dæptɪv/

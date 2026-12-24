@@ -1,3 +1,7 @@
+![](./makeshift.webp)
+
+---
+
 - makeshift
   - 发音
     - 英 /'meɪkʃɪft/

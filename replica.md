@@ -1,3 +1,7 @@
+![](./replica.webp)
+
+---
+
 - replica
   - 发音
     - 英 /'replɪkə/

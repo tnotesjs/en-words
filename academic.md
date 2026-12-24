@@ -1,3 +1,7 @@
+![](./academic.webp)
+
+---
+
 - academic
   - 发音
     - 英 /ˌækə'demɪk/

@@ -1,3 +1,7 @@
+![](./disable.webp)
+
+---
+
 - disable
   - 发音
     - 英 /dɪs'eɪb(ə)l/

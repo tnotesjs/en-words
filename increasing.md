@@ -1,0 +1,34 @@
+![](./increasing.webp)
+
+---
+
+- increasing
+  - 发音
+    - 英 /ɪnˈkriːsɪŋ/
+    - 美 /ɪnˈkriːsɪŋ/
+  - 词义
+    - adj. 日益增加的，越来越多的
+      - becoming greater in size, amount, or degree
+    - v. 增长，增强，增大（increase 的现在分词）
+  - 记忆
+    - in（向内）+ crease（增长）→ 向内增长 → 增加
+  - 同根词
+    - adv. increasingly 越来越多地；渐增地
+    - n. increase 增加，增长；提高
+    - vi. increase 增加，增大；繁殖
+    - vt. increase 增加，加大
+  - 近义词
+    - v. 增加，加大（increase的ing形式）
+      - adding
+      - building
+  - 短语
+    - increasing rate 增加率，增长率；递增率
+    - increasing cost [经]递增成本
+    - increasing returns 增加利润；报酬渐增
+    - increasing function 递增函数
+    - monotone increasing 单调递增
+  - 例句
+    - She came up with a new idea for increasing sales. 她想出了增加销售量的一个新招儿。
+    - They have hopes of increasing trade between the two regions. 他们抱有增加两个地区之间贸易的希望。
+    - Guests are returning in increasing numbers – a sure sign that we are on the right track. 回头客越来越多–一个我们做得对的确凿迹象。
+  - 补充

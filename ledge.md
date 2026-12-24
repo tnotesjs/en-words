@@ -1,3 +1,7 @@
+![](./ledge.webp)
+
+---
+
 - ledge
   - 发音
     - 英 /ledʒ/

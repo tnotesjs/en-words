@@ -1,3 +1,7 @@
+![](./sensation.webp)
+
+---
+
 - sensation
   - 发音
     - 英 /sen'seɪʃ(ə)n/

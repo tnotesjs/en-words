@@ -1,0 +1,34 @@
+![](./emerging.webp)
+
+---
+
+- emerging
+  - 发音
+    - 英 /ɪˈmɜːdʒɪŋ/
+    - 美 /ɪˈmɜːrdʒɪŋ/
+  - 词义
+    - adj. 新兴的，发展初期的
+      - coming into view
+    - v. 浮现，出现；显露，知悉；恢复过来，幸存下来（emerge 的现在分词）
+  - 记忆
+    - e（出）+ merg（沉，浸）→ 沉下去的东西出来 → 浮现，出现
+  - 同根词
+    - adj. emergent 紧急的；浮现的；意外的；自然发生的
+    - n. emergence 出现，浮现；发生；露头
+    - n. emersion 出现；脱出；[天] 复现
+    - vi. emerge 浮现；摆脱；暴露
+  - 近义词
+    - adj. 新兴的；出现的；形成的
+      - rising
+    - v. 形成；浮现；显露（emerge的ing形式）；由…中脱出
+      - forming
+  - 短语
+    - emerging market 新兴市场
+    - emerging economies 新兴经济
+    - emerging technology 新兴技术；新兴科技
+    - emerging industry n. 新兴产业
+  - 例句
+    - Asia's emerging economies will be on a self-sustaining cycle of growth. 亚洲的新兴经济体会出现自我维持的循环增长。
+    - Slowly but surely, these platforms create a bridge between traditional enterprises and this emerging economy. 这些平台缓慢而坚定地在传统企业和新兴经济体之间架起了一座桥梁。
+    - Demand for meat is rising in developing and emerging economies, especially in the Middle East, North Africa and Southeast Asia. 发展中国家和新兴经济体的肉类需求正持续增长，尤以中东、北非和东南亚地区为甚。
+  - 补充

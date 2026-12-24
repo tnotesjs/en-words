@@ -1,3 +1,7 @@
+![](./visual.webp)
+
+---
+
 - visual
   - 发音
     - 英 /'vɪʒuəl/

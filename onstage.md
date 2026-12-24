@@ -1,3 +1,7 @@
+![](./onstage.webp)
+
+---
+
 - onstage
   - 发音
     - 英 /ɒn'steɪdʒ/

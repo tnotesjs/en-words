@@ -1,3 +1,7 @@
+![](./certify.webp)
+
+---
+
 - certify
   - 发音
     - 英 /'sɜːtɪfaɪ/

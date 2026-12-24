@@ -1,3 +1,7 @@
+![](./independently.webp)
+
+---
+
 - independently
   - 发音
     - 英 /ˌɪndɪ'pendəntlɪ/

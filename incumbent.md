@@ -1,3 +1,7 @@
+![](./incumbent.webp)
+
+---
+
 - incumbent
   - 发音
     - 英 /in'kʌmbənt/

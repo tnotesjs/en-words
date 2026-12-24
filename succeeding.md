@@ -1,7 +1,11 @@
+![](./succeeding.webp)
+
+---
+
 - succeeding
   - 发音
     - 英 /sək'siːdɪŋ/
-    - 美 /undefined/
+    - 美 /sək'siːdɪŋ/
   - 词义
     - adj. 以后的，随后的
       - coming after something else

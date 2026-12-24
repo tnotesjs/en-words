@@ -1,3 +1,7 @@
+![](./microphone.webp)
+
+---
+
 - microphone
   - 发音
     - 英 /'maikrəfəun/

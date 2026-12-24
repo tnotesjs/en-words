@@ -1,0 +1,48 @@
+![](./passing.webp)
+
+---
+
+- passing
+  - 发音
+    - 英 /ˈpɑːsɪŋ/
+    - 美 /ˈpæsɪŋ/
+  - 词义
+    - n. （时间、岁月的）流逝，推移；（事物的）结束，（人的）亡故；（议案、法律等的）通过，批准；（体育比赛中的）传球；经过，路过
+      - (American football) a play that involves one player throwing the ball to a teammate
+    - adj. 暂时的，瞬间的；经过的，过往的；（考试、测验等的）及格的；（时间）流逝的；仓促的，随便的；（相似性）微小的；粗略的，不详的；传球的，与传球有关的
+      - lasting a very short time
+    - adv. 极其，非常
+      - to an extreme degree or extent
+    - v. 通过，走过；沿某方向前进，向某方向移动；使沿（某方向）移动，使达到（某位置）（pass 的现在分词）
+  - 近义词
+    - adj. 经过的；目前的；及格的；短暂的
+      - actual
+      - existing
+      - brief
+      - little
+      - transient
+    - n. 经过；及格；流逝；去世
+      - transit
+      - passed away
+    - adv. 非常
+      - extremely
+      - badly
+      - highly
+      - greatly
+      - too
+    - v. 通过；及格；许可；传送（pass的ing形式）
+      - licensing
+  - 短语
+    - passing through 穿越
+    - passing by 路过；错过；擦肩而过
+    - in passing 顺便
+    - passing glance 匆匆一瞥
+    - passing time 通过时间；超车所需时间；通行时间
+    - passing off 仿冒
+    - passing grade 及格分数；及格分；升级
+    - passing score 合格分数
+  - 例句
+    - I love him more with each passing day. 随着时间的流逝，我越发爱他了。
+    - I thought I'd drop in on you while I was passing. 我曾想路过时顺便来看看你。
+    - Every student in the class is capable of passing the exam. 班上每个同学都有能力通过这次考试。
+  - 补充

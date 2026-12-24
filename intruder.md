@@ -1,3 +1,7 @@
+![](./intruder.webp)
+
+---
+
 - intruder
   - 发音
     - 英 /ɪn'truːdə/

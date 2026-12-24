@@ -1,3 +1,7 @@
+![](./sophisticated.webp)
+
+---
+
 - sophisticated
   - 发音
     - 英 /sə'fɪstɪkeɪtɪd/

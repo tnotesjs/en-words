@@ -1,3 +1,7 @@
+![](./ignore.webp)
+
+---
+
 - ignore
   - 发音
     - 英 /ɪg'nɔːr/

@@ -1,3 +1,7 @@
+![](./carton.webp)
+
+---
+
 - carton
   - 发音
     - 英 /'kɑːt(ə)n/

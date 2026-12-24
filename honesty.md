@@ -1,3 +1,7 @@
+![](./honesty.webp)
+
+---
+
 - honesty
   - 发音
     - 英 /'ɒnɪstɪ/

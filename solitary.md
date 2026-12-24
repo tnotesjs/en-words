@@ -1,3 +1,7 @@
+![](./solitary.webp)
+
+---
+
 - solitary
   - 发音
     - 英 /'sɑːləteri/

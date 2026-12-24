@@ -1,3 +1,7 @@
+![](./harvest.webp)
+
+---
+
 - harvest
   - 发音
     - 英 /'hɑːvɪst/

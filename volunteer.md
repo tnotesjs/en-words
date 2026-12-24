@@ -1,8 +1,14 @@
+![](./volunteer.webp)
+
+---
+
 - volunteer
   - 发音
     - 英 /,vɒlən'tɪə/
     - 美 /,vɑlən'tɪr/
   - 词义
+    - v. 自愿做；志愿
+      - to offer to do something without being asked or paid
     - n. 志愿者
       - someone who does a job willingly without being paid
   - 记忆

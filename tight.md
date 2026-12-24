@@ -1,3 +1,7 @@
+![](./tight.webp)
+
+---
+
 - tight
   - 发音
     - 英 /taɪt/

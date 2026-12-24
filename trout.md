@@ -1,3 +1,7 @@
+![](./trout.webp)
+
+---
+
 - trout
   - 发音
     - 英 /traʊt/

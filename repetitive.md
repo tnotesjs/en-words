@@ -1,3 +1,7 @@
+![](./repetitive.webp)
+
+---
+
 - repetitive
   - 发音
     - 英 /rɪ'petɪtɪv/

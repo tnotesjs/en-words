@@ -1,3 +1,7 @@
+![](./piss.webp)
+
+---
+
 - piss
   - 发音
     - 英 /pɪs/
@@ -23,4 +27,6 @@
     - piss oneself 笑得不能自制
     - piss on 亵渎，故意对……表示不敬
     - piss off 立即走开；使…讨厌
+  - 例句
+    - The smell of piss filled the alley. 小巷里充满了尿味。
   - 补充

@@ -1,3 +1,7 @@
+![](./problem.webp)
+
+---
+
 - problem
   - 发音
     - 英 /'prɒbləm/

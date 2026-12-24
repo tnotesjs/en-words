@@ -1,3 +1,7 @@
+![](./fertility.webp)
+
+---
+
 - fertility
   - 发音
     - 英 /fə'tɪlɪtɪ; fɜː'tɪlɪtɪ/
@@ -18,4 +22,6 @@
   - 短语
     - soil fertility 土壤肥力；地力
     - fertility rate 生育率；人口出生率
+  - 例句
+    - The soil is known for its fertility. 这片土壤以肥沃著称。
   - 补充

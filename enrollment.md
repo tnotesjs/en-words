@@ -1,3 +1,7 @@
+![](./enrollment.webp)
+
+---
+
 - enrollment
   - 发音
     - 英 /ɪn'roulmənt/
@@ -19,4 +23,6 @@
   - 短语
     - school enrollment 入学注册
     - students enrollment 在校学生人数
+  - 例句
+    - Enrollment in the course is free. 这门课程可以免费注册。
   - 补充

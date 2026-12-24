@@ -1,3 +1,7 @@
+![](./inmate.webp)
+
+---
+
 - inmate
   - 发音
     - 英 /'ɪnmeɪt/

@@ -1,3 +1,7 @@
+![](./pesticide.webp)
+
+---
+
 - pesticide
   - 发音
     - 英 /'pestɪsaɪd/

@@ -1,3 +1,7 @@
+![](./swift.webp)
+
+---
+
 - swift
   - 发音
     - 英 /swɪft/

@@ -1,3 +1,7 @@
+![](./cruelty.webp)
+
+---
+
 - cruelty
   - 发音
     - 英 /'krʊəltɪ/

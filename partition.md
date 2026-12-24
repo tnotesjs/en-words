@@ -1,9 +1,14 @@
+![](./partition.webp)
+
+---
+
 - partition
   - 发音
     - 英 /pɑː'tɪʃ(ə)n/
     - 美 /pɑr'tɪʃən/
   - 词义
-    - v. 区分,分割n分割,划分
+    - v. 区分,分割
+    - n. 分割,划分
       - to divide a country, building, or room into two or more parts
   - 同根词
     - adj. part 部分的

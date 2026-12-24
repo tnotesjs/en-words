@@ -1,3 +1,7 @@
+![](./secure.webp)
+
+---
+
 - secure
   - 发音
     - 英 /sə'kjur/

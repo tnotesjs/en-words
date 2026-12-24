@@ -1,3 +1,7 @@
+![](./vague.webp)
+
+---
+
 - vague
   - 发音
     - 英 /veɪg/

@@ -1,3 +1,7 @@
+![](./momentarily.webp)
+
+---
+
 - momentarily
   - 发音
     - 英 /'məʊm(ə)nt(ə)rɪlɪ; ,məʊm(ə)n'terɪlɪ/

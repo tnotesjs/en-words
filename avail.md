@@ -1,3 +1,7 @@
+![](./avail.webp)
+
+---
+
 - avail
   - 发音
     - 英 /ə'veɪl/
@@ -28,4 +32,6 @@
     - avail of 利用
     - without avail 无用；徒劳地
     - of avail 有效，有用处
+  - 例句
+    - All his efforts were of no avail. 他的一切努力都没有用。
   - 补充

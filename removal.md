@@ -1,3 +1,7 @@
+![](./removal.webp)
+
+---
+
 - removal
   - 发音
     - 英 /rɪ'muːvl/

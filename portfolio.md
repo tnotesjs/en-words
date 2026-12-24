@@ -1,3 +1,7 @@
+![](./portfolio.webp)
+
+---
+
 - portfolio
   - 发音
     - 英 /pɔːt'fəuliəu/
@@ -23,4 +27,6 @@
     - asset portfolio 资产组合
     - portfolio manager 投资组合经理；组合基金经理；有价证券管理人
     - portfolio strategy 投资组合战略
+  - 例句
+    - She showed her portfolio to the interviewer. 她向面试官展示了作品集。
   - 补充

@@ -1,0 +1,37 @@
+![](./supposed.webp)
+
+---
+
+- supposed
+  - 发音
+    - 英 /səˈpəʊzd; səˈpəʊzɪd/
+    - 美 /səˈpoʊzd; səˈpoʊzɪd/
+  - 词义
+    - adj. 假定的，据说的；（be supposed to）应当，应该；被期望
+      - required or expected to do something
+    - v. 预期，推断；假定；认为（suppose 的过去式和过去分词形式）
+  - 记忆
+    - sup（在下面）+ pose（放置）→ 预先放置在下面的 → 假设
+  - 同根词
+    - adj. supposable 可假定的；想像得到的
+    - adj. suppositional 想像的；推想的；假定的
+    - adj. suppositious 假定的；假设的
+    - adv. supposedly 可能；按照推测；恐怕
+    - conj. suppose 假使…结果会怎样
+    - n. supposition 假定；推测；想像；见解
+    - n. supposal 推测，假定；想象
+    - vi. suppose 猜想；料想
+    - vt. suppose 假设；认为；让（虚拟语气）；推想
+  - 近义词
+    - adj. 假定的；被信以为真的；想象上的
+      - assumed
+      - presumptive
+    - v. 假定（suppose的过去分词）
+      - presumed
+  - 短语
+    - supposed to be 本应如此
+  - 例句
+    - Nobody is supposed to forget his own traditional culture. 没有人应该忘记自己的传统文化。
+    - Referees are supposed to pledge to be fair to all players. 裁判员应该宣誓公平对待所有的运动员。
+    - A man is not supposed to hurt a woman under any circumstances. 在任何情况下，男人都不应该伤害女人。
+  - 补充

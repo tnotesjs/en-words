@@ -1,3 +1,7 @@
+![](./prophet.webp)
+
+---
+
 - prophet
   - 发音
     - 英 /'prɑːfɪt/

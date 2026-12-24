@@ -1,3 +1,7 @@
+![](./expedition.webp)
+
+---
+
 - expedition
   - 发音
     - 英 /ˌekspə'dɪʃn/

@@ -1,3 +1,7 @@
+![](./laptop.webp)
+
+---
+
 - laptop
   - 发音
     - 英 /'læptɒp/

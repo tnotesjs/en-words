@@ -1,3 +1,7 @@
+![](./greed.webp)
+
+---
+
 - greed
   - 发音
     - 英 /griːd/

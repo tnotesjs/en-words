@@ -1,3 +1,7 @@
+![](./variable.webp)
+
+---
+
 - variable
   - 发音
     - 英 /'veriəbl/

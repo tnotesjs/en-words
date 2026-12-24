@@ -1,3 +1,7 @@
+![](./frustration.webp)
+
+---
+
 - frustration
   - 发音
     - 英 /frʌ'streɪʃn/

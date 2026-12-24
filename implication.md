@@ -1,3 +1,7 @@
+![](./implication.webp)
+
+---
+
 - implication
   - 发音
     - 英 /ˌɪmplɪ'keɪʃn/

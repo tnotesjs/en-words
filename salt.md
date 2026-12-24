@@ -1,3 +1,7 @@
+![](./salt.webp)
+
+---
+
 - salt
   - 发音
     - 英 /sɔːlt; sɒlt/

@@ -1,9 +1,13 @@
+![](./squarely.webp)
+
+---
+
 - squarely
   - 发音
     - 英 /'skweəlɪ/
     - 美 /'skwɛrli/
   - 词义
-    - adv. 方形地,直角地
+    - adv. 直接地；正好
       - directly and firmly
   - 同根词
     - adj. square 平方的；正方形的；直角的；正直的

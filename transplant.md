@@ -1,3 +1,7 @@
+![](./transplant.webp)
+
+---
+
 - transplant
   - 发音
     - 英 /træns'plɑːnt; trɑːns-; -nz-/

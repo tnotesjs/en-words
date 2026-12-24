@@ -1,3 +1,7 @@
+![](./consecutive.webp)
+
+---
+
 - consecutive
   - 发音
     - 英 /kən'sekjətɪv/

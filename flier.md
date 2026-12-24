@@ -1,3 +1,7 @@
+![](./flier.webp)
+
+---
+
 - flier
   - 发音
     - 英 /'flaɪə/
@@ -8,4 +12,6 @@
     - n. [航]飞行员；快车；飞行物；（美）广告传单
       - pilot
       - express
+  - 例句
+    - Someone handed me a flier on the street. 有人在街上递给我一张传单。
   - 补充

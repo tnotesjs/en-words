@@ -1,9 +1,13 @@
+![](./scenario.webp)
+
+---
+
 - scenario
   - 发音
     - 英 /sɪ'nɑːrɪəʊ/
     - 美 /sə'nærɪo/
   - 词义
-    - n. 剧情说明书，剧本
+    - n. 设想；可能出现的情况；剧本
       - a written description of the characters, place, and things that will happen in a film, play etc
   - 近义词
     - n. 方案；情节；剧本

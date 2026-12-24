@@ -1,3 +1,7 @@
+![](./eighth.webp)
+
+---
+
 - eighth
   - 发音
     - 英 /eɪtθ/

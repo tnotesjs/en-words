@@ -1,3 +1,7 @@
+![](./cubic.webp)
+
+---
+
 - cubic
   - 发音
     - 英 /'kjuːbɪk/

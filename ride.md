@@ -1,8 +1,14 @@
+![](./ride.webp)
+
+---
+
 - ride
   - 发音
     - 英 /raɪd/
     - 美 /raɪd/
   - 词义
+    - v. 骑；乘
+      - to sit on and control a bicycle, horse, or vehicle
     - n. 骑马；乘车
       - a journey in a vehicle, when you are not driving
   - 同根词

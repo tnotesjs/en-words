@@ -1,3 +1,7 @@
+![](./married.webp)
+
+---
+
 - married
   - 发音
     - 英 /'mærɪd/

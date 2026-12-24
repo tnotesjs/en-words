@@ -1,3 +1,7 @@
+![](./assorted.webp)
+
+---
+
 - assorted
   - 发音
     - 英 /ə'sɔːtɪd/

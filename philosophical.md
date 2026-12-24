@@ -1,3 +1,7 @@
+![](./philosophical.webp)
+
+---
+
 - philosophical
   - 发音
     - 英 /fɪlə'sɒfɪk(ə)l/

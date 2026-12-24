@@ -1,8 +1,16 @@
+![](./object.webp)
+
+---
+
 - object
   - 发音
     - 英 /'ɔbdʒikt/
     - 美 /'ɑbdʒɛkt/
   - 词义
+    - n. 目标；对象
+      - the purpose of a plan, action, or activity
+    - v. 反对
+      - to say that you disagree with something
     - n. 物体
       - a solid thing that you can hold, touch, or see but that is not alive
   - 同根词

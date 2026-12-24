@@ -1,7 +1,11 @@
+![](./utopian.webp)
+
+---
+
 - Utopian
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /juːˈtəʊpiən/
+    - 美 /juːˈtoʊpiən/
   - 词义
     - adj. 乌托邦式的，梦想的
       - Utopian is used to describe political or religious philosophies which claim that it is possible to build a new and perfect society in which everyone is happy

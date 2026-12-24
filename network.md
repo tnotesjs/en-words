@@ -1,3 +1,7 @@
+![](./network.webp)
+
+---
+
 - network
   - 发音
     - 英 /'netwɜːk/

@@ -1,3 +1,7 @@
+![](./province.webp)
+
+---
+
 - province
   - 发音
     - 英 /'prɒvɪns/

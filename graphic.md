@@ -1,3 +1,7 @@
+![](./graphic.webp)
+
+---
+
 - graphic
   - 发音
     - 英 /'græfɪk/

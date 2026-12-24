@@ -1,3 +1,7 @@
+![](./haven.webp)
+
+---
+
 - haven
   - 发音
     - 英 /'heɪvn/

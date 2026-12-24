@@ -1,3 +1,7 @@
+![](./tragedy.webp)
+
+---
+
 - tragedy
   - 发音
     - 英 /'trædʒədi/

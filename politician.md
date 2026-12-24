@@ -1,3 +1,7 @@
+![](./politician.webp)
+
+---
+
 - politician
   - 发音
     - 英 /pɒlɪ'tɪʃ(ə)n/

@@ -1,3 +1,7 @@
+![](./trunk.webp)
+
+---
+
 - trunk
   - 发音
     - 英 /trʌŋk/

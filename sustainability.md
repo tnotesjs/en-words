@@ -1,3 +1,7 @@
+![](./sustainability.webp)
+
+---
+
 - sustainability
   - 发音
     - 英 /sə,stenə'bɪlɪti/

@@ -1,3 +1,7 @@
+![](./modem.webp)
+
+---
+
 - modem
   - 发音
     - 英 /'moudem/

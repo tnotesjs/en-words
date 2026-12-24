@@ -1,3 +1,7 @@
+![](./pinch.webp)
+
+---
+
 - pinch
   - 发音
     - 英 /pɪntʃ/

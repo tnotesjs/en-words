@@ -1,3 +1,7 @@
+![](./caretaker.webp)
+
+---
+
 - caretaker
   - 发音
     - 英 /'keəteɪkə/

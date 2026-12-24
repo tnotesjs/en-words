@@ -1,3 +1,7 @@
+![](./accounting.webp)
+
+---
+
 - accounting
   - 发音
     - 英 /ə'kauntɪŋ/

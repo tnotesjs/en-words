@@ -1,8 +1,14 @@
+![](./hope.webp)
+
+---
+
 - hope
   - 发音
     - 英 /həʊp/
     - 美 /hop/
   - 词义
+    - n. 希望
+      - the feeling that you want something to happen and that it is possible
     - v. 希望
       - to want something to happen or be true and to believe that it is possible or likely
   - 同根词

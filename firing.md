@@ -1,3 +1,7 @@
+![](./firing.webp)
+
+---
+
 - firing
   - 发音
     - 英 /'faɪərɪŋ/

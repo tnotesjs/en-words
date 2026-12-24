@@ -1,3 +1,7 @@
+![](./instinctively.webp)
+
+---
+
 - instinctively
   - 发音
     - 英 /in'stiŋktivli/

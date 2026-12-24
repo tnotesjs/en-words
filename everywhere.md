@@ -1,3 +1,7 @@
+![](./everywhere.webp)
+
+---
+
 - everywhere
   - 发音
     - 英 /'evrɪweə/

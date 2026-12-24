@@ -1,3 +1,7 @@
+![](./housing.webp)
+
+---
+
 - housing
   - 发音
     - 英 /haʊzɪŋ/

@@ -1,3 +1,7 @@
+![](./chest.webp)
+
+---
+
 - chest
   - 发音
     - 英 /tʃest/

@@ -1,3 +1,7 @@
+![](./enormously.webp)
+
+---
+
 - enormously
   - 发音
     - 英 /ɪ'nɔːməslɪ/
@@ -12,4 +16,6 @@
       - hugely
       - considerably
       - remarkably
+  - 例句
+    - She answered enormously. 她极度地回答。
   - 补充

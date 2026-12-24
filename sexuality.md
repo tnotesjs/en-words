@@ -1,3 +1,7 @@
+![](./sexuality.webp)
+
+---
+
 - sexuality
   - 发音
     - 英 /sekʃʊ'ælətɪ; ,seksjʊ-/

@@ -1,3 +1,7 @@
+![](./fellow.webp)
+
+---
+
 - fellow
   - 发音
     - 英 /'feləʊ/

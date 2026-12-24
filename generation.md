@@ -1,3 +1,7 @@
+![](./generation.webp)
+
+---
+
 - generation
   - 发音
     - 英 /dʒenə'reɪʃ(ə)n/

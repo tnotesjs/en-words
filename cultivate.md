@@ -1,3 +1,7 @@
+![](./cultivate.webp)
+
+---
+
 - cultivate
   - 发音
     - 英 /'kʌltɪveɪt/

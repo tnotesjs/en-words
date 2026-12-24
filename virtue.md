@@ -1,3 +1,7 @@
+![](./virtue.webp)
+
+---
+
 - virtue
   - 发音
     - 英 /'vɜːrtʃuː/

@@ -1,8 +1,15 @@
+![](./cross.webp)
+
+---
+
 - cross
   - 发音
     - 英 /krɒs/
     - 美 /krɔs/
   - 词义
+    - v. 穿过；交叉
+      - to go from one side to the other
+    - n. 十字；交叉
     - adj. 生气的
       - angry or annoyed
   - 记忆
@@ -57,4 +64,6 @@
     - cross section area 截面积；切面面积
     - cross out 删去；注销
     - scattering cross section 散射截面
+  - 例句
+    - Look both ways before you cross the street. 过马路前要左右看。
   - 补充

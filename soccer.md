@@ -1,3 +1,7 @@
+![](./soccer.webp)
+
+---
+
 - soccer
   - 发音
     - 英 /'sɑːkər/

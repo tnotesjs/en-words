@@ -1,9 +1,14 @@
+![](./gain.webp)
+
+---
+
 - gain
   - 发音
     - 英 /geɪn/
     - 美 /ɡen/
   - 词义
-    - n&v. 获得,增益
+    - n. 收益；增加
+    - v. 获得；得到
       - to obtain or achieve something you want or need
   - 同根词
     - adj. gainful 唯利是图的；有利益的；赚钱的

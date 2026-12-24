@@ -1,3 +1,7 @@
+![](./concentration.webp)
+
+---
+
 - concentration
   - 发音
     - 英 /ˌkɑːnsn'treɪʃn/

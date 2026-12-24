@@ -1,3 +1,7 @@
+![](./choose.webp)
+
+---
+
 - choose
   - 发音
     - 英 /tʃuːz/

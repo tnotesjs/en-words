@@ -1,3 +1,7 @@
+![](./rocket.webp)
+
+---
+
 - rocket
   - 发音
     - 英 /'rɒkɪt/

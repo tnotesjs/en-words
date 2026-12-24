@@ -1,3 +1,7 @@
+![](./advancement.webp)
+
+---
+
 - advancement
   - 发音
     - 英 /əd'vɑːnsm(ə)nt/

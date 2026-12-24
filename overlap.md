@@ -1,3 +1,7 @@
+![](./overlap.webp)
+
+---
+
 - overlap
   - 发音
     - 英 /əʊvə'læp/

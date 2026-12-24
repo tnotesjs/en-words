@@ -1,3 +1,7 @@
+![](./disgusting.webp)
+
+---
+
 - disgusting
   - 发音
     - 英 /dɪs'gʌstɪŋ/

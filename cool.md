@@ -1,8 +1,13 @@
+![](./cool.webp)
+
+---
+
 - cool
   - 发音
     - 英 /kuːl/
     - 美 /kul/
   - 词义
+    - adj. 凉的；凉爽的
     - adj. 时髦的；酷的
       - very attractive, fashionable, interesting etc in a way that people admire – used in order to show approval
   - 记忆

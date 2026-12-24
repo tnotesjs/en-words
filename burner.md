@@ -1,3 +1,7 @@
+![](./burner.webp)
+
+---
+
 - burner
   - 发音
     - 英 /'bɜːnə/
@@ -32,4 +36,6 @@
     - pulverized coal burner 煤粉燃烧器
     - bunsen burner 本生灯，煤气喷灯
     - burner nozzle n. 喷灯嘴；燃烧器喷嘴
+  - 例句
+    - Turn off the gas burner. 把煤气灶关掉。
   - 补充

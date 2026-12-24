@@ -1,8 +1,14 @@
+![](./size.webp)
+
+---
+
 - size
   - 发音
     - 英 /saɪz/
     - 美 /saɪz/
   - 词义
+    - n. 大小；尺寸
+      - how big or small something is
     - n. 尺码；号
       - one of a set of standard measures according to which clothes and other goods are produced and sold
   - 同根词

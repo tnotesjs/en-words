@@ -1,3 +1,7 @@
+![](./scheme.webp)
+
+---
+
 - scheme
   - 发音
     - 英 /skiːm/

@@ -1,3 +1,7 @@
+![](./lettuce.webp)
+
+---
+
 - lettuce
   - 发音
     - 英 /'letɪs/

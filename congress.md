@@ -1,3 +1,7 @@
+![](./congress.webp)
+
+---
+
 - congress
   - 发音
     - 英 /'kɑːŋgrəs/

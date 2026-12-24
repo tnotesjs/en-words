@@ -1,3 +1,7 @@
+![](./vanish.webp)
+
+---
+
 - vanish
   - 发音
     - 英 /'vænɪʃ/

@@ -1,3 +1,7 @@
+![](./application.webp)
+
+---
+
 - application
   - 发音
     - 英 /ˌæplɪ'keɪʃn/

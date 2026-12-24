@@ -1,3 +1,7 @@
+![](./visitor.webp)
+
+---
+
 - visitor
   - 发音
     - 英 /'vɪzɪtə/

@@ -1,3 +1,7 @@
+![](./motto.webp)
+
+---
+
 - motto
   - 发音
     - 英 /'mɑːtou/

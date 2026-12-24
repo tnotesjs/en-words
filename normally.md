@@ -1,3 +1,7 @@
+![](./normally.webp)
+
+---
+
 - normally
   - 发音
     - 英 /'nɔːrməli/

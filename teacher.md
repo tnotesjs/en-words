@@ -1,3 +1,7 @@
+![](./teacher.webp)
+
+---
+
 - teacher
   - 发音
     - 英 /'tiːtʃə/

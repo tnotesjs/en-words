@@ -1,9 +1,14 @@
+![](./grope.webp)
+
+---
+
 - grope
   - 发音
     - 英 /grəʊp/
     - 美 /ɡrop/
   - 词义
-    - v. /n摸索
+    - v. 摸索
+    - n. 摸索
       - to try to find something that you cannot see by feeling with your hands
   - 同根词
     - adj. groping 探索的；暗中摸索的

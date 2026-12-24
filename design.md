@@ -1,3 +1,7 @@
+![](./design.webp)
+
+---
+
 - design
   - 发音
     - 英 /dɪ'zaɪn/

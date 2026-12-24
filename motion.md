@@ -1,3 +1,7 @@
+![](./motion.webp)
+
+---
+
 - motion
   - 发音
     - 英 /'mouʃn/

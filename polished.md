@@ -1,3 +1,7 @@
+![](./polished.webp)
+
+---
+
 - polished
   - 发音
     - 英 /'pɒlɪʃt/

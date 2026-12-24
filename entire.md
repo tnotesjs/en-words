@@ -1,3 +1,7 @@
+![](./entire.webp)
+
+---
+
 - entire
   - 发音
     - 英 /ɪn'taɪə; en-/

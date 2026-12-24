@@ -1,3 +1,7 @@
+![](./skillet.webp)
+
+---
+
 - skillet
   - 发音
     - 英 /'skɪlɪt/

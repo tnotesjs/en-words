@@ -1,3 +1,7 @@
+![](./symptom.webp)
+
+---
+
 - symptom
   - 发音
     - 英 /'sɪmptəm/

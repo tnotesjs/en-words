@@ -1,3 +1,7 @@
+![](./perpetuate.webp)
+
+---
+
 - perpetuate
   - 发音
     - 英 /pər'petʃueɪt/

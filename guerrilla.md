@@ -1,3 +1,7 @@
+![](./guerrilla.webp)
+
+---
+
 - guerrilla
   - 发音
     - 英 /gə'rɪlə/

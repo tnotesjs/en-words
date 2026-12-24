@@ -1,3 +1,7 @@
+![](./blond.webp)
+
+---
+
 - blond
   - 发音
     - 英 /blɒnd/

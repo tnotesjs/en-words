@@ -1,3 +1,7 @@
+![](./amaze.webp)
+
+---
+
 - amaze
   - 发音
     - 英 /ə'meɪz/

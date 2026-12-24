@@ -1,3 +1,7 @@
+![](./forearm.webp)
+
+---
+
 - forearm
   - 发音
     - 英 /'fɔːrɑːm/

@@ -1,3 +1,7 @@
+![](./proceeding.webp)
+
+---
+
 - proceeding
   - 发音
     - 英 /prəʊ'siːdɪŋ/

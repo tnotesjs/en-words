@@ -1,3 +1,7 @@
+![](./specially.webp)
+
+---
+
 - specially
   - 发音
     - 英 /'speʃəlɪ/

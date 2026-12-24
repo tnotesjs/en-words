@@ -1,3 +1,7 @@
+![](./evaporate.webp)
+
+---
+
 - evaporate
   - 发音
     - 英 /ɪ'væpəreɪt/

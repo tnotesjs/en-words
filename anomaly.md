@@ -1,3 +1,7 @@
+![](./anomaly.webp)
+
+---
+
 - anomaly
   - 发音
     - 英 /ə'nɑːməli/
@@ -8,7 +12,6 @@
   - 记忆
     - a(不) + nom(规则) + aly → 不合常规 → 反常， 异常
   - 同根词
-    - undefined. anomalously 不规则地
     - adj. anomalous 异常的；不规则的；不恰当的
     - adv. anomalously 反常地
     - n. anomie 社会的反常状态；混乱

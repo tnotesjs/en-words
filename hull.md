@@ -1,7 +1,11 @@
+![](./hull.webp)
+
+---
+
 - hull
   - 发音
     - 英 /hʌl/
-    - 美 /undefined/
+    - 美 /hʌl/
   - 词义
     - n. 外壳；船身，船体
       - the main part of a ship that goes in the water

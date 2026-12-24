@@ -1,3 +1,7 @@
+![](./paranoid.webp)
+
+---
+
 - paranoid
   - 发音
     - 英 /'pærənɒɪd/

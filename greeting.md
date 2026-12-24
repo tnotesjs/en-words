@@ -1,3 +1,7 @@
+![](./greeting.webp)
+
+---
+
 - greeting
   - 发音
     - 英 /'griːtɪŋ/

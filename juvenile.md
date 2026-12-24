@@ -1,3 +1,7 @@
+![](./juvenile.webp)
+
+---
+
 - juvenile
   - 发音
     - 英 /'dʒuːvənl/

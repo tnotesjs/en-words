@@ -1,3 +1,7 @@
+![](./predecessor.webp)
+
+---
+
 - predecessor
   - 发音
     - 英 /'predəsesər/

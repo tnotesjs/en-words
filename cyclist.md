@@ -1,3 +1,7 @@
+![](./cyclist.webp)
+
+---
+
 - cyclist
   - 发音
     - 英 /'saɪklɪst/

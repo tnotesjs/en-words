@@ -1,9 +1,14 @@
+![](./defensive.webp)
+
+---
+
 - defensive
   - 发音
     - 英 /dɪ'fensɪv/
     - 美 /dɪ'fɛnsɪv/
   - 词义
-    - n&a. 防御(的)
+    - n. 防御；守势
+    - adj. 防御的；防守的
   - 同根词
     - adj. defending 卫冕的；防御中的；防守型的
     - adj. defensible 可防御的；可辩护的；可拥护的

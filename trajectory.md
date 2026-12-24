@@ -1,3 +1,7 @@
+![](./trajectory.webp)
+
+---
+
 - trajectory
   - 发音
     - 英 /trə'dʒektəri/

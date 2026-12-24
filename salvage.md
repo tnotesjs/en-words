@@ -1,3 +1,7 @@
+![](./salvage.webp)
+
+---
+
 - salvage
   - 发音
     - 英 /'sælvidʒ/

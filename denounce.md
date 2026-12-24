@@ -1,3 +1,7 @@
+![](./denounce.webp)
+
+---
+
 - denounce
   - 发音
     - 英 /dɪ'nauns/

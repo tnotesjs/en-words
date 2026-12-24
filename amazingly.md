@@ -1,7 +1,11 @@
+![](./amazingly.webp)
+
+---
+
 - amazingly
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /əˈmeɪzɪŋli/
+    - 美 /əˈmeɪzɪŋli/
   - 词义
     - adv. 惊奇地,惊人地
   - 同根词

@@ -1,9 +1,14 @@
+![](./reel.webp)
+
+---
+
 - reel
   - 发音
     - 英 /riːl/
     - 美 /ril/
   - 词义
-    - n. 卷轴vt卷，绕
+    - n. 卷轴
+    - vt. 卷，绕
       - a round object onto which film, wire, a special string for fishing etc can be wound
   - 同根词
     - n. reeler 摇纱工；卷取机

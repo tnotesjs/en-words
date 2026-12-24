@@ -1,3 +1,7 @@
+![](./exciting.webp)
+
+---
+
 - exciting
   - 发音
     - 英 /ɪk'saɪtɪŋ; ek-/

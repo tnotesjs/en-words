@@ -1,3 +1,7 @@
+![](./legendary.webp)
+
+---
+
 - legendary
   - 发音
     - 英 /'ledʒ(ə)nd(ə)rɪ/

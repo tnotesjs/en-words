@@ -1,3 +1,7 @@
+![](./vehicle.webp)
+
+---
+
 - vehicle
   - 发音
     - 英 /'viːəkl/

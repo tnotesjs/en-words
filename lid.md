@@ -1,9 +1,14 @@
+![](./lid.webp)
+
+---
+
 - lid
   - 发音
     - 英 /lɪd/
     - 美 /lɪd/
   - 词义
-    - n. 盖子,vt给盖盖子
+    - n. 盖子
+    - vt. 给盖盖子
       - a cover for the open part of a pot, box, or other container
   - 同根词
     - adj. lidded 有盖子的；覆盖着的；有…眼睑的

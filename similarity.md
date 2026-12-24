@@ -1,3 +1,7 @@
+![](./similarity.webp)
+
+---
+
 - similarity
   - 发音
     - 英 /sɪmə'lærətɪ/

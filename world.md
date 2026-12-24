@@ -1,3 +1,7 @@
+![](./world.webp)
+
+---
+
 - world
   - 发音
     - 英 /wɜːld/

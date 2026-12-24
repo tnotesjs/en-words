@@ -1,3 +1,7 @@
+![](./liter.webp)
+
+---
+
 - liter
   - 发音
     - 英 /ˈli:tə(r)/

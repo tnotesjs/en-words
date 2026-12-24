@@ -1,3 +1,7 @@
+![](./camper.webp)
+
+---
+
 - camper
   - 发音
     - 英 /'kæmpə(r)/

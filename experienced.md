@@ -1,3 +1,7 @@
+![](./experienced.webp)
+
+---
+
 - experienced
   - 发音
     - 英 /ɪk'spɪərɪənst; ek-/

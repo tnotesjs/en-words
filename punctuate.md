@@ -1,3 +1,7 @@
+![](./punctuate.webp)
+
+---
+
 - punctuate
   - 发音
     - 英 /'pʌŋktjueit/

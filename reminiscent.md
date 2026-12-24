@@ -1,3 +1,7 @@
+![](./reminiscent.webp)
+
+---
+
 - reminiscent
   - 发音
     - 英 /ˌremi'nisənt/

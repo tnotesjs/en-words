@@ -1,3 +1,7 @@
+![](./ponder.webp)
+
+---
+
 - ponder
   - 发音
     - 英 /'pɑːndər/

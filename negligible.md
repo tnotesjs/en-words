@@ -1,3 +1,7 @@
+![](./negligible.webp)
+
+---
+
 - negligible
   - 发音
     - 英 /'neglɪdʒəbl/

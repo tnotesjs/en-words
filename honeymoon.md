@@ -1,3 +1,7 @@
+![](./honeymoon.webp)
+
+---
+
 - honeymoon
   - 发音
     - 英 /'hʌnɪmuːn/

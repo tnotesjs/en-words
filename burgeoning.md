@@ -1,3 +1,7 @@
+![](./burgeoning.webp)
+
+---
+
 - burgeoning
   - 发音
     - 英 /'bɜ:dʒənɪŋ/

@@ -1,3 +1,7 @@
+![](./psychologically.webp)
+
+---
+
 - psychologically
   - 发音
     - 英 /saɪ'kɒlədʒɪklɪ/

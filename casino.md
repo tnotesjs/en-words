@@ -1,3 +1,7 @@
+![](./casino.webp)
+
+---
+
 - casino
   - 发音
     - 英 /kə'siːnəʊ/

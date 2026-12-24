@@ -1,3 +1,7 @@
+![](./barrel.webp)
+
+---
+
 - barrel
   - 发音
     - 英 /'bærəl/

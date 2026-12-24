@@ -1,3 +1,7 @@
+![](./recruitment.webp)
+
+---
+
 - recruitment
   - 发音
     - 英 /rɪ'kruːtm(ə)nt/
@@ -21,4 +25,6 @@
     - recruitment drive 入伍记（游戏）
     - recruitment methods 招聘方法
     - recruitment policy 招聘政策
+  - 例句
+    - The company started a recruitment drive. 公司开始了招聘活动。
   - 补充

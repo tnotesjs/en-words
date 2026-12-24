@@ -1,3 +1,7 @@
+![](./amusement.webp)
+
+---
+
 - amusement
   - 发音
     - 英 /ə'mjuːzmənt/

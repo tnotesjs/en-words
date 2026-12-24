@@ -1,3 +1,7 @@
+![](./bankruptcy.webp)
+
+---
+
 - bankruptcy
   - 发音
     - 英 /'bæŋkrʌptsɪ/

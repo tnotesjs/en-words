@@ -1,3 +1,7 @@
+![](./guilty.webp)
+
+---
+
 - guilty
   - 发音
     - 英 /'gɪlti/

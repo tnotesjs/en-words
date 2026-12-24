@@ -1,3 +1,7 @@
+![](./undercover.webp)
+
+---
+
 - undercover
   - 发音
     - 英 /ʌndə'kʌvə; 'ʌndə-/

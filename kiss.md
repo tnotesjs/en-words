@@ -1,9 +1,14 @@
+![](./kiss.webp)
+
+---
+
 - kiss
   - 发音
     - 英 /kɪs/
     - 美 /kɪs/
   - 词义
-    - v & n. 吻；亲吻
+    - v. 吻；亲吻
+    - n. 吻；亲吻
       - to touch someone with your lips as a greeting, to show them love, or as part of a sexual relationship
   - 记忆
     - 王力宏《盖世英雄》专辑中的一首歌Kiss Goodbye

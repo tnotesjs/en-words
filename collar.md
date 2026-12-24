@@ -1,3 +1,7 @@
+![](./collar.webp)
+
+---
+
 - collar
   - 发音
     - 英 /'kɒlə/

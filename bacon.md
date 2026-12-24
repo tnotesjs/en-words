@@ -1,3 +1,7 @@
+![](./bacon.webp)
+
+---
+
 - bacon
   - 发音
     - 英 /'beɪkən/

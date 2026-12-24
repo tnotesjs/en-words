@@ -1,3 +1,7 @@
+![](./harass.webp)
+
+---
+
 - harass
   - 发音
     - 英 /'hærəs/

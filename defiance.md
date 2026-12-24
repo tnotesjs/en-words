@@ -1,3 +1,7 @@
+![](./defiance.webp)
+
+---
+
 - defiance
   - 发音
     - 英 /dɪ'faɪəns/

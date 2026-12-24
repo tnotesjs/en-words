@@ -1,9 +1,13 @@
+![](./avenue.webp)
+
+---
+
 - avenue
   - 发音
     - 英 /'ævənjuː/
     - 美 /'ævənu/
   - 词义
-    - n. 途径，手段；大街
+    - n. 大街；途径，手段
       - used in the names of streets in a town or city
   - 近义词
     - n. [公路]大街；[建]林荫大道

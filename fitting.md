@@ -1,9 +1,14 @@
+![](./fitting.webp)
+
+---
+
 - fitting
   - 发音
     - 英 /'fɪtɪŋ/
     - 美 /'fɪtɪŋ/
   - 词义
-    - adj. 适合的n试穿，装配
+    - adj. 适合的
+    - n. 试穿，装配
       - right for a particular situation or occasion
   - 同根词
     - adj. fit 健康的；合适的；恰当的；准备好的

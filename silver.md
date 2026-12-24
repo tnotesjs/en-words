@@ -1,8 +1,14 @@
+![](./silver.webp)
+
+---
+
 - silver
   - 发音
     - 英 /'sɪlvə/
     - 美 /'sɪlvɚ/
   - 词义
+    - n. 银
+      - a valuable shiny grey-white metal used for making jewellery, coins etc
     - adj. 银灰色的；银制的
       - made of silver
   - 同根词

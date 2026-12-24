@@ -1,9 +1,13 @@
+![](./etc.webp)
+
+---
+
 - etc
   - 发音
     - 英 /ɪt'setərə, et-/
     - 美 /ɪt'sɛtərə, ɛt-/
   - 词义
-    - adv. 诸如此类的事物；等等；etcetera的缩写
+    - adv. 等等；诸如此类（etcetera的缩写）
   - 近义词
     - adv. 等等，及其他
       - so on and so forth

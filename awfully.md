@@ -1,3 +1,7 @@
+![](./awfully.webp)
+
+---
+
 - awfully
   - 发音
     - 英 /'ɔːfʊlɪ/

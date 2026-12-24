@@ -1,3 +1,7 @@
+![](./voltage.webp)
+
+---
+
 - voltage
   - 发音
     - 英 /'voultɪdʒ/

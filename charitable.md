@@ -1,3 +1,7 @@
+![](./charitable.webp)
+
+---
+
 - charitable
   - 发音
     - 英 /'tʃærɪtəb(ə)l/

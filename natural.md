@@ -1,8 +1,14 @@
+![](./natural.webp)
+
+---
+
 - natural
   - 发音
     - 英 /ˈnætʃrəl/
     - 美 /'nætʃrəl/
   - 词义
+    - adj. 自然的；天然的
+      - existing in nature and not caused, made, or controlled by people
     - adj. 大自然的
       - existing in nature and not caused, made, or controlled by people
   - 同根词

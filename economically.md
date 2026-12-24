@@ -1,3 +1,7 @@
+![](./economically.webp)
+
+---
+
 - economically
   - 发音
     - 英 /iːkə'nɒmɪklɪ/

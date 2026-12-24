@@ -1,3 +1,7 @@
+![](./analyst.webp)
+
+---
+
 - analyst
   - 发音
     - 英 /'æn(ə)lɪst/

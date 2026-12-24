@@ -1,3 +1,7 @@
+![](./imminent.webp)
+
+---
+
 - imminent
   - 发音
     - 英 /'ɪmɪnənt/

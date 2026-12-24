@@ -1,3 +1,7 @@
+![](./useful.webp)
+
+---
+
 - useful
   - 发音
     - 英 /'juːsfʊl; -f(ə)l/

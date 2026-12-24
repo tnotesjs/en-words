@@ -1,3 +1,7 @@
+![](./defend.webp)
+
+---
+
 - defend
   - 发音
     - 英 /dɪ'fend/

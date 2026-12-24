@@ -1,3 +1,7 @@
+![](./entice.webp)
+
+---
+
 - entice
   - 发音
     - 英 /ɪn'taɪs; en-/

@@ -1,3 +1,7 @@
+![](./inhabitant.webp)
+
+---
+
 - inhabitant
   - 发音
     - 英 /ɪn'hæbɪt(ə)nt/

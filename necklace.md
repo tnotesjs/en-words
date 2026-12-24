@@ -1,3 +1,7 @@
+![](./necklace.webp)
+
+---
+
 - necklace
   - 发音
     - 英 /'neklɪs/

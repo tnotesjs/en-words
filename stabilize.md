@@ -1,3 +1,7 @@
+![](./stabilize.webp)
+
+---
+
 - stabilize
   - 发音
     - 英 /'steɪbəlaɪz/

@@ -1,3 +1,7 @@
+![](./celery.webp)
+
+---
+
 - celery
   - 发音
     - 英 /'selərɪ/

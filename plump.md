@@ -1,3 +1,7 @@
+![](./plump.webp)
+
+---
+
 - plump
   - 发音
     - 英 /plʌmp/

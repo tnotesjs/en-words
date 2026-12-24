@@ -1,3 +1,7 @@
+![](./damned.webp)
+
+---
+
 - damned
   - 发音
     - 英 /dæmd/

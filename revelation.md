@@ -1,3 +1,7 @@
+![](./revelation.webp)
+
+---
+
 - revelation
   - 发音
     - 英 /ˌrevə'leiʃən/

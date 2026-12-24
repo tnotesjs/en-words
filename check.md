@@ -1,3 +1,7 @@
+![](./check.webp)
+
+---
+
 - check
   - 发音
     - 英 /tʃek/

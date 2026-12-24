@@ -1,3 +1,7 @@
+![](./drawing.webp)
+
+---
+
 - drawing
   - 发音
     - 英 /'drɔː(r)ɪŋ/

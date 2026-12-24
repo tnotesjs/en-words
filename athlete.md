@@ -1,3 +1,7 @@
+![](./athlete.webp)
+
+---
+
 - athlete
   - 发音
     - 英 /'æθliːt/

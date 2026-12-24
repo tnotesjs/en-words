@@ -1,3 +1,7 @@
+![](./organic.webp)
+
+---
+
 - organic
   - 发音
     - 英 /ɔːr'gænɪk/

@@ -1,8 +1,14 @@
+![](./park.webp)
+
+---
+
 - park
   - 发音
     - 英 /pɑːk/
     - 美 /pɑrk/
   - 词义
+    - n. 公园
+      - a public area of land with grass and trees
     - v. 停放（车）；泊（车）
       - to put a car or other vehicle in a particular place for a period of time
   - 记忆

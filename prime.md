@@ -1,3 +1,7 @@
+![](./prime.webp)
+
+---
+
 - prime
   - 发音
     - 英 /praɪm/

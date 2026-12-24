@@ -1,3 +1,7 @@
+![](./balance.webp)
+
+---
+
 - balance
   - 发音
     - 英 /'bæləns/

@@ -1,3 +1,7 @@
+![](./burst.webp)
+
+---
+
 - burst
   - 发音
     - 英 /bɜːst/

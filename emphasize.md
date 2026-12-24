@@ -1,3 +1,7 @@
+![](./emphasize.webp)
+
+---
+
 - emphasize
   - 发音
     - 英 /'emfəsaɪz/

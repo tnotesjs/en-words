@@ -1,3 +1,7 @@
+![](./pressure.webp)
+
+---
+
 - pressure
   - 发音
     - 英 /'preʃə/

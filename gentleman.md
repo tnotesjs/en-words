@@ -1,3 +1,7 @@
+![](./gentleman.webp)
+
+---
+
 - gentleman
   - 发音
     - 英 /'dʒent(ə)lmən/

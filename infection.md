@@ -1,3 +1,7 @@
+![](./infection.webp)
+
+---
+
 - infection
   - 发音
     - 英 /ɪn'fekʃn/

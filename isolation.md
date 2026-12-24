@@ -1,3 +1,7 @@
+![](./isolation.webp)
+
+---
+
 - isolation
   - 发音
     - 英 /aɪsə'leɪʃ(ə)n/

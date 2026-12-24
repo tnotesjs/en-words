@@ -1,3 +1,7 @@
+![](./warehouse.webp)
+
+---
+
 - warehouse
   - 发音
     - 英 /'werhaus/

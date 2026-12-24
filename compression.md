@@ -1,3 +1,7 @@
+![](./compression.webp)
+
+---
+
 - compression
   - 发音
     - 英 /kəm'preʃ(ə)n/

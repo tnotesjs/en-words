@@ -1,3 +1,7 @@
+![](./founder.webp)
+
+---
+
 - founder
   - 发音
     - 英 /'faʊndə(r)/

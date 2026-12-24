@@ -1,3 +1,7 @@
+![](./segregation.webp)
+
+---
+
 - segregation
   - 发音
     - 英 /,segrɪ'geɪʃ(ə)n/

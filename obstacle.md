@@ -1,3 +1,7 @@
+![](./obstacle.webp)
+
+---
+
 - obstacle
   - 发音
     - 英 /'ɑːbstəkl/

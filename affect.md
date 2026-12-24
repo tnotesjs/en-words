@@ -1,3 +1,7 @@
+![](./affect.webp)
+
+---
+
 - affect
   - 发音
     - 英 /ə'fekt/

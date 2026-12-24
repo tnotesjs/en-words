@@ -1,3 +1,7 @@
+![](./awkward.webp)
+
+---
+
 - awkward
   - 发音
     - 英 /'ɔːkwərd/

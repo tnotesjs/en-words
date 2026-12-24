@@ -1,3 +1,7 @@
+![](./horizontal.webp)
+
+---
+
 - horizontal
   - 发音
     - 英 /ˌhɔːrə'zɑːntl/

@@ -1,3 +1,7 @@
+![](./prescription.webp)
+
+---
+
 - prescription
   - 发音
     - 英 /prɪ'skrɪpʃn/

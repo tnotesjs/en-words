@@ -1,3 +1,7 @@
+![](./properly.webp)
+
+---
+
 - properly
   - 发音
     - 英 /'prɒp(ə)lɪ/

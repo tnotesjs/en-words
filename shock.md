@@ -1,9 +1,14 @@
+![](./shock.webp)
+
+---
+
 - shock
   - 发音
     - 英 /ʃɒk/
     - 美 /ʃɑk/
   - 词义
-    - n&v. 震动；震惊
+    - n. 震动；震惊
+    - v. 震动；震惊
       - if something that happens is a shock, you did not expect it, and it makes you feel very surprised, and usually upset
   - 同根词
     - adj. shocked 震惊的；震撼的

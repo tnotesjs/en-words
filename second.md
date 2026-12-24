@@ -1,8 +1,13 @@
+![](./second.webp)
+
+---
+
 - second
   - 发音
     - 英 /'sek(ə)nd/
     - 美 /'sɛkənd/
   - 词义
+    - n. 秒
     - num. 第二
   - 同根词
     - adj. secondary 第二的；中等的；次要的；中级的

@@ -1,3 +1,7 @@
+![](./bipartisan.webp)
+
+---
+
 - bipartisan
   - 发音
     - 英 /ˌbaipɑːti'zæn/

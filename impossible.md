@@ -1,3 +1,7 @@
+![](./impossible.webp)
+
+---
+
 - impossible
   - 发音
     - 英 /ɪm'pɒsɪb(ə)l/

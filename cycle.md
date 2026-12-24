@@ -1,3 +1,7 @@
+![](./cycle.webp)
+
+---
+
 - cycle
   - 发音
     - 英 /'saɪk(ə)l/

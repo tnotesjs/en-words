@@ -1,3 +1,7 @@
+![](./transition.webp)
+
+---
+
 - transition
   - 发音
     - 英 /træn'zɪʃn/

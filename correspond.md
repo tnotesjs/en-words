@@ -1,3 +1,7 @@
+![](./correspond.webp)
+
+---
+
 - correspond
   - 发音
     - 英 /ˌkɔːrə'spɑːnd/

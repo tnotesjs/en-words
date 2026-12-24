@@ -1,3 +1,7 @@
+![](./discrete.webp)
+
+---
+
 - discrete
   - 发音
     - 英 /dɪ'skriːt/

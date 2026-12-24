@@ -1,7 +1,11 @@
+![](./richness.webp)
+
+---
+
 - richness
   - 发音
-    - 英 /undefined/
-    - 美 /undefined/
+    - 英 /ˈrɪtʃnəs/
+    - 美 /ˈrɪtʃnəs/
   - 词义
     - n. 富饶；富裕
       - if something has richness, it contains a lot of interesting things

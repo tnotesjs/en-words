@@ -1,3 +1,7 @@
+![](./earnings.webp)
+
+---
+
 - earnings
   - 发音
     - 英 /'ɜːnɪŋz/

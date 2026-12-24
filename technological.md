@@ -1,3 +1,7 @@
+![](./technological.webp)
+
+---
+
 - technological
   - 发音
     - 英 /ˌteknə'lɑːdʒɪkl/

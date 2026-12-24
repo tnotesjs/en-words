@@ -1,3 +1,7 @@
+![](./external.webp)
+
+---
+
 - external
   - 发音
     - 英 /ɪk'stɜːrnl/

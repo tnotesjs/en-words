@@ -1,3 +1,7 @@
+![](./elapse.webp)
+
+---
+
 - elapse
   - 发音
     - 英 /ɪ'læps/

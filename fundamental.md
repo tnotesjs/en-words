@@ -1,3 +1,7 @@
+![](./fundamental.webp)
+
+---
+
 - fundamental
   - 发音
     - 英 /ˌfʌndə'mentl/

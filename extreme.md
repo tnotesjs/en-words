@@ -1,3 +1,7 @@
+![](./extreme.webp)
+
+---
+
 - extreme
   - 发音
     - 英 /ɪk'striːm/

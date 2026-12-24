@@ -1,8 +1,14 @@
+![](./gas.webp)
+
+---
+
 - gas
   - 发音
     - 英 /gæs/
     - 美 /ɡæs/
   - 词义
+    - n. 汽油
+      - a liquid obtained from petroleum, used especially as a fuel for cars
     - n. 气体
       - a substance such as air, which is not solid or liquid, and usually cannot be seen
   - 同根词

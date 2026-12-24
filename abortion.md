@@ -1,3 +1,7 @@
+![](./abortion.webp)
+
+---
+
 - abortion
   - 发音
     - 英 /ə'bɔːʃ(ə)n/

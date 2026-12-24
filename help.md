@@ -1,3 +1,7 @@
+![](./help.webp)
+
+---
+
 - help
   - 发音
     - 英 /help/

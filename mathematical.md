@@ -1,3 +1,7 @@
+![](./mathematical.webp)
+
+---
+
 - mathematical
   - 发音
     - 英 /mæθ(ə)'mætɪk(ə)l/

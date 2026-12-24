@@ -1,3 +1,7 @@
+![](./stare.webp)
+
+---
+
 - stare
   - 发音
     - 英 /steə/

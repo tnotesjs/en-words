@@ -1,3 +1,7 @@
+![](./spokesperson.webp)
+
+---
+
 - spokesperson
   - 发音
     - 英 /'spəʊkspɜːs(ə)n/

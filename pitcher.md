@@ -1,3 +1,7 @@
+![](./pitcher.webp)
+
+---
+
 - pitcher
   - 发音
     - 英 /'pɪtʃə/

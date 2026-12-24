@@ -1,3 +1,7 @@
+![](./stationary.webp)
+
+---
+
 - stationary
   - 发音
     - 英 /'steɪʃəneri/

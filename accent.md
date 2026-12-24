@@ -1,3 +1,7 @@
+![](./accent.webp)
+
+---
+
 - accent
   - 发音
     - 英 /'æks(ə)nt; -sent/

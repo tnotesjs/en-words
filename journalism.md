@@ -1,3 +1,7 @@
+![](./journalism.webp)
+
+---
+
 - journalism
   - 发音
     - 英 /'dʒɜːrnəlɪzəm/

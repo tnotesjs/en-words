@@ -1,3 +1,7 @@
+![](./isolate.webp)
+
+---
+
 - isolate
   - 发音
     - 英 /'aɪsəleɪt/

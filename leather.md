@@ -1,3 +1,7 @@
+![](./leather.webp)
+
+---
+
 - leather
   - 发音
     - 英 /'leðə/

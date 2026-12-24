@@ -1,3 +1,7 @@
+![](./stunning.webp)
+
+---
+
 - stunning
   - 发音
     - 英 /'stʌnɪŋ/

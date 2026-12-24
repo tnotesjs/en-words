@@ -1,8 +1,13 @@
+![](./gym.webp)
+
+---
+
 - gym
   - 发音
     - 英 /dʒɪm/
     - 美 /dʒɪm/
   - 词义
+    - n. 健身房；体育馆
       - a special building or room that has equipment for doing physical exercise
   - 同根词
     - adj. gymnastic 体操的，体育的

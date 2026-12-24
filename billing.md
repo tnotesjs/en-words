@@ -1,3 +1,7 @@
+![](./billing.webp)
+
+---
+
 - billing
   - 发音
     - 英 /'bɪlɪŋ/
@@ -17,4 +21,6 @@
     - billing system 计费系统
     - billing address 账单地址；寄付帐单地址；送订单的地址
     - top billing [美国英语]
+  - 例句
+    - Please check your billing address. 请核对你的账单地址。
   - 补充

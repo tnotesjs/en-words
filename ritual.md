@@ -1,3 +1,7 @@
+![](./ritual.webp)
+
+---
+
 - ritual
   - 发音
     - 英 /'rɪtʃuəl/

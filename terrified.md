@@ -1,3 +1,7 @@
+![](./terrified.webp)
+
+---
+
 - terrified
   - 发音
     - 英 /'terɪfaɪd/

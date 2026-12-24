@@ -1,3 +1,7 @@
+![](./signify.webp)
+
+---
+
 - signify
   - 发音
     - 英 /'sɪgnɪfaɪ/

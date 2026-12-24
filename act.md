@@ -1,8 +1,15 @@
+![](./act.webp)
+
+---
+
 - act
   - 发音
     - 英 /ækt/
     - 美 /ækt/
   - 词义
+    - v. 行动；表演
+      - to do something; to perform in a play or film
+    - n. 行为；法案
     - n. （戏剧、歌剧或芭蕾舞的）一幕
       - one of the main parts into which a stage play,  opera  etc is divided
   - 记忆

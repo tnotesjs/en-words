@@ -1,3 +1,7 @@
+![](./formulate.webp)
+
+---
+
 - formulate
   - 发音
     - 英 /'fɔːrmjuleɪt/

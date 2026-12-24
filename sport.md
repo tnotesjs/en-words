@@ -1,3 +1,7 @@
+![](./sport.webp)
+
+---
+
 - sport
   - 发音
     - 英 /spɔːt/

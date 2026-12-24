@@ -1,3 +1,7 @@
+![](./persuasive.webp)
+
+---
+
 - persuasive
   - 发音
     - 英 /pər'sweɪsɪv/

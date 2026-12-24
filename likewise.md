@@ -1,3 +1,7 @@
+![](./likewise.webp)
+
+---
+
 - likewise
   - 发音
     - 英 /'laɪkwaɪz/

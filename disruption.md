@@ -1,3 +1,7 @@
+![](./disruption.webp)
+
+---
+
 - disruption
   - 发音
     - 英 /dɪs'rʌpʃn/

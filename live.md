@@ -1,3 +1,7 @@
+![](./live.webp)
+
+---
+
 - live
   - 发音
     - 英 /laɪv；lɪv/

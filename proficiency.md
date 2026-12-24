@@ -1,3 +1,7 @@
+![](./proficiency.webp)
+
+---
+
 - proficiency
   - 发音
     - 英 /prə'fɪʃ(ə)nsɪ/

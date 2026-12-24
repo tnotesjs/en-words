@@ -1,3 +1,7 @@
+![](./carve.webp)
+
+---
+
 - carve
   - 发音
     - 英 /kɑːrv/

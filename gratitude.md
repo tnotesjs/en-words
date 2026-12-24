@@ -1,3 +1,7 @@
+![](./gratitude.webp)
+
+---
+
 - gratitude
   - 发音
     - 英 /'grætɪtjuːd/

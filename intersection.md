@@ -1,3 +1,7 @@
+![](./intersection.webp)
+
+---
+
 - intersection
   - 发音
     - 英 /ˌɪntər'sekʃn/

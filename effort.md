@@ -1,8 +1,13 @@
+![](./effort.webp)
+
+---
+
 - effort
   - 发音
     - 英 /'efət/
     - 美 /'ɛfɚt/
   - 词义
+    - n. 努力
     - n. 力气；精力
       - the physical or mental energy that is needed to do something
   - 同根词

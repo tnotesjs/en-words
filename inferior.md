@@ -1,3 +1,7 @@
+![](./inferior.webp)
+
+---
+
 - inferior
   - 发音
     - 英 /ɪn'fɪriər/

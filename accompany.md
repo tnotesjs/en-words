@@ -1,3 +1,7 @@
+![](./accompany.webp)
+
+---
+
 - accompany
   - 发音
     - 英 /ə'kʌmpəni/

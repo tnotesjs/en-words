@@ -1,3 +1,7 @@
+![](./conference.webp)
+
+---
+
 - conference
   - 发音
     - 英 /'kɒnf(ə)r(ə)ns/

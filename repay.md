@@ -1,3 +1,7 @@
+![](./repay.webp)
+
+---
+
 - repay
   - 发音
     - 英 /riː'peɪ; rɪ-/

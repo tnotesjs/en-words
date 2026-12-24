@@ -1,3 +1,7 @@
+![](./code.webp)
+
+---
+
 - code
   - 发音
     - 英 /koud/

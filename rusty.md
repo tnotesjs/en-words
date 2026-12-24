@@ -1,3 +1,7 @@
+![](./rusty.webp)
+
+---
+
 - rusty
   - 发音
     - 英 /'rʌstɪ/

@@ -1,3 +1,7 @@
+![](./anywhere.webp)
+
+---
+
 - anywhere
   - 发音
     - 英 /'enɪweə/

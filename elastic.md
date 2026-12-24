@@ -1,3 +1,7 @@
+![](./elastic.webp)
+
+---
+
 - elastic
   - 发音
     - 英 /ɪ'læstɪk/

@@ -1,3 +1,7 @@
+![](./locker.webp)
+
+---
+
 - locker
   - 发音
     - 英 /'lɒkə/

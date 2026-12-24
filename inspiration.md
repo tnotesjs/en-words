@@ -1,3 +1,7 @@
+![](./inspiration.webp)
+
+---
+
 - inspiration
   - 发音
     - 英 /ˌɪnspəˈreɪʃn/

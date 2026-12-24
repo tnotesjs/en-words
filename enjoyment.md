@@ -1,3 +1,7 @@
+![](./enjoyment.webp)
+
+---
+
 - enjoyment
   - 发音
     - 英 /ɪn'dʒɒɪmənt/

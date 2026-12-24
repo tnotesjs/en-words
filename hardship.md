@@ -1,3 +1,7 @@
+![](./hardship.webp)
+
+---
+
 - hardship
   - 发音
     - 英 /'hɑːdʃɪp/

@@ -1,3 +1,7 @@
+![](./assume.webp)
+
+---
+
 - assume
   - 发音
     - 英 /ə'suːm/

@@ -1,3 +1,7 @@
+![](./culture.webp)
+
+---
+
 - culture
   - 发音
     - 英 /'kʌltʃə/

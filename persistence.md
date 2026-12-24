@@ -1,3 +1,7 @@
+![](./persistence.webp)
+
+---
+
 - persistence
   - 发音
     - 英 /pə'sɪst(ə)ns/

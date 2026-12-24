@@ -1,3 +1,7 @@
+![](./disturbance.webp)
+
+---
+
 - disturbance
   - 发音
     - 英 /dɪ'stɜːrbəns/

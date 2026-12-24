@@ -1,3 +1,7 @@
+![](./hockey.webp)
+
+---
+
 - hockey
   - 发音
     - 英 /'hɑːki/

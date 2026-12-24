@@ -1,3 +1,7 @@
+![](./fiercely.webp)
+
+---
+
 - fiercely
   - 发音
     - 英 /'fɪəslɪ/

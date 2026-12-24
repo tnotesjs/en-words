@@ -1,3 +1,7 @@
+![](./refinery.webp)
+
+---
+
 - refinery
   - 发音
     - 英 /rɪ'faɪn(ə)rɪ/

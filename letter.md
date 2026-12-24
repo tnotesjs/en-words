@@ -1,8 +1,14 @@
+![](./letter.webp)
+
+---
+
 - letter
   - 发音
     - 英 /'letə/
     - 美 /'lɛtɚ/
   - 词义
+    - n. 信；字母
+      - a written message, or a symbol in the alphabet
     - n. 字母
       - a sign in writing or printing that represents a speech sound
   - 同根词

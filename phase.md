@@ -1,3 +1,7 @@
+![](./phase.webp)
+
+---
+
 - phase
   - 发音
     - 英 /feɪz/

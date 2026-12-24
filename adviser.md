@@ -1,3 +1,7 @@
+![](./adviser.webp)
+
+---
+
 - adviser
   - 发音
     - 英 /əd'vaɪzə/

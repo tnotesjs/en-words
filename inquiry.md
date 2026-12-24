@@ -1,3 +1,7 @@
+![](./inquiry.webp)
+
+---
+
 - inquiry
   - 发音
     - 英 /ɪn'kwaɪrɪ/

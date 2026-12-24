@@ -1,3 +1,7 @@
+![](./conspicuous.webp)
+
+---
+
 - conspicuous
   - 发音
     - 英 /kən'spɪkjuəs/

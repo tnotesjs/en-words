@@ -1,3 +1,7 @@
+![](./restriction.webp)
+
+---
+
 - restriction
   - 发音
     - 英 /rɪ'strɪkʃ(ə)n/

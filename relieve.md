@@ -1,3 +1,7 @@
+![](./relieve.webp)
+
+---
+
 - relieve
   - 发音
     - 英 /rɪ'liːv/

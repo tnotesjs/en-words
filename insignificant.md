@@ -1,3 +1,7 @@
+![](./insignificant.webp)
+
+---
+
 - insignificant
   - 发音
     - 英 /ɪnsɪg'nɪfɪk(ə)nt/

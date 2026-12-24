@@ -1,3 +1,7 @@
+![](./afflict.webp)
+
+---
+
 - afflict
   - 发音
     - 英 /ə'flɪkt/
@@ -17,4 +21,6 @@
       - trouble
       - tear
       - devil
+  - 例句
+    - The disease can afflict both children and adults. 这种疾病可能使儿童和成人都受苦。
   - 补充

@@ -1,3 +1,7 @@
+![](./impetus.webp)
+
+---
+
 - impetus
   - 发音
     - 英 /'ɪmpɪtəs/

@@ -1,3 +1,7 @@
+![](./subculture.webp)
+
+---
+
 - subculture
   - 发音
     - 英 /'sʌbkʌltʃər/

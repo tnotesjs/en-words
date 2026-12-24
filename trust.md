@@ -1,3 +1,7 @@
+![](./trust.webp)
+
+---
+
 - trust
   - 发音
     - 英 /trʌst/

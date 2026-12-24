@@ -1,3 +1,7 @@
+![](./blouse.webp)
+
+---
+
 - blouse
   - 发音
     - 英 /'blaʊz/

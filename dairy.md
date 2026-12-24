@@ -1,3 +1,7 @@
+![](./dairy.webp)
+
+---
+
 - dairy
   - 发音
     - 英 /'deri/

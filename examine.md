@@ -1,3 +1,7 @@
+![](./examine.webp)
+
+---
+
 - examine
   - 发音
     - 英 /ɪg'zæmɪn; eg-/

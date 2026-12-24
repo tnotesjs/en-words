@@ -1,3 +1,7 @@
+![](./entertaining.webp)
+
+---
+
 - entertaining
   - 发音
     - 英 /entə'teɪnɪŋ/

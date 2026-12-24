@@ -1,3 +1,7 @@
+![](./merchant.webp)
+
+---
+
 - merchant
   - 发音
     - 英 /'mɜːrtʃənt/

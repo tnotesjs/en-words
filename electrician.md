@@ -1,3 +1,7 @@
+![](./electrician.webp)
+
+---
+
 - electrician
   - 发音
     - 英 /,ɪlek'trɪʃ(ə)n; ,el-; ,iːl-/

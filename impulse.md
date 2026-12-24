@@ -1,3 +1,7 @@
+![](./impulse.webp)
+
+---
+
 - impulse
   - 发音
     - 英 /'ɪmpʌls/

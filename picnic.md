@@ -1,3 +1,7 @@
+![](./picnic.webp)
+
+---
+
 - picnic
   - 发音
     - 英 /'pɪknɪk/

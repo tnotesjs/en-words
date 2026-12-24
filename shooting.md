@@ -1,3 +1,7 @@
+![](./shooting.webp)
+
+---
+
 - shooting
   - 发音
     - 英 /'ʃuːtɪŋ/

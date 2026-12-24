@@ -1,3 +1,7 @@
+![](./appraisal.webp)
+
+---
+
 - appraisal
   - 发音
     - 英 /ə'preɪz(ə)l/

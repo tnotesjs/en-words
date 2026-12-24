@@ -1,3 +1,7 @@
+![](./document.webp)
+
+---
+
 - document
   - 发音
     - 英 /'dɒkjʊm(ə)nt/

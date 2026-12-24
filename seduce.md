@@ -1,3 +1,7 @@
+![](./seduce.webp)
+
+---
+
 - seduce
   - 发音
     - 英 /sɪ'djuːs/

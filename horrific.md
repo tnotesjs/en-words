@@ -1,3 +1,7 @@
+![](./horrific.webp)
+
+---
+
 - horrific
   - 发音
     - 英 /hɒ'rɪfɪk/

@@ -1,9 +1,14 @@
+![](./surrounding.webp)
+
+---
+
 - surrounding
   - 发音
     - 英 /sə'raʊndɪŋ/
     - 美 /sə'raʊndɪŋ/
   - 词义
-    - n. 围绕物,环境a周围的
+    - n. 围绕物,环境
+    - adj. 周围的
   - 记忆
     - sur + round(圆) → 在圆的外边 → 包围； 围绕
   - 同根词
@@ -21,4 +26,6 @@
       - condition
   - 短语
     - surrounding ground 周围土地
+  - 例句
+    - The surrounding villages were quiet. 周围的村庄很安静。
   - 补充

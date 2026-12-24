@@ -1,9 +1,13 @@
+![](./stringent.webp)
+
+---
+
 - stringent
   - 发音
     - 英 /'strɪn(d)ʒ(ə)nt/
     - 美 /'strɪndʒənt/
   - 词义
-    - adj. 严厉的,迫切的
+    - adj. 严格的；严厉的
       - a stringent law, rule, standard etc is very strict and must be obeyed
   - 同根词
     - adv. stringently 严格地，严厉地

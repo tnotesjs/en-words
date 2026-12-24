@@ -1,3 +1,7 @@
+![](./mature.webp)
+
+---
+
 - mature
   - 发音
     - 英 /mə'tʃur/

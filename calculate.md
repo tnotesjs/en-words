@@ -1,3 +1,7 @@
+![](./calculate.webp)
+
+---
+
 - calculate
   - 发音
     - 英 /'kælkjuleɪt/

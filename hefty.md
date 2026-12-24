@@ -1,3 +1,7 @@
+![](./hefty.webp)
+
+---
+
 - hefty
   - 发音
     - 英 /'heftɪ/

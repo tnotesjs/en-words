@@ -1,3 +1,7 @@
+![](./recount.webp)
+
+---
+
 - recount
   - 发音
     - 英 /rɪ'kaunt/

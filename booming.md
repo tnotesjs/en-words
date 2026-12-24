@@ -1,9 +1,14 @@
+![](./booming.webp)
+
+---
+
 - booming
   - 发音
     - 英 /buːmɪŋ/
     - 美 /'bʊmɪŋ/
   - 词义
-    - n. 发隆声的
+    - adj. 迅速发展的；兴旺的
+    - n. 隆隆声
   - 记忆
     - 音似炮、 雷、 波浪等的隆隆声
   - 同根词
@@ -19,4 +24,6 @@
       - thriving
   - 短语
     - booming market 繁荣的市场
+  - 例句
+    - The local economy is booming. 当地经济正在迅速发展。
   - 补充

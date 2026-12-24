@@ -1,3 +1,7 @@
+![](./stone.webp)
+
+---
+
 - stone
   - 发音
     - 英 /stəʊn/

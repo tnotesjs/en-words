@@ -1,3 +1,7 @@
+![](./sponge.webp)
+
+---
+
 - sponge
   - 发音
     - 英 /spʌndʒ/

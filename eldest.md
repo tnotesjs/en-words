@@ -1,3 +1,7 @@
+![](./eldest.webp)
+
+---
+
 - eldest
   - 发音
     - 英 /'eldɪst/

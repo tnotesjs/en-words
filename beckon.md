@@ -1,3 +1,7 @@
+![](./beckon.webp)
+
+---
+
 - beckon
   - 发音
     - 英 /'bek(ə)n/

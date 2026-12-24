@@ -1,3 +1,7 @@
+![](./appreciation.webp)
+
+---
+
 - appreciation
   - 发音
     - 英 /əˌpriːʃi'eɪʃn/

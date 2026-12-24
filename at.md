@@ -1,8 +1,13 @@
+![](./at.webp)
+
+---
+
 - at
   - 发音
     - 英 /æt; ət/
     - 美 /æt; ət/
   - 词义
+    - prep. 在（某地、某时）；向；以
     - prep. 在⋯⋯点钟
       - used to say what event or activity someone is taking part in
   - 近义词

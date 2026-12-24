@@ -1,3 +1,7 @@
+![](./rampant.webp)
+
+---
+
 - rampant
   - 发音
     - 英 /'ræmpənt/
@@ -23,5 +27,5 @@
     - run rampant 猖狂；泛滥成灾
   - 例句
     - Pickpocketing is rampant in the downtown area. 闹市区扒窃活动猖獗。
-    - {"COLLOINEXA":["rampant inflation"]} 失控的通货膨胀
+    - rampant inflation 失控的通货膨胀
   - 补充

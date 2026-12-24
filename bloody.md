@@ -1,3 +1,7 @@
+![](./bloody.webp)
+
+---
+
 - bloody
   - 发音
     - 英 /'blʌdɪ/

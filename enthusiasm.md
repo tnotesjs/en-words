@@ -1,3 +1,7 @@
+![](./enthusiasm.webp)
+
+---
+
 - enthusiasm
   - 发音
     - 英 /ɪn'θuːziæzəm/

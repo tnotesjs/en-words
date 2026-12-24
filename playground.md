@@ -1,3 +1,7 @@
+![](./playground.webp)
+
+---
+
 - playground
   - 发音
     - 英 /'pleɪgraʊnd/

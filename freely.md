@@ -1,3 +1,7 @@
+![](./freely.webp)
+
+---
+
 - freely
   - 发音
     - 英 /'friːlɪ/

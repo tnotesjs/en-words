@@ -1,9 +1,14 @@
+![](./underestimate.webp)
+
+---
+
 - underestimate
   - 发音
     - 英 /ʌndər'estɪmeɪt/
-    - 美 //ˌʌndərˈestɪmeɪt//
+    - 美 /ʌndər'estɪmeɪt/ˌʌndərˈestɪmeɪt//
   - 词义
-    - vt& n. 估计不足，低估
+    - vt. 估计不足
+    - n. 低估
       - to think or guess that something is smaller, cheaper, easier etc than it really is
   - 同根词
     - n. underestimation 低估；过低之估价

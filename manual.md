@@ -1,3 +1,7 @@
+![](./manual.webp)
+
+---
+
 - manual
   - 发音
     - 英 /'mænjuəl/

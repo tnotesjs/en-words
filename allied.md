@@ -1,3 +1,7 @@
+![](./allied.webp)
+
+---
+
 - allied
   - 发音
     - 英 /'ælaɪd; ə'laɪd/
@@ -20,4 +24,6 @@
   - 短语
     - allied forces 盟军；联军
     - allied powers 同盟国
+  - 例句
+    - The allied forces entered the city. 盟军进入了这座城市。
   - 补充

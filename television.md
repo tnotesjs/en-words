@@ -1,3 +1,7 @@
+![](./television.webp)
+
+---
+
 - television
   - 发音
     - 英 /'telɪvɪʒ(ə)n; telɪ'vɪʒ(ə)n/

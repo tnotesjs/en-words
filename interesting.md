@@ -1,3 +1,7 @@
+![](./interesting.webp)
+
+---
+
 - interesting
   - 发音
     - 英 /ˈɪntrəstɪŋ/

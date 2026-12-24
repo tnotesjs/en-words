@@ -1,3 +1,7 @@
+![](./compress.webp)
+
+---
+
 - compress
   - 发音
     - 英 /kəm'pres/

@@ -1,7 +1,11 @@
+![](./elsewhere.webp)
+
+---
+
 - elsewhere
   - 发音
     - 英 /els'weə; 'elsweə/
-    - 美 /undefined/
+    - 美 /els'weə; 'elsweə/
   - 词义
     - adv. 在别处
       - in, at, or to another place

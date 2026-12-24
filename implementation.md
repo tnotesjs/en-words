@@ -1,7 +1,11 @@
+![](./implementation.webp)
+
+---
+
 - implementation
   - 发音
     - 英 /ɪmplɪmen'teɪʃ(ə)n/
-    - 美 /undefined/
+    - 美 /ɪmplɪmen'teɪʃ(ə)n/
   - 词义
     - n. 执行
   - 同根词

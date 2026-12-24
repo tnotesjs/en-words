@@ -1,3 +1,7 @@
+![](./spirituality.webp)
+
+---
+
 - spirituality
   - 发音
     - 英 /,spɪrɪtjʊ'ælətɪ/

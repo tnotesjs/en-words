@@ -1,3 +1,7 @@
+![](./sovereign.webp)
+
+---
+
 - sovereign
   - 发音
     - 英 /'sɑːvrən/

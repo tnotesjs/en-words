@@ -1,3 +1,7 @@
+![](./degenerate.webp)
+
+---
+
 - degenerate
   - 发音
     - 英 /dɪ'dʒen(ə)rət/

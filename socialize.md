@@ -1,3 +1,7 @@
+![](./socialize.webp)
+
+---
+
 - socialize
   - 发音
     - 英 /ˈsəʊʃəlaɪz/

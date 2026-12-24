@@ -1,8 +1,14 @@
+![](./fail.webp)
+
+---
+
 - fail
   - 发音
     - 英 /feɪl/
     - 美 /fel/
   - 词义
+    - v. 失败
+      - to not succeed in doing something
     - v. 未能及格；未能达到
       - to not do what is expected, needed, or wanted
   - 记忆

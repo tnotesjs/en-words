@@ -1,3 +1,7 @@
+![](./inhale.webp)
+
+---
+
 - inhale
   - 发音
     - 英 /ɪn'heɪl/

@@ -1,3 +1,7 @@
+![](./safety.webp)
+
+---
+
 - safety
   - 发音
     - 英 /'seɪftɪ/

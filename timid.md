@@ -1,3 +1,7 @@
+![](./timid.webp)
+
+---
+
 - timid
   - 发音
     - 英 /'tɪmɪd/

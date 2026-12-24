@@ -1,3 +1,7 @@
+![](./govern.webp)
+
+---
+
 - govern
   - 发音
     - 英 /'gʌvərn/

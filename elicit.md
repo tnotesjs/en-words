@@ -1,3 +1,7 @@
+![](./elicit.webp)
+
+---
+
 - elicit
   - 发音
     - 英 /i'lɪsɪt/

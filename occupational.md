@@ -1,3 +1,7 @@
+![](./occupational.webp)
+
+---
+
 - occupational
   - 发音
     - 英 /ɒkjʊ'peɪʃ(ə)n(ə)l/

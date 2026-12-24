@@ -1,3 +1,7 @@
+![](./stake.webp)
+
+---
+
 - stake
   - 发音
     - 英 /steɪk/

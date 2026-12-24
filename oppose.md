@@ -1,3 +1,7 @@
+![](./oppose.webp)
+
+---
+
 - oppose
   - 发音
     - 英 /ə'pouz/

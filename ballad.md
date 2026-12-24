@@ -1,3 +1,7 @@
+![](./ballad.webp)
+
+---
+
 - ballad
   - 发音
     - 英 /'bæləd/

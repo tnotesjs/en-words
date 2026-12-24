@@ -1,9 +1,13 @@
+![](./year.webp)
+
+---
+
 - year
   - 发音
     - 英 /jɪə; jɜː/
     - 美 /jɪr; yir/
   - 词义
-    - n. 年龄；年
+    - n. 年；年份
       - a period of about 365 days or 12 months, measured from any particular time
   - 记忆
     - 是啊(yeah)， 新的一年(year)到了

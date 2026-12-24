@@ -1,3 +1,7 @@
+![](./annually.webp)
+
+---
+
 - annually
   - 发音
     - 英 /'ænjʊəlɪ; 'ænjʊlɪ/

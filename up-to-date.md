@@ -1,3 +1,7 @@
+![](./up-to-date.webp)
+
+---
+
 - up-to-date
   - 发音
     - 英 /ˌʌp tʊ ˈdeɪt/

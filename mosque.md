@@ -1,3 +1,7 @@
+![](./mosque.webp)
+
+---
+
 - mosque
   - 发音
     - 英 /mɒsk/

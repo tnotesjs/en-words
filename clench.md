@@ -1,9 +1,14 @@
+![](./clench.webp)
+
+---
+
 - clench
   - 发音
     - 英 /klentʃ/
     - 美 /klɛntʃ/
   - 词义
-    - v&n. 握紧，抓牢；咬紧
+    - v. 握紧
+    - n. 抓牢；咬紧
       - to hold your hands, teeth etc together tightly, usually because you feel angry or determined
   - 近义词
     - vt. 紧握；确定；把…敲弯

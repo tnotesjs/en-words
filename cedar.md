@@ -1,3 +1,7 @@
+![](./cedar.webp)
+
+---
+
 - cedar
   - 发音
     - 英 /'siːdə/

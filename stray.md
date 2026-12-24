@@ -1,3 +1,7 @@
+![](./stray.webp)
+
+---
+
 - stray
   - 发音
     - 英 /streɪ/

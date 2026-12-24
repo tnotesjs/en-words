@@ -1,3 +1,7 @@
+![](./substitute.webp)
+
+---
+
 - substitute
   - 发音
     - 英 /'sʌbstɪtuːt/

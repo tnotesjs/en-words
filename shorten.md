@@ -1,3 +1,7 @@
+![](./shorten.webp)
+
+---
+
 - shorten
   - 发音
     - 英 /'ʃɔːt(ə)n/

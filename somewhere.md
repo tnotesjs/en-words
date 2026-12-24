@@ -1,3 +1,7 @@
+![](./somewhere.webp)
+
+---
+
 - somewhere
   - 发音
     - 英 /'sʌmweə/

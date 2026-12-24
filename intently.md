@@ -1,3 +1,7 @@
+![](./intently.webp)
+
+---
+
 - intently
   - 发音
     - 英 /ɪn'tentlɪ/

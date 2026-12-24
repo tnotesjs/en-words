@@ -1,3 +1,7 @@
+![](./convey.webp)
+
+---
+
 - convey
   - 发音
     - 英 /kən'veɪ/

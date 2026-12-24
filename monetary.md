@@ -1,3 +1,7 @@
+![](./monetary.webp)
+
+---
+
 - monetary
   - 发音
     - 英 /'mʌnɪteri/

@@ -1,3 +1,7 @@
+![](./independence.webp)
+
+---
+
 - independence
   - 发音
     - 英 /ɪndɪ'pend(ə)ns/

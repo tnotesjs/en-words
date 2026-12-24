@@ -1,3 +1,7 @@
+![](./workshop.webp)
+
+---
+
 - workshop
   - 发音
     - 英 /'wɜːkʃɒp/

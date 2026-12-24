@@ -1,3 +1,7 @@
+![](./contribute.webp)
+
+---
+
 - contribute
   - 发音
     - 英 /kən'trɪbjuːt/

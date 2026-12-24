@@ -1,3 +1,7 @@
+![](./disappearance.webp)
+
+---
+
 - disappearance
   - 发音
     - 英 /dɪsə'pɪərəns/

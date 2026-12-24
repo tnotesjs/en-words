@@ -1,3 +1,7 @@
+![](./succeed.webp)
+
+---
+
 - succeed
   - 发音
     - 英 /sək'siːd/

@@ -1,3 +1,7 @@
+![](./probability.webp)
+
+---
+
 - probability
   - 发音
     - 英 /prɒbə'bɪlɪtɪ/

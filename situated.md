@@ -1,3 +1,7 @@
+![](./situated.webp)
+
+---
+
 - situated
   - 发音
     - 英 /'sɪtʃueɪtɪd/

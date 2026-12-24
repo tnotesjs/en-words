@@ -1,3 +1,7 @@
+![](./limestone.webp)
+
+---
+
 - limestone
   - 发音
     - 英 /'laɪmstoun/

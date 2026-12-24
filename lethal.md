@@ -1,3 +1,7 @@
+![](./lethal.webp)
+
+---
+
 - lethal
   - 发音
     - 英 /'liːθl/

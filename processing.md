@@ -1,3 +1,7 @@
+![](./processing.webp)
+
+---
+
 - processing
   - 发音
     - 英 /prəu'sesɪŋ/

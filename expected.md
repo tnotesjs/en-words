@@ -1,0 +1,35 @@
+![](./expected.webp)
+
+---
+
+- expected
+  - 发音
+    - 英 /ɪkˈspektɪd/
+    - 美 /ɪkˈspektɪd/
+  - 词义
+    - adj. 预料的，预期的
+      - considered likely or probable to happen or arrive
+    - v. 期待；预计；要求，指望（expect 的过去式和过去分词）
+  - 记忆
+    - ex（向外）+ spect（看）→ 向外看表现得有所期待 → 期待
+  - 近义词
+    - adj. 预期的；预料的
+      - due
+      - anticipated
+      - prospective
+    - v. 预期；盼望（expect的过去分词）
+      - anticipated
+  - 短语
+    - as expected 不出所料；正如预期的
+    - expected salary 期望得到的薪水
+    - expected value 期望值；预期值；统计平均值
+    - expected return 预期回报
+    - expected utility 期望效用
+    - expected number 期望值
+    - expected time 预期执行时间
+    - expected life 预期寿命；预期耐用年限；预估寿命
+  - 例句
+    - It was much better than I'd expected. 这比我预料的要好得多。
+    - They arrived home sooner than expected. 他们很快就到家了，比预料的要早。
+    - He conducted himself far better than expected. 他表现得比预料的要好得多。
+  - 补充

@@ -1,3 +1,7 @@
+![](./symmetry.webp)
+
+---
+
 - symmetry
   - 发音
     - 英 /'sɪmətri/

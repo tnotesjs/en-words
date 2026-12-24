@@ -1,3 +1,7 @@
+![](./almond.webp)
+
+---
+
 - almond
   - 发音
     - 英 /'ɑːmənd/

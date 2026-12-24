@@ -1,3 +1,7 @@
+![](./rival.webp)
+
+---
+
 - rival
   - 发音
     - 英 /'raɪvl/

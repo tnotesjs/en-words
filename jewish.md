@@ -1,3 +1,7 @@
+![](./jewish.webp)
+
+---
+
 - Jewish
   - 发音
     - 英 /'dʒuːɪʃ/

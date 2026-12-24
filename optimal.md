@@ -1,3 +1,7 @@
+![](./optimal.webp)
+
+---
+
 - optimal
   - 发音
     - 英 /'ɑːptɪməl/

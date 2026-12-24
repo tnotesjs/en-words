@@ -1,3 +1,7 @@
+![](./blessing.webp)
+
+---
+
 - blessing
   - 发音
     - 英 /'blesɪŋ/

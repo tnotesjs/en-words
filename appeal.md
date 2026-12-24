@@ -1,3 +1,7 @@
+![](./appeal.webp)
+
+---
+
 - appeal
   - 发音
     - 英 /ə'piːl/

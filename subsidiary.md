@@ -1,3 +1,7 @@
+![](./subsidiary.webp)
+
+---
+
 - subsidiary
   - 发音
     - 英 /səb'sɪdieri/

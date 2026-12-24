@@ -1,3 +1,7 @@
+![](./collide.webp)
+
+---
+
 - collide
   - 发音
     - 英 /kə'laɪd/

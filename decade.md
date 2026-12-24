@@ -1,3 +1,7 @@
+![](./decade.webp)
+
+---
+
 - decade
   - 发音
     - 英 /'dekeɪd/

@@ -1,3 +1,7 @@
+![](./birthday.webp)
+
+---
+
 - birthday
   - 发音
     - 英 /'bɜːθdeɪ/

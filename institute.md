@@ -1,3 +1,7 @@
+![](./institute.webp)
+
+---
+
 - institute
   - 发音
     - 英 /'ɪnstɪtjuːt/

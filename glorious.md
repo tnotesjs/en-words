@@ -1,3 +1,7 @@
+![](./glorious.webp)
+
+---
+
 - glorious
   - 发音
     - 英 /'glɔːriəs/

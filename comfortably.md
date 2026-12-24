@@ -1,3 +1,7 @@
+![](./comfortably.webp)
+
+---
+
 - comfortably
   - 发音
     - 英 /'kʌmfətəbli/

@@ -1,8 +1,13 @@
+![](./human.webp)
+
+---
+
 - human
   - 发音
     - 英 /'hjuːmən/
     - 美 /'hjumən/
   - 词义
+    - adj. 人的；人类的
     - n. 人
       - a person
   - 同根词

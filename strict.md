@@ -1,3 +1,7 @@
+![](./strict.webp)
+
+---
+
 - strict
   - 发音
     - 英 /strɪkt/

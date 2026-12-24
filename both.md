@@ -1,3 +1,7 @@
+![](./both.webp)
+
+---
+
 - both
   - 发音
     - 英 /bəʊθ/
@@ -14,4 +18,6 @@
     - both of them 他们俩都…
     - both and 两个都；既...又...
     - both the two 两者；并
+  - 例句
+    - Both of them are teachers. 他们两个都是老师。
   - 补充

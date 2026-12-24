@@ -1,3 +1,7 @@
+![](./steep.webp)
+
+---
+
 - steep
   - 发音
     - 英 /stiːp/

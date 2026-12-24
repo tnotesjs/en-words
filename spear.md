@@ -1,3 +1,7 @@
+![](./spear.webp)
+
+---
+
 - spear
   - 发音
     - 英 /spɪr/

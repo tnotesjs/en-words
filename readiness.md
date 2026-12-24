@@ -1,3 +1,7 @@
+![](./readiness.webp)
+
+---
+
 - readiness
   - 发音
     - 英 /'redɪnəs/

@@ -1,3 +1,7 @@
+![](./administrator.webp)
+
+---
+
 - administrator
   - 发音
     - 英 /əd'mɪnɪstreɪtə/

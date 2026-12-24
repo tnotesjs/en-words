@@ -1,3 +1,7 @@
+![](./inflation.webp)
+
+---
+
 - inflation
   - 发音
     - 英 /ɪn'fleɪʃn/

@@ -1,3 +1,7 @@
+![](./scientist.webp)
+
+---
+
 - scientist
   - 发音
     - 英 /'saɪəntɪst/

@@ -1,3 +1,7 @@
+![](./spice.webp)
+
+---
+
 - spice
   - 发音
     - 英 /spaɪs/

@@ -1,3 +1,7 @@
+![](./confess.webp)
+
+---
+
 - confess
   - 发音
     - 英 /kən'fes/

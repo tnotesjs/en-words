@@ -1,3 +1,7 @@
+![](./beside.webp)
+
+---
+
 - beside
   - 发音
     - 英 /bɪ'saɪd/

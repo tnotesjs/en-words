@@ -1,3 +1,7 @@
+![](./parliament.webp)
+
+---
+
 - parliament
   - 发音
     - 英 /'pɑːrləmənt/

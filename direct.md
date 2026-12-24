@@ -1,8 +1,15 @@
+![](./direct.webp)
+
+---
+
 - direct
   - 发音
     - 英 /dɪˈrekt ; daɪ-/
     - 美 /dəˈrekt; daɪˈrekt/
   - 词义
+    - adj. 直接的
+      - going straight towards a place or person without stopping or changing direction
+    - v. 指导；把……指向
     - adv. 径直地；直接地
       - Direct is also an adverb
   - 记忆

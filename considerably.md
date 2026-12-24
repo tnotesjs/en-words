@@ -1,3 +1,7 @@
+![](./considerably.webp)
+
+---
+
 - considerably
   - 发音
     - 英 /kən'sɪd(ə)rəblɪ/

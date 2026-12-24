@@ -1,3 +1,7 @@
+![](./continuation.webp)
+
+---
+
 - continuation
   - 发音
     - 英 /kənˌtɪnju'eɪʃn/

@@ -1,3 +1,7 @@
+![](./traffic.webp)
+
+---
+
 - traffic
   - 发音
     - 英 /'træfɪk/

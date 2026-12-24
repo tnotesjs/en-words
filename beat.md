@@ -1,8 +1,13 @@
+![](./beat.webp)
+
+---
+
 - beat
   - 发音
     - 英 /biːt/
     - 美 /bit/
   - 词义
+    - v. 打；击败
     - n. 节拍；拍子
       - the main  rhythm  that a piece of music or a poem has
   - 记忆

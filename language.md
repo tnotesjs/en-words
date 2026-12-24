@@ -1,3 +1,7 @@
+![](./language.webp)
+
+---
+
 - language
   - 发音
     - 英 /'læŋgwɪdʒ/

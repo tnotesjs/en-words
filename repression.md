@@ -1,3 +1,7 @@
+![](./repression.webp)
+
+---
+
 - repression
   - 发音
     - 英 /rɪ'preʃən/
@@ -22,5 +26,5 @@
       - suppression
       - inhibition
   - 例句
-    - {"COLLOINEXA":["sexual repression"]} 性压抑
+    - sexual repression 性压抑
   - 补充

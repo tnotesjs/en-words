@@ -1,3 +1,7 @@
+![](./coefficient.webp)
+
+---
+
 - coefficient
   - 发音
     - 英 /ˌkouɪ'fɪʃnt/

@@ -1,3 +1,7 @@
+![](./shortcoming.webp)
+
+---
+
 - shortcoming
   - 发音
     - 英 /'ʃɔːtkʌmɪŋ/

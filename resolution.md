@@ -1,3 +1,7 @@
+![](./resolution.webp)
+
+---
+
 - resolution
   - 发音
     - 英 /rezə'luːʃ(ə)n/

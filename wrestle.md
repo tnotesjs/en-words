@@ -1,9 +1,14 @@
+![](./wrestle.webp)
+
+---
+
 - wrestle
   - 发音
     - 英 /'res(ə)l/
     - 美 /'rɛsl/
   - 词义
-    - n. /v摔跤,角力
+    - n. 摔跤
+    - v. 角力
   - 同根词
     - n. wrestling 摔跤；扭斗
     - n. wrestler 摔跤选手，搏斗者
@@ -22,4 +27,6 @@
       - muscle
   - 短语
     - wrestle with 全力对付；努力克服
+  - 例句
+    - The two boys wrestled on the mat. 两个男孩在垫子上摔跤。
   - 补充

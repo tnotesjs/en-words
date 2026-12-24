@@ -1,3 +1,7 @@
+![](./sweat.webp)
+
+---
+
 - sweat
   - 发音
     - 英 /swet/

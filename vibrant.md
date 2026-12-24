@@ -1,3 +1,7 @@
+![](./vibrant.webp)
+
+---
+
 - vibrant
   - 发音
     - 英 /'vaɪbrənt/

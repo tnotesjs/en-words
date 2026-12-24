@@ -1,3 +1,7 @@
+![](./preposition.webp)
+
+---
+
 - preposition
   - 发音
     - 英 /,prepə'zɪʃ(ə)n/

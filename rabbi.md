@@ -1,3 +1,7 @@
+![](./rabbi.webp)
+
+---
+
 - rabbi
   - 发音
     - 英 /'ræbaɪ/
@@ -13,4 +17,6 @@
       - sir
       - don
       - gentleman
+  - 例句
+    - The rabbi spoke at the ceremony. 拉比在仪式上讲话。
   - 补充

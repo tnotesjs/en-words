@@ -1,3 +1,7 @@
+![](./overshadow.webp)
+
+---
+
 - overshadow
   - 发音
     - 英 /əʊvə'ʃædəʊ/

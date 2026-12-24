@@ -1,3 +1,7 @@
+![](./educate.webp)
+
+---
+
 - educate
   - 发音
     - 英 /'edjʊkeɪt/

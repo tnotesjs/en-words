@@ -1,3 +1,7 @@
+![](./fundamentally.webp)
+
+---
+
 - fundamentally
   - 发音
     - 英 /fʌndə'mentəlɪ/

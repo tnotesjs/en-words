@@ -1,3 +1,7 @@
+![](./plaintiff.webp)
+
+---
+
 - plaintiff
   - 发音
     - 英 /'pleintif/

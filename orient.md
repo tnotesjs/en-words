@@ -1,3 +1,7 @@
+![](./orient.webp)
+
+---
+
 - orient
   - 发音
     - 英 /'ɔːriənt/

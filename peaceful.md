@@ -1,9 +1,13 @@
+![](./peaceful.webp)
+
+---
+
 - peaceful
   - 发音
     - 英 /'piːsfʊl; -f(ə)l/
     - 美 /'pisfəl/
   - 词义
-    - adj. a和平的,平静的
+    - adj. 和平的；平静的
       - a peaceful time, place, or situation is quiet and calm without any worry or excitement
   - 同根词
     - adj. peaceable 和平的；平静的；温顺的

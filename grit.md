@@ -1,9 +1,14 @@
+![](./grit.webp)
+
+---
+
 - grit
   - 发音
     - 英 /grɪt/
     - 美 /ɡrɪt/
   - 词义
-    - n. 粗砂v研磨
+    - n. 粗砂
+    - v. 研磨
   - 同根词
     - adj. gritty 坚韧不拔的；有砂砾的；多沙的；像砂的
   - 近义词
@@ -16,4 +21,6 @@
   - 短语
     - grit chamber 沉砂池
     - steel grit 钢砂；钢丸；钢粒
+  - 例句
+    - There was grit in my shoe. 我的鞋里有沙粒。
   - 补充

@@ -1,3 +1,7 @@
+![](./thanks.webp)
+
+---
+
 - thanks
   - 发音
     - 英 /θæŋks/

@@ -1,8 +1,14 @@
+![](./matter.webp)
+
+---
+
 - matter
   - 发音
     - 英 /'mætə/
     - 美 /'mætɚ/
   - 词义
+    - n. 物质
+      - the material that everything in the universe is made of, including solids, liquids, and gases
     - n. 问题；麻烦
       - a subject or situation that you have to think about or deal with
   - 同根词

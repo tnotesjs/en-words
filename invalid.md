@@ -1,3 +1,7 @@
+![](./invalid.webp)
+
+---
+
 - invalid
   - 发音
     - 英 /ˈɪnvəlɪd；ɪnˈvælɪd/

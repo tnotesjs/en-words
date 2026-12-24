@@ -1,3 +1,7 @@
+![](./burden.webp)
+
+---
+
 - burden
   - 发音
     - 英 /'bɜːd(ə)n/

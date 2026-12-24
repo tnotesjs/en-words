@@ -1,3 +1,7 @@
+![](./catholic.webp)
+
+---
+
 - catholic
   - 发音
     - 英 /'kæθlɪk/

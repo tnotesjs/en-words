@@ -1,3 +1,7 @@
+![](./safely.webp)
+
+---
+
 - safely
   - 发音
     - 英 /'seɪflɪ/

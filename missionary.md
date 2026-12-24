@@ -1,9 +1,14 @@
+![](./missionary.webp)
+
+---
+
 - missionary
   - 发音
     - 英 /'mɪʃ(ə)n(ə)rɪ/
     - 美 /'mɪʃənɛri/
   - 词义
-    - n&a. 传教士(的),传教的,
+    - n. 传教士
+    - adj. 传教的
       - someone who has been sent to a foreign country to teach people about Christianity and persuade them to become Christians
   - 同根词
     - n. mission 使命，任务；代表团；布道

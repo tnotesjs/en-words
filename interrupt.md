@@ -1,3 +1,7 @@
+![](./interrupt.webp)
+
+---
+
 - interrupt
   - 发音
     - 英 /ˌɪntə'rʌpt/

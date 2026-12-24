@@ -1,3 +1,7 @@
+![](./cheap.webp)
+
+---
+
 - cheap
   - 发音
     - 英 /tʃiːp/

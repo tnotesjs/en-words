@@ -1,3 +1,7 @@
+![](./repeatedly.webp)
+
+---
+
 - repeatedly
   - 发音
     - 英 /rɪ'piːtɪdlɪ/

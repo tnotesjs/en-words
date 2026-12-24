@@ -1,3 +1,7 @@
+![](./outpost.webp)
+
+---
+
 - outpost
   - 发音
     - 英 /'aʊtpəʊst/

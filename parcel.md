@@ -1,9 +1,14 @@
+![](./parcel.webp)
+
+---
+
 - parcel
   - 发音
     - 英 /'pɑːs(ə)l/
     - 美 /'pɑrsl/
   - 词义
-    - n. 包裹vt打包,捆扎
+    - n. 包裹
+    - vt. 打包,捆扎
       - an object that has been wrapped in paper or put in a special envelope, especially so that it can be sent by post
   - 同根词
     - n. parceling 缠包帆布条；打包

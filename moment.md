@@ -1,3 +1,7 @@
+![](./moment.webp)
+
+---
+
 - moment
   - 发音
     - 英 /'məʊm(ə)nt/

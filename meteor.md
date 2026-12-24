@@ -1,3 +1,7 @@
+![](./meteor.webp)
+
+---
+
 - meteor
   - 发音
     - 英 /'miːtiər/

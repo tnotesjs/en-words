@@ -1,3 +1,7 @@
+![](./emerge.webp)
+
+---
+
 - emerge
   - 发音
     - 英 /i'mɜːrdʒ/

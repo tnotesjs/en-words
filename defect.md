@@ -1,3 +1,7 @@
+![](./defect.webp)
+
+---
+
 - defect
   - 发音
     - 英 /'diːfekt; dɪ'fekt/

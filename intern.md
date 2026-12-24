@@ -1,3 +1,7 @@
+![](./intern.webp)
+
+---
+
 - intern
   - 发音
     - 英 /'ɪntɜːn/

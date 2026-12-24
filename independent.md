@@ -1,3 +1,7 @@
+![](./independent.webp)
+
+---
+
 - independent
   - 发音
     - 英 /ˌɪndɪ'pendənt/

@@ -1,3 +1,7 @@
+![](./proclaim.webp)
+
+---
+
 - proclaim
   - 发音
     - 英 /prə'kleɪm/

@@ -1,3 +1,7 @@
+![](./mystical.webp)
+
+---
+
 - mystical
   - 发音
     - 英 /'mɪstɪk(ə)l/

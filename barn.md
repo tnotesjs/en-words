@@ -1,3 +1,7 @@
+![](./barn.webp)
+
+---
+
 - barn
   - 发音
     - 英 /bɑːrn/
@@ -13,4 +17,6 @@
       - garage
   - 短语
     - barn door 挡光板；谷仓门
+  - 例句
+    - The cows are in the barn. 奶牛在牲口棚里。
   - 补充

@@ -1,6 +1,10 @@
+![](./deliberately.webp)
+
+---
+
 - deliberately
   - 发音
-    - 英 /undefined/
+    - 英 /dɪ'lɪbərətli/
     - 美 /dɪ'lɪbərətli/
   - 词义
     - adv. 故意地

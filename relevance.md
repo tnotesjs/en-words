@@ -1,3 +1,7 @@
+![](./relevance.webp)
+
+---
+
 - relevance
   - 发音
     - 英 /'reləvəns/

@@ -1,3 +1,7 @@
+![](./multiply.webp)
+
+---
+
 - multiply
   - 发音
     - 英 /'mʌltɪplaɪ/

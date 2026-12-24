@@ -1,3 +1,7 @@
+![](./embarrassment.webp)
+
+---
+
 - embarrassment
   - 发音
     - 英 /ɪm'bærəsmənt; em-/

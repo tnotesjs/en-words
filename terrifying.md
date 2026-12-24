@@ -1,3 +1,7 @@
+![](./terrifying.webp)
+
+---
+
 - terrifying
   - 发音
     - 英 /'terɪfaɪɪŋ/

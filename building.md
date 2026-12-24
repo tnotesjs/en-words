@@ -1,3 +1,7 @@
+![](./building.webp)
+
+---
+
 - building
   - 发音
     - 英 /'bɪldɪŋ/

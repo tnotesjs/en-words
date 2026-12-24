@@ -1,3 +1,7 @@
+![](./monument.webp)
+
+---
+
 - monument
   - 发音
     - 英 /'mɑːnjumənt/

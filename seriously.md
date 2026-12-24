@@ -1,3 +1,7 @@
+![](./seriously.webp)
+
+---
+
 - seriously
   - 发音
     - 英 /'sɪərɪəslɪ/

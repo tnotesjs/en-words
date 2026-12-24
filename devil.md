@@ -1,3 +1,7 @@
+![](./devil.webp)
+
+---
+
 - devil
   - 发音
     - 英 /'dev(ə)l/

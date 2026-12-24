@@ -1,3 +1,7 @@
+![](./deviate.webp)
+
+---
+
 - deviate
   - 发音
     - 英 /'diːvɪeɪt/

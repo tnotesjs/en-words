@@ -1,9 +1,14 @@
+![](./arrest.webp)
+
+---
+
 - arrest
   - 发音
     - 英 /ə'rest/
     - 美 /ə'rɛst/
   - 词义
-    - n&vt. 逮捕，拘留；停止，阻止；吸引
+    - n. 逮捕
+    - vt. 拘留；停止，阻止；吸引
       - if the police arrest someone, the person is taken to a  police station  because the police think they have done something illegal
   - 记忆
     - ar(表加强) + rest(休息) → 让人休息 → 拘留； 停止

@@ -1,3 +1,7 @@
+![](./honourable.webp)
+
+---
+
 - honourable
   - 发音
     - 英 /'ɒn(ə)rəb(ə)l/

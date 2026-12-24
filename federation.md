@@ -1,3 +1,7 @@
+![](./federation.webp)
+
+---
+
 - federation
   - 发音
     - 英 /fedə'reɪʃ(ə)n/

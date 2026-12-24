@@ -1,3 +1,7 @@
+![](./highly.webp)
+
+---
+
 - highly
   - 发音
     - 英 /'haɪlɪ/

@@ -1,3 +1,7 @@
+![](./massacre.webp)
+
+---
+
 - massacre
   - 发音
     - 英 /'mæsəkə/

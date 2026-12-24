@@ -1,3 +1,7 @@
+![](./siege.webp)
+
+---
+
 - siege
   - 发音
     - 英 /siːdʒ/

@@ -1,3 +1,7 @@
+![](./station.webp)
+
+---
+
 - station
   - 发音
     - 英 /'steɪʃ(ə)n/

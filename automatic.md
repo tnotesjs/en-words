@@ -1,3 +1,7 @@
+![](./automatic.webp)
+
+---
+
 - automatic
   - 发音
     - 英 /ˌɔːtə'mætɪk/

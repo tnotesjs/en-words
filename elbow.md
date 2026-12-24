@@ -1,3 +1,7 @@
+![](./elbow.webp)
+
+---
+
 - elbow
   - 发音
     - 英 /'elbəʊ/

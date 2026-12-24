@@ -1,3 +1,7 @@
+![](./prevail.webp)
+
+---
+
 - prevail
   - 发音
     - 英 /prɪ'veɪl/

@@ -1,3 +1,7 @@
+![](./booth.webp)
+
+---
+
 - booth
   - 发音
     - 英 /buːð; buːθ/

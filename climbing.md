@@ -1,9 +1,15 @@
+![](./climbing.webp)
+
+---
+
 - climbing
   - 发音
     - 英 /'klaɪmɪŋ/
     - 美 /'klaɪmɪŋ/
   - 词义
+    - n. 攀登，登山运动
       - the sport of climbing mountains or rocks
+    - v. 攀爬（climb 的现在分词）
   - 同根词
     - adj. climbable 爬得上去的
     - n. climb 爬；攀登

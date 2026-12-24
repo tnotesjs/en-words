@@ -1,3 +1,7 @@
+![](./statue.webp)
+
+---
+
 - statue
   - 发音
     - 英 /'stætʃuː/

@@ -1,3 +1,7 @@
+![](./delicate.webp)
+
+---
+
 - delicate
   - 发音
     - 英 /'delɪkət/

@@ -1,9 +1,14 @@
+![](./pace.webp)
+
+---
+
 - pace
   - 发音
     - 英 /peɪs/
     - 美 /pes/
   - 词义
-    - n. 步调v踱步
+    - n. 步调
+    - v. 踱步
       - Your pace is the speed at which you walk
   - 同根词
     - adj. pacy 进展迅速的；运动快的

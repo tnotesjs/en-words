@@ -1,3 +1,7 @@
+![](./weekend.webp)
+
+---
+
 - weekend
   - 发音
     - 英 /wiːkˈɛnd/

@@ -1,3 +1,7 @@
+![](./quiet.webp)
+
+---
+
 - quiet
   - 发音
     - 英 /'kwaɪət/

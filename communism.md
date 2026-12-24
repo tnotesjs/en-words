@@ -1,3 +1,7 @@
+![](./communism.webp)
+
+---
+
 - communism
   - 发音
     - 英 /'kɒmjʊnɪz(ə)m/

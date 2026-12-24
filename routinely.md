@@ -1,3 +1,7 @@
+![](./routinely.webp)
+
+---
+
 - routinely
   - 发音
     - 英 /ru:'ti:nli/

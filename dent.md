@@ -1,3 +1,7 @@
+![](./dent.webp)
+
+---
+
 - dent
   - 发音
     - 英 /dent/

@@ -1,3 +1,7 @@
+![](./invaluable.webp)
+
+---
+
 - invaluable
   - 发音
     - 英 /in'væljuəbl/

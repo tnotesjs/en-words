@@ -1,3 +1,7 @@
+![](./accusation.webp)
+
+---
+
 - accusation
   - 发音
     - 英 /ækjʊ'zeɪʃ(ə)n/

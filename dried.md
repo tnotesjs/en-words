@@ -1,0 +1,41 @@
+![](./dried.webp)
+
+---
+
+- dried
+  - 发音
+    - 英 /draɪd/
+    - 美 /draɪd/
+  - 词义
+    - adj. （食物、花等）干的，脱水的，经干燥处理以便保存的
+      - not still wet
+    - v. 使变干；变干（dry 的过去式和过去分词）
+  - 同根词
+    - adj. dry 干的；口渴的；枯燥无味的；禁酒的
+    - adj. dryish 稍干的；略近干涩的
+    - adv. drily 干燥地；冷淡地；讽刺地
+    - adv. dryly 干燥地；冷淡地；枯燥无味地
+    - n. drought 干旱；缺乏
+    - n. dry 干涸
+    - n. dryer 烘干机；[助剂] 干燥剂
+    - n. dryness 干燥；冷淡；干燥无味
+    - vi. dry 变干
+    - vt. dry 把…弄干
+  - 近义词
+    - adj. 干燥的；弄干了的
+      - pulpless
+      - drouthy
+  - 短语
+    - dried up adj. 干缩的，干枯的
+    - dried fruit 干果；果脯
+    - dried fish 鱼干；干鱼粉
+    - air dried 风干的；晾干的
+    - cut and dried 已成定局的；事先定好的
+    - dried ginger 干姜块
+    - dried beef 牛肉干
+    - dried food 干制食品；干货
+  - 例句
+    - We dried our boots off by the fire. 我们把靴子放在火旁烘干。
+    - The woman carried a bouquet of dried violets. 那个女子拿着一束干紫罗兰花。
+    - She now makes wonderful dried flower arrangements to order. 她现在按订单要求制作精美的干花插花。
+  - 补充

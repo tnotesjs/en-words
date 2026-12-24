@@ -1,3 +1,7 @@
+![](./communication.webp)
+
+---
+
 - communication
   - 发音
     - 英 /kəmjuːnɪ'keɪʃ(ə)n/

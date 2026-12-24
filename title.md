@@ -1,3 +1,7 @@
+![](./title.webp)
+
+---
+
 - title
   - 发音
     - 英 /'taɪt(ə)l/
@@ -5,7 +9,7 @@
   - 词义
     - n. 标题
       - the name given to a particular book, painting, play etc
-    - v. 加标题于,赋予称
+    - v. 加标题于；赋予名称
       - When a writer, composer, or artist titles a work, they give it a name
   - 同根词
     - adj. titled 有头衔的；有标题的

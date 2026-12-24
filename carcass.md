@@ -1,3 +1,7 @@
+![](./carcass.webp)
+
+---
+
 - carcass
   - 发音
     - 英 /'kɑ:kəs/

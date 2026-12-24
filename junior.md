@@ -1,9 +1,14 @@
+![](./junior.webp)
+
+---
+
 - junior
   - 发音
     - 英 /'dʒuːnɪə/
     - 美 /'dʒunɪɚ/
   - 词义
-    - adj. 年少的；资历较浅的n年少者；晚辈
+    - adj. 年少的；资历较浅的
+    - n. 年少者；晚辈
       - relating to sport for young people below a particular age
   - 近义词
     - adj. 年少的；后进的；下级的

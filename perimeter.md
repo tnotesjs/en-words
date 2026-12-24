@@ -1,3 +1,7 @@
+![](./perimeter.webp)
+
+---
+
 - perimeter
   - 发音
     - 英 /pə'rɪmɪtər/

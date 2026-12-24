@@ -1,3 +1,7 @@
+![](./amusing.webp)
+
+---
+
 - amusing
   - 发音
     - 英 /ə'mjuːzɪŋ/

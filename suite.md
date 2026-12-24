@@ -1,3 +1,7 @@
+![](./suite.webp)
+
+---
+
 - suite
   - 发音
     - 英 /swiːt/

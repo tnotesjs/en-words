@@ -1,3 +1,7 @@
+![](./revision.webp)
+
+---
+
 - revision
   - 发音
     - 英 /rɪ'vɪʒ(ə)n/

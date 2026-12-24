@@ -1,3 +1,7 @@
+![](./notation.webp)
+
+---
+
 - notation
   - 发音
     - 英 /nou'teɪʃn/

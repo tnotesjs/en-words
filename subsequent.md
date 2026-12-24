@@ -1,9 +1,13 @@
+![](./subsequent.webp)
+
+---
+
 - subsequent
   - 发音
     - 英 /'sʌbsɪkwənt/
     - 美 /'sʌbsɪkwənt/
   - 词义
-    - adj. 随后的；并发的
+    - adj. 随后的；后来的
       - happening or coming after something else
   - 记忆
     - sub(在…下面) + sequ(跟随) + ent → 随后的

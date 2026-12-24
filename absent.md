@@ -1,3 +1,7 @@
+![](./absent.webp)
+
+---
+
 - absent
   - 发音
     - 英 /ˈæbsənt;(for v.)əbˈsent/
