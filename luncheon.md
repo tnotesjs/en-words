@@ -1,3 +1,7 @@
+![](./luncheon.webp)
+
+---
+
 - luncheon
   - 发音
     - 英 /'lʌn(t)ʃ(ə)n/

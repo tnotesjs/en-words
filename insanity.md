@@ -1,3 +1,7 @@
+![](./insanity.webp)
+
+---
+
 - insanity
   - 发音
     - 英 /ɪn'sænəti/

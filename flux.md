@@ -1,3 +1,7 @@
+![](./flux.webp)
+
+---
+
 - flux
   - 发音
     - 英 /flʌks/

@@ -1,3 +1,7 @@
+![](./query.webp)
+
+---
+
 - query
   - 发音
     - 英 /'kwɪri/

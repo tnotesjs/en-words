@@ -1,3 +1,7 @@
+![](./warhead.webp)
+
+---
+
 - warhead
   - 发音
     - 英 /'wɔːhed/

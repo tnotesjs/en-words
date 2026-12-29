@@ -1,3 +1,7 @@
+![](./seductive.webp)
+
+---
+
 - seductive
   - 发音
     - 英 /sɪ'dʌktɪv/

@@ -1,3 +1,7 @@
+![](./scribble.webp)
+
+---
+
 - scribble
   - 发音
     - 英 /'skribl/

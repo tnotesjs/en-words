@@ -1,3 +1,7 @@
+![](./geometric.webp)
+
+---
+
 - geometric
   - 发音
     - 英 /ˌdʒiːə'metrɪk/

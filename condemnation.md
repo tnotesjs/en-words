@@ -1,3 +1,7 @@
+![](./condemnation.webp)
+
+---
+
 - condemnation
   - 发音
     - 英 /ˌkɑːndem'neɪʃn/

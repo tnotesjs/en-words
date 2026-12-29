@@ -1,3 +1,7 @@
+![](./cornerstone.webp)
+
+---
+
 - cornerstone
   - 发音
     - 英 /'kɔːrnərstoun/

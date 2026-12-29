@@ -1,3 +1,7 @@
+![](./norwegian.webp)
+
+---
+
 - Norwegian
   - 发音
     - 英 /nɔ:'wi:dʒən/

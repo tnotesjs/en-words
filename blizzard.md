@@ -1,3 +1,7 @@
+![](./blizzard.webp)
+
+---
+
 - blizzard
   - 发音
     - 英 /'blɪzərd/
