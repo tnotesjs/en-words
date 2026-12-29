@@ -1,3 +1,7 @@
+![](./smelled.webp)
+
+---
+
 - smelled
   - 发音
     - 英 /smeld/

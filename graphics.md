@@ -1,3 +1,7 @@
+![](./graphics.webp)
+
+---
+
 - graphics
   - 发音
     - 英 /'græfɪks/

@@ -1,3 +1,7 @@
+![](./tiffany.webp)
+
+---
+
 - tiffany
   - 发音
     - 英 /'tɪf(ə)nɪ/

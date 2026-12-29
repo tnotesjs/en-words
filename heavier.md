@@ -1,3 +1,7 @@
+![](./heavier.webp)
+
+---
+
 - heavier
   - 发音
     - 英 /'hevɪə/

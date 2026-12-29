@@ -1,3 +1,7 @@
+![](./joseph.webp)
+
+---
+
 - Joseph
   - 发音
     - 英 /ˈdʒəuzif/

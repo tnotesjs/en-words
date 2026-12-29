@@ -1,3 +1,7 @@
+![](./nile.webp)
+
+---
+
 - nile
   - 发音
     - 英 /nail/

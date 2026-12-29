@@ -1,3 +1,7 @@
+![](./communications.webp)
+
+---
+
 - communications
   - 发音
     - 英 /kəmju:ni'keiʃ(ə)nz/

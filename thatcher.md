@@ -1,3 +1,7 @@
+![](./thatcher.webp)
+
+---
+
 - thatcher
   - 发音
     - 英 /ˈθætʃə(r)/

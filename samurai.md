@@ -1,3 +1,7 @@
+![](./samurai.webp)
+
+---
+
 - samurai
   - 发音
     - 英 /'sæmuraɪ/

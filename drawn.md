@@ -1,3 +1,7 @@
+![](./drawn.webp)
+
+---
+
 - drawn
   - 发音
     - 英 /drɔːn/

@@ -1,3 +1,7 @@
+![](./savings.webp)
+
+---
+
 - savings
   - 发音
     - 英 /'seiviŋz/

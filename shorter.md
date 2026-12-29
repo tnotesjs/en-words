@@ -1,3 +1,7 @@
+![](./shorter.webp)
+
+---
+
 - shorter
   - 发音
     - 英 /undefined/

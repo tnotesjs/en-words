@@ -1,3 +1,7 @@
+![](./bought.webp)
+
+---
+
 - bought
   - 发音
     - 英 /bɔːt/

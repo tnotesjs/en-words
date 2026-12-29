@@ -1,3 +1,7 @@
+![](./pa.webp)
+
+---
+
 - PA
   - 发音
     - 英 /undefined/

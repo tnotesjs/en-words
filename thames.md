@@ -1,3 +1,7 @@
+![](./thames.webp)
+
+---
+
 - Thames
   - 发音
     - 英 /temz/

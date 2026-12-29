@@ -1,3 +1,7 @@
+![](./rapids.webp)
+
+---
+
 - rapids
   - 发音
     - 英 /undefined/

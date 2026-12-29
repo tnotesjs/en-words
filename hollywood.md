@@ -1,3 +1,7 @@
+![](./hollywood.webp)
+
+---
+
 - Hollywood
   - 发音
     - 英 /ˈhɒlɪˌwʊd/

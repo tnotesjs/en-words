@@ -1,3 +1,7 @@
+![](./indonesia.webp)
+
+---
+
 - Indonesia
   - 发音
     - 英 /'indəu'ni:zjə,-ʒə/

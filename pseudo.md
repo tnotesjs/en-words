@@ -1,3 +1,7 @@
+![](./pseudo.webp)
+
+---
+
 - pseudo
   - 发音
     - 英 /'sjuːdəʊ/

@@ -1,3 +1,7 @@
+![](./garcia.webp)
+
+---
+
 - Garcia
   - 发音
     - 英 /undefined/

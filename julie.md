@@ -1,3 +1,7 @@
+![](./julie.webp)
+
+---
+
 - Julie
   - 发音
     - 英 /undefined/

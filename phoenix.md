@@ -1,3 +1,7 @@
+![](./phoenix.webp)
+
+---
+
 - phoenix
   - 发音
     - 英 /'fiːnɪks/

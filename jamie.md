@@ -1,3 +1,7 @@
+![](./jamie.webp)
+
+---
+
 - Jamie
   - 发音
     - 英 /undefined/

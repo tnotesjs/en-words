@@ -1,3 +1,7 @@
+![](./realise.webp)
+
+---
+
 - realise
   - 发音
     - 英 /'rɪəlaɪz/

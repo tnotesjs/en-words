@@ -1,3 +1,7 @@
+![](./randy.webp)
+
+---
+
 - randy
   - 发音
     - 英 /'rændɪ/

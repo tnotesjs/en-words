@@ -1,3 +1,7 @@
+![](./february.webp)
+
+---
+
 - February
   - 发音
     - 英 /ˈfebrʊərɪ/

@@ -1,3 +1,7 @@
+![](./cynicism.webp)
+
+---
+
 - cynicism
   - 发音
     - 英 /'sɪnɪsɪz(ə)m/

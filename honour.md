@@ -1,3 +1,7 @@
+![](./honour.webp)
+
+---
+
 - honour
   - 发音
     - 英 /'ɒnə/

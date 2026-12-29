@@ -1,3 +1,7 @@
+![](./results.webp)
+
+---
+
 - results
   - 发音
     - 英 /ri'zʌlts/

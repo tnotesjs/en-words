@@ -1,3 +1,7 @@
+![](./bangladesh.webp)
+
+---
+
 - Bangladesh
   - 发音
     - 英 /,ba:ŋglə'deʃ/

@@ -1,3 +1,7 @@
+![](./america.webp)
+
+---
+
 - America
   - 发音
     - 英 /ə'merɪkə/

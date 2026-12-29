@@ -1,3 +1,7 @@
+![](./grande.webp)
+
+---
+
 - grande
   - 发音
     - 英 /gra:nd/

@@ -1,3 +1,7 @@
+![](./hyper.webp)
+
+---
+
 - hyper
   - 发音
     - 英 /'haɪpə/

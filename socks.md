@@ -1,3 +1,7 @@
+![](./socks.webp)
+
+---
+
 - socks
   - 发音
     - 英 /sɒks/

@@ -1,3 +1,7 @@
+![](./burgundy.webp)
+
+---
+
 - Burgundy
   - 发音
     - 英 /'bɜːgəndɪ/

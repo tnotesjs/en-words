@@ -1,3 +1,7 @@
+![](./hides.webp)
+
+---
+
 - hides
   - 发音
     - 英 /haɪdz/

@@ -1,3 +1,7 @@
+![](./concord.webp)
+
+---
+
 - concord
   - 发音
     - 英 /'kɑːŋkɔːrd/

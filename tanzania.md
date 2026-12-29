@@ -1,3 +1,7 @@
+![](./tanzania.webp)
+
+---
+
 - Tanzania
   - 发音
     - 英 /ˌtænzəˈni:ə/

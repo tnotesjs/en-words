@@ -1,3 +1,7 @@
+![](./pam.webp)
+
+---
+
 - Pam
   - 发音
     - 英 /undefined/

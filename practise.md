@@ -1,3 +1,7 @@
+![](./practise.webp)
+
+---
+
 - practise
   - 发音
     - 英 /'præktɪs/

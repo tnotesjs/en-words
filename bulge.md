@@ -1,3 +1,7 @@
+![](./bulge.webp)
+
+---
+
 - bulge
   - 发音
     - 英 /bʌldʒ/

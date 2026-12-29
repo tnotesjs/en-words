@@ -1,3 +1,7 @@
+![](./carried.webp)
+
+---
+
 - carried
   - 发音
     - 英 /ˈkærid/

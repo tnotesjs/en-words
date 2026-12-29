@@ -1,3 +1,7 @@
+![](./programme.webp)
+
+---
+
 - programme
   - 发音
     - 英 /'prəʊgræm/

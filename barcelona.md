@@ -1,3 +1,7 @@
+![](./barcelona.webp)
+
+---
+
 - Barcelona
   - 发音
     - 英 /,ba:si'ləunə/

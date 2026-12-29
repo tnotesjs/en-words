@@ -1,3 +1,7 @@
+![](./bert.webp)
+
+---
+
 - Bert
   - 发音
     - 英 /undefined/

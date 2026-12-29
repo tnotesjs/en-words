@@ -1,3 +1,7 @@
+![](./watched.webp)
+
+---
+
 - watched
   - 发音
     - 英 /wɒtʃ/

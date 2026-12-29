@@ -1,3 +1,7 @@
+![](./acquainted.webp)
+
+---
+
 - acquainted
   - 发音
     - 英 /ə'kweintid/

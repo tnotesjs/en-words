@@ -1,3 +1,7 @@
+![](./cynthia.webp)
+
+---
+
 - cynthia
   - 发音
     - 英 /'sinθiə/

@@ -1,3 +1,7 @@
+![](./stayed.webp)
+
+---
+
 - stayed
   - 发音
     - 英 /undefined/

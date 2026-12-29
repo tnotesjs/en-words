@@ -1,3 +1,7 @@
+![](./serena.webp)
+
+---
+
 - Serena
   - 发音
     - 英 /undefined/

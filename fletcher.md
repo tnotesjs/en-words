@@ -1,3 +1,7 @@
+![](./fletcher.webp)
+
+---
+
 - fletcher
   - 发音
     - 英 /'fletʃə/

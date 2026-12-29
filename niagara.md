@@ -1,3 +1,7 @@
+![](./niagara.webp)
+
+---
+
 - Niagara
   - 发音
     - 英 /naɪ'æɡrə/

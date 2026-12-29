@@ -1,3 +1,7 @@
+![](./somerset.webp)
+
+---
+
 - somerset
   - 发音
     - 英 /undefined/

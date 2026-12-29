@@ -1,3 +1,7 @@
+![](./longitudinal.webp)
+
+---
+
 - longitudinal
   - 发音
     - 英 /ˌlɒndʒɪ'tjuːdɪnl/

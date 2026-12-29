@@ -1,3 +1,7 @@
+![](./taxes.webp)
+
+---
+
 - taxes
   - 发音
     - 英 /tæksiːz/

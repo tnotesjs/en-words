@@ -1,3 +1,7 @@
+![](./reached.webp)
+
+---
+
 - reached
   - 发音
     - 英 /riːtʃt/

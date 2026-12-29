@@ -1,3 +1,7 @@
+![](./whitney.webp)
+
+---
+
 - Whitney
   - 发音
     - 英 /'wɪtnɪ/

@@ -1,3 +1,7 @@
+![](./advert.webp)
+
+---
+
 - advert
   - 发音
     - 英 /əd'vəːt/

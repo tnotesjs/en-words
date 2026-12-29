@@ -1,3 +1,7 @@
+![](./cornwall.webp)
+
+---
+
 - Cornwall
   - 发音
     - 英 /'kɔ:nwɔ:l/

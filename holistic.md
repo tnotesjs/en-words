@@ -1,3 +1,7 @@
+![](./holistic.webp)
+
+---
+
 - holistic
   - 发音
     - 英 /hou'lɪstɪk/

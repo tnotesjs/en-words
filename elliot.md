@@ -1,3 +1,7 @@
+![](./elliot.webp)
+
+---
+
 - elliot
   - 发音
     - 英 /undefined/

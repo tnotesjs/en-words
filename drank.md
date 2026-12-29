@@ -1,3 +1,7 @@
+![](./drank.webp)
+
+---
+
 - drank
   - 发音
     - 英 /dræŋk/

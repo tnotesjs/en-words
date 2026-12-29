@@ -1,3 +1,7 @@
+![](./cheeky.webp)
+
+---
+
 - cheeky
   - 发音
     - 英 /'tʃiːki/

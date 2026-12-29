@@ -1,3 +1,7 @@
+![](./philadelphia.webp)
+
+---
+
 - Philadelphia
   - 发音
     - 英 /,filə'delfjə; -fiə/

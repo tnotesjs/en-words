@@ -1,3 +1,7 @@
+![](./trinidad.webp)
+
+---
+
 - Trinidad
   - 发音
     - 英 /'trɪnɪ,dæd/

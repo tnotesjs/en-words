@@ -1,3 +1,7 @@
+![](./bc.webp)
+
+---
+
 - BC
   - 发音
     - 英 /undefined/

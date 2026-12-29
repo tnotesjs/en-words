@@ -1,3 +1,7 @@
+![](./having...class.webp)
+
+---
+
 - having...class
   - 发音
     - 英 /undefined/

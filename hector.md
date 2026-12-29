@@ -1,3 +1,7 @@
+![](./hector.webp)
+
+---
+
 - hector
   - 发音
     - 英 /'hektə/

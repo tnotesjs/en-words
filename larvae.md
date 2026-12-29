@@ -1,3 +1,7 @@
+![](./larvae.webp)
+
+---
+
 - larvae
   - 发音
     - 英 /'lɑːviː/

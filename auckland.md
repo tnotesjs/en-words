@@ -1,3 +1,7 @@
+![](./auckland.webp)
+
+---
+
 - Auckland
   - 发音
     - 英 /'ɔ:klənd/

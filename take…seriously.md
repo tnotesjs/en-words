@@ -1,3 +1,7 @@
+![](./take…seriously.webp)
+
+---
+
 - take…seriously
   - 发音
     - 英 /undefined/

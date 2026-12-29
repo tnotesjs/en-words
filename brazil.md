@@ -1,3 +1,7 @@
+![](./brazil.webp)
+
+---
+
 - Brazil
   - 发音
     - 英 /brə'zil/

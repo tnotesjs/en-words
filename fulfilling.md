@@ -1,3 +1,7 @@
+![](./fulfilling.webp)
+
+---
+
 - fulfilling
   - 发音
     - 英 /fʊl'fɪlɪŋ/

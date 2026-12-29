@@ -1,3 +1,7 @@
+![](./assuming.webp)
+
+---
+
 - assuming
   - 发音
     - 英 /ə'suːmɪŋ/

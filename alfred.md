@@ -1,3 +1,7 @@
+![](./alfred.webp)
+
+---
+
 - Alfred
   - 发音
     - 英 /'ælfrid; -fred/

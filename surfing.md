@@ -1,3 +1,7 @@
+![](./surfing.webp)
+
+---
+
 - surfing
   - 发音
     - 英 /'sɜːfɪŋ/

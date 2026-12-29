@@ -1,3 +1,7 @@
+![](./flavour.webp)
+
+---
+
 - flavour
   - 发音
     - 英 /'fleɪvə/

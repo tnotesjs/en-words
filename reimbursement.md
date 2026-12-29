@@ -1,3 +1,7 @@
+![](./reimbursement.webp)
+
+---
+
 - reimbursement
   - 发音
     - 英 /,ri:ɪm'bɜ:smənt/

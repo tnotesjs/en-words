@@ -1,3 +1,7 @@
+![](./indians.webp)
+
+---
+
 - Indians
   - 发音
     - 英 /ˈɪndiənz/

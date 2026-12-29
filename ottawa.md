@@ -1,3 +1,7 @@
+![](./ottawa.webp)
+
+---
+
 - Ottawa
   - 发音
     - 英 /'ɒtəwə/

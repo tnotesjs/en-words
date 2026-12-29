@@ -1,3 +1,7 @@
+![](./canada.webp)
+
+---
+
 - Canada
   - 发音
     - 英 /'kænədə/

@@ -1,3 +1,7 @@
+![](./zealand.webp)
+
+---
+
 - Zealand
   - 发音
     - 英 /'zi:lənd/

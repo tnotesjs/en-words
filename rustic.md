@@ -1,3 +1,7 @@
+![](./rustic.webp)
+
+---
+
 - rustic
   - 发音
     - 英 /'rʌstɪk/

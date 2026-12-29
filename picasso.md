@@ -1,3 +1,7 @@
+![](./picasso.webp)
+
+---
+
 - Picasso
   - 发音
     - 英 /pi'kæsəu/

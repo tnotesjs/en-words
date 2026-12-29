@@ -1,3 +1,7 @@
+![](./atlanta.webp)
+
+---
+
 - Atlanta
   - 发音
     - 英 /ætˈlæntə/

@@ -1,3 +1,7 @@
+![](./pacific.webp)
+
+---
+
 - Pacific
   - 发音
     - 英 /pə'sɪfɪk/

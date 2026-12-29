@@ -1,3 +1,7 @@
+![](./tinder.webp)
+
+---
+
 - tinder
   - 发音
     - 英 /'tɪndə/

@@ -1,3 +1,7 @@
+![](./alabama.webp)
+
+---
+
 - Alabama
   - 发音
     - 英 /,ælə'bæmə/

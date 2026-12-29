@@ -1,3 +1,7 @@
+![](./franklin.webp)
+
+---
+
 - franklin
   - 发音
     - 英 /'fræŋklɪn/

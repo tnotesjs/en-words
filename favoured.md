@@ -1,3 +1,7 @@
+![](./favoured.webp)
+
+---
+
 - favoured
   - 发音
     - 英 /'feɪvəd/

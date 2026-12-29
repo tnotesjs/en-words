@@ -1,3 +1,7 @@
+![](./securities.webp)
+
+---
+
 - securities
   - 发音
     - 英 /si'kjuərətiz/

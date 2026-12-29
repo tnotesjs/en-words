@@ -1,3 +1,7 @@
+![](./kenya.webp)
+
+---
+
 - Kenya
   - 发音
     - 英 /ˈkɛnjə/

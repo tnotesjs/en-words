@@ -1,3 +1,7 @@
+![](./motorway.webp)
+
+---
+
 - motorway
   - 发音
     - 英 /'məʊtəweɪ/

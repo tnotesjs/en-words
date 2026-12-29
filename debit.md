@@ -1,3 +1,7 @@
+![](./debit.webp)
+
+---
+
 - debit
   - 发音
     - 英 /'debɪt/

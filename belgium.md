@@ -1,3 +1,7 @@
+![](./belgium.webp)
+
+---
+
 - Belgium
   - 发音
     - 英 /'bɛldʒəm/

@@ -1,3 +1,7 @@
+![](./springs.webp)
+
+---
+
 - springs
   - 发音
     - 英 /sprɪŋz/

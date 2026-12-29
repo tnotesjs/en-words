@@ -1,3 +1,7 @@
+![](./accuse…of.webp)
+
+---
+
 - accuse…of
   - 发音
     - 英 /undefined/

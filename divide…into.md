@@ -1,3 +1,7 @@
+![](./divide…into.webp)
+
+---
+
 - divide…into
   - 发音
     - 英 /undefined/

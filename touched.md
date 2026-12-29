@@ -1,3 +1,7 @@
+![](./touched.webp)
+
+---
+
 - touched
   - 发音
     - 英 /tʌtʃt/

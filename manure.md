@@ -1,3 +1,7 @@
+![](./manure.webp)
+
+---
+
 - manure
   - 发音
     - 英 /mə'njʊə/

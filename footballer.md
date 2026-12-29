@@ -1,3 +1,7 @@
+![](./footballer.webp)
+
+---
+
 - footballer
   - 发音
     - 英 /'fʊt,bɔːlə/

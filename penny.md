@@ -1,3 +1,7 @@
+![](./penny.webp)
+
+---
+
 - penny
   - 发音
     - 英 /'penɪ/

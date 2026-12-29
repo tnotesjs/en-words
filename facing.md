@@ -1,3 +1,7 @@
+![](./facing.webp)
+
+---
+
 - facing
   - 发音
     - 英 /'feɪsɪŋ/

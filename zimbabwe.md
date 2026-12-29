@@ -1,3 +1,7 @@
+![](./zimbabwe.webp)
+
+---
+
 - Zimbabwe
   - 发音
     - 英 /zim'bɑ:bwei; -wi/

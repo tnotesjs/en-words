@@ -1,3 +1,7 @@
+![](./monroe.webp)
+
+---
+
 - Monroe
   - 发音
     - 英 /mən'rəu/

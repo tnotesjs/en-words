@@ -1,3 +1,7 @@
+![](./venus.webp)
+
+---
+
 - venus
   - 发音
     - 英 /'viːnəs/

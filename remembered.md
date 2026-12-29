@@ -1,3 +1,7 @@
+![](./remembered.webp)
+
+---
+
 - remembered
   - 发音
     - 英 /rɪˈmembəd/

@@ -1,3 +1,7 @@
+![](./guinness.webp)
+
+---
+
 - Guinness
   - 发音
     - 英 /undefined/

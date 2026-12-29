@@ -1,3 +1,7 @@
+![](./colour.webp)
+
+---
+
 - colour
   - 发音
     - 英 /'kʌlə/

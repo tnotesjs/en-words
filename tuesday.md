@@ -1,3 +1,7 @@
+![](./tuesday.webp)
+
+---
+
 - Tuesday
   - 发音
     - 英 /'tjuːzdeɪ; -dɪ/

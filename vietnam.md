@@ -1,3 +1,7 @@
+![](./vietnam.webp)
+
+---
+
 - Vietnam
   - 发音
     - 英 /ˌvjet'næm/

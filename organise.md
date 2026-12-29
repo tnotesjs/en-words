@@ -1,3 +1,7 @@
+![](./organise.webp)
+
+---
+
 - organise
   - 发音
     - 英 /'ɔːɡənaɪz/

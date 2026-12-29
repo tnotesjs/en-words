@@ -1,3 +1,7 @@
+![](./morris.webp)
+
+---
+
 - morris
   - 发音
     - 英 /'mɒrɪs/

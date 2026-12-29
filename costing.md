@@ -1,3 +1,7 @@
+![](./costing.webp)
+
+---
+
 - costing
   - 发音
     - 英 /'kɔstiŋ/

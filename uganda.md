@@ -1,3 +1,7 @@
+![](./uganda.webp)
+
+---
+
 - Uganda
   - 发音
     - 英 /ju:'ɡændə/

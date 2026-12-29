@@ -1,3 +1,7 @@
+![](./storey.webp)
+
+---
+
 - storey
   - 发音
     - 英 /'stɔːrɪ/

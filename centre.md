@@ -1,3 +1,7 @@
+![](./centre.webp)
+
+---
+
 - centre
   - 发音
     - 英 /'sentə/

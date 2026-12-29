@@ -1,3 +1,7 @@
+![](./meant.webp)
+
+---
+
 - meant
   - 发音
     - 英 /ment/

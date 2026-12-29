@@ -1,3 +1,7 @@
+![](./confederate.webp)
+
+---
+
 - confederate
   - 发音
     - 英 /kən'fed(ə)rət/

@@ -1,3 +1,7 @@
+![](./suited.webp)
+
+---
+
 - suited
   - 发音
     - 英 /'suːtɪd/

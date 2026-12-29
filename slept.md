@@ -1,3 +1,7 @@
+![](./slept.webp)
+
+---
+
 - slept
   - 发音
     - 英 /slept/

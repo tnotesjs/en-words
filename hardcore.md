@@ -1,3 +1,7 @@
+![](./hardcore.webp)
+
+---
+
 - hardcore
   - 发音
     - 英 /'hɑːdkɔː/

@@ -1,3 +1,7 @@
+![](./smaller.webp)
+
+---
+
 - smaller
   - 发音
     - 英 /smɔ:lə(r)/

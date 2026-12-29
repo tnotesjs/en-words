@@ -1,3 +1,7 @@
+![](./kent.webp)
+
+---
+
 - Kent
   - 发音
     - 英 /kent/

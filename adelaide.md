@@ -1,3 +1,7 @@
+![](./adelaide.webp)
+
+---
+
 - Adelaide
   - 发音
     - 英 /'ædəleid/

@@ -1,3 +1,7 @@
+![](./blues.webp)
+
+---
+
 - blues
   - 发音
     - 英 /bluːz/

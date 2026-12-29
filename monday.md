@@ -1,3 +1,7 @@
+![](./monday.webp)
+
+---
+
 - Monday
   - 发音
     - 英 /ˈmʌndeɪ; ˈmʌndi/

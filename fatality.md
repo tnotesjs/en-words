@@ -1,3 +1,7 @@
+![](./fatality.webp)
+
+---
+
 - fatality
   - 发音
     - 英 /fə'tælɪtɪ; feɪ-/

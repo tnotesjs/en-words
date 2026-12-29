@@ -1,3 +1,7 @@
+![](./affirmation.webp)
+
+---
+
 - affirmation
   - 发音
     - 英 /ˌæfər'meɪʃn/

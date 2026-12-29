@@ -1,3 +1,7 @@
+![](./damages.webp)
+
+---
+
 - damages
   - 发音
     - 英 /'dæmidʒis/

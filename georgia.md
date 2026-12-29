@@ -1,3 +1,7 @@
+![](./georgia.webp)
+
+---
+
 - Georgia
   - 发音
     - 英 /'dʒɔ:dʒjə/

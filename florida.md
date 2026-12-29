@@ -1,3 +1,7 @@
+![](./florida.webp)
+
+---
+
 - Florida
   - 发音
     - 英 /'flɔridə/

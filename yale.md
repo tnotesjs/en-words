@@ -1,3 +1,7 @@
+![](./yale.webp)
+
+---
+
 - Yale
   - 发音
     - 英 /undefined/

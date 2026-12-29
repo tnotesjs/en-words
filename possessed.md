@@ -1,3 +1,7 @@
+![](./possessed.webp)
+
+---
+
 - possessed
   - 发音
     - 英 /pə'zest/

@@ -1,3 +1,7 @@
+![](./sicily.webp)
+
+---
+
 - Sicily
   - 发音
     - 英 /ˈsɪlɪsi/

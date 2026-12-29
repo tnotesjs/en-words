@@ -1,3 +1,7 @@
+![](./oliver.webp)
+
+---
+
 - oliver
   - 发音
     - 英 /'ɒlɪvə/

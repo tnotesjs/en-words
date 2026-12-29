@@ -1,3 +1,7 @@
+![](./columbia.webp)
+
+---
+
 - Columbia
   - 发音
     - 英 /kə'lʌmbɪə/

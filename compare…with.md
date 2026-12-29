@@ -1,3 +1,7 @@
+![](./compare…with.webp)
+
+---
+
 - compare…with
   - 发音
     - 英 /undefined/

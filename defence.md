@@ -1,3 +1,7 @@
+![](./defence.webp)
+
+---
+
 - defence
   - 发音
     - 英 /dɪ'fens/

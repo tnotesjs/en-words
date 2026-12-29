@@ -1,3 +1,7 @@
+![](./atlantic.webp)
+
+---
+
 - Atlantic
   - 发音
     - 英 /æt'læntɪk/

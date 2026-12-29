@@ -1,3 +1,7 @@
+![](./michigan.webp)
+
+---
+
 - Michigan
   - 发音
     - 英 /'miʃigən/

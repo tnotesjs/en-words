@@ -1,3 +1,7 @@
+![](./sheikh.webp)
+
+---
+
 - sheikh
   - 发音
     - 英 /undefined/

@@ -1,3 +1,7 @@
+![](./rid…of.webp)
+
+---
+
 - rid…of
   - 发音
     - 英 /undefined/

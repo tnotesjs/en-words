@@ -1,3 +1,7 @@
+![](./publicize.webp)
+
+---
+
 - publicize
   - 发音
     - 英 /'pʌblɪsaɪz/

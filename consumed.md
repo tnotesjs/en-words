@@ -1,3 +1,7 @@
+![](./consumed.webp)
+
+---
+
 - consumed
   - 发音
     - 英 /undefined/

@@ -1,3 +1,7 @@
+![](./armstrong.webp)
+
+---
+
 - Armstrong
   - 发音
     - 英 /'ɑːmstrɒŋ/

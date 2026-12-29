@@ -1,3 +1,7 @@
+![](./colombia.webp)
+
+---
+
 - Colombia
   - 发音
     - 英 /kə'lʌmbiə/

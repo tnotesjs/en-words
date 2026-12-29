@@ -1,3 +1,7 @@
+![](./cheque.webp)
+
+---
+
 - cheque
   - 发音
     - 英 /tʃek/

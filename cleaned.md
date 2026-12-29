@@ -1,3 +1,7 @@
+![](./cleaned.webp)
+
+---
+
 - cleaned
   - 发音
     - 英 /kliːnd/

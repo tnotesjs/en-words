@@ -1,3 +1,7 @@
+![](./checkout.webp)
+
+---
+
 - checkout
   - 发音
     - 英 /'tʃekaʊt/

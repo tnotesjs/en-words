@@ -1,3 +1,7 @@
+![](./fbi.webp)
+
+---
+
 - FBI
   - 发音
     - 英 /undefined/

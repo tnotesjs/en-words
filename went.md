@@ -1,3 +1,7 @@
+![](./went.webp)
+
+---
+
 - went
   - 发音
     - 英 /went/

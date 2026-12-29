@@ -1,3 +1,7 @@
+![](./equipped.webp)
+
+---
+
 - equipped
   - 发音
     - 英 /i'kwipt/

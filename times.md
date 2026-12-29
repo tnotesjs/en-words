@@ -1,3 +1,7 @@
+![](./times.webp)
+
+---
+
 - times
   - 发音
     - 英 /taɪmz/

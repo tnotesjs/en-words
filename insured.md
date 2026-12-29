@@ -1,3 +1,7 @@
+![](./insured.webp)
+
+---
+
 - insured
   - 发音
     - 英 /ɪn'ʃʊəd/

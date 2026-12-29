@@ -1,3 +1,7 @@
+![](./distracted.webp)
+
+---
+
 - distracted
   - 发音
     - 英 /dɪ'stræktɪd/

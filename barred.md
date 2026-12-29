@@ -1,3 +1,7 @@
+![](./barred.webp)
+
+---
+
 - barred
   - 发音
     - 英 /bɑːd/

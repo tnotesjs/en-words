@@ -1,3 +1,7 @@
+![](./beaches.webp)
+
+---
+
 - beaches
   - 发音
     - 英 /ˈbiːtʃɪz/

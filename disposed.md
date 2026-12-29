@@ -1,3 +1,7 @@
+![](./disposed.webp)
+
+---
+
 - disposed
   - 发音
     - 英 /dɪ'spəʊzd/

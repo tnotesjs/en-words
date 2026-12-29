@@ -1,3 +1,7 @@
+![](./pounds.webp)
+
+---
+
 - pounds
   - 发音
     - 英 /paʊndz/

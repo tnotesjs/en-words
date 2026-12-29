@@ -1,3 +1,7 @@
+![](./switzerland.webp)
+
+---
+
 - Switzerland
   - 发音
     - 英 /ˈswɪtsələnd/

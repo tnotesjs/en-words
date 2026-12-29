@@ -1,3 +1,7 @@
+![](./caroline.webp)
+
+---
+
 - Caroline
   - 发音
     - 英 /undefined/

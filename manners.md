@@ -1,3 +1,7 @@
+![](./manners.webp)
+
+---
+
 - manners
   - 发音
     - 英 /'mænəz/

@@ -1,3 +1,7 @@
+![](./incompetent.webp)
+
+---
+
 - incompetent
   - 发音
     - 英 /ɪn'kɒmpɪt(ə)nt/

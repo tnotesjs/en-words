@@ -1,3 +1,7 @@
+![](./oregon.webp)
+
+---
+
 - Oregon
   - 发音
     - 英 /'ɔriɡən; -ɡɔn/

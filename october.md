@@ -1,3 +1,7 @@
+![](./october.webp)
+
+---
+
 - October
   - 发音
     - 英 /ɒk'təʊbə/

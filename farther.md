@@ -1,3 +1,7 @@
+![](./farther.webp)
+
+---
+
 - farther
   - 发音
     - 英 /'fɑːðə/

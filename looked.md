@@ -1,3 +1,7 @@
+![](./looked.webp)
+
+---
+
 - looked
   - 发音
     - 英 /lʊkt/

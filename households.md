@@ -1,3 +1,7 @@
+![](./households.webp)
+
+---
+
 - households
   - 发音
     - 英 /ˈhaʊshəʊld/

@@ -1,3 +1,7 @@
+![](./norway.webp)
+
+---
+
 - Norway
   - 发音
     - 英 /'nɔ:weɪ/

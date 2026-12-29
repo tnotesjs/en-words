@@ -1,3 +1,7 @@
+![](./duchess.webp)
+
+---
+
 - duchess
   - 发音
     - 英 /'dʌtʃɪs; -es/

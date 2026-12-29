@@ -1,3 +1,7 @@
+![](./attending.webp)
+
+---
+
 - attending
   - 发音
     - 英 /ə'tendɪŋ/

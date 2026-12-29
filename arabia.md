@@ -1,3 +1,7 @@
+![](./arabia.webp)
+
+---
+
 - Arabia
   - 发音
     - 英 /ə'reibiə/

@@ -1,3 +1,7 @@
+![](./scores.webp)
+
+---
+
 - scores
   - 发音
     - 英 /skɔːz/

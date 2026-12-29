@@ -1,3 +1,7 @@
+![](./chandler.webp)
+
+---
+
 - chandler
   - 发音
     - 英 /'tʃɑːndlə/

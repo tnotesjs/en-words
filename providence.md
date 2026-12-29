@@ -1,3 +1,7 @@
+![](./providence.webp)
+
+---
+
 - providence
   - 发音
     - 英 /'prɒvɪd(ə)ns/

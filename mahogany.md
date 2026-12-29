@@ -1,3 +1,7 @@
+![](./mahogany.webp)
+
+---
+
 - mahogany
   - 发音
     - 英 /mə'hɒgənɪ/

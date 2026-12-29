@@ -1,3 +1,7 @@
+![](./minneapolis.webp)
+
+---
+
 - Minneapolis
   - 发音
     - 英 /,mini'æpəlis/

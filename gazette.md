@@ -1,3 +1,7 @@
+![](./gazette.webp)
+
+---
+
 - gazette
   - 发音
     - 英 /gə'zet/

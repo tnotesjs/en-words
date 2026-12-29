@@ -1,3 +1,7 @@
+![](./link…to….webp)
+
+---
+
 - link…to…
   - 发音
     - 英 /undefined/

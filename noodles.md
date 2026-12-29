@@ -1,3 +1,7 @@
+![](./noodles.webp)
+
+---
+
 - noodles
   - 发音
     - 英 /ˈnu:dlz/

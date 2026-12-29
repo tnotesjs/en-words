@@ -1,3 +1,7 @@
+![](./metre.webp)
+
+---
+
 - metre
   - 发音
     - 英 /'mi:tə(r)/

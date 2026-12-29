@@ -1,3 +1,7 @@
+![](./manhattan.webp)
+
+---
+
 - Manhattan
   - 发音
     - 英 /mæn'hæt(ə)n/

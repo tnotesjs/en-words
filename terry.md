@@ -1,3 +1,7 @@
+![](./terry.webp)
+
+---
+
 - terry
   - 发音
     - 英 /'terɪ/

@@ -1,3 +1,7 @@
+![](./paranormal.webp)
+
+---
+
 - paranormal
   - 发音
     - 英 /,pærə'nɔ:məl/

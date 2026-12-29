@@ -1,3 +1,7 @@
+![](./brethren.webp)
+
+---
+
 - brethren
   - 发音
     - 英 /'breðrən/

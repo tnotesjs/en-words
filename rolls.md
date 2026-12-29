@@ -1,3 +1,7 @@
+![](./rolls.webp)
+
+---
+
 - rolls
   - 发音
     - 英 /rəʊlz/

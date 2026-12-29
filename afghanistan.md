@@ -1,3 +1,7 @@
+![](./afghanistan.webp)
+
+---
+
 - Afghanistan
   - 发音
     - 英 /æfˈɡænɪˌstɑːn/

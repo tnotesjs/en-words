@@ -1,3 +1,7 @@
+![](./stiffen.webp)
+
+---
+
 - stiffen
   - 发音
     - 英 /'stɪfn/

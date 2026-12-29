@@ -1,3 +1,7 @@
+![](./obligated.webp)
+
+---
+
 - obligated
   - 发音
     - 英 /'ɑːblɪgeɪtɪd/

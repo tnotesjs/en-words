@@ -1,3 +1,7 @@
+![](./tenet.webp)
+
+---
+
 - tenet
   - 发音
     - 英 /'tenɪt/

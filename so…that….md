@@ -1,3 +1,7 @@
+![](./so…that….webp)
+
+---
+
 - so…that…
   - 发音
     - 英 /undefined/

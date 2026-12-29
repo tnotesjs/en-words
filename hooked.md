@@ -1,3 +1,7 @@
+![](./hooked.webp)
+
+---
+
 - hooked
   - 发音
     - 英 /'hʊkt/

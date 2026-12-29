@@ -1,3 +1,7 @@
+![](./jerry.webp)
+
+---
+
 - Jerry
   - 发音
     - 英 /undefined/

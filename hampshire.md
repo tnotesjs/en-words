@@ -1,3 +1,7 @@
+![](./hampshire.webp)
+
+---
+
 - Hampshire
   - 发音
     - 英 /'hæmpʃə/

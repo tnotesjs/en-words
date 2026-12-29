@@ -1,3 +1,7 @@
+![](./semitic.webp)
+
+---
+
 - Semitic
   - 发音
     - 英 /si'mitik; se-/

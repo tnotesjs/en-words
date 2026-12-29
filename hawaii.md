@@ -1,3 +1,7 @@
+![](./hawaii.webp)
+
+---
+
 - Hawaii
   - 发音
     - 英 /hə'waii:/

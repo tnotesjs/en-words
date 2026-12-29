@@ -1,3 +1,7 @@
+![](./divers.webp)
+
+---
+
 - divers
   - 发音
     - 英 /'daivəːz/

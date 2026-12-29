@@ -1,3 +1,7 @@
+![](./amsterdam.webp)
+
+---
+
 - Amsterdam
   - 发音
     - 英 /ˈæmstəˈdæm/

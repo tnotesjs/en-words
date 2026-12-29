@@ -1,3 +1,7 @@
+![](./locale.webp)
+
+---
+
 - locale
   - 发音
     - 英 /ləʊ'kɑːl/

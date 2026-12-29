@@ -1,3 +1,7 @@
+![](./yorkshire.webp)
+
+---
+
 - Yorkshire
   - 发音
     - 英 /'jɔrkʃə/

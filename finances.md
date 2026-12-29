@@ -1,3 +1,7 @@
+![](./finances.webp)
+
+---
+
 - finances
   - 发音
     - 英 /fai'nænsis/

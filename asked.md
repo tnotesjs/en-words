@@ -1,3 +1,7 @@
+![](./asked.webp)
+
+---
+
 - asked
   - 发音
     - 英 /ɑːskt/

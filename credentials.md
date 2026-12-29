@@ -1,3 +1,7 @@
+![](./credentials.webp)
+
+---
+
 - credentials
   - 发音
     - 英 /undefined/

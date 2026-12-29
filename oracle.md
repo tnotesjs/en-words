@@ -1,3 +1,7 @@
+![](./oracle.webp)
+
+---
+
 - oracle
   - 发音
     - 英 /'ɒrək(ə)l/

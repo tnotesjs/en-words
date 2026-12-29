@@ -1,3 +1,7 @@
+![](./superman.webp)
+
+---
+
 - superman
   - 发音
     - 英 /'suːpəmæn; 'sjuː-/

@@ -1,3 +1,7 @@
+![](./santa.webp)
+
+---
+
 - Santa
   - 发音
     - 英 /'sæntə/

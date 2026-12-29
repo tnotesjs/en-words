@@ -1,3 +1,7 @@
+![](./typhoon.webp)
+
+---
+
 - typhoon
   - 发音
     - 英 /taɪ'fuːn/

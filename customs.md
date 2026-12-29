@@ -1,3 +1,7 @@
+![](./customs.webp)
+
+---
+
 - customs
   - 发音
     - 英 /'kʌstəmz/

@@ -1,3 +1,7 @@
+![](./straddle.webp)
+
+---
+
 - straddle
   - 发音
     - 英 /'stræd(ə)l/

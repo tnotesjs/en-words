@@ -1,3 +1,7 @@
+![](./needed.webp)
+
+---
+
 - needed
   - 发音
     - 英 /ˈniːdɪd/

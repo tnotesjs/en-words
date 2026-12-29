@@ -1,3 +1,7 @@
+![](./laughed.webp)
+
+---
+
 - laughed
   - 发音
     - 英 /undefined/

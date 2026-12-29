@@ -1,3 +1,7 @@
+![](./antarctica.webp)
+
+---
+
 - antarctica
   - 发音
     - 英 /æn'tɑːktɪkə/

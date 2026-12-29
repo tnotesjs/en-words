@@ -1,3 +1,7 @@
+![](./egypt.webp)
+
+---
+
 - Egypt
   - 发音
     - 英 /ˈiːdʒɪpt/

@@ -1,3 +1,7 @@
+![](./repairs.webp)
+
+---
+
 - repairs
   - 发音
     - 英 /undefined/

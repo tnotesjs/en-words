@@ -1,3 +1,7 @@
+![](./quarry.webp)
+
+---
+
 - quarry
   - 发音
     - 英 /'kwɔːri/

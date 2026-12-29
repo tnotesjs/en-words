@@ -1,3 +1,7 @@
+![](./haiti.webp)
+
+---
+
 - Haiti
   - 发音
     - 英 /'heiti/

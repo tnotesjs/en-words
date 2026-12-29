@@ -1,3 +1,7 @@
+![](./generations.webp)
+
+---
+
 - generations
   - 发音
     - 英 /ˌdʒenəˈreɪʃnz/

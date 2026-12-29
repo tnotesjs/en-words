@@ -1,3 +1,7 @@
+![](./satan.webp)
+
+---
+
 - Satan
   - 发音
     - 英 /'seɪtn/

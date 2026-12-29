@@ -1,3 +1,7 @@
+![](./glen.webp)
+
+---
+
 - glen
   - 发音
     - 英 /glen/

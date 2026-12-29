@@ -1,3 +1,7 @@
+![](./kg.webp)
+
+---
+
 - kg
   - 发音
     - 英 /undefined/

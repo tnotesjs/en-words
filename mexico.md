@@ -1,3 +1,7 @@
+![](./mexico.webp)
+
+---
+
 - Mexico
   - 发音
     - 英 /'meksɪkəʊ/

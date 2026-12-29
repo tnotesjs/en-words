@@ -1,3 +1,7 @@
+![](./britain.webp)
+
+---
+
 - Britain
   - 发音
     - 英 /'brɪt(ə)n/

@@ -1,3 +1,7 @@
+![](./diocese.webp)
+
+---
+
 - diocese
   - 发音
     - 英 /'daɪəsɪs/

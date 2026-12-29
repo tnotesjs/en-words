@@ -1,3 +1,7 @@
+![](./taller.webp)
+
+---
+
 - taller
   - 发音
     - 英 /'tɔ:lə(r)/

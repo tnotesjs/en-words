@@ -1,3 +1,7 @@
+![](./scarcity.webp)
+
+---
+
 - scarcity
   - 发音
     - 英 /'skeəsɪtɪ/

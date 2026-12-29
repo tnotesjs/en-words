@@ -1,3 +1,7 @@
+![](./pains.webp)
+
+---
+
 - pains
   - 发音
     - 英 /peɪnz/

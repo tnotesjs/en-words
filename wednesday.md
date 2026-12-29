@@ -1,3 +1,7 @@
+![](./wednesday.webp)
+
+---
+
 - Wednesday
   - 发音
     - 英 /ˈwenzdɪ/

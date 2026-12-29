@@ -1,3 +1,7 @@
+![](./absorbed.webp)
+
+---
+
 - absorbed
   - 发音
     - 英 /əb'sɔːbd/

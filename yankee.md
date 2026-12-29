@@ -1,3 +1,7 @@
+![](./yankee.webp)
+
+---
+
 - Yankee
   - 发音
     - 英 /'jæŋki/

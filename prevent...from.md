@@ -1,3 +1,7 @@
+![](./prevent...from.webp)
+
+---
+
 - prevent...from
   - 发音
     - 英 /undefined/

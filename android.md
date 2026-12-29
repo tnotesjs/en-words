@@ -1,3 +1,7 @@
+![](./android.webp)
+
+---
+
 - android
   - 发音
     - 英 /'ændrɒɪd/

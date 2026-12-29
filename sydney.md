@@ -1,3 +1,7 @@
+![](./sydney.webp)
+
+---
+
 - Sydney
   - 发音
     - 英 /ˈsɪdnɪ/

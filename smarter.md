@@ -1,3 +1,7 @@
+![](./smarter.webp)
+
+---
+
 - smarter
   - 发音
     - 英 /'smɑ:tə/

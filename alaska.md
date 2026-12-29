@@ -1,3 +1,7 @@
+![](./alaska.webp)
+
+---
+
 - Alaska
   - 发音
     - 英 /ə'læskə/

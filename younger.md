@@ -1,3 +1,7 @@
+![](./younger.webp)
+
+---
+
 - younger
   - 发音
     - 英 /'jʌŋɡə/

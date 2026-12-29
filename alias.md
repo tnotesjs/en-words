@@ -1,3 +1,7 @@
+![](./alias.webp)
+
+---
+
 - alias
   - 发音
     - 英 /'eiliæs/

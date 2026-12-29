@@ -1,3 +1,7 @@
+![](./brought.webp)
+
+---
+
 - brought
   - 发音
     - 英 /brɔːt/

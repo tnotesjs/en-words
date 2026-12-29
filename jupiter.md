@@ -1,3 +1,7 @@
+![](./jupiter.webp)
+
+---
+
 - Jupiter
   - 发音
     - 英 /'dʒuːpɪtər/

@@ -1,3 +1,7 @@
+![](./d-a.webp)
+
+---
+
 - D/A
   - 发音
     - 英 /undefined/

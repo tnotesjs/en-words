@@ -1,3 +1,7 @@
+![](./headphones.webp)
+
+---
+
 - headphones
   - 发音
     - 英 /undefined/

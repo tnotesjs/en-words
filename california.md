@@ -1,3 +1,7 @@
+![](./california.webp)
+
+---
+
 - California
   - 发音
     - 英 /,kælɪ'fɔ:njə/

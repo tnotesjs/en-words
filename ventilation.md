@@ -1,3 +1,7 @@
+![](./ventilation.webp)
+
+---
+
 - ventilation
   - 发音
     - 英 /ˌventɪ'leɪʃn/

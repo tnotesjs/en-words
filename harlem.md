@@ -1,3 +1,7 @@
+![](./harlem.webp)
+
+---
+
 - Harlem
   - 发音
     - 英 /'hɑləm/

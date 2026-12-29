@@ -1,3 +1,7 @@
+![](./mb.webp)
+
+---
+
 - MB
   - 发音
     - 英 /undefined/

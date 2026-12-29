@@ -1,3 +1,7 @@
+![](./existent.webp)
+
+---
+
 - existent
   - 发音
     - 英 /ɪg'zɪst(ə)nt; eg-/

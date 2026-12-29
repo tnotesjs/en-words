@@ -1,3 +1,7 @@
+![](./yuan.webp)
+
+---
+
 - Yuan
   - 发音
     - 英 /undefined/

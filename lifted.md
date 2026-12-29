@@ -1,3 +1,7 @@
+![](./lifted.webp)
+
+---
+
 - lifted
   - 发音
     - 英 /ˈlɪftɪd/

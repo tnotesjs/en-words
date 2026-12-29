@@ -1,3 +1,7 @@
+![](./finch.webp)
+
+---
+
 - finch
   - 发音
     - 英 /fɪntʃ/

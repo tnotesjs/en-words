@@ -1,3 +1,7 @@
+![](./cambridge.webp)
+
+---
+
 - Cambridge
   - 发音
     - 英 /ˈkeɪmbrɪdʒ/

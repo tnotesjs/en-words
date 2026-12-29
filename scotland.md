@@ -1,3 +1,7 @@
+![](./scotland.webp)
+
+---
+
 - Scotland
   - 发音
     - 英 /'skɔtlənd/

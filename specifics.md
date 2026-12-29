@@ -1,3 +1,7 @@
+![](./specifics.webp)
+
+---
+
 - specifics
   - 发音
     - 英 /spə'sɪfɪks/

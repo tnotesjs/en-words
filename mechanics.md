@@ -1,3 +1,7 @@
+![](./mechanics.webp)
+
+---
+
 - mechanics
   - 发音
     - 英 /mə'kænɪks/

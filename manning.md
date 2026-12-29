@@ -1,3 +1,7 @@
+![](./manning.webp)
+
+---
+
 - manning
   - 发音
     - 英 /'mæniŋ/

@@ -1,3 +1,7 @@
+![](./instructions.webp)
+
+---
+
 - instructions
   - 发音
     - 英 /ɪn'strʌkʃənz/

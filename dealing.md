@@ -1,3 +1,7 @@
+![](./dealing.webp)
+
+---
+
 - dealing
   - 发音
     - 英 /'diːlɪŋ/

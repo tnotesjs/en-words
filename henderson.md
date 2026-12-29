@@ -1,3 +1,7 @@
+![](./henderson.webp)
+
+---
+
 - Henderson
   - 发音
     - 英 /undefined/

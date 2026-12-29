@@ -1,3 +1,7 @@
+![](./latest.webp)
+
+---
+
 - latest
   - 发音
     - 英 /'leɪtɪst/

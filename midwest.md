@@ -1,3 +1,7 @@
+![](./midwest.webp)
+
+---
+
 - midwest
   - 发音
     - 英 /,mid'west/

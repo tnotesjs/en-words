@@ -1,3 +1,7 @@
+![](./mandarin.webp)
+
+---
+
 - mandarin
   - 发音
     - 英 /'mænd(ə)rɪn/

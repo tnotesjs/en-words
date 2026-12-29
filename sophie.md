@@ -1,3 +1,7 @@
+![](./sophie.webp)
+
+---
+
 - Sophie
   - 发音
     - 英 /undefined/

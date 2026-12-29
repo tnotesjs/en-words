@@ -1,3 +1,7 @@
+![](./april.webp)
+
+---
+
 - April
   - 发音
     - 英 /'eɪprəl/

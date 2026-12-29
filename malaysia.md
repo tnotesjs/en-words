@@ -1,3 +1,7 @@
+![](./malaysia.webp)
+
+---
+
 - Malaysia
   - 发音
     - 英 /məˈleɪʒə/

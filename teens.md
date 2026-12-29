@@ -1,3 +1,7 @@
+![](./teens.webp)
+
+---
+
 - teens
   - 发音
     - 英 /tiːnz/

@@ -1,3 +1,7 @@
+![](./cd.webp)
+
+---
+
 - CD
   - 发音
     - 英 /undefined/

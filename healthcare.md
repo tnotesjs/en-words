@@ -1,3 +1,7 @@
+![](./healthcare.webp)
+
+---
+
 - healthcare
   - 发音
     - 英 /'helθ'keə/

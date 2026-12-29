@@ -1,3 +1,7 @@
+![](./authorities.webp)
+
+---
+
 - authorities
   - 发音
     - 英 /ɔ:'θɒrɪtɪs/

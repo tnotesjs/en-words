@@ -1,3 +1,7 @@
+![](./higgins.webp)
+
+---
+
 - Higgins
   - 发音
     - 英 /undefined/

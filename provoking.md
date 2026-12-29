@@ -1,3 +1,7 @@
+![](./provoking.webp)
+
+---
+
 - provoking
   - 发音
     - 英 /prə'vəʊkɪŋ/

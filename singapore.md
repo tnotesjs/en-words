@@ -1,3 +1,7 @@
+![](./singapore.webp)
+
+---
+
 - Singapore
   - 发音
     - 英 /ˌsɪŋgə'pɔ:/

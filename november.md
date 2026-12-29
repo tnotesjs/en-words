@@ -1,3 +1,7 @@
+![](./november.webp)
+
+---
+
 - November
   - 发音
     - 英 /nə(ʊ)'vembə/

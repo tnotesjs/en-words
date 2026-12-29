@@ -1,3 +1,7 @@
+![](./minutes.webp)
+
+---
+
 - minutes
   - 发音
     - 英 /'mɪnɪts/

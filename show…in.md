@@ -1,3 +1,7 @@
+![](./show…in.webp)
+
+---
+
 - show…in
   - 发音
     - 英 /undefined/

@@ -1,3 +1,7 @@
+![](./calculating.webp)
+
+---
+
 - calculating
   - 发音
     - 英 /'kælkjʊleɪtɪŋ/

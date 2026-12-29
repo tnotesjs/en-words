@@ -1,3 +1,7 @@
+![](./cannot.webp)
+
+---
+
 - cannot
   - 发音
     - 英 /'kænɒt; kæ'nɒt/

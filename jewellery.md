@@ -1,3 +1,7 @@
+![](./jewellery.webp)
+
+---
+
 - jewellery
   - 发音
     - 英 /'dʒuːəlrɪ/

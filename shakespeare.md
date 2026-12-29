@@ -1,3 +1,7 @@
+![](./shakespeare.webp)
+
+---
+
 - Shakespeare
   - 发音
     - 英 /ˈʃeɪkspɪə/

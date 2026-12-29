@@ -1,3 +1,7 @@
+![](./notes.webp)
+
+---
+
 - notes
   - 发音
     - 英 /nəʊts/

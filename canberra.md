@@ -1,3 +1,7 @@
+![](./canberra.webp)
+
+---
+
 - Canberra
   - 发音
     - 英 /'kænbərə/

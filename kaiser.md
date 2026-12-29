@@ -1,3 +1,7 @@
+![](./kaiser.webp)
+
+---
+
 - Kaiser
   - 发音
     - 英 /'kaɪzə/

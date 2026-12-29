@@ -1,3 +1,7 @@
+![](./katherine.webp)
+
+---
+
 - Katherine
   - 发音
     - 英 /'kæθərin/

@@ -1,3 +1,7 @@
+![](./lb.webp)
+
+---
+
 - lb
   - 发音
     - 英 /undefined/

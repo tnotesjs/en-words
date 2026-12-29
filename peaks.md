@@ -1,3 +1,7 @@
+![](./peaks.webp)
+
+---
+
 - peaks
   - 发音
     - 英 /piːks/

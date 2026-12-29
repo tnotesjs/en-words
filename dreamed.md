@@ -1,3 +1,7 @@
+![](./dreamed.webp)
+
+---
+
 - dreamed
   - 发音
     - 英 /driːmd/

@@ -1,3 +1,7 @@
+![](./inviting.webp)
+
+---
+
 - inviting
   - 发音
     - 英 /ɪn'vaɪtɪŋ/

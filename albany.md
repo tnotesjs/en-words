@@ -1,3 +1,7 @@
+![](./albany.webp)
+
+---
+
 - Albany
   - 发音
     - 英 /'ɔ:bəni/

@@ -1,3 +1,7 @@
+![](./invader.webp)
+
+---
+
 - invader
   - 发音
     - 英 /ɪn'veɪdə(r)/

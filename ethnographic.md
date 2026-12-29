@@ -1,3 +1,7 @@
+![](./ethnographic.webp)
+
+---
+
 - ethnographic
   - 发音
     - 英 /,eθnə'ɡræfɪk/

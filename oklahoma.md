@@ -1,3 +1,7 @@
+![](./oklahoma.webp)
+
+---
+
 - Oklahoma
   - 发音
     - 英 /,əuklə'həumə/

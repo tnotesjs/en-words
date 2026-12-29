@@ -1,3 +1,7 @@
+![](./offence.webp)
+
+---
+
 - offence
   - 发音
     - 英 /ə'fens/

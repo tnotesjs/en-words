@@ -1,3 +1,7 @@
+![](./contests.webp)
+
+---
+
 - contests
   - 发音
     - 英 /ˈkɒntɛsts/

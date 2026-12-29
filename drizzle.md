@@ -1,3 +1,7 @@
+![](./drizzle.webp)
+
+---
+
 - drizzle
   - 发音
     - 英 /'drɪz(ə)l/

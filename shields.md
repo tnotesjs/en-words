@@ -1,3 +1,7 @@
+![](./shields.webp)
+
+---
+
 - shields
   - 发音
     - 英 /ʃiːldz/

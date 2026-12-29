@@ -1,3 +1,7 @@
+![](./jordan.webp)
+
+---
+
 - Jordan
   - 发音
     - 英 /'dʒɔ:dən/

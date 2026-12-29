@@ -1,3 +1,7 @@
+![](./jurassic.webp)
+
+---
+
 - jurassic
   - 发音
     - 英 /undefined/

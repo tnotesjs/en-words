@@ -1,3 +1,7 @@
+![](./december.webp)
+
+---
+
 - December
   - 发音
     - 英 /dɪ'sembə/

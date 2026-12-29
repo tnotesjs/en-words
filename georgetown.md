@@ -1,3 +1,7 @@
+![](./georgetown.webp)
+
+---
+
 - Georgetown
   - 发音
     - 英 /'dʒɔdʒtaun/

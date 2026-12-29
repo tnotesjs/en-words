@@ -1,3 +1,7 @@
+![](./leftover.webp)
+
+---
+
 - leftover
   - 发音
     - 英 /'leftouvər/

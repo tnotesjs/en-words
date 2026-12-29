@@ -1,3 +1,7 @@
+![](./valentine.webp)
+
+---
+
 - valentine
   - 发音
     - 英 /'væləntaɪn/

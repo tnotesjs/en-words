@@ -1,3 +1,7 @@
+![](./averaging.webp)
+
+---
+
 - averaging
   - 发音
     - 英 /'ævəridʒiŋ/

@@ -1,3 +1,7 @@
+![](./miami.webp)
+
+---
+
 - Miami
   - 发音
     - 英 /undefined/

@@ -1,3 +1,7 @@
+![](./facilities.webp)
+
+---
+
 - facilities
   - 发音
     - 英 /fə'silətiz/

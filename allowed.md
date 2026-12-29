@@ -1,3 +1,7 @@
+![](./allowed.webp)
+
+---
+
 - allowed
   - 发音
     - 英 /ə'laud/

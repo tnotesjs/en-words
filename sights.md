@@ -1,3 +1,7 @@
+![](./sights.webp)
+
+---
+
 - sights
   - 发音
     - 英 /saits/

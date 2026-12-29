@@ -1,3 +1,7 @@
+![](./sunday.webp)
+
+---
+
 - Sunday
   - 发音
     - 英 /ˈsʌndeɪ; ˈsʌndi/

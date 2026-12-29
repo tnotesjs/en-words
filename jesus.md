@@ -1,3 +1,7 @@
+![](./jesus.webp)
+
+---
+
 - Jesus
   - 发音
     - 英 /'dʒiːzəs/

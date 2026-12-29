@@ -1,3 +1,7 @@
+![](./dressed.webp)
+
+---
+
 - dressed
   - 发音
     - 英 /drest/

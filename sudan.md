@@ -1,3 +1,7 @@
+![](./sudan.webp)
+
+---
+
 - Sudan
   - 发音
     - 英 /su:'dæn/

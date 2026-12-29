@@ -1,3 +1,7 @@
+![](./wales.webp)
+
+---
+
 - Wales
   - 发音
     - 英 /weilz/

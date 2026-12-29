@@ -1,3 +1,7 @@
+![](./served.webp)
+
+---
+
 - served
   - 发音
     - 英 /sɜːvd/

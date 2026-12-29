@@ -1,3 +1,7 @@
+![](./branding.webp)
+
+---
+
 - branding
   - 发音
     - 英 /'brændiŋ/

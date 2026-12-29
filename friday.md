@@ -1,3 +1,7 @@
+![](./friday.webp)
+
+---
+
 - Friday
   - 发音
     - 英 /ˈfraɪdeɪ/

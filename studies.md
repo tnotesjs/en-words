@@ -1,3 +1,7 @@
+![](./studies.webp)
+
+---
+
 - studies
   - 发音
     - 英 /'stʌdiz/

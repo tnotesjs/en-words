@@ -1,3 +1,7 @@
+![](./emily.webp)
+
+---
+
 - Emily
   - 发音
     - 英 /'eməlɪ/

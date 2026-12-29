@@ -1,3 +1,7 @@
+![](./savannah.webp)
+
+---
+
 - savannah
   - 发音
     - 英 /sə'vænə/

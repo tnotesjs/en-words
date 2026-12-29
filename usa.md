@@ -1,3 +1,7 @@
+![](./usa.webp)
+
+---
+
 - USA
   - 发音
     - 英 /undefined/

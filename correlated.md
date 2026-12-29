@@ -1,3 +1,7 @@
+![](./correlated.webp)
+
+---
+
 - correlated
   - 发音
     - 英 /'kɔːrəleɪtɪd/

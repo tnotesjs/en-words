@@ -1,3 +1,7 @@
+![](./brian.webp)
+
+---
+
 - Brian
   - 发音
     - 英 /'braɪən/

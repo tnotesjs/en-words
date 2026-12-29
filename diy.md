@@ -1,3 +1,7 @@
+![](./diy.webp)
+
+---
+
 - DIY
   - 发音
     - 英 /undefined/

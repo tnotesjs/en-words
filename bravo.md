@@ -1,3 +1,7 @@
+![](./bravo.webp)
+
+---
+
 - bravo
   - 发音
     - 英 /'brɑːvəu/

@@ -1,3 +1,7 @@
+![](./antibiotics.webp)
+
+---
+
 - antibiotics
   - 发音
     - 英 /ˌæntibai'ɔtiks/

@@ -1,3 +1,7 @@
+![](./coercion.webp)
+
+---
+
 - coercion
   - 发音
     - 英 /kəu'əːʃn/

@@ -1,3 +1,7 @@
+![](./ohio.webp)
+
+---
+
 - Ohio
   - 发音
     - 英 /əu'haiəu/

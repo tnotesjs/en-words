@@ -1,3 +1,7 @@
+![](./pretended.webp)
+
+---
+
 - pretended
   - 发音
     - 英 /prɪ'tendɪd/

@@ -1,3 +1,7 @@
+![](./tanner.webp)
+
+---
+
 - tanner
   - 发音
     - 英 /'tænə/

@@ -1,3 +1,7 @@
+![](./twitter.webp)
+
+---
+
 - twitter
   - 发音
     - 英 /ˈtwɪtə(r)/

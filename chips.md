@@ -1,3 +1,7 @@
+![](./chips.webp)
+
+---
+
 - chips
   - 发音
     - 英 /tʃips/

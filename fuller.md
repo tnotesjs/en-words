@@ -1,3 +1,7 @@
+![](./fuller.webp)
+
+---
+
 - fuller
   - 发音
     - 英 /'fʊlə/

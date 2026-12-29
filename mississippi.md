@@ -1,3 +1,7 @@
+![](./mississippi.webp)
+
+---
+
 - Mississippi
   - 发音
     - 英 /ˌmisiˈsipi/

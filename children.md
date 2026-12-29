@@ -1,3 +1,7 @@
+![](./children.webp)
+
+---
+
 - children
   - 发音
     - 英 /'tʃɪldrən/

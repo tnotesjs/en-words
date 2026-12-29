@@ -1,3 +1,7 @@
+![](./harvard.webp)
+
+---
+
 - Harvard
   - 发音
     - 英 /'hɑ:vəd/

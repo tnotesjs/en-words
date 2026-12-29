@@ -1,3 +1,7 @@
+![](./connecticut.webp)
+
+---
+
 - connecticut
   - 发音
     - 英 /kə'netikət/

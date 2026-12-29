@@ -1,3 +1,7 @@
+![](./trinity.webp)
+
+---
+
 - trinity
   - 发音
     - 英 /'trɪnɪtɪ/

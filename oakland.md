@@ -1,3 +1,7 @@
+![](./oakland.webp)
+
+---
+
 - Oakland
   - 发音
     - 英 /'əuklənd/

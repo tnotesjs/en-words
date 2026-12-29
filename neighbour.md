@@ -1,3 +1,7 @@
+![](./neighbour.webp)
+
+---
+
 - neighbour
   - 发音
     - 英 /'neɪbə/

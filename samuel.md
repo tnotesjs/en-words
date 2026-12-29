@@ -1,3 +1,7 @@
+![](./samuel.webp)
+
+---
+
 - Samuel
   - 发音
     - 英 /ˈsæmjuəl/

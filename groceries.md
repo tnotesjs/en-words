@@ -1,3 +1,7 @@
+![](./groceries.webp)
+
+---
+
 - groceries
   - 发音
     - 英 /'grəʊs(ə)rɪz/

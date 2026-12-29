@@ -1,3 +1,7 @@
+![](./vigor.webp)
+
+---
+
 - vigor
   - 发音
     - 英 /'vɪgər/

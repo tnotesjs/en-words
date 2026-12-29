@@ -1,3 +1,7 @@
+![](./addicted.webp)
+
+---
+
 - addicted
   - 发音
     - 英 /ə'dɪktɪd/

@@ -1,3 +1,7 @@
+![](./becky.webp)
+
+---
+
 - Becky
   - 发音
     - 英 /'beki/

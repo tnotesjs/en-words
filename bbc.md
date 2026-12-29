@@ -1,3 +1,7 @@
+![](./bbc.webp)
+
+---
+
 - BBC
   - 发音
     - 英 /undefined/

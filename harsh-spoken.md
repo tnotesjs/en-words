@@ -1,3 +1,7 @@
+![](./harsh-spoken.webp)
+
+---
+
 - harsh-spoken
   - 发音
     - 英 /ˌhɑːʃ ˈspəʊkən/

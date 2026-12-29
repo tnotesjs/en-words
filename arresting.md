@@ -1,3 +1,7 @@
+![](./arresting.webp)
+
+---
+
 - arresting
   - 发音
     - 英 /ə'restɪŋ/

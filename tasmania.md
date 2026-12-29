@@ -1,3 +1,7 @@
+![](./tasmania.webp)
+
+---
+
 - Tasmania
   - 发音
     - 英 /tæz'meiniə; -njə/

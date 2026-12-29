@@ -1,3 +1,7 @@
+![](./nevada.webp)
+
+---
+
 - Nevada
   - 发音
     - 英 /ni'vædə; -'vɑ:-/

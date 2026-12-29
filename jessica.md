@@ -1,3 +1,7 @@
+![](./jessica.webp)
+
+---
+
 - Jessica
   - 发音
     - 英 /'dʒesɪkə/

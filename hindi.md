@@ -1,3 +1,7 @@
+![](./hindi.webp)
+
+---
+
 - Hindi
   - 发音
     - 英 /'hindi:/

@@ -1,3 +1,7 @@
+![](./rigged.webp)
+
+---
+
 - rigged
   - 发音
     - 英 /rɪɡd/

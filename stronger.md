@@ -1,3 +1,7 @@
+![](./stronger.webp)
+
+---
+
 - stronger
   - 发音
     - 英 /strɒŋgə(r)/

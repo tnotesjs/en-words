@@ -1,3 +1,7 @@
+![](./fitted.webp)
+
+---
+
 - fitted
   - 发音
     - 英 /'fɪtɪd/

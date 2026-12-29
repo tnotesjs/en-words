@@ -1,3 +1,7 @@
+![](./sierra.webp)
+
+---
+
 - sierra
   - 发音
     - 英 /sɪ'erə; sɪ'eərə/

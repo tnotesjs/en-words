@@ -1,3 +1,7 @@
+![](./patricia.webp)
+
+---
+
 - Patricia
   - 发音
     - 英 /pə'triʃə/

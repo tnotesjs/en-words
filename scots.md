@@ -1,3 +1,7 @@
+![](./scots.webp)
+
+---
+
 - Scots
   - 发音
     - 英 /skɔts/

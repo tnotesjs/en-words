@@ -1,3 +1,7 @@
+![](./expose…to.webp)
+
+---
+
 - expose…to
   - 发音
     - 英 /undefined/

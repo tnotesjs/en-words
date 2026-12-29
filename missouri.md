@@ -1,3 +1,7 @@
+![](./missouri.webp)
+
+---
+
 - Missouri
   - 发音
     - 英 /mi'zuəri/

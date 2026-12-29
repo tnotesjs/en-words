@@ -1,3 +1,7 @@
+![](./seals.webp)
+
+---
+
 - seals
   - 发音
     - 英 /undefined/

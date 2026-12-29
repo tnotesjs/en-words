@@ -1,3 +1,7 @@
+![](./lester.webp)
+
+---
+
 - Lester
   - 发音
     - 英 /'lestə/

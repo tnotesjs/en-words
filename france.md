@@ -1,3 +1,7 @@
+![](./france.webp)
+
+---
+
 - France
   - 发音
     - 英 /frɑːns/

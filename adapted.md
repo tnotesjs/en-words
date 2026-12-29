@@ -1,3 +1,7 @@
+![](./adapted.webp)
+
+---
+
 - adapted
   - 发音
     - 英 /ə'dæptid/

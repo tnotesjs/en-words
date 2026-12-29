@@ -1,3 +1,7 @@
+![](./xd.webp)
+
+---
+
 - XD
   - 发音
     - 英 /eks'dividend/

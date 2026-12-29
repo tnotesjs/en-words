@@ -1,3 +1,7 @@
+![](./values.webp)
+
+---
+
 - values
   - 发音
     - 英 /'væljʊz/

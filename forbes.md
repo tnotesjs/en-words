@@ -1,3 +1,7 @@
+![](./forbes.webp)
+
+---
+
 - forbes
   - 发音
     - 英 /'fɔ:bəz/

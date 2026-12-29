@@ -1,3 +1,7 @@
+![](./thailand.webp)
+
+---
+
 - Thailand
   - 发音
     - 英 /'taɪlænd/

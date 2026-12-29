@@ -1,3 +1,7 @@
+![](./shoulders.webp)
+
+---
+
 - shoulders
   - 发音
     - 英 /ˈʃəʊldəz/

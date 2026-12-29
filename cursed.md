@@ -1,3 +1,7 @@
+![](./cursed.webp)
+
+---
+
 - cursed
   - 发音
     - 英 /'kɜːsɪd; kɜːst/

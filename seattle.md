@@ -1,3 +1,7 @@
+![](./seattle.webp)
+
+---
+
 - Seattle
   - 发音
     - 英 /si'ætl/

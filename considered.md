@@ -1,3 +1,7 @@
+![](./considered.webp)
+
+---
+
 - considered
   - 发音
     - 英 /kən'sɪdəd/

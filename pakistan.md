@@ -1,3 +1,7 @@
+![](./pakistan.webp)
+
+---
+
 - Pakistan
   - 发音
     - 英 /'pækistæn/

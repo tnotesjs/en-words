@@ -1,3 +1,7 @@
+![](./neighbouring.webp)
+
+---
+
 - neighbouring
   - 发音
     - 英 /'neɪb(ə)rɪŋ/

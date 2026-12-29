@@ -1,3 +1,7 @@
+![](./rocks.webp)
+
+---
+
 - rocks
   - 发音
     - 英 /rɒks/

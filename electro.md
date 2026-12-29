@@ -1,3 +1,7 @@
+![](./electro.webp)
+
+---
+
 - electro
   - 发音
     - 英 /ɪ'lektrəʊ/

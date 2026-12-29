@@ -1,3 +1,7 @@
+![](./tibet.webp)
+
+---
+
 - Tibet
   - 发音
     - 英 /tɪ'bet/

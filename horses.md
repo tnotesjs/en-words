@@ -1,3 +1,7 @@
+![](./horses.webp)
+
+---
+
 - horses
   - 发音
     - 英 /ˈhɔːsɪz/

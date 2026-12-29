@@ -1,3 +1,7 @@
+![](./hayes.webp)
+
+---
+
 - Hayes
   - 发音
     - 英 /heiz/

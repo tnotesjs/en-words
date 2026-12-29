@@ -1,3 +1,7 @@
+![](./glasses.webp)
+
+---
+
 - glasses
   - 发音
     - 英 /'glɑːsɪz/

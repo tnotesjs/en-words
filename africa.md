@@ -1,3 +1,7 @@
+![](./africa.webp)
+
+---
+
 - Africa
   - 发音
     - 英 /'æfrɪkə/

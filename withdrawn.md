@@ -1,3 +1,7 @@
+![](./withdrawn.webp)
+
+---
+
 - withdrawn
   - 发音
     - 英 /wɪð'drɔːn/

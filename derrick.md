@@ -1,3 +1,7 @@
+![](./derrick.webp)
+
+---
+
 - derrick
   - 发音
     - 英 /'derɪk/

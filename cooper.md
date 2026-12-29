@@ -1,3 +1,7 @@
+![](./cooper.webp)
+
+---
+
 - cooper
   - 发音
     - 英 /'kuːpə/

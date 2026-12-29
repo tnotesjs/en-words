@@ -1,3 +1,7 @@
+![](./buddha.webp)
+
+---
+
 - Buddha
   - 发音
     - 英 /'budə/

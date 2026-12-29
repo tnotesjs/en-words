@@ -1,3 +1,7 @@
+![](./from…on.webp)
+
+---
+
 - from…on
   - 发音
     - 英 /undefined/

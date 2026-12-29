@@ -1,3 +1,7 @@
+![](./parents.webp)
+
+---
+
 - parents
   - 发音
     - 英 /'peərənts/

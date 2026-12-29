@@ -1,3 +1,7 @@
+![](./cobra.webp)
+
+---
+
 - cobra
   - 发音
     - 英 /'kəʊbrə; 'kɒbrə/

@@ -1,3 +1,7 @@
+![](./portugal.webp)
+
+---
+
 - Portugal
   - 发音
     - 英 /ˈpɔːtjʊɡəl/

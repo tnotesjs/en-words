@@ -1,3 +1,7 @@
+![](./august.webp)
+
+---
+
 - August
   - 发音
     - 英 /ˈɔːɡəst/

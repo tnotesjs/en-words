@@ -1,3 +1,7 @@
+![](./minnesota.webp)
+
+---
+
 - Minnesota
   - 发音
     - 英 /,mini'səutə/

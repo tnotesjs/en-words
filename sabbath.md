@@ -1,3 +1,7 @@
+![](./sabbath.webp)
+
+---
+
 - Sabbath
   - 发音
     - 英 /'sæbəθ/

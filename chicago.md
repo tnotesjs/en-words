@@ -1,3 +1,7 @@
+![](./chicago.webp)
+
+---
+
 - Chicago
   - 发音
     - 英 /ʃɪˈkɑːɡəʊ/

@@ -1,3 +1,7 @@
+![](./verified.webp)
+
+---
+
 - verified
   - 发音
     - 英 /'verɪfaɪd/

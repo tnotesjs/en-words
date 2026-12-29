@@ -1,3 +1,7 @@
+![](./remind…of….webp)
+
+---
+
 - remind…of…
   - 发音
     - 英 /undefined/

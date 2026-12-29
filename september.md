@@ -1,3 +1,7 @@
+![](./september.webp)
+
+---
+
 - September
   - 发音
     - 英 /sep'tembə/

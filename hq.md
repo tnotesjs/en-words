@@ -1,3 +1,7 @@
+![](./hq.webp)
+
+---
+
 - HQ
   - 发音
     - 英 /undefined/

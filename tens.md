@@ -1,3 +1,7 @@
+![](./tens.webp)
+
+---
+
 - tens
   - 发音
     - 英 /undefined/

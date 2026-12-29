@@ -1,3 +1,7 @@
+![](./yourselves.webp)
+
+---
+
 - yourselves
   - 发音
     - 英 /jɔː'selvz/

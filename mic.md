@@ -1,3 +1,7 @@
+![](./mic.webp)
+
+---
+
 - mic
   - 发音
     - 英 /undefined/

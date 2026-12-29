@@ -1,3 +1,7 @@
+![](./regards.webp)
+
+---
+
 - regards
   - 发音
     - 英 /ri'ga:dz/

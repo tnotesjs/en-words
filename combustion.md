@@ -1,3 +1,7 @@
+![](./combustion.webp)
+
+---
+
 - combustion
   - 发音
     - 英 /kəm'bʌstʃən/

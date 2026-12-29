@@ -1,3 +1,7 @@
+![](./pennsylvania.webp)
+
+---
+
 - Pennsylvania
   - 发音
     - 英 /,pensil'veinjə/

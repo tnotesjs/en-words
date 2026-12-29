@@ -1,3 +1,7 @@
+![](./logged.webp)
+
+---
+
 - logged
   - 发音
     - 英 /'lɒɡd/

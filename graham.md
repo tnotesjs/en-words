@@ -1,3 +1,7 @@
+![](./graham.webp)
+
+---
+
 - graham
   - 发音
     - 英 /'greɪəm/

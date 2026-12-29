@@ -1,3 +1,7 @@
+![](./clara.webp)
+
+---
+
 - Clara
   - 发音
     - 英 /'klara/

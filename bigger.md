@@ -1,3 +1,7 @@
+![](./bigger.webp)
+
+---
+
 - bigger
   - 发音
     - 英 /bɪgə(r)/

@@ -1,3 +1,7 @@
+![](./massachusetts.webp)
+
+---
+
 - Massachusetts
   - 发音
     - 英 /undefined/

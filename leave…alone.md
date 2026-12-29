@@ -1,3 +1,7 @@
+![](./leave…alone.webp)
+
+---
+
 - leave…alone
   - 发音
     - 英 /undefined/

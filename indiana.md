@@ -1,3 +1,7 @@
+![](./indiana.webp)
+
+---
+
 - Indiana
   - 发音
     - 英 /,indi'ænə/

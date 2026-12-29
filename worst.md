@@ -1,3 +1,7 @@
+![](./worst.webp)
+
+---
+
 - worst
   - 发音
     - 英 /wə:st/

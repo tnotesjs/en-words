@@ -1,3 +1,7 @@
+![](./badger.webp)
+
+---
+
 - badger
   - 发音
     - 英 /'bædʒə/

@@ -1,3 +1,7 @@
+![](./hoover.webp)
+
+---
+
 - hoover
   - 发音
     - 英 /'huːvə/

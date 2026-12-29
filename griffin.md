@@ -1,3 +1,7 @@
+![](./griffin.webp)
+
+---
+
 - Griffin
   - 发音
     - 英 /undefined/

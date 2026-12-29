@@ -1,3 +1,7 @@
+![](./thinner.webp)
+
+---
+
 - thinner
   - 发音
     - 英 /'θɪnə/

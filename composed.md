@@ -1,3 +1,7 @@
+![](./composed.webp)
+
+---
+
 - composed
   - 发音
     - 英 /kəm'pəuzd/

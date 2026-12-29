@@ -1,3 +1,7 @@
+![](./clearer.webp)
+
+---
+
 - clearer
   - 发音
     - 英 /'klɪərə/

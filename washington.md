@@ -1,3 +1,7 @@
+![](./washington.webp)
+
+---
+
 - Washington
   - 发音
     - 英 /ˈwɒʃɪŋtən/

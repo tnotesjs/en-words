@@ -1,3 +1,7 @@
+![](./lions.webp)
+
+---
+
 - lions
   - 发音
     - 英 /ˈlaɪənz/

@@ -1,3 +1,7 @@
+![](./texas.webp)
+
+---
+
 - Texas
   - 发音
     - 英 /'teksəs/

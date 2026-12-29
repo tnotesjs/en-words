@@ -1,3 +1,7 @@
+![](./yahoo.webp)
+
+---
+
 - yahoo
   - 发音
     - 英 /undefined/

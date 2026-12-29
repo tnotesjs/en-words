@@ -1,3 +1,7 @@
+![](./b-e.webp)
+
+---
+
 - b/e
   - 发音
     - 英 /undefined/

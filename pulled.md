@@ -1,3 +1,7 @@
+![](./pulled.webp)
+
+---
+
 - pulled
   - 发音
     - 英 /pʊld/

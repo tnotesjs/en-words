@@ -1,3 +1,7 @@
+![](./january.webp)
+
+---
+
 - January
   - 发音
     - 英 /'dʒænjʊ(ə)rɪ/

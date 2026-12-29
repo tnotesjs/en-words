@@ -1,3 +1,7 @@
+![](./burgess.webp)
+
+---
+
 - burgess
   - 发音
     - 英 /'bɜːdʒɪs/

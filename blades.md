@@ -1,3 +1,7 @@
+![](./blades.webp)
+
+---
+
 - blades
   - 发音
     - 英 /bleɪdz/

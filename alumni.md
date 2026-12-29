@@ -1,3 +1,7 @@
+![](./alumni.webp)
+
+---
+
 - alumni
   - 发音
     - 英 /ə'lʌmnaɪ/

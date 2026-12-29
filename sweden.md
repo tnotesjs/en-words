@@ -1,3 +1,7 @@
+![](./sweden.webp)
+
+---
+
 - Sweden
   - 发音
     - 英 /'swidən/

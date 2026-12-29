@@ -1,3 +1,7 @@
+![](./drives.webp)
+
+---
+
 - drives
   - 发音
     - 英 /draɪvz/

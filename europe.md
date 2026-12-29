@@ -1,3 +1,7 @@
+![](./europe.webp)
+
+---
+
 - Europe
   - 发音
     - 英 /'jʊrəp/

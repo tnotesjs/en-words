@@ -1,3 +1,7 @@
+![](./claire.webp)
+
+---
+
 - Claire
   - 发音
     - 英 /undefined/

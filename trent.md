@@ -1,3 +1,7 @@
+![](./trent.webp)
+
+---
+
 - Trent
   - 发音
     - 英 /trent/
