@@ -1,3 +1,7 @@
+![](./proprietary.webp)
+
+---
+
 - proprietary
   - 发音
     - 英 /prə'praɪəˌteri/

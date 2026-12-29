@@ -1,3 +1,7 @@
+![](./ambivalence.webp)
+
+---
+
 - ambivalence
   - 发音
     - 英 /æm'bɪv(ə)l(ə)ns; æm'bɪvəl(ə)ns; æm'bɪvələns/

@@ -1,3 +1,7 @@
+![](./wreath.webp)
+
+---
+
 - wreath
   - 发音
     - 英 /riːθ/
